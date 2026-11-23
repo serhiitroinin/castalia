@@ -1,36 +1,31 @@
-import { container, defineIcon, line, part, polygon, polyline } from '@castalia/dsl';
+import { container, defineIcon, line, part, polygon, polyline, roundedRect } from '@castalia/dsl';
 
-/** Bin with a hinged lid. Hover lifts the lid around its left hinge. */
+/**
+ * Bin: a lid slab (a container, so its top-right takes the signature corner) over a tapered,
+ * open body with two ribs. No handle: the slab is the lid. Hover lifts the lid around its left hinge.
+ */
 export default defineIcon({
   id: 'trash',
   tier: 'standard',
   tags: ['delete', 'bin', 'garbage', 'remove'],
   category: 'actions',
   solid: true,
-  parts: ({ p, r, solid }) => {
+  parts: ({ p, s, r, solid }) => {
+    const rim = 8.25;
+    // Solid: the body starts a stroke plus the gap token below the lid so the two fills stay apart.
+    const top = solid ? rim + 3.25 : rim;
+    const inset = ((top - rim) / (20.25 - rim)) * 1.125;
     const body: [number, number, number][] = [
-      [...p(5.5, 6.5), 0],
-      [...p(6.5, 21), r.inner],
-      [...p(17.5, 21), r.inner],
-      [...p(18.5, 6.5), 0],
+      [...p(5.25 + inset, top), solid ? r.detail : 0],
+      [...p(6.375, 20.25), r.inner],
+      [...p(17.625, 20.25), r.inner],
+      [...p(18.75 - inset, top), solid ? r.detail : 0],
     ];
     return {
-      lid: part(
-        [
-          line(p(3.5, 6.5), p(20.5, 6.5)),
-          polyline([p(9, 6.5), [...p(9, 3.25), r.detail], [...p(15, 3.25), r.detail], p(15, 6.5)], {
-            gap: { at: p(15, 6.5), mode: 'meet' },
-          }),
-        ],
-        { origin: p(3.5, 6.5) },
-      ),
+      lid: part(container(roundedRect(s(3.75), s(3.75), s(16.5), s(4.5), r.inner, { fill: true })), { origin: p(3.75, rim) }),
       body: solid
-        ? container(polygon(body, { fill: true }))
-        : part([
-            container(polyline(body, { gap: { at: p(18.5, 6.5), mode: 'meet', priority: 1 } })),
-            line(p(10, 10.5), p(10, 17)),
-            line(p(14, 10.5), p(14, 17)),
-          ]),
+        ? polygon(body, { fill: true })
+        : part([polyline(body), line(p(9.75, 11.25), p(9.75, 17.25)), line(p(14.25, 11.25), p(14.25, 17.25))]),
     };
   },
   motion: {

@@ -1,7 +1,10 @@
 import { container, defineIcon, polygon, polyline, roundedRect } from '@castalia/dsl';
 import { nudge } from './_motion.ts';
 
-/** House: pentagon container (roof apex kept) + door. Solid: filled house, door cut out. */
+/**
+ * House: one outline with a chimney stepped out of the right roof slope, so the chimney's
+ * top-right is the signature corner (roof apex kept). Door on the axis. Solid: filled, door cut out.
+ */
 export default defineIcon({
   id: 'home',
   tier: 'standard',
@@ -14,6 +17,10 @@ export default defineIcon({
         [
           [...p(3.5, 10), r.detail],
           [...p(12, 3), r.detail],
+          [...p(15.75, 6.09), r.detail],
+          [...p(15.75, 3.75), r.detail],
+          p(18.75, 3.75),
+          [...p(18.75, 8.57), r.detail],
           [...p(20.5, 10), r.detail],
           [...p(20.5, 20.5), r.inner],
           [...p(3.5, 20.5), r.inner],

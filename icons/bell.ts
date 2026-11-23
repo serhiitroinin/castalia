@@ -1,9 +1,10 @@
-import { amplitudes, arc, defineIcon, line, motionCharacters, part, path } from '@castalia/dsl';
+import { amplitudes, defineIcon, dot, line, motionCharacters, part, path } from '@castalia/dsl';
 
 const { precise, playful } = motionCharacters;
 
 /**
- * Notification bell. Body swings from its crown, clapper from the rim.
+ * Notification bell: a hand bell with straight sides that kink into a flared rim, and a round
+ * clapper below it. Body swings from its crown, clapper from the rim.
  * Two hover treatments: `swing` (precise) and `shake` (playful).
  */
 export default defineIcon({
@@ -15,19 +16,19 @@ export default defineIcon({
   parts: ({ p, s, solid }) => {
     const n = (v: number): number => s(v);
     const dome =
-      `M${n(5.5)} ${n(16.5)}C${n(6.5)} ${n(15)} ${n(6.5)} ${n(13.5)} ${n(6.5)} ${n(9.5)}` +
-      `A${n(5.5)} ${n(5.5)} 0 0 1 ${n(17.5)} ${n(9.5)}` +
-      `C${n(17.5)} ${n(13.5)} ${n(17.5)} ${n(15)} ${n(18.5)} ${n(16.5)}` +
+      `M${n(3.75)} ${n(17.25)}L${n(6.75)} ${n(14.25)}L${n(6.75)} ${n(9.75)}` +
+      `A${n(5.25)} ${n(5.25)} 0 0 1 ${n(17.25)} ${n(9.75)}` +
+      `L${n(17.25)} ${n(14.25)}L${n(20.25)} ${n(17.25)}` +
       (solid ? 'Z' : '');
     return {
       body: part(
         [
-          path(dome, { fill: true, gap: { at: p(18.5, 16.5), mode: 'meet' } }),
-          line(p(3.5, 16.5), p(20.5, 16.5)),
+          path(dome, { fill: true, gap: { at: p(20.25, 17.25), mode: 'meet' } }),
+          line(p(3.5, 17.25), p(20.5, 17.25)),
         ],
         { origin: p(12, 4) },
       ),
-      clapper: part(arc(p(12, 19.5), s(1.6), 0, 180), { origin: p(12, 16.5) }),
+      clapper: part(dot(p(12, 20.25)), { origin: p(12, 17.25) }),
     };
   },
   motion: {

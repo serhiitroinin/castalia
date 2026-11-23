@@ -5,7 +5,8 @@ const { precise, playful } = motionCharacters;
 /**
  * Settings gear: six wide trapezoid teeth around a small hub. At 16px one tooth is about
  * two pixels wide and each gap opens to a clear pixel; eight teeth fill in, and five read
- * as a flower. The 2.5 hub keeps the ring between hub and roots at least one pixel.
+ * as a flower. The 2.5 hub keeps the ring between hub and roots at least one pixel. Teeth sit
+ * at 0° and ±60°, so the side teeth fall on whole pixel columns and the top and bottom are flats.
  * Solid: filled wheel with the hub cut out.
  */
 export default defineIcon({
@@ -23,7 +24,7 @@ export default defineIcon({
     const pts: [number, number, number][] = [];
     const at = (rad: number, a: number): readonly [number, number] => p(c + rad * Math.cos(a), c + rad * Math.sin(a));
     for (let k = 0; k < 6; k++) {
-      const t = ((-90 + k * 60) * Math.PI) / 180;
+      const t = ((-60 + k * 60) * Math.PI) / 180;
       pts.push([...at(root, t - rootHalf), r.detail]);
       pts.push([...at(outer, t - tipHalf), r.detail]);
       pts.push([...at(outer, t + tipHalf), r.detail]);
@@ -34,7 +35,7 @@ export default defineIcon({
         [
           polygon(pts, {
             fill: true,
-            gap: { at: at(root, (-60 * Math.PI) / 180), mode: 'break' },
+            gap: { at: at(root, (-30 * Math.PI) / 180), mode: 'break' },
           }),
           circle(p(12, 12), s(2.5), { hole: true }),
         ],

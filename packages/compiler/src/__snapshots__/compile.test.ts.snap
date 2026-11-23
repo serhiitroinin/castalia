@@ -3,11 +3,11 @@
 exports[`sample snapshots > bell display/control 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="body" data-origin="24 8">
-<path d="M11 33C13 30 13 27 13 19A11 11 0 0 1 35 19C35 27 35 30 37 33"/>
-<path d="M7 33L41 33"/>
+<path d="M7.5 34.5L13.5 28.5L13.5 19.5A10.5 10.5 0 0 1 34.5 19.5L34.5 28.5L40.5 34.5"/>
+<path d="M7 34.5L41 34.5"/>
 </g>
-<g data-part="clapper" data-origin="24 33">
-<path d="M20.8 39A3.2 3.2 0 0 0 27.2 39"/>
+<g data-part="clapper" data-origin="24 34.5">
+<circle cx="24" cy="40.5" r="1.75" fill="currentColor" stroke="none"/>
 </g>
 </svg>
 "
@@ -16,11 +16,11 @@ exports[`sample snapshots > bell display/control 1`] = `
 exports[`sample snapshots > bell display/corner 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="body" data-origin="24 8">
-<path d="M11 33C13 30 13 27 13 19A11 11 0 0 1 35 19C35 27 35 30 37 33"/>
-<path d="M7 33L41 33"/>
+<path d="M7.5 34.5L13.5 28.5L13.5 19.5A10.5 10.5 0 0 1 34.5 19.5L34.5 28.5L40.5 34.5"/>
+<path d="M7 34.5L41 34.5"/>
 </g>
-<g data-part="clapper" data-origin="24 33">
-<path d="M20.8 39A3.2 3.2 0 0 0 27.2 39"/>
+<g data-part="clapper" data-origin="24 34.5">
+<circle cx="24" cy="40.5" r="1.75" fill="currentColor" stroke="none"/>
 </g>
 </svg>
 "
@@ -29,11 +29,11 @@ exports[`sample snapshots > bell display/corner 1`] = `
 exports[`sample snapshots > bell display/corner-tr 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="body" data-origin="24 8">
-<path d="M11 33C13 30 13 27 13 19A11 11 0 0 1 35 19C35 27 35 30 37 33"/>
-<path d="M7 33L41 33"/>
+<path d="M7.5 34.5L13.5 28.5L13.5 19.5A10.5 10.5 0 0 1 34.5 19.5L34.5 28.5L40.5 34.5"/>
+<path d="M7 34.5L41 34.5"/>
 </g>
-<g data-part="clapper" data-origin="24 33">
-<path d="M20.8 39A3.2 3.2 0 0 0 27.2 39"/>
+<g data-part="clapper" data-origin="24 34.5">
+<circle cx="24" cy="40.5" r="1.75" fill="currentColor" stroke="none"/>
 </g>
 </svg>
 "
@@ -42,11 +42,11 @@ exports[`sample snapshots > bell display/corner-tr 1`] = `
 exports[`sample snapshots > bell display/gaps 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="body" data-origin="24 8">
-<path d="M11 33C13 30 13 27 13 19A11 11 0 0 1 35 19C35 23.365 35 26.242 35.325 28.442"/>
-<path d="M7 33L41 33"/>
+<path d="M7.5 34.5L13.5 28.5L13.5 19.5A10.5 10.5 0 0 1 34.5 19.5L34.5 28.5L37.035 31.035"/>
+<path d="M7 34.5L41 34.5"/>
 </g>
-<g data-part="clapper" data-origin="24 33">
-<path d="M20.8 39A3.2 3.2 0 0 0 27.2 39"/>
+<g data-part="clapper" data-origin="24 34.5">
+<circle cx="24" cy="40.5" r="1.75" fill="currentColor" stroke="none"/>
 </g>
 </svg>
 "
@@ -55,11 +55,11 @@ exports[`sample snapshots > bell display/gaps 1`] = `
 exports[`sample snapshots > bell display/hybrid 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="body" data-origin="24 8">
-<path d="M11 33C13 30 13 27 13 19A11 11 0 0 1 35 19C35 23.365 35 26.242 35.325 28.442"/>
-<path d="M7 33L41 33"/>
+<path d="M7.5 34.5L13.5 28.5L13.5 19.5A10.5 10.5 0 0 1 34.5 19.5L34.5 28.5L37.035 31.035"/>
+<path d="M7 34.5L41 34.5"/>
 </g>
-<g data-part="clapper" data-origin="24 33">
-<path d="M20.8 39A3.2 3.2 0 0 0 27.2 39"/>
+<g data-part="clapper" data-origin="24 34.5">
+<circle cx="24" cy="40.5" r="1.75" fill="currentColor" stroke="none"/>
 </g>
 </svg>
 "
@@ -68,11 +68,11 @@ exports[`sample snapshots > bell display/hybrid 1`] = `
 exports[`sample snapshots > bell display/hybrid-tr 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="body" data-origin="24 8">
-<path d="M11 33C13 30 13 27 13 19A11 11 0 0 1 35 19C35 23.365 35 26.242 35.325 28.442"/>
-<path d="M7 33L41 33"/>
+<path d="M7.5 34.5L13.5 28.5L13.5 19.5A10.5 10.5 0 0 1 34.5 19.5L34.5 28.5L37.035 31.035"/>
+<path d="M7 34.5L41 34.5"/>
 </g>
-<g data-part="clapper" data-origin="24 33">
-<path d="M20.8 39A3.2 3.2 0 0 0 27.2 39"/>
+<g data-part="clapper" data-origin="24 34.5">
+<circle cx="24" cy="40.5" r="1.75" fill="currentColor" stroke="none"/>
 </g>
 </svg>
 "
@@ -81,11 +81,11 @@ exports[`sample snapshots > bell display/hybrid-tr 1`] = `
 exports[`sample snapshots > bell ui/control 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="body" data-origin="12 4">
-<path d="M5.5 16.5C6.5 15 6.5 13.5 6.5 9.5A5.5 5.5 0 0 1 17.5 9.5C17.5 13.5 17.5 15 18.5 16.5"/>
-<path d="M3.5 16.5L20.5 16.5"/>
+<path d="M3.75 17.25L6.75 14.25L6.75 9.75A5.25 5.25 0 0 1 17.25 9.75L17.25 14.25L20.25 17.25"/>
+<path d="M3.5 17.25L20.5 17.25"/>
 </g>
-<g data-part="clapper" data-origin="12 16.5">
-<path d="M10.4 19.5A1.6 1.6 0 0 0 13.6 19.5"/>
+<g data-part="clapper" data-origin="12 17.25">
+<circle cx="12" cy="20.25" r="1.125" fill="currentColor" stroke="none"/>
 </g>
 </svg>
 "
@@ -94,11 +94,11 @@ exports[`sample snapshots > bell ui/control 1`] = `
 exports[`sample snapshots > bell ui/corner 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="body" data-origin="12 4">
-<path d="M5.5 16.5C6.5 15 6.5 13.5 6.5 9.5A5.5 5.5 0 0 1 17.5 9.5C17.5 13.5 17.5 15 18.5 16.5"/>
-<path d="M3.5 16.5L20.5 16.5"/>
+<path d="M3.75 17.25L6.75 14.25L6.75 9.75A5.25 5.25 0 0 1 17.25 9.75L17.25 14.25L20.25 17.25"/>
+<path d="M3.5 17.25L20.5 17.25"/>
 </g>
-<g data-part="clapper" data-origin="12 16.5">
-<path d="M10.4 19.5A1.6 1.6 0 0 0 13.6 19.5"/>
+<g data-part="clapper" data-origin="12 17.25">
+<circle cx="12" cy="20.25" r="1.125" fill="currentColor" stroke="none"/>
 </g>
 </svg>
 "
@@ -107,11 +107,11 @@ exports[`sample snapshots > bell ui/corner 1`] = `
 exports[`sample snapshots > bell ui/corner-tr 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="body" data-origin="12 4">
-<path d="M5.5 16.5C6.5 15 6.5 13.5 6.5 9.5A5.5 5.5 0 0 1 17.5 9.5C17.5 13.5 17.5 15 18.5 16.5"/>
-<path d="M3.5 16.5L20.5 16.5"/>
+<path d="M3.75 17.25L6.75 14.25L6.75 9.75A5.25 5.25 0 0 1 17.25 9.75L17.25 14.25L20.25 17.25"/>
+<path d="M3.5 17.25L20.5 17.25"/>
 </g>
-<g data-part="clapper" data-origin="12 16.5">
-<path d="M10.4 19.5A1.6 1.6 0 0 0 13.6 19.5"/>
+<g data-part="clapper" data-origin="12 17.25">
+<circle cx="12" cy="20.25" r="1.125" fill="currentColor" stroke="none"/>
 </g>
 </svg>
 "
@@ -120,11 +120,11 @@ exports[`sample snapshots > bell ui/corner-tr 1`] = `
 exports[`sample snapshots > bell ui/gaps 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="body" data-origin="12 4">
-<path d="M5.5 16.5C6.5 15 6.5 13.5 6.5 9.5A5.5 5.5 0 0 1 17.5 9.5C17.5 11.193 17.5 12.439 17.576 13.426"/>
-<path d="M3.5 16.5L20.5 16.5"/>
+<path d="M3.75 17.25L6.75 14.25L6.75 9.75A5.25 5.25 0 0 1 17.25 9.75L17.25 14.25L17.952 14.952"/>
+<path d="M3.5 17.25L20.5 17.25"/>
 </g>
-<g data-part="clapper" data-origin="12 16.5">
-<path d="M10.4 19.5A1.6 1.6 0 0 0 13.6 19.5"/>
+<g data-part="clapper" data-origin="12 17.25">
+<circle cx="12" cy="20.25" r="1.125" fill="currentColor" stroke="none"/>
 </g>
 </svg>
 "
@@ -133,11 +133,11 @@ exports[`sample snapshots > bell ui/gaps 1`] = `
 exports[`sample snapshots > bell ui/hybrid 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="body" data-origin="12 4">
-<path d="M5.5 16.5C6.5 15 6.5 13.5 6.5 9.5A5.5 5.5 0 0 1 17.5 9.5C17.5 11.193 17.5 12.439 17.576 13.426"/>
-<path d="M3.5 16.5L20.5 16.5"/>
+<path d="M3.75 17.25L6.75 14.25L6.75 9.75A5.25 5.25 0 0 1 17.25 9.75L17.25 14.25L17.952 14.952"/>
+<path d="M3.5 17.25L20.5 17.25"/>
 </g>
-<g data-part="clapper" data-origin="12 16.5">
-<path d="M10.4 19.5A1.6 1.6 0 0 0 13.6 19.5"/>
+<g data-part="clapper" data-origin="12 17.25">
+<circle cx="12" cy="20.25" r="1.125" fill="currentColor" stroke="none"/>
 </g>
 </svg>
 "
@@ -146,11 +146,11 @@ exports[`sample snapshots > bell ui/hybrid 1`] = `
 exports[`sample snapshots > bell ui/hybrid-tr 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="body" data-origin="12 4">
-<path d="M5.5 16.5C6.5 15 6.5 13.5 6.5 9.5A5.5 5.5 0 0 1 17.5 9.5C17.5 11.193 17.5 12.439 17.576 13.426"/>
-<path d="M3.5 16.5L20.5 16.5"/>
+<path d="M3.75 17.25L6.75 14.25L6.75 9.75A5.25 5.25 0 0 1 17.25 9.75L17.25 14.25L17.952 14.952"/>
+<path d="M3.5 17.25L20.5 17.25"/>
 </g>
-<g data-part="clapper" data-origin="12 16.5">
-<path d="M10.4 19.5A1.6 1.6 0 0 0 13.6 19.5"/>
+<g data-part="clapper" data-origin="12 17.25">
+<circle cx="12" cy="20.25" r="1.125" fill="currentColor" stroke="none"/>
 </g>
 </svg>
 "
@@ -159,11 +159,11 @@ exports[`sample snapshots > bell ui/hybrid-tr 1`] = `
 exports[`sample snapshots > bell ui-solid/control 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="body" data-origin="12 4">
-<path d="M5.5 16.5C6.5 15 6.5 13.5 6.5 9.5A5.5 5.5 0 0 1 17.5 9.5C17.5 13.5 17.5 15 18.5 16.5L5.5 16.5Z" fill="currentColor"/>
-<path d="M3.5 16.5L20.5 16.5"/>
+<path d="M3.75 17.25L6.75 14.25L6.75 9.75A5.25 5.25 0 0 1 17.25 9.75L17.25 14.25L20.25 17.25L3.75 17.25Z" fill="currentColor"/>
+<path d="M3.5 17.25L20.5 17.25"/>
 </g>
-<g data-part="clapper" data-origin="12 16.5">
-<path d="M10.4 19.5A1.6 1.6 0 0 0 13.6 19.5"/>
+<g data-part="clapper" data-origin="12 17.25">
+<circle cx="12" cy="20.25" r="1.125" fill="currentColor" stroke="none"/>
 </g>
 </svg>
 "
@@ -172,11 +172,11 @@ exports[`sample snapshots > bell ui-solid/control 1`] = `
 exports[`sample snapshots > bell ui-solid/corner 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="body" data-origin="12 4">
-<path d="M5.5 16.5C6.5 15 6.5 13.5 6.5 9.5A5.5 5.5 0 0 1 17.5 9.5C17.5 13.5 17.5 15 18.5 16.5L5.5 16.5Z" fill="currentColor"/>
-<path d="M3.5 16.5L20.5 16.5"/>
+<path d="M3.75 17.25L6.75 14.25L6.75 9.75A5.25 5.25 0 0 1 17.25 9.75L17.25 14.25L20.25 17.25L3.75 17.25Z" fill="currentColor"/>
+<path d="M3.5 17.25L20.5 17.25"/>
 </g>
-<g data-part="clapper" data-origin="12 16.5">
-<path d="M10.4 19.5A1.6 1.6 0 0 0 13.6 19.5"/>
+<g data-part="clapper" data-origin="12 17.25">
+<circle cx="12" cy="20.25" r="1.125" fill="currentColor" stroke="none"/>
 </g>
 </svg>
 "
@@ -185,11 +185,11 @@ exports[`sample snapshots > bell ui-solid/corner 1`] = `
 exports[`sample snapshots > bell ui-solid/corner-tr 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="body" data-origin="12 4">
-<path d="M5.5 16.5C6.5 15 6.5 13.5 6.5 9.5A5.5 5.5 0 0 1 17.5 9.5C17.5 13.5 17.5 15 18.5 16.5L5.5 16.5Z" fill="currentColor"/>
-<path d="M3.5 16.5L20.5 16.5"/>
+<path d="M3.75 17.25L6.75 14.25L6.75 9.75A5.25 5.25 0 0 1 17.25 9.75L17.25 14.25L20.25 17.25L3.75 17.25Z" fill="currentColor"/>
+<path d="M3.5 17.25L20.5 17.25"/>
 </g>
-<g data-part="clapper" data-origin="12 16.5">
-<path d="M10.4 19.5A1.6 1.6 0 0 0 13.6 19.5"/>
+<g data-part="clapper" data-origin="12 17.25">
+<circle cx="12" cy="20.25" r="1.125" fill="currentColor" stroke="none"/>
 </g>
 </svg>
 "
@@ -198,11 +198,11 @@ exports[`sample snapshots > bell ui-solid/corner-tr 1`] = `
 exports[`sample snapshots > bell ui-solid/gaps 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="body" data-origin="12 4">
-<path d="M5.5 16.5C6.5 15 6.5 13.5 6.5 9.5A5.5 5.5 0 0 1 17.5 9.5C17.5 13.5 17.5 15 18.5 16.5L5.5 16.5Z" fill="currentColor"/>
-<path d="M3.5 16.5L20.5 16.5"/>
+<path d="M3.75 17.25L6.75 14.25L6.75 9.75A5.25 5.25 0 0 1 17.25 9.75L17.25 14.25L20.25 17.25L3.75 17.25Z" fill="currentColor"/>
+<path d="M3.5 17.25L20.5 17.25"/>
 </g>
-<g data-part="clapper" data-origin="12 16.5">
-<path d="M10.4 19.5A1.6 1.6 0 0 0 13.6 19.5"/>
+<g data-part="clapper" data-origin="12 17.25">
+<circle cx="12" cy="20.25" r="1.125" fill="currentColor" stroke="none"/>
 </g>
 </svg>
 "
@@ -211,11 +211,11 @@ exports[`sample snapshots > bell ui-solid/gaps 1`] = `
 exports[`sample snapshots > bell ui-solid/hybrid 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="body" data-origin="12 4">
-<path d="M5.5 16.5C6.5 15 6.5 13.5 6.5 9.5A5.5 5.5 0 0 1 17.5 9.5C17.5 13.5 17.5 15 18.5 16.5L5.5 16.5Z" fill="currentColor"/>
-<path d="M3.5 16.5L20.5 16.5"/>
+<path d="M3.75 17.25L6.75 14.25L6.75 9.75A5.25 5.25 0 0 1 17.25 9.75L17.25 14.25L20.25 17.25L3.75 17.25Z" fill="currentColor"/>
+<path d="M3.5 17.25L20.5 17.25"/>
 </g>
-<g data-part="clapper" data-origin="12 16.5">
-<path d="M10.4 19.5A1.6 1.6 0 0 0 13.6 19.5"/>
+<g data-part="clapper" data-origin="12 17.25">
+<circle cx="12" cy="20.25" r="1.125" fill="currentColor" stroke="none"/>
 </g>
 </svg>
 "
@@ -224,11 +224,11 @@ exports[`sample snapshots > bell ui-solid/hybrid 1`] = `
 exports[`sample snapshots > bell ui-solid/hybrid-tr 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="body" data-origin="12 4">
-<path d="M5.5 16.5C6.5 15 6.5 13.5 6.5 9.5A5.5 5.5 0 0 1 17.5 9.5C17.5 13.5 17.5 15 18.5 16.5L5.5 16.5Z" fill="currentColor"/>
-<path d="M3.5 16.5L20.5 16.5"/>
+<path d="M3.75 17.25L6.75 14.25L6.75 9.75A5.25 5.25 0 0 1 17.25 9.75L17.25 14.25L20.25 17.25L3.75 17.25Z" fill="currentColor"/>
+<path d="M3.5 17.25L20.5 17.25"/>
 </g>
-<g data-part="clapper" data-origin="12 16.5">
-<path d="M10.4 19.5A1.6 1.6 0 0 0 13.6 19.5"/>
+<g data-part="clapper" data-origin="12 17.25">
+<circle cx="12" cy="20.25" r="1.125" fill="currentColor" stroke="none"/>
 </g>
 </svg>
 "
@@ -1029,7 +1029,7 @@ exports[`sample snapshots > folder ui-solid/hybrid-tr 1`] = `
 exports[`sample snapshots > home display/control 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="house" data-origin="24 23.736">
-<path d="M7.583 19.52L22.983 6.838A1.6 1.6 0 0 1 25.017 6.838L40.417 19.52A1.6 1.6 0 0 1 41 20.755L41 37.8A3.2 3.2 0 0 1 37.8 41L10.2 41A3.2 3.2 0 0 1 7 37.8L7 20.755A1.6 1.6 0 0 1 7.583 19.52Z"/>
+<path d="M7.583 19.52L22.983 6.838A1.6 1.6 0 0 1 25.017 6.838L29.694 10.692A1.104 1.104 0 0 0 31.5 9.84L31.5 9.1A1.6 1.6 0 0 1 33.1 7.5L37.5 7.5L37.5 16.381A1.6 1.6 0 0 0 38.088 17.62L40.412 19.52A1.6 1.6 0 0 1 41 20.759L41 37.8A3.2 3.2 0 0 1 37.8 41L10.2 41A3.2 3.2 0 0 1 7 37.8L7 20.755A1.6 1.6 0 0 1 7.583 19.52Z"/>
 </g>
 <g data-part="door" data-origin="24 35.5">
 <path d="M19 41L19 31.6A1.6 1.6 0 0 1 20.6 30L27.4 30A1.6 1.6 0 0 1 29 31.6L29 41"/>
@@ -1041,7 +1041,7 @@ exports[`sample snapshots > home display/control 1`] = `
 exports[`sample snapshots > home display/corner 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="house" data-origin="24 23.736">
-<path d="M8.749 18.56L22.983 6.838A1.6 1.6 0 0 1 25.017 6.838L39.251 18.56A4.8 4.8 0 0 1 41 22.265L41 36.2A4.8 4.8 0 0 1 36.2 41L7 41L7 22.265A4.8 4.8 0 0 1 8.749 18.56Z" stroke-linejoin="miter"/>
+<path d="M8.749 18.56L22.983 6.838A1.6 1.6 0 0 1 25.017 6.838L29.694 10.692A1.104 1.104 0 0 0 31.5 9.84A2.34 2.34 0 0 1 33.84 7.5L34.5 7.5A3 3 0 0 1 37.5 10.5L37.5 14.88A4.765 4.765 0 0 0 39.25 18.57A4.765 4.765 0 0 1 41 22.26L41 36.2A4.8 4.8 0 0 1 36.2 41L7 41L7 22.265A4.8 4.8 0 0 1 8.749 18.56Z" stroke-linejoin="miter"/>
 </g>
 <g data-part="door" data-origin="24 35.5">
 <path d="M19 41L19 31.6A1.6 1.6 0 0 1 20.6 30L27.4 30A1.6 1.6 0 0 1 29 31.6L29 41"/>
@@ -1053,7 +1053,7 @@ exports[`sample snapshots > home display/corner 1`] = `
 exports[`sample snapshots > home display/corner-tr 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="house" data-origin="24 23.736">
-<path d="M8.749 18.56L22.983 6.838A1.6 1.6 0 0 1 25.017 6.838L41 20L41 36.2A4.8 4.8 0 0 1 36.2 41L11.8 41A4.8 4.8 0 0 1 7 36.2L7 22.265A4.8 4.8 0 0 1 8.749 18.56Z" stroke-linejoin="miter"/>
+<path d="M8.749 18.56L22.983 6.838A1.6 1.6 0 0 1 25.017 6.838L29.694 10.692A1.104 1.104 0 0 0 31.5 9.84A2.34 2.34 0 0 1 33.84 7.5L37.5 7.5L37.5 14.88A4.765 4.765 0 0 0 39.25 18.57A4.765 4.765 0 0 1 41 22.26L41 36.2A4.8 4.8 0 0 1 36.2 41L11.8 41A4.8 4.8 0 0 1 7 36.2L7 22.265A4.8 4.8 0 0 1 8.749 18.56Z" stroke-linejoin="miter"/>
 </g>
 <g data-part="door" data-origin="24 35.5">
 <path d="M19 41L19 31.6A1.6 1.6 0 0 1 20.6 30L27.4 30A1.6 1.6 0 0 1 29 31.6L29 41"/>
@@ -1065,7 +1065,7 @@ exports[`sample snapshots > home display/corner-tr 1`] = `
 exports[`sample snapshots > home display/gaps 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="house" data-origin="24 23.736">
-<path d="M41 30.45L41 37.8A3.2 3.2 0 0 1 37.8 41L10.2 41A3.2 3.2 0 0 1 7 37.8L7 20.755A1.6 1.6 0 0 1 7.583 19.52L22.983 6.838A1.6 1.6 0 0 1 25.017 6.838L40.417 19.52A1.6 1.6 0 0 1 41 20.755L41 25.55"/>
+<path d="M41 30.45L41 37.8A3.2 3.2 0 0 1 37.8 41L10.2 41A3.2 3.2 0 0 1 7 37.8L7 20.755A1.6 1.6 0 0 1 7.583 19.52L22.983 6.838A1.6 1.6 0 0 1 25.017 6.838L29.694 10.692A1.104 1.104 0 0 0 31.5 9.84L31.5 9.1A1.6 1.6 0 0 1 33.1 7.5L37.5 7.5L37.5 16.381A1.6 1.6 0 0 0 38.088 17.62L40.412 19.52A1.6 1.6 0 0 1 41 20.759L41 25.55"/>
 </g>
 <g data-part="door" data-origin="24 35.5">
 <path d="M19 41L19 31.6A1.6 1.6 0 0 1 20.6 30L27.4 30A1.6 1.6 0 0 1 29 31.6L29 41"/>
@@ -1077,7 +1077,7 @@ exports[`sample snapshots > home display/gaps 1`] = `
 exports[`sample snapshots > home display/hybrid 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="house" data-origin="24 23.736">
-<path d="M8.749 18.56L22.983 6.838A1.6 1.6 0 0 1 25.017 6.838L39.251 18.56A4.8 4.8 0 0 1 41 22.265L41 36.2A4.8 4.8 0 0 1 36.2 41L7 41L7 22.265A4.8 4.8 0 0 1 8.749 18.56Z" stroke-linejoin="miter"/>
+<path d="M8.749 18.56L22.983 6.838A1.6 1.6 0 0 1 25.017 6.838L29.694 10.692A1.104 1.104 0 0 0 31.5 9.84A2.34 2.34 0 0 1 33.84 7.5L34.5 7.5A3 3 0 0 1 37.5 10.5L37.5 14.88A4.765 4.765 0 0 0 39.25 18.57A4.765 4.765 0 0 1 41 22.26L41 36.2A4.8 4.8 0 0 1 36.2 41L7 41L7 22.265A4.8 4.8 0 0 1 8.749 18.56Z" stroke-linejoin="miter"/>
 </g>
 <g data-part="door" data-origin="24 35.5">
 <path d="M19 36.1L19 31.6A1.6 1.6 0 0 1 20.6 30L27.4 30A1.6 1.6 0 0 1 29 31.6L29 41"/>
@@ -1089,7 +1089,7 @@ exports[`sample snapshots > home display/hybrid 1`] = `
 exports[`sample snapshots > home display/hybrid-tr 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="house" data-origin="24 23.736">
-<path d="M8.749 18.56L22.983 6.838A1.6 1.6 0 0 1 25.017 6.838L41 20L41 36.2A4.8 4.8 0 0 1 36.2 41L11.8 41A4.8 4.8 0 0 1 7 36.2L7 22.265A4.8 4.8 0 0 1 8.749 18.56Z" stroke-linejoin="miter"/>
+<path d="M8.749 18.56L22.983 6.838A1.6 1.6 0 0 1 25.017 6.838L29.694 10.692A1.104 1.104 0 0 0 31.5 9.84A2.34 2.34 0 0 1 33.84 7.5L37.5 7.5L37.5 14.88A4.765 4.765 0 0 0 39.25 18.57A4.765 4.765 0 0 1 41 22.26L41 36.2A4.8 4.8 0 0 1 36.2 41L11.8 41A4.8 4.8 0 0 1 7 36.2L7 22.265A4.8 4.8 0 0 1 8.749 18.56Z" stroke-linejoin="miter"/>
 </g>
 <g data-part="door" data-origin="24 35.5">
 <path d="M19 36.1L19 31.6A1.6 1.6 0 0 1 20.6 30L27.4 30A1.6 1.6 0 0 1 29 31.6L29 41"/>
@@ -1101,7 +1101,7 @@ exports[`sample snapshots > home display/hybrid-tr 1`] = `
 exports[`sample snapshots > home ui/control 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="house" data-origin="12 11.898">
-<path d="M3.864 9.7L11.364 3.524A1 1 0 0 1 12.636 3.524L20.136 9.7A1 1 0 0 1 20.5 10.472L20.5 18.5A2 2 0 0 1 18.5 20.5L5.5 20.5A2 2 0 0 1 3.5 18.5L3.5 10.472A1 1 0 0 1 3.864 9.7Z"/>
+<path d="M3.864 9.7L11.364 3.524A1 1 0 0 1 12.636 3.524L14.847 5.346A0.552 0.552 0 0 0 15.75 4.92L15.75 4.75A1 1 0 0 1 16.75 3.75L18.75 3.75L18.75 8.096A1 1 0 0 0 19.117 8.87L20.133 9.7A1 1 0 0 1 20.5 10.474L20.5 18.5A2 2 0 0 1 18.5 20.5L5.5 20.5A2 2 0 0 1 3.5 18.5L3.5 10.472A1 1 0 0 1 3.864 9.7Z"/>
 </g>
 <g data-part="door" data-origin="12 17.75">
 <path d="M9.5 20.5L9.5 16A1 1 0 0 1 10.5 15L13.5 15A1 1 0 0 1 14.5 16L14.5 20.5"/>
@@ -1113,7 +1113,7 @@ exports[`sample snapshots > home ui/control 1`] = `
 exports[`sample snapshots > home ui/corner 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="house" data-origin="12 11.898">
-<path d="M4.593 9.1L11.364 3.524A1 1 0 0 1 12.636 3.524L19.407 9.1A3 3 0 0 1 20.5 11.416L20.5 17.5A3 3 0 0 1 17.5 20.5L3.5 20.5L3.5 11.416A3 3 0 0 1 4.593 9.1Z" stroke-linejoin="miter"/>
+<path d="M4.593 9.1L11.364 3.524A1 1 0 0 1 12.636 3.524L14.847 5.346A0.552 0.552 0 0 0 15.75 4.92A1.17 1.17 0 0 1 16.92 3.75L17.25 3.75A1.5 1.5 0 0 1 18.75 5.25L18.75 7.44A2.383 2.383 0 0 0 19.625 9.285A2.383 2.383 0 0 1 20.5 11.13L20.5 17.5A3 3 0 0 1 17.5 20.5L3.5 20.5L3.5 11.416A3 3 0 0 1 4.593 9.1Z" stroke-linejoin="miter"/>
 </g>
 <g data-part="door" data-origin="12 17.75">
 <path d="M9.5 20.5L9.5 16A1 1 0 0 1 10.5 15L13.5 15A1 1 0 0 1 14.5 16L14.5 20.5"/>
@@ -1125,7 +1125,7 @@ exports[`sample snapshots > home ui/corner 1`] = `
 exports[`sample snapshots > home ui/corner-tr 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="house" data-origin="12 11.898">
-<path d="M4.593 9.1L11.364 3.524A1 1 0 0 1 12.636 3.524L20.5 10L20.5 17.5A3 3 0 0 1 17.5 20.5L6.5 20.5A3 3 0 0 1 3.5 17.5L3.5 11.416A3 3 0 0 1 4.593 9.1Z" stroke-linejoin="miter"/>
+<path d="M4.593 9.1L11.364 3.524A1 1 0 0 1 12.636 3.524L14.847 5.346A0.552 0.552 0 0 0 15.75 4.92A1.17 1.17 0 0 1 16.92 3.75L18.75 3.75L18.75 7.44A2.383 2.383 0 0 0 19.625 9.285A2.383 2.383 0 0 1 20.5 11.13L20.5 17.5A3 3 0 0 1 17.5 20.5L6.5 20.5A3 3 0 0 1 3.5 17.5L3.5 11.416A3 3 0 0 1 4.593 9.1Z" stroke-linejoin="miter"/>
 </g>
 <g data-part="door" data-origin="12 17.75">
 <path d="M9.5 20.5L9.5 16A1 1 0 0 1 10.5 15L13.5 15A1 1 0 0 1 14.5 16L14.5 20.5"/>
@@ -1137,7 +1137,7 @@ exports[`sample snapshots > home ui/corner-tr 1`] = `
 exports[`sample snapshots > home ui/gaps 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="house" data-origin="12 11.898">
-<path d="M20.5 15.625L20.5 18.5A2 2 0 0 1 18.5 20.5L5.5 20.5A2 2 0 0 1 3.5 18.5L3.5 10.472A1 1 0 0 1 3.864 9.7L11.364 3.524A1 1 0 0 1 12.636 3.524L20.136 9.7A1 1 0 0 1 20.5 10.472L20.5 12.375"/>
+<path d="M20.5 15.625L20.5 18.5A2 2 0 0 1 18.5 20.5L5.5 20.5A2 2 0 0 1 3.5 18.5L3.5 10.472A1 1 0 0 1 3.864 9.7L11.364 3.524A1 1 0 0 1 12.636 3.524L14.847 5.346A0.552 0.552 0 0 0 15.75 4.92L15.75 4.75A1 1 0 0 1 16.75 3.75L18.75 3.75L18.75 8.096A1 1 0 0 0 19.117 8.87L20.133 9.7A1 1 0 0 1 20.5 10.474L20.5 12.375"/>
 </g>
 <g data-part="door" data-origin="12 17.75">
 <path d="M9.5 20.5L9.5 16A1 1 0 0 1 10.5 15L13.5 15A1 1 0 0 1 14.5 16L14.5 20.5"/>
@@ -1149,7 +1149,7 @@ exports[`sample snapshots > home ui/gaps 1`] = `
 exports[`sample snapshots > home ui/hybrid 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="house" data-origin="12 11.898">
-<path d="M4.593 9.1L11.364 3.524A1 1 0 0 1 12.636 3.524L19.407 9.1A3 3 0 0 1 20.5 11.416L20.5 17.5A3 3 0 0 1 17.5 20.5L3.5 20.5L3.5 11.416A3 3 0 0 1 4.593 9.1Z" stroke-linejoin="miter"/>
+<path d="M4.593 9.1L11.364 3.524A1 1 0 0 1 12.636 3.524L14.847 5.346A0.552 0.552 0 0 0 15.75 4.92A1.17 1.17 0 0 1 16.92 3.75L17.25 3.75A1.5 1.5 0 0 1 18.75 5.25L18.75 7.44A2.383 2.383 0 0 0 19.625 9.285A2.383 2.383 0 0 1 20.5 11.13L20.5 17.5A3 3 0 0 1 17.5 20.5L3.5 20.5L3.5 11.416A3 3 0 0 1 4.593 9.1Z" stroke-linejoin="miter"/>
 </g>
 <g data-part="door" data-origin="12 17.75">
 <path d="M9.5 17.25L9.5 16A1 1 0 0 1 10.5 15L13.5 15A1 1 0 0 1 14.5 16L14.5 20.5"/>
@@ -1161,7 +1161,7 @@ exports[`sample snapshots > home ui/hybrid 1`] = `
 exports[`sample snapshots > home ui/hybrid-tr 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="house" data-origin="12 11.898">
-<path d="M4.593 9.1L11.364 3.524A1 1 0 0 1 12.636 3.524L20.5 10L20.5 17.5A3 3 0 0 1 17.5 20.5L6.5 20.5A3 3 0 0 1 3.5 17.5L3.5 11.416A3 3 0 0 1 4.593 9.1Z" stroke-linejoin="miter"/>
+<path d="M4.593 9.1L11.364 3.524A1 1 0 0 1 12.636 3.524L14.847 5.346A0.552 0.552 0 0 0 15.75 4.92A1.17 1.17 0 0 1 16.92 3.75L18.75 3.75L18.75 7.44A2.383 2.383 0 0 0 19.625 9.285A2.383 2.383 0 0 1 20.5 11.13L20.5 17.5A3 3 0 0 1 17.5 20.5L6.5 20.5A3 3 0 0 1 3.5 17.5L3.5 11.416A3 3 0 0 1 4.593 9.1Z" stroke-linejoin="miter"/>
 </g>
 <g data-part="door" data-origin="12 17.75">
 <path d="M9.5 17.25L9.5 16A1 1 0 0 1 10.5 15L13.5 15A1 1 0 0 1 14.5 16L14.5 20.5"/>
@@ -1173,8 +1173,8 @@ exports[`sample snapshots > home ui/hybrid-tr 1`] = `
 exports[`sample snapshots > home ui-solid/control 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="house" data-origin="12 11.898">
-<path d="M3.864 9.7L11.364 3.524A1 1 0 0 1 12.636 3.524L20.136 9.7A1 1 0 0 1 20.5 10.472L20.5 18.5A2 2 0 0 1 18.5 20.5L5.5 20.5A2 2 0 0 1 3.5 18.5L3.5 10.472A1 1 0 0 1 3.864 9.7ZM10.75 13.5L13.25 13.5A1 1 0 0 1 14.25 14.5L14.25 17.5A1 1 0 0 1 13.25 18.5L10.75 18.5A1 1 0 0 1 9.75 17.5L9.75 14.5A1 1 0 0 1 10.75 13.5Z" fill="currentColor" fill-rule="evenodd" stroke="none"/>
-<path d="M3.864 9.7L11.364 3.524A1 1 0 0 1 12.636 3.524L20.136 9.7A1 1 0 0 1 20.5 10.472L20.5 18.5A2 2 0 0 1 18.5 20.5L5.5 20.5A2 2 0 0 1 3.5 18.5L3.5 10.472A1 1 0 0 1 3.864 9.7Z"/>
+<path d="M3.864 9.7L11.364 3.524A1 1 0 0 1 12.636 3.524L14.847 5.346A0.552 0.552 0 0 0 15.75 4.92L15.75 4.75A1 1 0 0 1 16.75 3.75L18.75 3.75L18.75 8.096A1 1 0 0 0 19.117 8.87L20.133 9.7A1 1 0 0 1 20.5 10.474L20.5 18.5A2 2 0 0 1 18.5 20.5L5.5 20.5A2 2 0 0 1 3.5 18.5L3.5 10.472A1 1 0 0 1 3.864 9.7ZM10.75 13.5L13.25 13.5A1 1 0 0 1 14.25 14.5L14.25 17.5A1 1 0 0 1 13.25 18.5L10.75 18.5A1 1 0 0 1 9.75 17.5L9.75 14.5A1 1 0 0 1 10.75 13.5Z" fill="currentColor" fill-rule="evenodd" stroke="none"/>
+<path d="M3.864 9.7L11.364 3.524A1 1 0 0 1 12.636 3.524L14.847 5.346A0.552 0.552 0 0 0 15.75 4.92L15.75 4.75A1 1 0 0 1 16.75 3.75L18.75 3.75L18.75 8.096A1 1 0 0 0 19.117 8.87L20.133 9.7A1 1 0 0 1 20.5 10.474L20.5 18.5A2 2 0 0 1 18.5 20.5L5.5 20.5A2 2 0 0 1 3.5 18.5L3.5 10.472A1 1 0 0 1 3.864 9.7Z"/>
 </g>
 </svg>
 "
@@ -1183,8 +1183,8 @@ exports[`sample snapshots > home ui-solid/control 1`] = `
 exports[`sample snapshots > home ui-solid/corner 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="house" data-origin="12 11.898">
-<path d="M4.593 9.1L11.364 3.524A1 1 0 0 1 12.636 3.524L19.407 9.1A3 3 0 0 1 20.5 11.416L20.5 17.5A3 3 0 0 1 17.5 20.5L3.5 20.5L3.5 11.416A3 3 0 0 1 4.593 9.1ZM10.75 13.5L13.25 13.5A1 1 0 0 1 14.25 14.5L14.25 17.5A1 1 0 0 1 13.25 18.5L10.75 18.5A1 1 0 0 1 9.75 17.5L9.75 14.5A1 1 0 0 1 10.75 13.5Z" fill="currentColor" fill-rule="evenodd" stroke="none"/>
-<path d="M4.593 9.1L11.364 3.524A1 1 0 0 1 12.636 3.524L19.407 9.1A3 3 0 0 1 20.5 11.416L20.5 17.5A3 3 0 0 1 17.5 20.5L3.5 20.5L3.5 11.416A3 3 0 0 1 4.593 9.1Z" stroke-linejoin="miter"/>
+<path d="M4.593 9.1L11.364 3.524A1 1 0 0 1 12.636 3.524L14.847 5.346A0.552 0.552 0 0 0 15.75 4.92A1.17 1.17 0 0 1 16.92 3.75L17.25 3.75A1.5 1.5 0 0 1 18.75 5.25L18.75 7.44A2.383 2.383 0 0 0 19.625 9.285A2.383 2.383 0 0 1 20.5 11.13L20.5 17.5A3 3 0 0 1 17.5 20.5L3.5 20.5L3.5 11.416A3 3 0 0 1 4.593 9.1ZM10.75 13.5L13.25 13.5A1 1 0 0 1 14.25 14.5L14.25 17.5A1 1 0 0 1 13.25 18.5L10.75 18.5A1 1 0 0 1 9.75 17.5L9.75 14.5A1 1 0 0 1 10.75 13.5Z" fill="currentColor" fill-rule="evenodd" stroke="none"/>
+<path d="M4.593 9.1L11.364 3.524A1 1 0 0 1 12.636 3.524L14.847 5.346A0.552 0.552 0 0 0 15.75 4.92A1.17 1.17 0 0 1 16.92 3.75L17.25 3.75A1.5 1.5 0 0 1 18.75 5.25L18.75 7.44A2.383 2.383 0 0 0 19.625 9.285A2.383 2.383 0 0 1 20.5 11.13L20.5 17.5A3 3 0 0 1 17.5 20.5L3.5 20.5L3.5 11.416A3 3 0 0 1 4.593 9.1Z" stroke-linejoin="miter"/>
 </g>
 </svg>
 "
@@ -1193,8 +1193,8 @@ exports[`sample snapshots > home ui-solid/corner 1`] = `
 exports[`sample snapshots > home ui-solid/corner-tr 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="house" data-origin="12 11.898">
-<path d="M4.593 9.1L11.364 3.524A1 1 0 0 1 12.636 3.524L20.5 10L20.5 17.5A3 3 0 0 1 17.5 20.5L6.5 20.5A3 3 0 0 1 3.5 17.5L3.5 11.416A3 3 0 0 1 4.593 9.1ZM10.75 13.5L13.25 13.5A1 1 0 0 1 14.25 14.5L14.25 17.5A1 1 0 0 1 13.25 18.5L10.75 18.5A1 1 0 0 1 9.75 17.5L9.75 14.5A1 1 0 0 1 10.75 13.5Z" fill="currentColor" fill-rule="evenodd" stroke="none"/>
-<path d="M4.593 9.1L11.364 3.524A1 1 0 0 1 12.636 3.524L20.5 10L20.5 17.5A3 3 0 0 1 17.5 20.5L6.5 20.5A3 3 0 0 1 3.5 17.5L3.5 11.416A3 3 0 0 1 4.593 9.1Z" stroke-linejoin="miter"/>
+<path d="M4.593 9.1L11.364 3.524A1 1 0 0 1 12.636 3.524L14.847 5.346A0.552 0.552 0 0 0 15.75 4.92A1.17 1.17 0 0 1 16.92 3.75L18.75 3.75L18.75 7.44A2.383 2.383 0 0 0 19.625 9.285A2.383 2.383 0 0 1 20.5 11.13L20.5 17.5A3 3 0 0 1 17.5 20.5L6.5 20.5A3 3 0 0 1 3.5 17.5L3.5 11.416A3 3 0 0 1 4.593 9.1ZM10.75 13.5L13.25 13.5A1 1 0 0 1 14.25 14.5L14.25 17.5A1 1 0 0 1 13.25 18.5L10.75 18.5A1 1 0 0 1 9.75 17.5L9.75 14.5A1 1 0 0 1 10.75 13.5Z" fill="currentColor" fill-rule="evenodd" stroke="none"/>
+<path d="M4.593 9.1L11.364 3.524A1 1 0 0 1 12.636 3.524L14.847 5.346A0.552 0.552 0 0 0 15.75 4.92A1.17 1.17 0 0 1 16.92 3.75L18.75 3.75L18.75 7.44A2.383 2.383 0 0 0 19.625 9.285A2.383 2.383 0 0 1 20.5 11.13L20.5 17.5A3 3 0 0 1 17.5 20.5L6.5 20.5A3 3 0 0 1 3.5 17.5L3.5 11.416A3 3 0 0 1 4.593 9.1Z" stroke-linejoin="miter"/>
 </g>
 </svg>
 "
@@ -1203,8 +1203,8 @@ exports[`sample snapshots > home ui-solid/corner-tr 1`] = `
 exports[`sample snapshots > home ui-solid/gaps 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="house" data-origin="12 11.898">
-<path d="M3.864 9.7L11.364 3.524A1 1 0 0 1 12.636 3.524L20.136 9.7A1 1 0 0 1 20.5 10.472L20.5 18.5A2 2 0 0 1 18.5 20.5L5.5 20.5A2 2 0 0 1 3.5 18.5L3.5 10.472A1 1 0 0 1 3.864 9.7ZM10.75 13.5L13.25 13.5A1 1 0 0 1 14.25 14.5L14.25 17.5A1 1 0 0 1 13.25 18.5L10.75 18.5A1 1 0 0 1 9.75 17.5L9.75 14.5A1 1 0 0 1 10.75 13.5Z" fill="currentColor" fill-rule="evenodd" stroke="none"/>
-<path d="M3.864 9.7L11.364 3.524A1 1 0 0 1 12.636 3.524L20.136 9.7A1 1 0 0 1 20.5 10.472L20.5 18.5A2 2 0 0 1 18.5 20.5L5.5 20.5A2 2 0 0 1 3.5 18.5L3.5 10.472A1 1 0 0 1 3.864 9.7Z"/>
+<path d="M3.864 9.7L11.364 3.524A1 1 0 0 1 12.636 3.524L14.847 5.346A0.552 0.552 0 0 0 15.75 4.92L15.75 4.75A1 1 0 0 1 16.75 3.75L18.75 3.75L18.75 8.096A1 1 0 0 0 19.117 8.87L20.133 9.7A1 1 0 0 1 20.5 10.474L20.5 18.5A2 2 0 0 1 18.5 20.5L5.5 20.5A2 2 0 0 1 3.5 18.5L3.5 10.472A1 1 0 0 1 3.864 9.7ZM10.75 13.5L13.25 13.5A1 1 0 0 1 14.25 14.5L14.25 17.5A1 1 0 0 1 13.25 18.5L10.75 18.5A1 1 0 0 1 9.75 17.5L9.75 14.5A1 1 0 0 1 10.75 13.5Z" fill="currentColor" fill-rule="evenodd" stroke="none"/>
+<path d="M3.864 9.7L11.364 3.524A1 1 0 0 1 12.636 3.524L14.847 5.346A0.552 0.552 0 0 0 15.75 4.92L15.75 4.75A1 1 0 0 1 16.75 3.75L18.75 3.75L18.75 8.096A1 1 0 0 0 19.117 8.87L20.133 9.7A1 1 0 0 1 20.5 10.474L20.5 18.5A2 2 0 0 1 18.5 20.5L5.5 20.5A2 2 0 0 1 3.5 18.5L3.5 10.472A1 1 0 0 1 3.864 9.7Z"/>
 </g>
 </svg>
 "
@@ -1213,8 +1213,8 @@ exports[`sample snapshots > home ui-solid/gaps 1`] = `
 exports[`sample snapshots > home ui-solid/hybrid 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="house" data-origin="12 11.898">
-<path d="M4.593 9.1L11.364 3.524A1 1 0 0 1 12.636 3.524L19.407 9.1A3 3 0 0 1 20.5 11.416L20.5 17.5A3 3 0 0 1 17.5 20.5L3.5 20.5L3.5 11.416A3 3 0 0 1 4.593 9.1ZM10.75 13.5L13.25 13.5A1 1 0 0 1 14.25 14.5L14.25 17.5A1 1 0 0 1 13.25 18.5L10.75 18.5A1 1 0 0 1 9.75 17.5L9.75 14.5A1 1 0 0 1 10.75 13.5Z" fill="currentColor" fill-rule="evenodd" stroke="none"/>
-<path d="M4.593 9.1L11.364 3.524A1 1 0 0 1 12.636 3.524L19.407 9.1A3 3 0 0 1 20.5 11.416L20.5 17.5A3 3 0 0 1 17.5 20.5L3.5 20.5L3.5 11.416A3 3 0 0 1 4.593 9.1Z" stroke-linejoin="miter"/>
+<path d="M4.593 9.1L11.364 3.524A1 1 0 0 1 12.636 3.524L14.847 5.346A0.552 0.552 0 0 0 15.75 4.92A1.17 1.17 0 0 1 16.92 3.75L17.25 3.75A1.5 1.5 0 0 1 18.75 5.25L18.75 7.44A2.383 2.383 0 0 0 19.625 9.285A2.383 2.383 0 0 1 20.5 11.13L20.5 17.5A3 3 0 0 1 17.5 20.5L3.5 20.5L3.5 11.416A3 3 0 0 1 4.593 9.1ZM10.75 13.5L13.25 13.5A1 1 0 0 1 14.25 14.5L14.25 17.5A1 1 0 0 1 13.25 18.5L10.75 18.5A1 1 0 0 1 9.75 17.5L9.75 14.5A1 1 0 0 1 10.75 13.5Z" fill="currentColor" fill-rule="evenodd" stroke="none"/>
+<path d="M4.593 9.1L11.364 3.524A1 1 0 0 1 12.636 3.524L14.847 5.346A0.552 0.552 0 0 0 15.75 4.92A1.17 1.17 0 0 1 16.92 3.75L17.25 3.75A1.5 1.5 0 0 1 18.75 5.25L18.75 7.44A2.383 2.383 0 0 0 19.625 9.285A2.383 2.383 0 0 1 20.5 11.13L20.5 17.5A3 3 0 0 1 17.5 20.5L3.5 20.5L3.5 11.416A3 3 0 0 1 4.593 9.1Z" stroke-linejoin="miter"/>
 </g>
 </svg>
 "
@@ -1223,8 +1223,8 @@ exports[`sample snapshots > home ui-solid/hybrid 1`] = `
 exports[`sample snapshots > home ui-solid/hybrid-tr 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="house" data-origin="12 11.898">
-<path d="M4.593 9.1L11.364 3.524A1 1 0 0 1 12.636 3.524L20.5 10L20.5 17.5A3 3 0 0 1 17.5 20.5L6.5 20.5A3 3 0 0 1 3.5 17.5L3.5 11.416A3 3 0 0 1 4.593 9.1ZM10.75 13.5L13.25 13.5A1 1 0 0 1 14.25 14.5L14.25 17.5A1 1 0 0 1 13.25 18.5L10.75 18.5A1 1 0 0 1 9.75 17.5L9.75 14.5A1 1 0 0 1 10.75 13.5Z" fill="currentColor" fill-rule="evenodd" stroke="none"/>
-<path d="M4.593 9.1L11.364 3.524A1 1 0 0 1 12.636 3.524L20.5 10L20.5 17.5A3 3 0 0 1 17.5 20.5L6.5 20.5A3 3 0 0 1 3.5 17.5L3.5 11.416A3 3 0 0 1 4.593 9.1Z" stroke-linejoin="miter"/>
+<path d="M4.593 9.1L11.364 3.524A1 1 0 0 1 12.636 3.524L14.847 5.346A0.552 0.552 0 0 0 15.75 4.92A1.17 1.17 0 0 1 16.92 3.75L18.75 3.75L18.75 7.44A2.383 2.383 0 0 0 19.625 9.285A2.383 2.383 0 0 1 20.5 11.13L20.5 17.5A3 3 0 0 1 17.5 20.5L6.5 20.5A3 3 0 0 1 3.5 17.5L3.5 11.416A3 3 0 0 1 4.593 9.1ZM10.75 13.5L13.25 13.5A1 1 0 0 1 14.25 14.5L14.25 17.5A1 1 0 0 1 13.25 18.5L10.75 18.5A1 1 0 0 1 9.75 17.5L9.75 14.5A1 1 0 0 1 10.75 13.5Z" fill="currentColor" fill-rule="evenodd" stroke="none"/>
+<path d="M4.593 9.1L11.364 3.524A1 1 0 0 1 12.636 3.524L14.847 5.346A0.552 0.552 0 0 0 15.75 4.92A1.17 1.17 0 0 1 16.92 3.75L18.75 3.75L18.75 7.44A2.383 2.383 0 0 0 19.625 9.285A2.383 2.383 0 0 1 20.5 11.13L20.5 17.5A3 3 0 0 1 17.5 20.5L6.5 20.5A3 3 0 0 1 3.5 17.5L3.5 11.416A3 3 0 0 1 4.593 9.1Z" stroke-linejoin="miter"/>
 </g>
 </svg>
 "
@@ -1412,14 +1412,13 @@ exports[`sample snapshots > search ui-solid/hybrid-tr 1`] = `
 
 exports[`sample snapshots > trash display/control 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="lid" data-origin="7 13">
-<path d="M7 13L41 13"/>
-<path d="M18 13L18 8.1A1.6 1.6 0 0 1 19.6 6.5L28.4 6.5A1.6 1.6 0 0 1 30 8.1L30 13"/>
+<g data-part="lid" data-origin="7.5 16.5">
+<path d="M10.7 7.5L37.3 7.5A3.2 3.2 0 0 1 40.5 10.7L40.5 13.3A3.2 3.2 0 0 1 37.3 16.5L10.7 16.5A3.2 3.2 0 0 1 7.5 13.3L7.5 10.7A3.2 3.2 0 0 1 10.7 7.5Z"/>
 </g>
-<g data-part="body" data-origin="24 27.5">
-<path d="M11 13L12.794 39.02A3.2 3.2 0 0 0 15.987 42L32.013 42A3.2 3.2 0 0 0 35.206 39.02L37 13"/>
-<path d="M20 21L20 34"/>
-<path d="M28 21L28 34"/>
+<g data-part="body" data-origin="24 28.5">
+<path d="M10.5 16.5L12.478 37.599A3.2 3.2 0 0 0 15.664 40.5L32.336 40.5A3.2 3.2 0 0 0 35.522 37.599L37.5 16.5"/>
+<path d="M19.5 22.5L19.5 34.5"/>
+<path d="M28.5 22.5L28.5 34.5"/>
 </g>
 </svg>
 "
@@ -1427,14 +1426,13 @@ exports[`sample snapshots > trash display/control 1`] = `
 
 exports[`sample snapshots > trash display/corner 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="lid" data-origin="7 13">
-<path d="M7 13L41 13"/>
-<path d="M18 13L18 8.1A1.6 1.6 0 0 1 19.6 6.5L28.4 6.5A1.6 1.6 0 0 1 30 8.1L30 13"/>
+<g data-part="lid" data-origin="7.5 16.5">
+<path d="M12 7.5L36 7.5A4.5 4.5 0 0 1 40.5 12A4.5 4.5 0 0 1 36 16.5L7.5 16.5L7.5 12A4.5 4.5 0 0 1 12 7.5Z" stroke-linejoin="miter"/>
 </g>
-<g data-part="body" data-origin="24 27.5">
-<path d="M11 13L13 42L30.52 42A4.8 4.8 0 0 0 35.308 37.53L37 13" stroke-linejoin="miter"/>
-<path d="M20 21L20 34"/>
-<path d="M28 21L28 34"/>
+<g data-part="body" data-origin="24 28.5">
+<path d="M10.5 16.5L12.478 37.599A3.2 3.2 0 0 0 15.664 40.5L32.336 40.5A3.2 3.2 0 0 0 35.522 37.599L37.5 16.5"/>
+<path d="M19.5 22.5L19.5 34.5"/>
+<path d="M28.5 22.5L28.5 34.5"/>
 </g>
 </svg>
 "
@@ -1442,14 +1440,13 @@ exports[`sample snapshots > trash display/corner 1`] = `
 
 exports[`sample snapshots > trash display/corner-tr 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="lid" data-origin="7 13">
-<path d="M7 13L41 13"/>
-<path d="M18 13L18 8.1A1.6 1.6 0 0 1 19.6 6.5L28.4 6.5A1.6 1.6 0 0 1 30 8.1L30 13"/>
+<g data-part="lid" data-origin="7.5 16.5">
+<path d="M12 7.5L40.5 7.5L40.5 12A4.5 4.5 0 0 1 36 16.5L12 16.5A4.5 4.5 0 0 1 7.5 12A4.5 4.5 0 0 1 12 7.5Z" stroke-linejoin="miter"/>
 </g>
-<g data-part="body" data-origin="24 27.5">
-<path d="M11 13L12.692 37.53A4.8 4.8 0 0 0 17.48 42L30.52 42A4.8 4.8 0 0 0 35.308 37.53L37 13"/>
-<path d="M20 21L20 34"/>
-<path d="M28 21L28 34"/>
+<g data-part="body" data-origin="24 28.5">
+<path d="M10.5 16.5L12.478 37.599A3.2 3.2 0 0 0 15.664 40.5L32.336 40.5A3.2 3.2 0 0 0 35.522 37.599L37.5 16.5"/>
+<path d="M19.5 22.5L19.5 34.5"/>
+<path d="M28.5 22.5L28.5 34.5"/>
 </g>
 </svg>
 "
@@ -1457,14 +1454,13 @@ exports[`sample snapshots > trash display/corner-tr 1`] = `
 
 exports[`sample snapshots > trash display/gaps 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="lid" data-origin="7 13">
-<path d="M7 13L41 13"/>
-<path d="M18 13L18 8.1A1.6 1.6 0 0 1 19.6 6.5L28.4 6.5A1.6 1.6 0 0 1 30 8.1L30 13"/>
+<g data-part="lid" data-origin="7.5 16.5">
+<path d="M10.7 7.5L37.3 7.5A3.2 3.2 0 0 1 40.5 10.7L40.5 13.3A3.2 3.2 0 0 1 37.3 16.5L10.7 16.5A3.2 3.2 0 0 1 7.5 13.3L7.5 10.7A3.2 3.2 0 0 1 10.7 7.5Z"/>
 </g>
-<g data-part="body" data-origin="23.831 27.5">
-<path d="M11 13L12.794 39.02A3.2 3.2 0 0 0 15.987 42L32.013 42A3.2 3.2 0 0 0 35.206 39.02L36.663 17.888"/>
-<path d="M20 21L20 34"/>
-<path d="M28 21L28 34"/>
+<g data-part="body" data-origin="24 28.5">
+<path d="M10.5 16.5L12.478 37.599A3.2 3.2 0 0 0 15.664 40.5L32.336 40.5A3.2 3.2 0 0 0 35.522 37.599L37.5 16.5"/>
+<path d="M19.5 22.5L19.5 34.5"/>
+<path d="M28.5 22.5L28.5 34.5"/>
 </g>
 </svg>
 "
@@ -1472,14 +1468,13 @@ exports[`sample snapshots > trash display/gaps 1`] = `
 
 exports[`sample snapshots > trash display/hybrid 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="lid" data-origin="7 13">
-<path d="M7 13L41 13"/>
-<path d="M18 13L18 8.1A1.6 1.6 0 0 1 19.6 6.5L28.4 6.5A1.6 1.6 0 0 1 30 8.1"/>
+<g data-part="lid" data-origin="7.5 16.5">
+<path d="M12 7.5L36 7.5A4.5 4.5 0 0 1 40.5 12A4.5 4.5 0 0 1 36 16.5L7.5 16.5L7.5 12A4.5 4.5 0 0 1 12 7.5Z" stroke-linejoin="miter"/>
 </g>
-<g data-part="body" data-origin="24 27.5">
-<path d="M11 13L13 42L30.52 42A4.8 4.8 0 0 0 35.308 37.53L37 13" stroke-linejoin="miter"/>
-<path d="M20 21L20 34"/>
-<path d="M28 21L28 34"/>
+<g data-part="body" data-origin="24 28.5">
+<path d="M10.5 16.5L12.478 37.599A3.2 3.2 0 0 0 15.664 40.5L32.336 40.5A3.2 3.2 0 0 0 35.522 37.599L37.5 16.5"/>
+<path d="M19.5 22.5L19.5 34.5"/>
+<path d="M28.5 22.5L28.5 34.5"/>
 </g>
 </svg>
 "
@@ -1487,14 +1482,13 @@ exports[`sample snapshots > trash display/hybrid 1`] = `
 
 exports[`sample snapshots > trash display/hybrid-tr 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="lid" data-origin="7 13">
-<path d="M7 13L41 13"/>
-<path d="M18 13L18 8.1A1.6 1.6 0 0 1 19.6 6.5L28.4 6.5A1.6 1.6 0 0 1 30 8.1"/>
+<g data-part="lid" data-origin="7.5 16.5">
+<path d="M12 7.5L40.5 7.5L40.5 12A4.5 4.5 0 0 1 36 16.5L12 16.5A4.5 4.5 0 0 1 7.5 12A4.5 4.5 0 0 1 12 7.5Z" stroke-linejoin="miter"/>
 </g>
-<g data-part="body" data-origin="24 27.5">
-<path d="M11 13L12.692 37.53A4.8 4.8 0 0 0 17.48 42L30.52 42A4.8 4.8 0 0 0 35.308 37.53L37 13"/>
-<path d="M20 21L20 34"/>
-<path d="M28 21L28 34"/>
+<g data-part="body" data-origin="24 28.5">
+<path d="M10.5 16.5L12.478 37.599A3.2 3.2 0 0 0 15.664 40.5L32.336 40.5A3.2 3.2 0 0 0 35.522 37.599L37.5 16.5"/>
+<path d="M19.5 22.5L19.5 34.5"/>
+<path d="M28.5 22.5L28.5 34.5"/>
 </g>
 </svg>
 "
@@ -1502,14 +1496,13 @@ exports[`sample snapshots > trash display/hybrid-tr 1`] = `
 
 exports[`sample snapshots > trash ui/control 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="lid" data-origin="3.5 6.5">
-<path d="M3.5 6.5L20.5 6.5"/>
-<path d="M9 6.5L9 4.25A1 1 0 0 1 10 3.25L14 3.25A1 1 0 0 1 15 4.25L15 6.5"/>
+<g data-part="lid" data-origin="3.75 8.25">
+<path d="M5.75 3.75L18.25 3.75A2 2 0 0 1 20.25 5.75L20.25 6.25A2 2 0 0 1 18.25 8.25L5.75 8.25A2 2 0 0 1 3.75 6.25L3.75 5.75A2 2 0 0 1 5.75 3.75Z"/>
 </g>
-<g data-part="body" data-origin="12 13.75">
-<path d="M5.5 6.5L6.372 19.138A2 2 0 0 0 8.367 21L15.633 21A2 2 0 0 0 17.628 19.138L18.5 6.5"/>
-<path d="M10 10.5L10 17"/>
-<path d="M14 10.5L14 17"/>
+<g data-part="body" data-origin="12 14.25">
+<path d="M5.25 8.25L6.205 18.437A2 2 0 0 0 8.196 20.25L15.804 20.25A2 2 0 0 0 17.795 18.437L18.75 8.25"/>
+<path d="M9.75 11.25L9.75 17.25"/>
+<path d="M14.25 11.25L14.25 17.25"/>
 </g>
 </svg>
 "
@@ -1517,14 +1510,13 @@ exports[`sample snapshots > trash ui/control 1`] = `
 
 exports[`sample snapshots > trash ui/corner 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="lid" data-origin="3.5 6.5">
-<path d="M3.5 6.5L20.5 6.5"/>
-<path d="M9 6.5L9 4.25A1 1 0 0 1 10 3.25L14 3.25A1 1 0 0 1 15 4.25L15 6.5"/>
+<g data-part="lid" data-origin="3.75 8.25">
+<path d="M6 3.75L18 3.75A2.25 2.25 0 0 1 20.25 6A2.25 2.25 0 0 1 18 8.25L3.75 8.25L3.75 6A2.25 2.25 0 0 1 6 3.75Z" stroke-linejoin="miter"/>
 </g>
-<g data-part="body" data-origin="12 13.75">
-<path d="M5.5 6.5L6.5 21L14.7 21A3 3 0 0 0 17.693 18.206L18.5 6.5" stroke-linejoin="miter"/>
-<path d="M10 10.5L10 17"/>
-<path d="M14 10.5L14 17"/>
+<g data-part="body" data-origin="12 14.25">
+<path d="M5.25 8.25L6.205 18.437A2 2 0 0 0 8.196 20.25L15.804 20.25A2 2 0 0 0 17.795 18.437L18.75 8.25"/>
+<path d="M9.75 11.25L9.75 17.25"/>
+<path d="M14.25 11.25L14.25 17.25"/>
 </g>
 </svg>
 "
@@ -1532,14 +1524,13 @@ exports[`sample snapshots > trash ui/corner 1`] = `
 
 exports[`sample snapshots > trash ui/corner-tr 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="lid" data-origin="3.5 6.5">
-<path d="M3.5 6.5L20.5 6.5"/>
-<path d="M9 6.5L9 4.25A1 1 0 0 1 10 3.25L14 3.25A1 1 0 0 1 15 4.25L15 6.5"/>
+<g data-part="lid" data-origin="3.75 8.25">
+<path d="M6 3.75L20.25 3.75L20.25 6A2.25 2.25 0 0 1 18 8.25L6 8.25A2.25 2.25 0 0 1 3.75 6A2.25 2.25 0 0 1 6 3.75Z" stroke-linejoin="miter"/>
 </g>
-<g data-part="body" data-origin="12 13.75">
-<path d="M5.5 6.5L6.307 18.206A3 3 0 0 0 9.3 21L14.7 21A3 3 0 0 0 17.693 18.206L18.5 6.5"/>
-<path d="M10 10.5L10 17"/>
-<path d="M14 10.5L14 17"/>
+<g data-part="body" data-origin="12 14.25">
+<path d="M5.25 8.25L6.205 18.437A2 2 0 0 0 8.196 20.25L15.804 20.25A2 2 0 0 0 17.795 18.437L18.75 8.25"/>
+<path d="M9.75 11.25L9.75 17.25"/>
+<path d="M14.25 11.25L14.25 17.25"/>
 </g>
 </svg>
 "
@@ -1547,14 +1538,13 @@ exports[`sample snapshots > trash ui/corner-tr 1`] = `
 
 exports[`sample snapshots > trash ui/gaps 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="lid" data-origin="3.5 6.5">
-<path d="M3.5 6.5L20.5 6.5"/>
-<path d="M9 6.5L9 4.25A1 1 0 0 1 10 3.25L14 3.25A1 1 0 0 1 15 4.25L15 6.5"/>
+<g data-part="lid" data-origin="3.75 8.25">
+<path d="M5.75 3.75L18.25 3.75A2 2 0 0 1 20.25 5.75L20.25 6.25A2 2 0 0 1 18.25 8.25L5.75 8.25A2 2 0 0 1 3.75 6.25L3.75 5.75A2 2 0 0 1 5.75 3.75Z"/>
 </g>
-<g data-part="body" data-origin="11.888 13.75">
-<path d="M5.5 6.5L6.372 19.138A2 2 0 0 0 8.367 21L15.633 21A2 2 0 0 0 17.628 19.138L18.276 9.742"/>
-<path d="M10 10.5L10 17"/>
-<path d="M14 10.5L14 17"/>
+<g data-part="body" data-origin="12 14.25">
+<path d="M5.25 8.25L6.205 18.437A2 2 0 0 0 8.196 20.25L15.804 20.25A2 2 0 0 0 17.795 18.437L18.75 8.25"/>
+<path d="M9.75 11.25L9.75 17.25"/>
+<path d="M14.25 11.25L14.25 17.25"/>
 </g>
 </svg>
 "
@@ -1562,14 +1552,13 @@ exports[`sample snapshots > trash ui/gaps 1`] = `
 
 exports[`sample snapshots > trash ui/hybrid 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="lid" data-origin="3.5 6.5">
-<path d="M3.5 6.5L20.5 6.5"/>
-<path d="M9 6.5L9 4.25A1 1 0 0 1 10 3.25L14 3.25A1 1 0 0 1 14.54 3.409"/>
+<g data-part="lid" data-origin="3.75 8.25">
+<path d="M6 3.75L18 3.75A2.25 2.25 0 0 1 20.25 6A2.25 2.25 0 0 1 18 8.25L3.75 8.25L3.75 6A2.25 2.25 0 0 1 6 3.75Z" stroke-linejoin="miter"/>
 </g>
-<g data-part="body" data-origin="12 13.75">
-<path d="M5.5 6.5L6.5 21L14.7 21A3 3 0 0 0 17.693 18.206L18.5 6.5" stroke-linejoin="miter"/>
-<path d="M10 10.5L10 17"/>
-<path d="M14 10.5L14 17"/>
+<g data-part="body" data-origin="12 14.25">
+<path d="M5.25 8.25L6.205 18.437A2 2 0 0 0 8.196 20.25L15.804 20.25A2 2 0 0 0 17.795 18.437L18.75 8.25"/>
+<path d="M9.75 11.25L9.75 17.25"/>
+<path d="M14.25 11.25L14.25 17.25"/>
 </g>
 </svg>
 "
@@ -1577,14 +1566,13 @@ exports[`sample snapshots > trash ui/hybrid 1`] = `
 
 exports[`sample snapshots > trash ui/hybrid-tr 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="lid" data-origin="3.5 6.5">
-<path d="M3.5 6.5L20.5 6.5"/>
-<path d="M9 6.5L9 4.25A1 1 0 0 1 10 3.25L14 3.25A1 1 0 0 1 14.54 3.409"/>
+<g data-part="lid" data-origin="3.75 8.25">
+<path d="M6 3.75L20.25 3.75L20.25 6A2.25 2.25 0 0 1 18 8.25L6 8.25A2.25 2.25 0 0 1 3.75 6A2.25 2.25 0 0 1 6 3.75Z" stroke-linejoin="miter"/>
 </g>
-<g data-part="body" data-origin="12 13.75">
-<path d="M5.5 6.5L6.307 18.206A3 3 0 0 0 9.3 21L14.7 21A3 3 0 0 0 17.693 18.206L18.5 6.5"/>
-<path d="M10 10.5L10 17"/>
-<path d="M14 10.5L14 17"/>
+<g data-part="body" data-origin="12 14.25">
+<path d="M5.25 8.25L6.205 18.437A2 2 0 0 0 8.196 20.25L15.804 20.25A2 2 0 0 0 17.795 18.437L18.75 8.25"/>
+<path d="M9.75 11.25L9.75 17.25"/>
+<path d="M14.25 11.25L14.25 17.25"/>
 </g>
 </svg>
 "
@@ -1592,12 +1580,11 @@ exports[`sample snapshots > trash ui/hybrid-tr 1`] = `
 
 exports[`sample snapshots > trash ui-solid/control 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="lid" data-origin="3.5 6.5">
-<path d="M3.5 6.5L20.5 6.5"/>
-<path d="M9 6.5L9 4.25A1 1 0 0 1 10 3.25L14 3.25A1 1 0 0 1 15 4.25L15 6.5"/>
+<g data-part="lid" data-origin="3.75 8.25">
+<path d="M5.75 3.75L18.25 3.75A2 2 0 0 1 20.25 5.75L20.25 6.25A2 2 0 0 1 18.25 8.25L5.75 8.25A2 2 0 0 1 3.75 6.25L3.75 5.75A2 2 0 0 1 5.75 3.75Z" fill="currentColor"/>
 </g>
-<g data-part="body" data-origin="12 13.75">
-<path d="M5.5 6.5L18.5 6.5L17.628 19.138A2 2 0 0 1 15.633 21L8.367 21A2 2 0 0 1 6.372 19.138L5.5 6.5Z" fill="currentColor"/>
+<g data-part="body" data-origin="12 15.875">
+<path d="M5.657 12.593A1 1 0 0 1 6.653 11.5L17.347 11.5A1 1 0 0 1 18.343 12.593L17.795 18.437A2 2 0 0 1 15.804 20.25L8.196 20.25A2 2 0 0 1 6.205 18.437L5.657 12.593Z" fill="currentColor"/>
 </g>
 </svg>
 "
@@ -1605,12 +1592,11 @@ exports[`sample snapshots > trash ui-solid/control 1`] = `
 
 exports[`sample snapshots > trash ui-solid/corner 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="lid" data-origin="3.5 6.5">
-<path d="M3.5 6.5L20.5 6.5"/>
-<path d="M9 6.5L9 4.25A1 1 0 0 1 10 3.25L14 3.25A1 1 0 0 1 15 4.25L15 6.5"/>
+<g data-part="lid" data-origin="3.75 8.25">
+<path d="M6 3.75L18 3.75A2.25 2.25 0 0 1 20.25 6A2.25 2.25 0 0 1 18 8.25L3.75 8.25L3.75 6A2.25 2.25 0 0 1 6 3.75Z" stroke-linejoin="miter" fill="currentColor"/>
 </g>
-<g data-part="body" data-origin="12 13.75">
-<path d="M5.721 9.706A3 3 0 0 1 8.714 6.5L15.286 6.5A3 3 0 0 1 18.279 9.706L17.693 18.206A3 3 0 0 1 14.7 21L6.5 21L5.721 9.706Z" stroke-linejoin="miter" fill="currentColor"/>
+<g data-part="body" data-origin="12 15.875">
+<path d="M5.657 12.593A1 1 0 0 1 6.653 11.5L17.347 11.5A1 1 0 0 1 18.343 12.593L17.795 18.437A2 2 0 0 1 15.804 20.25L8.196 20.25A2 2 0 0 1 6.205 18.437L5.657 12.593Z" fill="currentColor"/>
 </g>
 </svg>
 "
@@ -1618,12 +1604,11 @@ exports[`sample snapshots > trash ui-solid/corner 1`] = `
 
 exports[`sample snapshots > trash ui-solid/corner-tr 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="lid" data-origin="3.5 6.5">
-<path d="M3.5 6.5L20.5 6.5"/>
-<path d="M9 6.5L9 4.25A1 1 0 0 1 10 3.25L14 3.25A1 1 0 0 1 15 4.25L15 6.5"/>
+<g data-part="lid" data-origin="3.75 8.25">
+<path d="M6 3.75L20.25 3.75L20.25 6A2.25 2.25 0 0 1 18 8.25L6 8.25A2.25 2.25 0 0 1 3.75 6A2.25 2.25 0 0 1 6 3.75Z" stroke-linejoin="miter" fill="currentColor"/>
 </g>
-<g data-part="body" data-origin="12.107 13.75">
-<path d="M5.721 9.706A3 3 0 0 1 8.714 6.5L18.5 6.5L17.693 18.206A3 3 0 0 1 14.7 21L9.3 21A3 3 0 0 1 6.307 18.206L5.721 9.706Z" stroke-linejoin="miter" fill="currentColor"/>
+<g data-part="body" data-origin="12 15.875">
+<path d="M5.657 12.593A1 1 0 0 1 6.653 11.5L17.347 11.5A1 1 0 0 1 18.343 12.593L17.795 18.437A2 2 0 0 1 15.804 20.25L8.196 20.25A2 2 0 0 1 6.205 18.437L5.657 12.593Z" fill="currentColor"/>
 </g>
 </svg>
 "
@@ -1631,12 +1616,11 @@ exports[`sample snapshots > trash ui-solid/corner-tr 1`] = `
 
 exports[`sample snapshots > trash ui-solid/gaps 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="lid" data-origin="3.5 6.5">
-<path d="M3.5 6.5L20.5 6.5"/>
-<path d="M9 6.5L9 4.25A1 1 0 0 1 10 3.25L14 3.25A1 1 0 0 1 14.54 3.409"/>
+<g data-part="lid" data-origin="3.75 8.25">
+<path d="M5.75 3.75L18.25 3.75A2 2 0 0 1 20.25 5.75L20.25 6.25A2 2 0 0 1 18.25 8.25L5.75 8.25A2 2 0 0 1 3.75 6.25L3.75 5.75A2 2 0 0 1 5.75 3.75Z" fill="currentColor"/>
 </g>
-<g data-part="body" data-origin="12 13.75">
-<path d="M5.5 6.5L18.5 6.5L17.628 19.138A2 2 0 0 1 15.633 21L8.367 21A2 2 0 0 1 6.372 19.138L5.5 6.5Z" fill="currentColor"/>
+<g data-part="body" data-origin="12 15.875">
+<path d="M5.657 12.593A1 1 0 0 1 6.653 11.5L17.347 11.5A1 1 0 0 1 18.343 12.593L17.795 18.437A2 2 0 0 1 15.804 20.25L8.196 20.25A2 2 0 0 1 6.205 18.437L5.657 12.593Z" fill="currentColor"/>
 </g>
 </svg>
 "
@@ -1644,12 +1628,11 @@ exports[`sample snapshots > trash ui-solid/gaps 1`] = `
 
 exports[`sample snapshots > trash ui-solid/hybrid 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="lid" data-origin="3.5 6.5">
-<path d="M3.5 6.5L20.5 6.5"/>
-<path d="M9 6.5L9 4.25A1 1 0 0 1 10 3.25L14 3.25A1 1 0 0 1 14.54 3.409"/>
+<g data-part="lid" data-origin="3.75 8.25">
+<path d="M6 3.75L18 3.75A2.25 2.25 0 0 1 20.25 6A2.25 2.25 0 0 1 18 8.25L3.75 8.25L3.75 6A2.25 2.25 0 0 1 6 3.75Z" stroke-linejoin="miter" fill="currentColor"/>
 </g>
-<g data-part="body" data-origin="12 13.75">
-<path d="M5.721 9.706A3 3 0 0 1 8.714 6.5L15.286 6.5A3 3 0 0 1 18.279 9.706L17.693 18.206A3 3 0 0 1 14.7 21L6.5 21L5.721 9.706Z" stroke-linejoin="miter" fill="currentColor"/>
+<g data-part="body" data-origin="12 15.875">
+<path d="M5.657 12.593A1 1 0 0 1 6.653 11.5L17.347 11.5A1 1 0 0 1 18.343 12.593L17.795 18.437A2 2 0 0 1 15.804 20.25L8.196 20.25A2 2 0 0 1 6.205 18.437L5.657 12.593Z" fill="currentColor"/>
 </g>
 </svg>
 "
@@ -1657,12 +1640,11 @@ exports[`sample snapshots > trash ui-solid/hybrid 1`] = `
 
 exports[`sample snapshots > trash ui-solid/hybrid-tr 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="lid" data-origin="3.5 6.5">
-<path d="M3.5 6.5L20.5 6.5"/>
-<path d="M9 6.5L9 4.25A1 1 0 0 1 10 3.25L14 3.25A1 1 0 0 1 14.54 3.409"/>
+<g data-part="lid" data-origin="3.75 8.25">
+<path d="M6 3.75L20.25 3.75L20.25 6A2.25 2.25 0 0 1 18 8.25L6 8.25A2.25 2.25 0 0 1 3.75 6A2.25 2.25 0 0 1 6 3.75Z" stroke-linejoin="miter" fill="currentColor"/>
 </g>
-<g data-part="body" data-origin="12.107 13.75">
-<path d="M5.721 9.706A3 3 0 0 1 8.714 6.5L18.5 6.5L17.693 18.206A3 3 0 0 1 14.7 21L9.3 21A3 3 0 0 1 6.307 18.206L5.721 9.706Z" stroke-linejoin="miter" fill="currentColor"/>
+<g data-part="body" data-origin="12 15.875">
+<path d="M5.657 12.593A1 1 0 0 1 6.653 11.5L17.347 11.5A1 1 0 0 1 18.343 12.593L17.795 18.437A2 2 0 0 1 15.804 20.25L8.196 20.25A2 2 0 0 1 6.205 18.437L5.657 12.593Z" fill="currentColor"/>
 </g>
 </svg>
 "

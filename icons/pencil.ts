@@ -1,7 +1,10 @@
 import { defineIcon, line, part, polygon } from '@castalia/dsl';
 import { wiggle } from './_motion.ts';
 
-/** Pencil on the 45° diagonal: point, body, ferrule line. Hover: a scribble about the tip. */
+/**
+ * Pencil on the 45° diagonal, cut square at the back (two sharp corners: the top-right end is the
+ * signature), with the sharpened cone marked off by a line across the wood. Hover: a scribble about the tip.
+ */
 export default defineIcon({
   id: 'pencil',
   tier: 'standard',
@@ -14,8 +17,8 @@ export default defineIcon({
     const hw = 2.75;
     const at = (t: number, side: number): readonly [number, number] =>
       p(tip[0] + k * t + k * hw * side, tip[1] - k * t + k * hw * side);
-    const pointLen = 4;
-    const len = 20;
+    const pointLen = 5;
+    const len = 19.5;
     return {
       pencil: part(
         [
@@ -23,13 +26,13 @@ export default defineIcon({
             [
               [...p(...tip), r.detail],
               [...at(pointLen, 1), r.detail],
-              [...at(len, 1), r.inner],
-              [...at(len, -1), r.inner],
+              at(len, 1),
+              at(len, -1),
               [...at(pointLen, -1), r.detail],
             ],
             { fill: true },
           ),
-          ...(solid ? [] : [line(at(len - 4, -1), at(len - 4, 1))]),
+          ...(solid ? [] : [line(at(pointLen, -1), at(pointLen, 1))]),
         ],
         { origin: p(...tip) },
       ),

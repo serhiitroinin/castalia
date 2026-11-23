@@ -25,7 +25,7 @@ describe('svg output rules', () => {
     const { svg } = compileTarget(samples.bell, 'ui', 'control');
     expect(svg).toMatch(/^<svg xmlns="http:\/\/www.w3.org\/2000\/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">/);
     expect(svg).toContain('<g data-part="body" data-origin="12 4">');
-    expect(svg).toContain('<g data-part="clapper" data-origin="12 16.5">');
+    expect(svg).toContain('<g data-part="clapper" data-origin="12 17.25">');
     expect(svg).not.toMatch(/\d\.\d{4,}/);
     expect(svg).not.toMatch(/#[0-9a-f]{3,6}|transform=/i);
   });
@@ -159,7 +159,7 @@ describe('emit', () => {
     ]);
     expect(emitIcon(samples.bell).find((f) => f.path === 'ui/bell.svg')!.compiled!.signature).toBe('corner-tr');
     const motion = JSON.parse(emitIcon(samples.trash).find((f) => f.path === 'motion/trash.motion.json')!.contents);
-    expect(motion.parts.lid.origin).toEqual([3.5, 6.5]);
+    expect(motion.parts.lid.origin).toEqual([3.75, 8.25]);
     expect(motion.recipes[0].trigger).toBe('hover');
   });
 });
