@@ -22,12 +22,13 @@ export function valley(a: Lobe, b: Lobe): [number, number] {
   return p1[1] < p2[1] ? p1 : p2;
 }
 
+const V = { lx: 8.25, lr: 4.5, tx: 12.75, ty: 9.75, tr: 5.25, rx: 15.75, rr: 4.5, base: 18.75 } as const;
 export const lobes = {
-  left: { cx: 6.75, cy: 13.5, r: 3.75 },
-  top: { cx: 12.5, cy: 10.25, r: 5.25 },
-  right: { cx: 17.25, cy: 13.5, r: 3.75 },
+  left: { cx: V.lx, cy: V.base - V.lr, r: V.lr },
+  top: { cx: V.tx, cy: V.ty, r: V.tr },
+  right: { cx: V.rx, cy: V.base - V.rr, r: V.rr },
 } as const;
-export const base = 17.25;
+export const base = V.base;
 
 /** Cloud outline from left lobe → top lobe → right lobe, closed by a flat base. */
 export function cloudPath(s: (n: number) => number, from: number = lobes.left.cx, to: number = lobes.right.cx): string {
@@ -47,7 +48,7 @@ export function cloudPath(s: (n: number) => number, from: number = lobes.left.cx
   );
 }
 
-/** Cloud: three lobes on a flat, pixel-aligned base (17.25). A low dome set right of centre between equal side lobes keeps it wide and unmistakably a cloud, not a bell. */
+/** Cloud: three lobes on a flat, pixel-aligned base (18.75) that fill the live area (top 4.5, sides 3.75/20.25, all on pixel centres). A dome set right of centre between equal side lobes keeps it wide and unmistakably a cloud, not a bell. */
 export default defineIcon({
   id: 'cloud',
   tier: 'lean',
@@ -57,7 +58,7 @@ export default defineIcon({
   parts: ({ p, s }) => ({
     cloud: path(cloudPath(s), {
       fill: true,
-      gap: { at: p(19.66, 10.63), mode: 'break' },
+      gap: { at: p(18.64, 10.80), mode: 'break' },
     }),
   }),
   motion: { recipes: [pop(['cloud'], 'state', 'sync')] },

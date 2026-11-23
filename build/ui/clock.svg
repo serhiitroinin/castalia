@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="face" data-origin="12 12">
-<circle cx="12" cy="12" r="8.625"/>
+<circle cx="12" cy="12" r="8.875"/>
 </g>
 <g data-part="minute" data-origin="12 12">
-<path d="M12 6L12 12"/>
-<path d="M12 6L12 7.75" stroke-linecap="square"/>
+<path d="M12 6.75L12 12"/>
+<path d="M12 6.75L12 8.5" stroke-linecap="square"/>
 </g>
 <g data-part="hour" data-origin="12 12">
-<path d="M12 12L15.031 13.75"/>
+<path d="M12 12L14.815 13.625"/>
 </g>
 </svg>

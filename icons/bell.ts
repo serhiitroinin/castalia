@@ -3,10 +3,13 @@ import { amplitudes, defineIcon, dot, line, motionCharacters, part, path } from 
 const { precise, playful } = motionCharacters;
 
 /**
- * Notification bell: a hand bell with straight sides that kink into a flared rim, and a round
- * clapper below it. Body swings from its crown, clapper from the rim.
+ * Notification bell: a hand bell with straight sides that kink into a flared rim, filling the
+ * live area (crown 3.75, rim 17.25, sides on pixel columns 6.75/17.25), and a round clapper knob
+ * hanging from the rim. Body swings from its crown, clapper from the rim.
  * Two hover treatments: `swing` (precise) and `shake` (playful).
  */
+const V = { cy: 9, ar: 5.25, sh: 14.25, rim: 17.25, fl: 3, dy: 2, dr: 1.75 } as const;
+
 export default defineIcon({
   id: 'bell',
   tier: 'standard',
@@ -15,20 +18,25 @@ export default defineIcon({
   solid: true,
   parts: ({ p, s, solid }) => {
     const n = (v: number): number => s(v);
+    const { cy, ar, sh, rim, fl } = V;
+    const L = 12 - ar;
+    const Rx = 12 + ar;
     const dome =
-      `M${n(3.75)} ${n(17.25)}L${n(6.75)} ${n(14.25)}L${n(6.75)} ${n(9.75)}` +
-      `A${n(5.25)} ${n(5.25)} 0 0 1 ${n(17.25)} ${n(9.75)}` +
-      `L${n(17.25)} ${n(14.25)}L${n(20.25)} ${n(17.25)}` +
+      `M${n(L - fl)} ${n(rim)}L${n(L)} ${n(sh)}L${n(L)} ${n(cy)}` +
+      `A${n(ar)} ${n(ar)} 0 0 1 ${n(Rx)} ${n(cy)}` +
+      `L${n(Rx)} ${n(sh)}L${n(Rx + fl)} ${n(rim)}` +
       (solid ? 'Z' : '');
     return {
       body: part(
         [
-          path(dome, { fill: true, gap: { at: p(20.25, 17.25), mode: 'meet' } }),
-          line(p(3.5, 17.25), p(20.5, 17.25)),
+          path(dome, { fill: true, gap: { at: p(Rx + fl, rim), mode: 'meet' } }),
+          line(p(L - fl - 0.25, rim), p(Rx + fl + 0.25, rim)),
         ],
-        { origin: p(12, 4) },
+        { origin: p(12, cy - ar) },
       ),
-      clapper: part(dot(p(12, 20.25)), { origin: p(12, 17.25) }),
+      // Clapper: a round knob that overlaps the rim, so it reads as a 2 px clapper at 16 px
+      // and never floats as a stray dot.
+      clapper: part(dot(p(12, rim + V.dy), s(V.dr)), { origin: p(12, rim) }),
     };
   },
   motion: {

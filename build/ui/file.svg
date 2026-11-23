@@ -5,8 +5,8 @@
 <g data-part="fold" data-origin="16.5 6">
 <path d="M14.25 3.75L14.25 7.25A1 1 0 0 0 15.25 8.25L18.75 8.25"/>
 </g>
-<g data-part="text" data-origin="12 13.5">
-<path d="M8.25 11.25L15.75 11.25"/>
-<path d="M8.25 15.75L12.75 15.75"/>
+<g data-part="text" data-origin="11.25 13.5">
+<path d="M8.25 11.25L14.25 11.25"/>
+<path d="M8.25 15.75L11.25 15.75"/>
 </g>
 </svg>

@@ -9,7 +9,7 @@ export default defineIcon({
   tags: ['done', 'ok', 'confirm', 'success', 'tick', 'complete'],
   category: 'actions',
   parts: ({ p }) => ({
-    mark: part(polyline([p(3.75, 11.25), p(9, 16.5), p(19.5, 6)], { direction: 'as-authored' })),
+    mark: part(polyline([p(3.75, 11.25), p(9.75, 17.25), p(20.25, 6.75)], { direction: 'as-authored' })),
   }),
   motion: { recipes: [drawOn(['mark'], 'state', 'tick')] },
 });

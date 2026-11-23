@@ -18,7 +18,7 @@ export default defineIcon({
     const kr = 2.25;
     const rows: [number, number][] = [
       [5.25, 15.75],
-      [11.25, 8.25],
+      [11.25, 9.75],
       [17.25, 14.25],
     ];
     const tracks = rows.map(([y, k]) => `M${n(3.875)} ${n(y)}H${n(k - kr)}M${n(k + kr)} ${n(y)}H${n(20.125)}`).join('');

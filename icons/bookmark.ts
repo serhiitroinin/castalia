@@ -11,13 +11,13 @@ export default defineIcon({
     ribbon: container(
       polygon(
         [
-          [...p(5.25, 3.75), r.inner],
-          [...p(18.75, 3.75), r.inner],
-          [...p(18.75, 20.25), r.detail],
+          [...p(6.75, 3.75), r.inner],
+          [...p(17.25, 3.75), r.inner],
+          [...p(17.25, 20.25), r.detail],
           [...p(12, 15.75), r.detail],
-          [...p(5.25, 20.25), r.detail],
+          [...p(6.75, 20.25), r.detail],
         ],
-        { fill: true, gap: { at: p(18.75, 9), mode: 'break', priority: 1 } },
+        { fill: true, gap: { at: p(17.25, 9), mode: 'break', priority: 1 } },
       ),
       { keep: [2, 3, 4] },
     ),

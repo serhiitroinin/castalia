@@ -1,32 +1,30 @@
-import { container, defineIcon, line, part, path, roundedRect } from '@castalia/dsl';
+import { circle, container, defineIcon, dot, part, path, roundedRect } from '@castalia/dsl';
 import { nudge } from './_motion.ts';
 
-/** Open padlock: the shackle's right leg has swung free. Morph target of `lock`. */
+/**
+ * Open padlock: the `lock` body and keyhole dot; the shackle keeps its left leg on the body and
+ * its free end stops high on the arc, well clear of the body top, so the opening reads at 16px.
+ * Morph target of `lock`.
+ */
 export default defineIcon({
   id: 'lock-open',
   tier: 'standard',
   tags: ['unlocked', 'open', 'public', 'unsecure'],
   category: 'security',
   solid: true,
-  parts: ({ p, s, r, solid, display }) => {
-    // Rule 3: the keyhole is a lone short stem, so it sits on the 11.25 pixel column at UI sizes.
-    const ax = display ? 12 : 11.25;
+  parts: ({ p, s, r, solid }) => {
     const n = (v: number): number => s(v);
-    // The free end stops 40° above horizontal, high over the body, so the opening reads at 16px.
-    const a = (-40 * Math.PI) / 180;
+    // The free end stops 25° above horizontal: about two pixels of air above the body at 16px.
+    const a = (-25 * Math.PI) / 180;
     const ex = 12 + 3.75 * Math.cos(a);
-    const ey = 7.5 + 3.75 * Math.sin(a);
+    const ey = 6.75 + 3.75 * Math.sin(a);
     return {
-      shackle: part(path(`M${n(8.25)} ${n(11.25)}V${n(7.5)}A${n(3.75)} ${n(3.75)} 0 0 1 ${n(ex)} ${n(ey)}`), {
-        origin: p(8.25, 11.25),
+      shackle: part(path(`M${n(8.25)} ${n(9.75)}V${n(6.75)}A${n(3.75)} ${n(3.75)} 0 0 1 ${n(ex)} ${n(ey)}`), {
+        origin: p(8.25, 9.75),
       }),
       body: part([
-        container(
-          roundedRect(s(5.25), s(11.25), s(13.5), s(9), r.inner, {
-            fill: true,
-          }),
-        ),
-        solid ? roundedRect(s(ax - 1), s(14), s(2), s(3.5), r.detail, { hole: true }) : line(p(ax, 14.25), p(ax, 17.25)),
+        container(roundedRect(s(5.25), s(9.75), s(13.5), s(10.5), r.inner, { fill: true })),
+        solid ? circle(p(12, 15), s(1.875), { hole: true }) : dot(p(12, 15), s(1.875)),
       ]),
     };
   },

@@ -3,7 +3,7 @@
 <circle cx="24" cy="24" r="16.5"/>
 </g>
 <g data-part="meridian" data-origin="24 24">
-<path d="M24 7.5A21.9 21.9 0 0 1 24 40.5A21.9 21.9 0 0 1 24 7.5Z"/>
+<path d="M24 7.5A21.016 21.016 0 0 1 24 40.5A21.016 21.016 0 0 1 24 7.5Z"/>
 </g>
 <g data-part="equator" data-origin="24 24">
 <path d="M7.5 24L40.5 24"/>

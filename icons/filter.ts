@@ -1,7 +1,11 @@
-import { defineIcon, polygon } from '@castalia/dsl';
+import { container, defineIcon, polygon } from '@castalia/dsl';
 import { wiggle } from './_motion.ts';
 
-/** Funnel (not a container: corner-tr would mitre its acute mouth): wide mouth on the 5.25 pixel row (lowered from the keyline so the top-heavy mass centres), stem on two pixel columns (9.75 / 14.25). Hover: a small tip. */
+/**
+ * Funnel with a straight rim, so the mouth is a container corner like every other body: the top-right
+ * is the signature mitre, the rest take the outer radius. Rim, shoulders (45° on pixel diagonals) and
+ * spout all sit on the 16px grid. Shoulders and spout are features (kept at the detail radius). Hover: a small tip.
+ */
 export default defineIcon({
   id: 'filter',
   tier: 'lean',
@@ -9,16 +13,21 @@ export default defineIcon({
   category: 'actions',
   solid: true,
   parts: ({ p, r }) => ({
-    funnel: polygon(
+    funnel: container(
+      polygon(
         [
-          [...p(3.75, 5.25), r.detail],
-          [...p(20.25, 5.25), r.detail],
-          [...p(14.25, 12), r.detail],
-          [...p(14.25, 18.75), r.detail],
+          [...p(3.75, 5.25), r.outer],
+          [...p(20.25, 5.25), r.outer],
+          [...p(20.25, 8.25), r.detail],
+          [...p(14.25, 14.25), r.detail],
+          [...p(14.25, 20.25), r.detail],
           [...p(9.75, 20.25), r.detail],
-          [...p(9.75, 12), r.detail],
+          [...p(9.75, 14.25), r.detail],
+          [...p(3.75, 8.25), r.detail],
         ],
-      { fill: true },
+        { fill: true },
+      ),
+      { keep: [2, 3, 4, 5, 6, 7] },
     ),
   }),
   motion: { recipes: [wiggle('funnel')] },

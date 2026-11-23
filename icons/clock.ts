@@ -1,6 +1,8 @@
 import { circle, defineIcon, line, part, polygon } from '@castalia/dsl';
 
-/** Clock: a slightly smaller face (R 8.625) leaves room for a long minute hand and a clearly shorter hour hand, so the two read apart at 16px. Hands pivot on the centre. Loops while loading. */
+/** Clock: a full face (R 8.875) with hands trimmed back from the rim (minute tip 6.75, hour 3.25 long at 4 o'clock), so the rim never crowds the minute tip at 16px and the two hands read apart. Hands pivot on the centre. Loops while loading. */
+const V = { R: 8.875, top: 6.75, hour: 3.25 } as const;
+
 export default defineIcon({
   id: 'clock',
   tier: 'lean',
@@ -8,10 +10,10 @@ export default defineIcon({
   category: 'time',
   solid: true,
   parts: ({ p, s, r, solid }) => {
-    const R = 8.625;
+    const { R } = V;
     // Minute hand points at 12; the hour hand at 4 (30° below horizontal), clearly shorter.
-    const minuteTop = 6;
-    const hourLen = 3.5;
+    const minuteTop = V.top;
+    const hourLen = V.hour;
     const ux = Math.cos(Math.PI / 6);
     const uy = Math.sin(Math.PI / 6);
     const hour: [number, number] = [12 + hourLen * ux, 12 + hourLen * uy];

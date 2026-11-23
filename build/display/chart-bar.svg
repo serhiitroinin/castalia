@@ -1,14 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="axis" data-origin="24 24">
-<path d="M7.5 7.5L7.5 35.7A4.8 4.8 0 0 0 12.3 40.5L40.5 40.5"/>
+<path d="M7.5 7.5L7.5 37.3A3.2 3.2 0 0 0 10.7 40.5L40.5 40.5"/>
 </g>
-<g data-part="bar-low" data-origin="19.5 27">
-<path d="M19.5 34.5L19.5 19.5"/>
+<g data-part="bar-low" data-origin="19.5 30">
+<path d="M19.5 34.5L19.5 25.5"/>
 </g>
-<g data-part="bar-high" data-origin="28.5 21">
-<path d="M28.5 34.5L28.5 7.5"/>
+<g data-part="bar-mid" data-origin="28.5 25.5">
+<path d="M28.5 34.5L28.5 16.5"/>
 </g>
-<g data-part="bar-mid" data-origin="37.5 24">
-<path d="M37.5 34.5L37.5 13.5"/>
+<g data-part="bar-high" data-origin="37.5 21">
+<path d="M37.5 34.5L37.5 7.5"/>
+<path d="M37.5 10L37.5 7.5" stroke-linecap="square"/>
 </g>
 </svg>

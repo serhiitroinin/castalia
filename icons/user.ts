@@ -4,9 +4,12 @@ import { pop } from './_motion.ts';
 /**
  * Person: head and shoulders. The shoulders are two tight arcs (r 4.5) that rise vertically from
  * the base and roll into one flat crown arc, so the bust reads broad and solid at 16px instead
- * of as a thin semicircle. Head r 4 leaves a 1.5 neck gap. Ends sit on row 20.25 and columns
- * 3.75 / 20.25; the crown is on row 14.25 (pixel grid). Solid: both filled.
+ * of as a thin semicircle. The ends sit on pixel columns 5.25 / 18.75 and row 20.25, so the bust
+ * is no wider than the head can carry; head r 3.75 on row 7.5 leaves an exact 1.5 neck gap to
+ * the crown (14.5). Solid: both filled.
  */
+const V = { x0: 5.25, base: 20.25, crown: 14.5, rs: 4.5, hy: 7.5, hr: 3.75 } as const;
+
 export default defineIcon({
   id: 'user',
   tier: 'lean',
@@ -15,10 +18,7 @@ export default defineIcon({
   solid: true,
   parts: ({ p, s, solid }) => {
     const n = (v: number): number => s(v);
-    const x0 = 3.75;
-    const base = 20.25;
-    const crown = 14.25;
-    const rs = 4.5;
+    const { x0, base, crown, rs } = V;
     // Crown circle (centre on x 12) internally tangent to both shoulder circles.
     const dx = 12 - (x0 + rs);
     const dy0 = crown - base; // crown centre y = crown + Rt; shoulder centre y = base
@@ -35,7 +35,7 @@ export default defineIcon({
       `A${n(rs)} ${n(rs)} 0 0 1 ${pt(24 - x0, base)}` +
       (solid ? 'Z' : '');
     return {
-      head: circle(p(12, 7), s(4), { fill: true }),
+      head: circle(p(12, V.hy), s(V.hr), { fill: true }),
       body: path(body, { fill: true, gap: { at: p(17.5, 15), mode: 'break' } }),
     };
   },

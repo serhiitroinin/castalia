@@ -9,9 +9,9 @@ export default defineIcon({
   tags: ['more', 'ellipsis', 'options', 'overflow', 'menu'],
   category: 'actions',
   parts: ({ p, s }) => ({
-    a: part(dot(p(6, 12), s(1.75))),
+    a: part(dot(p(4.5, 12), s(1.75))),
     b: part(dot(p(12, 12), s(1.75))),
-    c: part(dot(p(18, 12), s(1.75))),
+    c: part(dot(p(19.5, 12), s(1.75))),
   }),
   motion: { recipes: [pulse(['a', 'b', 'c'])] },
 });

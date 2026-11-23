@@ -1,9 +1,11 @@
-import { container, defineIcon, polygon, polyline, roundedRect } from '@castalia/dsl';
+import { container, defineIcon, polygon, polyline } from '@castalia/dsl';
 import { nudge } from './_motion.ts';
 
 /**
- * House: one outline with a chimney stepped out of the right roof slope, so the chimney's
- * top-right is the signature corner (roof apex kept). Door on the axis. Walls, floor and door sit on the 16px pixel grid. Solid: filled, door cut out.
+ * House: a plain pentagon, no chimney, so the right eave is the signature corner (the roof apex
+ * stays round). The door is a wide notch in the floor line: the outline turns up into the door and
+ * back down, so there is no T-junction at the floor and the door keeps a clear 3-pixel counter at
+ * 16px. Walls, floor and door jambs sit on the 16px pixel grid. Solid: one silhouette, door notched.
  */
 export default defineIcon({
   id: 'home',
@@ -11,35 +13,37 @@ export default defineIcon({
   tags: ['house', 'start', 'main'],
   category: 'navigation',
   solid: true,
-  parts: ({ p, s, r, solid }) => ({
-    house: container(
-      polygon(
-        [
-          [...p(3.75, 10), r.detail],
-          [...p(12, 3), r.detail],
-          [...p(15.75, 6.18), r.detail],
-          [...p(15.75, 3.75), r.detail],
-          p(18.75, 3.75),
-          [...p(18.75, 8.73), r.detail],
-          [...p(20.25, 10), r.detail],
-          [...p(20.25, 20.25), r.inner],
-          [...p(3.75, 20.25), r.inner],
-        ],
-        { fill: true, gap: { at: p(20.25, 14), mode: 'break', priority: 1 } },
-      ),
-      { keep: [1] },
-    ),
-    door: solid
-      ? roundedRect(s(9.75), s(14.25), s(4.5), s(4.5), r.detail, { hole: true })
-      : polyline(
-          [
-            p(9.75, 20.25),
-            [...p(9.75, 15.75), r.detail],
-            [...p(14.25, 15.75), r.detail],
-            p(14.25, 20.25),
-          ],
-          { gap: { at: p(9.75, 20.25), mode: 'meet' } },
+  parts: ({ p, r, solid }) => {
+    const [wl, wr, eave, apex, floor] = [3.75, 20.25, 10.5, 3, 20.25];
+    const [dl, dr, dt] = [8.25, 15.75, 14.25];
+    const roof: [number, number, number][] = [
+      [...p(wl, eave), r.inner],
+      [...p(12, apex), r.inner],
+      [...p(wr, eave), r.inner],
+    ];
+    if (solid) {
+      return {
+        house: container(
+          polygon(
+            [
+              ...roof,
+              [...p(wr, floor), r.inner],
+              [...p(dr, floor), r.detail],
+              [...p(dr, dt), r.detail],
+              [...p(dl, dt), r.detail],
+              [...p(dl, floor), r.detail],
+              [...p(wl, floor), r.inner],
+            ],
+            { fill: true },
+          ),
+          { keep: [1, 4, 5, 6, 7] },
         ),
-  }),
+      };
+    }
+    return {
+      house: container(polyline([p(dl, floor), [...p(wl, floor), r.inner], ...roof, [...p(wr, floor), r.inner], p(dr, floor)]), { keep: [3] }),
+      door: polyline([p(dl, floor), [...p(dl, dt), r.detail], [...p(dr, dt), r.detail], p(dr, floor)]),
+    };
+  },
   motion: { recipes: [nudge('house', [0, -1], 'hover', 'hop')] },
 });

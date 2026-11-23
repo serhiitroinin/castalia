@@ -1,4 +1,4 @@
-import { amplitudes, container, defineIcon, line, part, polyline } from '@castalia/dsl';
+import { amplitudes, defineIcon, line, part, polyline } from '@castalia/dsl';
 
 /**
  * Download: arrow dropping into an open tray. The stem sits on the 11.25 pixel column
@@ -13,14 +13,12 @@ export default defineIcon({
     const ax = display ? 12 : 11.25;
     return {
       arrow: part([
-        line(p(ax, 3.75), p(ax, 14.25), {
-          gap: { at: p(ax, 14.25), mode: 'meet', priority: 1 },
+        line(p(ax, 3.75), p(ax, 15.75), {
+          gap: { at: p(ax, 15.75), mode: 'meet', priority: 1 },
         }),
-        polyline([p(ax - 4.5, 9.75), p(ax, 14.25), p(ax + 4.5, 9.75)]),
+        polyline([p(ax - 4.5, 11.25), p(ax, 15.75), p(ax + 4.5, 11.25)]),
       ]),
-      tray: container(
-        polyline([p(3.75, 12.75), [...p(3.75, 18.75), r.inner], [...p(20.25, 18.75), r.inner], p(20.25, 12.75)]),
-      ),
+      tray: part(polyline([p(3.75, 14.25), [...p(3.75, 18.75), r.inner], [...p(20.25, 18.75), r.inner], p(20.25, 14.25)])),
     };
   },
   motion: {

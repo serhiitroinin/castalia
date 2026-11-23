@@ -15,12 +15,12 @@ export default defineIcon({
     arrow: part([line(p(11.25, 15.75), p(11.25, 3.75), { direction: 'as-authored' }), polyline([p(7.5, 7.5), p(11.25, 3.75), p(15, 7.5)])]),
     tray: container(
       polyline([
-        p(7.5, 11.25),
-        [...p(5.25, 11.25), r.inner],
-        [...p(5.25, 20.25), r.inner],
+        p(6.75, 11.25),
+        [...p(3.75, 11.25), r.inner],
+        [...p(3.75, 20.25), r.inner],
         [...p(18.75, 20.25), r.inner],
         [...p(18.75, 11.25), r.inner],
-        p(16.5, 11.25),
+        p(15.75, 11.25),
       ]),
     ),
   }),

@@ -1,7 +1,9 @@
 import { defineIcon, line, path } from '@castalia/dsl';
 import { pop } from './_motion.ts';
 
-/** Link: two wide hooks (r 4) on a 45° axis joined by a short bar that just enters both, leaving open slots beside it at 16px. */
+/** Link: two wide hooks (r 4.5) on a 45° axis with long legs, joined by a bar that runs well inside both. The slots beside the bar are 2.75 wide (was 2.25), so they stay open at 16px, and the leg ends still clear each other by 2.5. */
+const V = { r: 4.5, leg: 4.25, bar: 3.25, c: 4.5 } as const;
+
 export default defineIcon({
   id: 'link',
   tier: 'lean',
@@ -9,8 +11,7 @@ export default defineIcon({
   category: 'actions',
   parts: ({ p, s }) => {
     const k = Math.SQRT1_2;
-    const r = 4;
-    const leg = 3.75;
+    const { r, leg, bar: half, c } = V;
     const n = (v: number): number => s(v);
     // u: along the axis (towards top-right); v: across it (towards bottom-right).
     const hook = (ex: number, ey: number, dir: 1 | -1): string => {
@@ -25,9 +26,9 @@ export default defineIcon({
       const sweep = dir === 1 ? 1 : 0;
       return `M${n(a[0])} ${n(a[1])}L${n(b[0])} ${n(b[1])}A${n(r)} ${n(r)} 0 0 ${sweep} ${n(c[0])} ${n(c[1])}L${n(d[0])} ${n(d[1])}`;
     };
-    const bar = 3.25 * k;
+    const bar = half * k;
     return {
-      ends: [path(hook(16.5, 7.5, 1)), path(hook(7.5, 16.5, -1))],
+      ends: [path(hook(12 + c, 12 - c, 1)), path(hook(12 - c, 12 + c, -1))],
       bar: line(p(12 - bar, 12 + bar), p(12 + bar, 12 - bar)),
     };
   },

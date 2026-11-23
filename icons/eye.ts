@@ -1,19 +1,32 @@
-import { circle, defineIcon, part, path } from '@castalia/dsl';
+import { circle, defineIcon, dot, part, path } from '@castalia/dsl';
 
-/** Eye: almond from two mirrored cubics, round pupil. State: the lid blinks (pairs with `eye-off`). */
+/**
+ * Shared with `eye-off`. Lids are two mirrored cubics whose crests sit on the 16px grid (6.75 / 17.25)
+ * and whose corners meet at about 110°, so the eye reads as a pointed almond, not an oval. The pupil
+ * is a solid dot: a ring inside a flat almond crowds the lids at 16px.
+ */
+export const almond = { l: 3.125, rgt: 20.875, k: 7, dx: 5, pupil: 3 } as const;
+
+/** Eye: pointed almond from two mirrored cubics, solid pupil. State: the lid blinks (pairs with `eye-off`). */
 export default defineIcon({
   id: 'eye',
   tier: 'lean',
   tags: ['view', 'show', 'visible', 'see', 'preview', 'watch'],
   category: 'actions',
   solid: true,
-  parts: ({ p, s }) => {
+  parts: ({ p, s, solid }) => {
     const n = (v: number): number => s(v);
-    const l = 3;
-    const rgt = 21;
-    const almond = `M${n(l)} ${n(12)}C${n(6)} ${n(3)} ${n(18)} ${n(3)} ${n(rgt)} ${n(12)}C${n(18)} ${n(21)} ${n(6)} ${n(21)} ${n(l)} ${n(12)}Z`;
+    const { l, rgt, k, dx, pupil } = almond;
+    const lids =
+      `M${n(l)} ${n(12)}C${n(l + dx)} ${n(12 - k)} ${n(rgt - dx)} ${n(12 - k)} ${n(rgt)} ${n(12)}` +
+      `C${n(rgt - dx)} ${n(12 + k)} ${n(l + dx)} ${n(12 + k)} ${n(l)} ${n(12)}Z`;
     return {
-      eye: part([path(almond, { fill: true }), circle(p(12, 12), s(2.75), { hole: true })], { origin: p(12, 12) }),
+      eye: part(
+        solid
+          ? [path(lids, { fill: true }), circle(p(12, 12), s(pupil + 1.25), { hole: true }), dot(p(12, 12), s(pupil - 0.5))]
+          : [path(lids, { fill: true }), dot(p(12, 12), s(pupil))],
+        { origin: p(12, 12) },
+      ),
     };
   },
   motion: {

@@ -9,7 +9,7 @@ export default defineIcon({
   tags: ['close', 'cancel', 'dismiss', 'remove', 'times'],
   category: 'actions',
   parts: ({ p }) => ({
-    cross: part([line(p(5.25, 5.25), p(18.75, 18.75)), line(p(18.5, 5.5), p(5.25, 18.75))], { origin: p(12, 12) }),
+    cross: part([line(p(5.25, 5.25), p(17.25, 17.25)), line(p(17.25, 5.25), p(5.25, 17.25))], { origin: p(11.25, 11.25) }),
   }),
   motion: { recipes: [turn('cross', 90)] },
 });

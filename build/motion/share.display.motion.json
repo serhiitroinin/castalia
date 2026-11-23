@@ -13,10 +13,10 @@
     },
     "tray": {
       "origin": [
-        24,
+        22.5,
         31.5
       ],
-      "pathLength": 66.914
+      "pathLength": 72.592
     }
   },
   "recipes": [

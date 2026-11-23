@@ -1,9 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="arrow" data-origin="11.25 9">
-<path d="M11.25 3.75L11.25 14.25"/>
-<path d="M6.75 9.75L11.25 14.25L15.75 9.75"/>
+<g data-part="arrow" data-origin="11.25 9.75">
+<path d="M11.25 3.75L11.25 15.75"/>
+<path d="M11.25 3.75L11.25 5.5" stroke-linecap="square"/>
+<path d="M6.75 11.25L11.25 15.75L15.75 11.25"/>
 </g>
-<g data-part="tray" data-origin="12 15.75">
-<path d="M3.75 12.75L3.75 15.75A3 3 0 0 0 6.75 18.75L17.25 18.75A3 3 0 0 0 20.25 15.75L20.25 12.75"/>
+<g data-part="tray" data-origin="12 16.5">
+<path d="M3.75 14.25L3.75 16.75A2 2 0 0 0 5.75 18.75L18.25 18.75A2 2 0 0 0 20.25 16.75L20.25 14.25"/>
 </g>
 </svg>

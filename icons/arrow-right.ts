@@ -9,7 +9,7 @@ export default defineIcon({
   tags: ['next', 'forward', 'go', 'continue', 'direction'],
   category: 'navigation',
   parts: ({ p }) => ({
-    arrow: part([line(p(3.875, 11.25), p(18.75, 11.25)), polyline([p(12.75, 5.25), p(18.75, 11.25), p(12.75, 17.25)], { signature: p(18.75, 11.25) })]),
+    arrow: part([line(p(3.875, 11.25), p(18.75, 11.25)), polyline([p(11.25, 3.75), p(18.75, 11.25), p(11.25, 18.75)], { signature: p(18.75, 11.25) })]),
   }),
   motion: { recipes: [nudge('arrow', [1, 0])] },
 });

@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="house" data-origin="24 23.499">
-<path d="M9.195 18.562L22.965 6.878A1.6 1.6 0 0 1 25.035 6.878L29.647 10.788A1.125 1.125 0 0 0 31.5 9.93A2.43 2.43 0 0 1 33.93 7.5L37.5 7.5L37.5 15.495A4.239 4.239 0 0 0 39 18.73A4.239 4.239 0 0 1 40.5 21.965L40.5 35.7A4.8 4.8 0 0 1 35.7 40.5L12.3 40.5A4.8 4.8 0 0 1 7.5 35.7L7.5 22.222A4.8 4.8 0 0 1 9.195 18.562Z" stroke-linejoin="miter"/>
+<g data-part="house" data-origin="24 23.812">
+<path d="M16.5 40.5L12 40.5A4.5 4.5 0 0 1 7.5 36L7.5 23.123A4.8 4.8 0 0 1 9.071 19.572L21.847 7.957A3.2 3.2 0 0 1 26.153 7.957L40.5 21L40.5 36A4.5 4.5 0 0 1 36 40.5L31.5 40.5" stroke-linejoin="miter"/>
 </g>
-<g data-part="door" data-origin="24 36">
-<path d="M19.5 40.5L19.5 33.1A1.6 1.6 0 0 1 21.1 31.5L26.9 31.5A1.6 1.6 0 0 1 28.5 33.1L28.5 40.5"/>
+<g data-part="door" data-origin="24 34.5">
+<path d="M16.5 40.5L16.5 30.1A1.6 1.6 0 0 1 18.1 28.5L29.9 28.5A1.6 1.6 0 0 1 31.5 30.1L31.5 40.5"/>
 </g>
 </svg>

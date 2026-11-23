@@ -3,12 +3,14 @@ import { wiggle } from './_motion.ts';
 
 /**
  * Handset, symmetric about the diagonal through the top-right corner C. The back is a quarter
- * circle about C (r 16.5) from the earpiece's top-left to the mouthpiece's bottom-right. Each pad
- * is a 6-wide block on the square keyline; between them the inner edge is one tight arc that
- * bulges toward the back, so the grip pinches to 4 while the pads stay wide: two pads and a
- * handle, not a bent tube. Pad edges sit on pixel rows/columns 3.75, 9.75, 14.25, 20.25. The
- * earpiece's top-right corner carries the signature. State: it rings (pairs with `phone-off`).
+ * circle about C (r 16.5). Each pad is a 7.5-wide, 4.5-deep block on the square keyline; where it
+ * meets the grip a square shoulder steps in to a grip edge concentric with the back (band 4.25),
+ * so ear and mouth pads flare clearly from the spine at 16 px: a handset, not a banana or a C.
+ * Pad edges sit on pixel rows/columns 3.75, 8.25, 11.25 (and mirrors). The earpiece's top-right
+ * corner carries the signature. State: it rings (pairs with `phone-off`).
  */
+const V = { lo: 3.75, hi: 20.25, W: 7.5, D: 4.5, T: 4.25 } as const;
+
 export default defineIcon({
   id: 'phone',
   tier: 'lean',
@@ -17,39 +19,29 @@ export default defineIcon({
   solid: true,
   parts: ({ p, s, r }) => {
     const n = (v: number): number => s(v);
-    const lo = 3.75;
-    const hi = 20.25;
+    const { lo, hi, W, D, T } = V;
     const R = hi - lo;
-    const W = 6;
-    const D = 4.5;
-    const T = 4;
-    // Inner arc: through the earpiece's inner foot (lo + W, lo + D), its mirror, and the grip
-    // midpoint, which lies on the diagonal at R − T from C.
-    const a: [number, number] = [lo + W, lo + D];
-    const b: [number, number] = [hi - D, hi - W];
-    const u = Math.SQRT1_2;
-    const m: [number, number] = [hi - (R - T) * u, lo + (R - T) * u];
-    const circ = (p1: [number, number], p2: [number, number], p3: [number, number]): number => {
-      const d = 2 * (p1[0] * (p2[1] - p3[1]) + p2[0] * (p3[1] - p1[1]) + p3[0] * (p1[1] - p2[1]));
-      const sq = (q: [number, number]): number => q[0] * q[0] + q[1] * q[1];
-      const x = (sq(p1) * (p2[1] - p3[1]) + sq(p2) * (p3[1] - p1[1]) + sq(p3) * (p1[1] - p2[1])) / d;
-      const y = (sq(p1) * (p3[0] - p2[0]) + sq(p2) * (p1[0] - p3[0]) + sq(p3) * (p2[0] - p1[0])) / d;
-      return Math.hypot(p1[0] - x, p1[1] - y);
-    };
-    const ri = circ(a, m, b);
+    const C: [number, number] = [hi, lo];
+    // Mirror across the handset's axis (the diagonal through C).
+    const mir = (q: [number, number]): [number, number] => [hi - (q[1] - lo), lo + (hi - q[0])];
     const pt = (q: readonly [number, number]): string => `${n(q[0])} ${n(q[1])}`;
-    // Pad faces meet the back in r.outer fillets (inside the back circle); the mouthpiece's inner
-    // corner takes r.detail. Only the earpiece's top-right corner stays sharp.
+    // Grip: inner edge concentric with the back (radius R − T), so the spine is an even band.
+    const g = R - T;
+    const foot: [number, number] = [lo + W, lo + D];
+    const sh: [number, number] = [C[0] - Math.sqrt(g * g - D * D), lo + D];
+    // Pad faces meet the back in r.outer fillets (inside the back circle); the mouthpiece's
+    // outer-inner corner takes r.detail. Only the earpiece's top-right corner stays sharp.
     const f = r.outer / s(1);
     const d = r.detail / s(1);
-    const C: [number, number] = [hi, lo];
     const off = Math.sqrt((R - f) * (R - f) - f * f);
     const onBack = (c: [number, number]): [number, number] => [C[0] + ((c[0] - C[0]) * R) / (R - f), C[1] + ((c[1] - C[1]) * R) / (R - f)];
     const tl: [number, number] = [hi - off, lo + f];
     const br: [number, number] = [hi - f, lo + off];
+    const mfoot = mir(foot);
+    const msh = mir(sh);
     const handset =
-      `M${pt([tl[0], lo])}H${n(lo + W)}V${n(lo + D)}` +
-      `A${n(ri)} ${n(ri)} 0 0 0 ${pt(b)}H${n(hi - d)}A${n(d)} ${n(d)} 0 0 1 ${pt([hi, b[1] + d])}` +
+      `M${pt([tl[0], lo])}H${n(foot[0])}V${n(foot[1])}H${n(sh[0])}` +
+      `A${n(g)} ${n(g)} 0 0 0 ${pt(msh)}V${n(mfoot[1])}H${n(hi - d)}A${n(d)} ${n(d)} 0 0 1 ${pt([hi, mfoot[1] + d])}` +
       `V${n(br[1])}A${n(f)} ${n(f)} 0 0 1 ${pt(onBack(br))}` +
       `A${n(R)} ${n(R)} 0 0 1 ${pt(onBack(tl))}A${n(f)} ${n(f)} 0 0 1 ${pt([tl[0], lo])}Z`;
     return { handset: part(path(handset, { fill: true }), { origin: p(12, 12) }) };
