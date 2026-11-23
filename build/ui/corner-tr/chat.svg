@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="bubble" data-origin="12 11.779">
+<path d="M6.5 4.5L20.5 4.5L20.5 14A3 3 0 0 1 17.5 17L8.757 17A1 1 0 0 0 8.275 17.124L4.982 18.935A1 1 0 0 1 3.5 18.059L3.5 7.5A3 3 0 0 1 6.5 4.5Z" stroke-linejoin="miter"/>
+</g>
+<g data-part="text" data-origin="12 10.875">
+<path d="M8 9L16 9"/>
+<path d="M8 12.75L13 12.75"/>
+</g>
+</svg>

@@ -1,48 +1,71 @@
-import type { SignatureVariant } from '@castalia/rulebook';
+import type { SignatureCorner, SignatureVariant } from '@castalia/rulebook';
 import { geometry as G, type Element, type GapSite, type ResolvedIcon, type ShapeElement } from '@castalia/dsl';
 import type { ChosenGap, PassContext, SignaturePass, WorkElement } from './types.js';
 
 // ---------------------------------------------------------------------------
-// corner — containers: bottom-left vertex sharp (mitred), other corners at the signature radius.
+// corner — containers: one corner sharp (mitred), other corners at the signature radius.
 // ---------------------------------------------------------------------------
 
-/** Index of the vertex the corner signature sharpens: the most bottom-left (max y − x). */
-export function signatureVertex(shape: ShapeElement): number | null {
-  let best: number | null = null;
+/** How far a vertex sits toward a corner: bottom-left = max (y − x), top-right = max (x − y). */
+const cornerScore: Record<SignatureCorner, (v: { x: number; y: number }) => number> = {
+  bl: (v) => v.y - v.x,
+  tr: (v) => v.x - v.y,
+};
+
+/**
+ * What occupies a container's signature corner.
+ * - `vertex`: an ordinary corner, which the signature sharpens.
+ * - `feature`: a `keep` vertex (dog-ear, chat tail, folder tab, roof apex). The feature wins:
+ *   nothing is sharpened, because the position is the signature and it is already taken.
+ * - `opening`: the end of an open container (a bin's rim). Nothing to sharpen.
+ */
+export interface CornerOccupant {
+  readonly kind: 'vertex' | 'feature' | 'opening';
+  readonly index: number;
+}
+
+export function cornerOccupant(shape: ShapeElement, corner: SignatureCorner = 'bl'): CornerOccupant | null {
+  const score = cornerScore[corner];
+  let best: CornerOccupant | null = null;
   let bestScore = -Infinity;
-  shape.vertices.forEach((v, i) => {
-    const endpoint = !shape.closed && (i === 0 || i === shape.vertices.length - 1);
-    if (endpoint || shape.keep.includes(i)) return;
-    const score = v.y - v.x;
-    if (score > bestScore + 1e-9) {
-      bestScore = score;
-      best = i;
-    }
-  });
+  const n = shape.vertices.length;
+  for (let i = 0; i < n; i++) {
+    const sc = score(shape.vertices[i]!);
+    if (sc <= bestScore + 1e-9) continue;
+    bestScore = sc;
+    const endpoint = !shape.closed && (i === 0 || i === n - 1);
+    best = { kind: endpoint ? 'opening' : shape.keep.includes(i) ? 'feature' : 'vertex', index: i };
+  }
   return best;
 }
 
-function sharpenContainer(shape: ShapeElement, radius: number): ShapeElement {
-  const target = signatureVertex(shape);
-  if (target === null) return shape;
+/** Index of the vertex the corner signature sharpens, or null when a feature or opening holds the corner. */
+export function signatureVertex(shape: ShapeElement, corner: SignatureCorner = 'bl'): number | null {
+  const o = cornerOccupant(shape, corner);
+  return o && o.kind === 'vertex' ? o.index : null;
+}
+
+function sharpenContainer(shape: ShapeElement, radius: number, corner: SignatureCorner): ShapeElement {
+  const target = signatureVertex(shape, corner);
   const n = shape.vertices.length;
   const vertices = shape.vertices.map((v, i) => {
     const endpoint = !shape.closed && (i === 0 || i === n - 1);
     if (endpoint || shape.keep.includes(i)) return v;
     return { ...v, r: i === target ? 0 : radius };
   });
-  return { ...shape, vertices, miter: [target] };
+  return { ...shape, vertices, miter: target === null ? [] : [target] };
 }
 
 function mapElements(icon: ResolvedIcon, fn: (el: Element) => Element): ResolvedIcon {
   return { ...icon, parts: icon.parts.map((p) => ({ ...p, elements: p.elements.map(fn) })) };
 }
 
-function cornerSpec(icon: ResolvedIcon, ctx: PassContext): ResolvedIcon {
-  return mapElements(icon, (el) =>
-    el.kind === 'shape' && el.container ? sharpenContainer(el, ctx.grid.signature.cornerRadius) : el,
-  );
-}
+const cornerSpec =
+  (corner: SignatureCorner) =>
+  (icon: ResolvedIcon, ctx: PassContext): ResolvedIcon =>
+    mapElements(icon, (el) =>
+      el.kind === 'shape' && el.container ? sharpenContainer(el, ctx.grid.signature.cornerRadius, corner) : el,
+    );
 
 // ---------------------------------------------------------------------------
 // gaps — exactly one rule-picked breathing gap per icon at a construction-marked site.
@@ -112,12 +135,19 @@ const isContainer = (el: WorkElement): boolean => el.source.kind === 'shape' && 
 // Registry
 // ---------------------------------------------------------------------------
 
+const hybridGap = (el: WorkElement, site: GapSite): boolean => site.mode !== 'break' && !isContainer(el);
+
 export const signaturePasses: Record<SignatureVariant, SignaturePass> = {
   control: { name: 'control', description: 'No signature (control).' },
   corner: {
     name: 'corner',
     description: 'Containers: bottom-left corner sharp with a mitre join; other corners at the signature radius.',
-    spec: cornerSpec,
+    spec: cornerSpec('bl'),
+  },
+  'corner-tr': {
+    name: 'corner-tr',
+    description: 'Containers: top-right corner sharp with a mitre join; other corners at the signature radius.',
+    spec: cornerSpec('tr'),
   },
   gaps: {
     name: 'gaps',
@@ -126,9 +156,15 @@ export const signaturePasses: Record<SignatureVariant, SignaturePass> = {
   },
   hybrid: {
     name: 'hybrid',
-    description: 'Corner signature on containers + a gap only where strokes meet or cross (never on containers).',
-    spec: cornerSpec,
-    geometry: (els, ctx) => applyGap(els, ctx, (el, site) => site.mode !== 'break' && !isContainer(el)),
+    description: 'Bottom-left corner on containers + a gap only where strokes meet or cross (never on containers).',
+    spec: cornerSpec('bl'),
+    geometry: (els, ctx) => applyGap(els, ctx, hybridGap),
+  },
+  'hybrid-tr': {
+    name: 'hybrid-tr',
+    description: 'Top-right corner on containers + a gap only where strokes meet or cross (never on containers).',
+    spec: cornerSpec('tr'),
+    geometry: (els, ctx) => applyGap(els, ctx, hybridGap),
   },
 };
 

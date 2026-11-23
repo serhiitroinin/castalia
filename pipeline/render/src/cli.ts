@@ -20,7 +20,7 @@ commands
 
 options
   --icons <glob>        icon modules (default: icons/*.ts at the repo root)
-  --variant <v[,v]>     control | corner | gaps | hybrid | all (default all)
+  --variant <v[,v]>     control | corner | corner-tr | gaps | hybrid | hybrid-tr | all (default all)
   --target <t>          ui | ui-solid | display (default ui)
   --out <path>          sheet PNG (render) or build dir (build)
   --ref <label=glob>    reference column from SVG files (repeatable)

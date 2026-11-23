@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "icon": "bell",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "body": {
+      "origin": [
+        12,
+        4
+      ],
+      "pathLength": 48.633
+    },
+    "clapper": {
+      "origin": [
+        12,
+        16.5
+      ],
+      "pathLength": 5.027
+    }
+  },
+  "recipes": [
+    {
+      "name": "ring",
+      "trigger": "hover",
+      "stagger": 40,
+      "tracks": [
+        {
+          "part": "body",
+          "property": "rotate",
+          "duration": "lg",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 0.2,
+              "value": 14
+            },
+            {
+              "at": 0.45,
+              "value": -10
+            },
+            {
+              "at": 0.7,
+              "value": 5
+            },
+            {
+              "at": 1,
+              "value": 0
+            }
+          ]
+        },
+        {
+          "part": "clapper",
+          "property": "rotate",
+          "duration": "lg",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 0.25,
+              "value": -18
+            },
+            {
+              "at": 0.5,
+              "value": 14
+            },
+            {
+              "at": 0.75,
+              "value": -6
+            },
+            {
+              "at": 1,
+              "value": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

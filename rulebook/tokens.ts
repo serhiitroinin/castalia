@@ -10,7 +10,10 @@
 
 export type Size = 'ui' | 'display';
 export type Tier = 'lean' | 'standard' | 'rich';
-export type SignatureVariant = 'control' | 'corner' | 'gaps' | 'hybrid';
+export type SignatureVariant = 'control' | 'corner' | 'corner-tr' | 'gaps' | 'hybrid' | 'hybrid-tr';
+
+/** Which container corner the corner signature sharpens: bottom-left or top-right. */
+export type SignatureCorner = 'bl' | 'tr';
 
 export interface RadiusScale {
   /** Outer corners of containers (cards, pages, bubbles). */
@@ -225,7 +228,14 @@ export const amplitudes = {
 // Signature selection (placeholder until the Phase 2 bake-off picks a winner).
 // ---------------------------------------------------------------------------
 
-export const signatureVariants: readonly SignatureVariant[] = ['control', 'corner', 'gaps', 'hybrid'];
+export const signatureVariants: readonly SignatureVariant[] = [
+  'control',
+  'corner',
+  'corner-tr',
+  'gaps',
+  'hybrid',
+  'hybrid-tr',
+];
 
 export const signature: { selected: SignatureVariant | null } = {
   // TODO(phase-2): set to the bake-off winner.

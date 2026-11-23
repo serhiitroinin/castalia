@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { signatureVariants } from '@castalia/rulebook';
-import { container, defineIcon, line, polygon, roundedRect } from '@castalia/dsl';
+import { container, defineIcon, line, polygon, polyline, roundedRect } from '@castalia/dsl';
 import * as samples from '../../../icons/index.ts';
-import { compileIcon, compileTarget, emitIcon, gapCandidates, signatureVertex, targetsFor } from './index.js';
+import { compileIcon, compileTarget, cornerOccupant, emitIcon, gapCandidates, signatureVertex, targetsFor } from './index.js';
 
 const icons = Object.values(samples);
 
@@ -59,9 +59,40 @@ describe('signature passes', () => {
     expect(compileIcon(box, { signature: 'control' }).svg).not.toContain('miter');
   });
 
-  it('corner respects keep', () => {
+  it('corner-tr sharpens the top-right vertex', () => {
+    const shape = container(roundedRect(4, 4, 16, 16, 2));
+    expect(signatureVertex(shape, 'tr')).toBe(1);
+    const c = compileIcon(box, { signature: 'corner-tr' });
+    expect(c.resolved.parts[0]!.elements[0]).toMatchObject({ miter: [1] });
+  });
+
+  it('corner skips kept vertices that do not hold the corner', () => {
+    const roof = container(polygon([[4, 20], [12, 4], [20, 20]]), { keep: [1] });
+    expect(signatureVertex(roof)).toBe(0);
+  });
+
+  it('a feature holding the signature corner wins: nothing is sharpened', () => {
     const roof = container(polygon([[4, 20], [12, 4], [20, 20]]), { keep: [0] });
-    expect(signatureVertex(roof)).toBe(2);
+    expect(cornerOccupant(roof)).toEqual({ kind: 'feature', index: 0 });
+    expect(signatureVertex(roof)).toBeNull();
+    // file: the dog-ear holds the top-right corner
+    const file = compileTarget(samples.file, 'ui', 'corner-tr');
+    expect(file.svg).not.toContain('miter');
+    // chat: the tail holds the bottom-left corner, top-right is free
+    expect(compileTarget(samples.chat, 'ui', 'corner').svg).not.toContain('miter');
+    expect(compileTarget(samples.chat, 'ui', 'corner-tr').svg).toContain('miter');
+  });
+
+  it('the other corners still take the signature radius when a feature wins', () => {
+    const page = compileTarget(samples.file, 'ui', 'corner-tr').resolved.parts[0]!.elements[0]!;
+    expect(page.kind === 'shape' && page.vertices.map((v) => v.r)).toEqual([3, 0, 0, 3, 3]);
+  });
+
+  it('an open container end at the corner is an opening, not a sharpen site', () => {
+    const bin = container(polyline([[5, 6], [6, 21], [18, 21], [19, 6]]));
+    expect(cornerOccupant(bin, 'tr')).toEqual({ kind: 'opening', index: 3 });
+    expect(signatureVertex(bin, 'tr')).toBeNull();
+    expect(signatureVertex(bin, 'bl')).toBe(1);
   });
 
   it('gaps cut exactly one site, highest priority first', () => {
@@ -82,6 +113,13 @@ describe('signature passes', () => {
   it('hybrid never cuts a container break', () => {
     expect(compileTarget(samples.chat, 'ui', 'gaps').gap).not.toBeNull();
     expect(compileTarget(samples.chat, 'ui', 'hybrid').gap).toBeNull();
+    expect(compileTarget(samples.chat, 'ui', 'hybrid-tr').gap).toBeNull();
+  });
+
+  it('hybrid-tr = corner-tr geometry + hybrid gaps', () => {
+    const a = compileTarget(samples.trash, 'ui', 'hybrid-tr');
+    expect(a.gap?.part).toBe(compileTarget(samples.trash, 'ui', 'hybrid').gap?.part);
+    expect(a.resolved).toEqual(compileTarget(samples.trash, 'ui', 'corner-tr').resolved);
   });
 
   it('gapCandidates orders by priority, stable', () => {

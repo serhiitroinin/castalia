@@ -28,12 +28,47 @@ Display may add detail and hairlines (rich only). It never changes the metaphor.
 ## Signature variants (bake-off)
 
 - **control**: no signature.
-- **corner**: every container gets the outer radius on all corners except the
+- **corner**: every container gets the signature radius on all corners except the
   bottom-left, which is sharp with a mitre join.
+- **corner-tr**: the same rule at the top-right corner. Added because the
+  bottom-left is where the speech-bubble tail sits in Lucide, Feather, Phosphor and
+  Material, so a sharp bottom-left can make any container read as a chat bubble at
+  16px.
 - **gaps**: one breathing gap per icon, at a construction-marked site, cut to the
   gap token (1.5 UI).
-- **hybrid**: corner on containers, plus a gap only where strokes meet or cross,
-  never on a container.
+- **hybrid** / **hybrid-tr**: the corner rule (bottom-left / top-right) on
+  containers, plus a gap only where strokes meet or cross, never on a container.
+
+### Which vertex is the corner
+
+The signature vertex is the container vertex furthest toward the corner: max
+(y − x) for bottom-left, max (x − y) for top-right. Rounded rectangles give the
+obvious corner; for a house it is the eave, for a bin the bottom-left foot.
+
+### When a feature already holds the corner: the feature wins
+
+Some containers carry a meaningful feature at a corner: the document dog-ear
+(top-right), the chat tail (bottom-left), a folder tab, a roof apex. The author
+marks those vertices with `container(shape, { keep: [...] })`.
+
+If the vertex that holds the signature corner is a `keep` vertex, **the feature
+wins**:
+
+1. The feature keeps its authored geometry (the dog-ear stays a fold, the tail
+   stays a tail).
+2. No other vertex is sharpened. The signature is a *position*; moving it to
+   another corner on some icons would break the one-position rule that makes it
+   ownable, and a second sharp corner would compete with the feature.
+3. The remaining corners still take the signature radius, so the container stays
+   in family.
+
+So `file` under `corner-tr` and `chat` under `corner` have no sharp corner; the
+fold and the tail stand in for it, because they already are the odd corner in
+that position. If an open container (a bin, a tray) has its opening at the
+corner, the same applies: there is nothing to sharpen.
+
+The compiler exposes this as `cornerOccupant(shape, corner)` →
+`vertex | feature | opening`.
 
 ## Optical
 

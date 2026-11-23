@@ -51,7 +51,7 @@ The UI live area is 2..22, which puts centrelines between 2.875 and 21.125.
 | `line(a, b)` | straight stroke |
 | `polyline(points)` / `polygon(points)` | vertices may carry a radius: `[x, y, r]` |
 | `roundedRect(x, y, w, h, r)` | `r` is a number or per-corner `[tl, tr, br, bl]` |
-| `container(shape, { keep })` | marks the icon's outer body. The `corner` signature sharpens its bottom-left vertex and leaves `keep` indices alone |
+| `container(shape, { keep })` | marks the icon's outer body. The `corner` / `corner-tr` signatures sharpen its bottom-left / top-right vertex and leave `keep` indices (features: tail, dog-ear, tab, apex) alone. If a `keep` vertex holds the signature corner, the feature wins and nothing is sharpened |
 | `arc(c, r, startDeg, endDeg)` | 0° = east, positive = clockwise on screen |
 | `circle(c, r)` | always starts at 12 o'clock and runs clockwise |
 | `path(d)` | escape hatch: `M L H V C S Q T A Z` (circular arcs only) |

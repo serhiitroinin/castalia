@@ -19,6 +19,8 @@ export default defineIcon({
         ],
         { fill: true, gap: { at: p(16.5, 4.5), mode: 'break', priority: 1 } },
       ),
+      // The tail is a feature: it holds the bottom-left corner, so `corner` leaves it alone.
+      { keep: [3, 4] },
     ),
     ...(solid
       ? {}
