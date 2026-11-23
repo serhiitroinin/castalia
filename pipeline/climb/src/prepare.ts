@@ -29,6 +29,8 @@ export interface RoundMeta {
   readonly parts: Readonly<Record<string, readonly string[]>>;
   /** Each icon's detail tier from its construction (`lean` changes the pass rule). Older rounds lack it. */
   readonly tiers?: Readonly<Record<string, Tier>>;
+  /** Icons marked `glyph: true` (judged on the lean-glyph rule). Older rounds lack it. */
+  readonly glyphs?: readonly string[];
   readonly goldenSource: string;
   readonly references: Readonly<Record<string, { noReference: boolean; equivalent: string | null; sources: Record<string, string> }>>;
   readonly levels: readonly Level[];
@@ -66,6 +68,21 @@ export function tierOf(meta: Pick<RoundMeta, 'tiers' | 'files'>, id: string): Ti
     return (m?.[1] as Tier | undefined) ?? 'standard';
   } catch {
     return 'standard';
+  }
+}
+
+/**
+ * Whether an icon is a glyph (lean-glyph pass rule), as recorded at prepare time; for rounds prepared before
+ * glyphs were recorded, read `glyph: true` from the construction file.
+ */
+export function isGlyph(meta: Pick<RoundMeta, 'glyphs' | 'files'>, id: string): boolean {
+  if (meta.glyphs) return meta.glyphs.includes(id);
+  const file = meta.files[id];
+  if (!file) return false;
+  try {
+    return /\bglyph:\s*true\b/.test(readFileSync(join(repoRoot(), file), 'utf8'));
+  } catch {
+    return false;
   }
 }
 
@@ -168,6 +185,7 @@ export async function prepare(o: PrepareOptions): Promise<PrepareResult> {
     files: batch.files,
     parts,
     tiers: Object.fromEntries(loaded.map((l) => [l.def.id, l.def.tier] as const)),
+    glyphs: loaded.filter((l) => l.def.glyph).map((l) => l.def.id),
     goldenSource,
     references: Object.fromEntries(
       [...refs].map(([id, r]) => [id, { noReference: r.fetched.length === 0, equivalent: r.plan.equivalent, sources: Object.fromEntries(r.fetched.map((f) => [f.lib.id, `${f.lib.pkg}@${f.lib.version}/${f.lib.file(f.name)}`])) }]),

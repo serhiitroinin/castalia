@@ -143,7 +143,7 @@ export interface IconScore {
   /** Mean of the category medians: the trajectory / plateau score. */
   readonly score: number;
   readonly noReference: boolean;
-  /** Lean-tier glyph: scored on `leanRule.counted` only, top-2 rank rule. */
+  /** Glyph: scored on `leanRule.counted` only, top-2 rank rule. */
   readonly lean: boolean;
   /** Categories that count toward the pass and the score (all of them unless lean). */
   readonly counted: readonly Category[];
@@ -159,7 +159,7 @@ export interface DecideOptions {
   /** References came from a closest-equivalent concept: rank rule plus the absolute bar. */
   readonly equivalent?: boolean;
   readonly expectedJudges?: number;
-  /** Lean-tier glyph (`tier: 'lean'` in the construction). */
+  /** Glyph (`glyph: true` in the construction): lean-glyph pass rule. */
   readonly lean?: boolean;
 }
 

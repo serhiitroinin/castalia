@@ -9,7 +9,7 @@ import { ingest } from './ingest.js';
 import type { L3Key } from './judging.js';
 import { assessL1, nearCopyBar } from './l1.js';
 import { diffPng } from './pixels.js';
-import { tierOf, type RoundMeta } from './prepare.js';
+import { isGlyph, tierOf, type RoundMeta } from './prepare.js';
 import { roundDir, writeJson, write } from './runs.js';
 import { loadRoundScore, renderReport, score, type RoundScore } from './score.js';
 import { decide } from './judging.js';
@@ -180,6 +180,14 @@ describe('lean glyphs in the round', () => {
     expect(tierOf({ files: { x: 'icons/x.ts' } }, 'x')).toBe('lean');
     expect(tierOf({ files: { home: 'icons/home.ts' } }, 'home')).toBe('standard');
     expect(tierOf({ files: {} }, 'gone')).toBe('standard');
+  });
+
+  it('isGlyph: the recorded list wins; older rounds read glyph: true from the construction', () => {
+    expect(isGlyph({ glyphs: [], files: { x: 'icons/x.ts' } }, 'x')).toBe(false);
+    expect(isGlyph({ files: { x: 'icons/x.ts' } }, 'x')).toBe(true);
+    // A lean-tier object is not a glyph: it keeps the full pass rule.
+    expect(isGlyph({ files: { bookmark: 'icons/bookmark.ts' } }, 'bookmark')).toBe(false);
+    expect(isGlyph({ files: {} }, 'gone')).toBe(false);
   });
 
   it('the report states the lean rule, lists lean icons and blanks their uncounted categories', () => {

@@ -4,7 +4,7 @@ import { categories, categoryLabels, leanRule, passRule, plateauRule, type Categ
 import { loadJudgements } from './ingest.js';
 import { decide, detectPlateau, mergeFeedback, type IconScore, type Judgement, type L2Manifest, type L3Key, type Level, type MergedFeedback } from './judging.js';
 import type { L1Result } from './l1.js';
-import { tierOf, type RoundMeta } from './prepare.js';
+import { isGlyph, type RoundMeta } from './prepare.js';
 import { readJson, readJsonIf, roundDir, rounds, write, writeJson } from './runs.js';
 
 export interface RoundIcon {
@@ -91,7 +91,7 @@ export function score(o: ScoreOptions): { score: RoundScore; feedback: MergedFee
           expectedJudges: expected,
           noReference: arena?.noReference ?? false,
           equivalent: !!arena?.equivalent,
-          lean: tierOf(meta, id) === 'lean',
+          lean: isGlyph(meta, id),
         })
       : null;
     const s = result && result.status !== 'pending' ? result.score : null;

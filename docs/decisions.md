@@ -38,7 +38,7 @@ Captured during the planning interview on 2026-11-23. Each line is a settled dec
 - Compute: subscriptions only, $0 API through Phase 3; revisit capped AI Gateway fallback if Phase 4 throughput is too slow.
   - L3 council: Claude Opus 5.5 · Codex (GPT) · Muse Wonder Full 1.0 (high effort). Blind arena per icon: ours vs same concept from Lucide, Phosphor, Tabler, Material Symbols, Iconoir (each at its own best default weight), shuffled A–F, 16/24/48px, light/dark.
 - Icon passes: median rank #1 across the 3 judges AND ≥2 of 3 rank it first AND no rubric category < 8/10 (16px legibility, craft, golden-set consistency, signature, distinctiveness). No-reference concepts: closest equivalent + absolute bar ≥ 8.5 all categories.
-- **Lean glyphs** (x, plus, minus, check, chevron, arrow, menu, dots, play, pause and similar lean-tier glyphs): signature and distinctiveness don't count; they must rank in the top 2 (median) and score ≥8.5 on legibility, craft and consistency. (2026-11-23)
+- **Lean glyphs** (x, plus, minus, check, chevron, arrow, menu, dots, play, pause and similar lean-tier glyphs): signature and distinctiveness don't count; they must rank in the top 2 (median) and score ≥8.5 on legibility, craft and consistency. (2026-11-23) Glyphs are marked `glyph: true`; simple objects at the lean detail tier (bookmark, heart, folder) are not glyphs and keep the full rule. (2026-11-24)
 - Batch passes when every icon passes.
 - Fast-iteration infra (Phase 1): watch-mode rebuild+render of a batch < ~2s; judge feedback as `{icon, part, issue, fix}` tied to DSL named parts; feedback merged/deduped and weighted by judge agreement; per-round render history + diffs on review site; plateau detection → flag to user.
 

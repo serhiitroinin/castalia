@@ -27,7 +27,7 @@ export const passRule = {
 } as const;
 
 /**
- * Lean glyphs (`tier: 'lean'`: x, plus, check, chevrons, arrows, menu, dots, play, pause and the like) are
+ * Lean glyphs (`glyph: true`: x, plus, check, chevrons, bare arrows, menu, dots, play, pause and the like) are
  * too spare to carry a signature or to be distinctive (docs/decisions.md, 2026-11-23). Only `counted` categories
  * score; they pass with median rank ≤ `maxMedianRank` and every counted median ≥ `bar`. No firsts requirement.
  */

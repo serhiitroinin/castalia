@@ -49,6 +49,12 @@ export interface IconDefinition {
   /** kebab-case, object-first, closed modifier vocabulary, no digits. */
   readonly id: string;
   readonly tier: Tier;
+  /**
+   * An abstract mark with no object behind it (x, plus, minus, check, chevrons, bare arrows, menu, dots,
+   * play, pause). Glyphs are judged on the lean-glyph rule: signature and distinctiveness do not count.
+   * Simple objects (bookmark, heart, folder) are not glyphs, even at the lean tier.
+   */
+  readonly glyph?: boolean;
   readonly tags?: readonly string[];
   readonly category?: string;
   /** This icon has a UI solid variant (constructions branch on `ctx.solid` or use `fill`/`hole`). */
