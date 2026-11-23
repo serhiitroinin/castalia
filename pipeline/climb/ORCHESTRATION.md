@@ -9,7 +9,7 @@ Run commands from the repo root: `pnpm climb <cmd> …`. It builds `@castalia/cl
 | level | judges | when | passes if |
 | --- | --- | --- | --- |
 | L1 | the CLI (lint + pixel metrics) | every `prepare` | no lint error, no 16px collision, optical centre (midpoint of ink box centre and centroid) ≤ 1px, ink 0.55–1.8× golden neighbours (lean tier: light only warns), not a near-copy of a reference |
-| L2 | 1 fast judge: Claude Opus 5.5 | every round | every category ≥ 8 → `l2-pass` (ready for the council) |
+| L2 | 1 fast judge: Claude Opus 5.5 | every round | legibility16, craft, consistency ≥ 8 → `l2-pass` (ready for the council); signature and distinctiveness are advisory at L2 (no references to beat) |
 | L3 | council of 3: Opus 5.5, Codex (GPT), Muse Wonder | once an icon is `l2-pass`, or every round if you prefer | see "Pass rule" |
 
 Use the same judge ids every round (`opus`, `codex`, `muse` for L3; `opus-fast` for L2). Ranks, deltas and disagreement flags are keyed by judge id.
@@ -69,7 +69,8 @@ For each icon, at L3 with 3 expected judges (`--judges N` to change):
 
 - **median rank = 1**, and
 - **at least 2/3 of the expected judges rank ours first**, and
-- **every category median across judges ≥ 8**. The categories are `legibility16`, `craft`, `consistency`, `signature` and `distinctiveness`.
+- **`legibility16`, `craft` and `consistency` medians across judges ≥ 8**, and
+- **`signature` and `distinctiveness` medians ≥ the best reference's median + 0.5** (beat the field; no library scores ≥ 8 on these, 2026-11-24).
 - **No reference** (no arena library maps the concept; `noReference` in key.json): rank is ignored and every category median must be ≥ 8.5.
 - **Closest equivalent** (references come from `concept-aliases.json` `equivalents`): the rank rule and ≥ 8.5 both apply. `renames` (e.g. `chat` → `message-square`) are the same concept and use the normal bar.
 - **Lean glyphs** (`glyph: true` in the construction: x, plus, minus, check, chevron, bare arrows, menu, dots, play, pause and the like; a lean-tier *object* such as bookmark or heart is not a glyph): `signature` and `distinctiveness` do not count. They pass with **median rank ≤ 2** (no firsts requirement) and **`legibility16`, `craft` and `consistency` medians ≥ 8.5**. Without references the rank part is skipped. The L2 gate for them is the same three categories at 8.5. `prepare` records the glyph list in `meta.json`; rounds prepared earlier read `glyph: true` from the construction file. The report marks them `(lean)`, lists them, and shows `–` for the two uncounted categories.

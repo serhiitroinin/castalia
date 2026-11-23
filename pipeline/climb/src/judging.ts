@@ -1,4 +1,4 @@
-import { categories, leanRule, OURS, passRule, plateauRule, type Category, type Scores } from './config.js';
+import { categories, leanRule, OURS, passRule, plateauRule, relativeRule, type Category, type Scores } from './config.js';
 import { formatZodError, l2VerdictSchema, l3VerdictSchema, type L2Verdict, type L3Verdict } from './schema.js';
 
 export type Level = 'l2' | 'l3';
@@ -148,6 +148,10 @@ export interface IconScore {
   /** Categories that count toward the pass and the score (all of them unless lean). */
   readonly counted: readonly Category[];
   readonly bar: number;
+  /** Per-category threshold actually applied (relative categories: best reference median + margin). */
+  readonly thresholds: Readonly<Partial<Record<Category, number>>>;
+  /** Best reference median per relative category, when references were judged. */
+  readonly bestReference: Readonly<Partial<Record<Category, number>>>;
   readonly reasons: readonly string[];
   /** Judges disagree strongly (rank spread ≥ 3 or a category spread ≥ 3). */
   readonly disagreement: boolean;
@@ -193,13 +197,32 @@ export function decide(icon: string, js: readonly Judgement[], opts: DecideOptio
   const score = r2(counted.reduce((a, c) => a + cats[c], 0) / counted.length);
   const reasons: string[] = [];
 
+  // Relative categories: beat the best reference by a margin (L3 with references); L2 has no field, so skip them.
+  const bestReference: Partial<Record<Category, number>> = {};
+  if (level === 'l3' && !noRef) {
+    for (const c of relativeRule.categories) {
+      if (!counted.includes(c)) continue;
+      const bySource = new Map<string, number[]>();
+      for (const j of mine) for (const k of j.competitors ?? []) (bySource.get(k.source) ?? bySource.set(k.source, []).get(k.source)!).push(k.scores[c]);
+      if (bySource.size) bestReference[c] = Math.max(...[...bySource.values()].map((xs) => r2(median(xs))));
+    }
+  }
+  const gated = level === 'l2' ? counted.filter((c) => !relativeRule.categories.includes(c)) : counted;
+  const thresholds: Partial<Record<Category, number>> = Object.fromEntries(
+    gated.map((c) => [c, c in bestReference ? r2(bestReference[c]! + relativeRule.margin) : bar]),
+  );
+
   let status: Status;
   if (mine.length < expected) {
     status = 'pending';
     reasons.push(`${mine.length}/${expected} judges in`);
   } else {
-    const low = counted.filter((c) => cats[c] < bar);
-    if (low.length) reasons.push(`below ${bar}: ${low.map((c) => `${c} ${cats[c]}`).join(', ')}`);
+    const low = gated.filter((c) => cats[c] < thresholds[c]!);
+    const absLow = low.filter((c) => !(c in bestReference));
+    const relLow = low.filter((c) => c in bestReference);
+    if (absLow.length) reasons.push(`below ${bar}: ${absLow.map((c) => `${c} ${cats[c]}`).join(', ')}`);
+    if (relLow.length)
+      reasons.push(`not ${relativeRule.margin} above the best reference: ${relLow.map((c) => `${c} ${cats[c]} vs ${bestReference[c]}`).join(', ')}`);
     let rankOk = true;
     if (level === 'l3' && !noRef && lean) {
       if (medianRank === null || medianRank > leanRule.maxMedianRank) {
@@ -237,6 +260,8 @@ export function decide(icon: string, js: readonly Judgement[], opts: DecideOptio
     lean,
     counted,
     bar,
+    thresholds,
+    bestReference,
     reasons,
     disagreement,
   };

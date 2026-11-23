@@ -77,3 +77,7 @@ Captured during the planning interview on 2026-11-23. Each line is a settled dec
 - ~~Library name~~ → **Castalia** (Hesse, The Glass Bead Game). npm `castalia` free as of 2026-11-23.
 - ~~Tech stack~~ → pnpm + Turborepo TS monorepo (rulebook, packages/{dsl,compiler,lint,motion,castalia,cli}, icons/, pipeline/{research,render,climb}, build/ committed, apps/site Next.js on Vercel behind Deployment Protection). Rendering via resvg.
 - ~~Brands list scope~~ → ~155 brands, see Brands section.
+
+## Pass rule revision (2026-11-24, after golden round 2)
+- **Beat the field on signature and distinctiveness.** In 40 golden arenas no entry from any library scored above 7.5 on distinctiveness, so an absolute ≥8 could not be met. With references, ours passes signature and distinctiveness when its median is at least the best reference's median + 0.5. Legibility, craft and consistency keep the absolute ≥8. Rank rule unchanged. No-reference concepts keep ≥8.5 everywhere. The L2 fast judge has no references, so it gates on the absolute three only.
+- **Open drawings keep the squared top-right end.** It reads as a quiet family detail (judges score it ~5, level with the references); containers carry the visible signature (8–8.5). No stronger terminal feature.

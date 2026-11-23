@@ -27,6 +27,17 @@ export const passRule = {
 } as const;
 
 /**
+ * Relative categories (docs/decisions.md, 2026-11-24): no library scores ≥ 8 on these, so an absolute bar
+ * cannot be met. With references, ours passes a relative category when its median is at least the best
+ * reference's median + `margin`. No-reference arenas keep the absolute bar. The L2 fast judge sees no
+ * references, so its gate skips these categories.
+ */
+export const relativeRule = {
+  categories: ['signature', 'distinctiveness'] as readonly Category[],
+  margin: 0.5,
+} as const;
+
+/**
  * Lean glyphs (`glyph: true`: x, plus, check, chevrons, bare arrows, menu, dots, play, pause and the like) are
  * too spare to carry a signature or to be distinctive (docs/decisions.md, 2026-11-23). Only `counted` categories
  * score; they pass with median rank ≤ `maxMedianRank` and every counted median ≥ `bar`. No firsts requirement.

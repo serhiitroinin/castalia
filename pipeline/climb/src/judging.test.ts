@@ -173,6 +173,33 @@ describe('pass rule', () => {
     expect(decide('home', [j('a', 1), j('b', 1), j('c', 2)], opts).disagreement).toBe(false);
   });
 
+  it('signature and distinctiveness: beat the best reference by 0.5 instead of an absolute 8', () => {
+    const field = (sig: number, dist: number) => [
+      { source: 'lucide', rank: 2, scores: { ...all(8), signature: sig, distinctiveness: dist } },
+      { source: 'tabler', rank: 3, scores: { ...all(8), signature: 5, distinctiveness: 5 } },
+    ];
+    const ours = { ...all(9), signature: 7, distinctiveness: 6.5 };
+    const mk = (sig: number, dist: number) => ['a', 'b', 'c'].map((n) => ({ ...j(n, 1, ours), competitors: field(sig, dist) }));
+    const beats = decide('home', mk(6.5, 6), { level: 'l3' });
+    expect(beats.status).toBe('pass');
+    expect(beats.bestReference).toEqual({ signature: 6.5, distinctiveness: 6 });
+    expect(beats.thresholds).toMatchObject({ signature: 7, distinctiveness: 6.5, craft: 8 });
+    const close = decide('home', mk(6.5, 6.5), { level: 'l3' });
+    expect(close.status).toBe('fail');
+    expect(close.reasons.join()).toMatch(/0.5 above the best reference: distinctiveness 6.5 vs 6.5/);
+  });
+
+  it('no-reference arenas keep the absolute bar on signature and distinctiveness', () => {
+    const r = decide('home', ['a', 'b', 'c'].map((n) => j(n, null, { ...all(9), signature: 7 })), { level: 'l3', noReference: true });
+    expect(r.status).toBe('fail');
+    expect(r.thresholds.signature).toBe(8.5);
+  });
+
+  it('L2 gate skips signature and distinctiveness (no references to beat)', () => {
+    const r = decide('home', [{ ...j('f', null, { ...all(8.5), signature: 5, distinctiveness: 5 }), level: 'l2' }], { level: 'l2' });
+    expect(r.status).toBe('l2-pass');
+  });
+
   it('L2 is a single-judge gate', () => {
     const l2 = (s: Scores): Judgement => ({ ...j('opus', null, s), level: 'l2' });
     expect(decide('home', [l2(all(8))], { level: 'l2' }).status).toBe('l2-pass');

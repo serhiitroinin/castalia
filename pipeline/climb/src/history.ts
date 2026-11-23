@@ -143,7 +143,7 @@ export function reviewHtml(batch: string): string {
           const res = s?.result;
           const scores = res
             ? `<table class="mini"><tr>${categories.map((c) => `<th title="${esc(categoryLabels[c])}">${esc(c)}</th>`).join('')}</tr><tr>${categories
-                .map((c) => `<td class="${res.categories[c] < res.bar ? 'low' : ''}">${res.categories[c].toFixed(1)}</td>`)
+                .map((c) => `<td class="${res.categories[c] < (res.thresholds?.[c] ?? res.bar) ? 'low' : ''}">${res.categories[c].toFixed(1)}</td>`)
                 .join('')}</tr></table>${res.medianRank !== null ? `<div>median rank ${res.medianRank}/${res.entrants} · ${res.firsts}/${res.judges.length} firsts</div>` : ''}${res.reasons.length ? `<div class="muted">${esc(res.reasons.join('; '))}</div>` : ''}`
             : '';
           const l1 = d.l1.find((x) => x.icon === t.icon);

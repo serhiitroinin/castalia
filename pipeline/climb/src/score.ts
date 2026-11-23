@@ -1,6 +1,6 @@
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { categories, categoryLabels, leanRule, passRule, plateauRule, type Category, type Scores } from './config.js';
+import { categories, categoryLabels, leanRule, passRule, plateauRule, relativeRule, type Category, type Scores } from './config.js';
 import { loadJudgements } from './ingest.js';
 import { decide, detectPlateau, mergeFeedback, type IconScore, type Judgement, type L2Manifest, type L3Key, type Level, type MergedFeedback } from './judging.js';
 import type { L1Result } from './l1.js';
@@ -156,8 +156,8 @@ export function renderReport(rs: RoundScore, feedback: readonly MergedFeedback[]
       (rs.level === 'l3' ? (rs.batchPasses ? '**Batch passes.**' : 'Batch does not pass yet.') : 'Batch pass is decided at L3.'),
     '',
     rs.level === 'l3'
-      ? `Pass rule: median rank 1 across ${passRule.judges} judges AND ≥2/3 rank ours first AND every category median ≥ ${passRule.bar} (no-reference or closest-equivalent concepts: ≥ ${passRule.noReferenceBar}).`
-      : `L2 gate: every category ≥ ${passRule.bar} from the fast judge.`,
+      ? `Pass rule: median rank 1 across ${passRule.judges} judges AND ≥2/3 rank ours first AND legibility16, craft, consistency medians ≥ ${passRule.bar} AND ${relativeRule.categories.join(', ')} medians ≥ the best reference's median + ${relativeRule.margin} (no-reference concepts: every category ≥ ${passRule.noReferenceBar}; closest-equivalent: ≥ ${passRule.noReferenceBar} on the absolute three).`
+      : `L2 gate: legibility16, craft, consistency ≥ ${passRule.bar} from the fast judge (no references, so ${relativeRule.categories.join(' and ')} are advisory).`,
     '',
     rs.level === 'l3'
       ? `Lean glyphs: signature and distinctiveness do not count; median rank ≤ ${leanRule.maxMedianRank} AND ${leanRule.counted.join(', ')} medians ≥ ${leanRule.bar}.`
