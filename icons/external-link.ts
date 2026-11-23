@@ -19,7 +19,7 @@ export default defineIcon({
       [...p(14.25, 20.25), r.inner],
       p(14.25, 14.25),
     ]),
-    arrow: part([polyline([p(12.75, 3.75), p(20.25, 3.75), p(20.25, 11.25)]), line(p(20.25, 3.75), p(9, 15))]),
+    arrow: part([polyline([p(12.75, 3.75), p(20.25, 3.75), p(20.25, 11.25)], { signature: p(20.25, 3.75) }), line(p(20.25, 3.75), p(9, 15))]),
   }),
   motion: { recipes: [nudge('arrow', [0.7, -0.7])] },
 });

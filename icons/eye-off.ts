@@ -12,7 +12,7 @@ export default defineIcon({
   category: 'actions',
   parts: ({ p, s }) => {
     const n = (v: number): number => s(v);
-    const almond = `M${n(2.875)} ${n(12)}C${n(6)} ${n(3)} ${n(18)} ${n(3)} ${n(21.125)} ${n(12)}C${n(18)} ${n(21)} ${n(6)} ${n(21)} ${n(2.875)} ${n(12)}Z`;
+    const almond = `M${n(3)} ${n(12)}C${n(6)} ${n(3)} ${n(18)} ${n(3)} ${n(21)} ${n(12)}C${n(18)} ${n(21)} ${n(6)} ${n(21)} ${n(3)} ${n(12)}Z`;
     return {
       eye: part([path(almond), circle(p(12, 12), s(3.75))], { origin: p(12, 12) }),
       slash: part(badge('off')),

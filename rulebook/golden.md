@@ -64,6 +64,39 @@ strip at 16, 24 and 48px, in light and dark.
 | triangle-alert | 0.91 | yes | draw (reveal) |
 | sparkles | 0.94 | yes | twinkle (loop) |
 
+## Signature on open forms
+
+Icons without a container carry the open-form signature (README.md, "Open
+forms"): the top-right stroke terminal is squared or the top-right joint is
+mitred. Picks were checked at 16, 24 and 48px in UI, solid and Display.
+
+Overrides (each in the icon's construction):
+
+- **arrow-right, log-out, chevron-right**: `signature` at the arrowhead tip.
+  The auto pick ties the head's top terminal with the tip and takes the top
+  one; a squared barb reads as a nick, a mitred tip reads as a point.
+- **external-link**: `signature` at the arrow's corner tip. The tip is hidden
+  by the shaft that ends there, so the auto pick fell to the head's left end.
+- **heart**: `signature` at the point. The auto pick was the notch between the
+  lobes, which reads as a crease.
+- **pencil**: `signature` at the tip, and the tip's `r.detail` fillet dropped so
+  the tip is a joint. The auto pick was a back corner of the barrel.
+
+Geometry moved so the mitre stays inside the live area (2..22):
+
+- **eye, eye-off**: almond corners at x 3 / 21 (were 2.875 / 21.125). The
+  mitred right corner reached 22.05.
+- **map-pin**: point at y 20.75 (was 21.125). The mitred point reached 22.27.
+
+Kept as picked: bell (body flare), cloud and cloud-up (lobe cusp), phone (inner
+earpiece corner), sparkles (small sparkle's right tip), user (body's right end),
+search (handle end), clock (minute hand top), info and triangle-alert (stem top),
+check, x, plus, minus, menu, sliders-horizontal, link, refresh (top-right ends).
+
+No signature: dots and globe (circles only), gear, star, play, pause and filter
+(every corner rounded on purpose), and the solids of clock, info and
+triangle-alert (a disc or rounded triangle with knockouts).
+
 ## Solids skipped on purpose
 
 - **eye-off**: the slash is a knockout through the outline; a filled eye would

@@ -9,8 +9,8 @@ export default defineIcon({
   solid: true,
   parts: ({ p, s }) => {
     const n = (v: number): number => s(v);
-    const l = 2.875;
-    const rgt = 21.125;
+    const l = 3;
+    const rgt = 21;
     const almond = `M${n(l)} ${n(12)}C${n(6)} ${n(3)} ${n(18)} ${n(3)} ${n(rgt)} ${n(12)}C${n(18)} ${n(21)} ${n(6)} ${n(21)} ${n(l)} ${n(12)}Z`;
     return {
       eye: part([path(almond, { fill: true }), circle(p(12, 12), s(2.75), { hole: true })], { origin: p(12, 12) }),

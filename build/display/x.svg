@@ -2,5 +2,6 @@
 <g data-part="cross" data-origin="24 24">
 <path d="M11 11L37 37"/>
 <path d="M37 11L11 37"/>
+<path d="M37 11L35.232 12.768" stroke-linecap="square"/>
 </g>
 </svg>

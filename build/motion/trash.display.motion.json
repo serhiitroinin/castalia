@@ -6,17 +6,17 @@
   "parts": {
     "lid": {
       "origin": [
-        7,
-        13
+        7.5,
+        16.5
       ],
-      "pathLength": 57.627
+      "pathLength": 78.206
     },
     "body": {
       "origin": [
         24,
-        27.5
+        28.5
       ],
-      "pathLength": 102.635
+      "pathLength": 92.509
     }
   },
   "recipes": [

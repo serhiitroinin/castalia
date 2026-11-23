@@ -5,5 +5,6 @@
 </g>
 <g data-part="bar" data-origin="24 24">
 <path d="M30.364 17.636L17.636 30.364"/>
+<path d="M30.364 17.636L28.596 19.404" stroke-linecap="square"/>
 </g>
 </svg>

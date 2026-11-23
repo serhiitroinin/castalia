@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="house" data-origin="24 23.736">
-<path d="M8.749 18.56L22.983 6.838A1.6 1.6 0 0 1 25.017 6.838L41 20L41 36.2A4.8 4.8 0 0 1 36.2 41L11.8 41A4.8 4.8 0 0 1 7 36.2L7 22.265A4.8 4.8 0 0 1 8.749 18.56Z" stroke-linejoin="miter"/>
+<path d="M8.749 18.56L22.983 6.838A1.6 1.6 0 0 1 25.017 6.838L29.694 10.692A1.104 1.104 0 0 0 31.5 9.84A2.34 2.34 0 0 1 33.84 7.5L37.5 7.5L37.5 14.88A4.765 4.765 0 0 0 39.25 18.57A4.765 4.765 0 0 1 41 22.26L41 36.2A4.8 4.8 0 0 1 36.2 41L11.8 41A4.8 4.8 0 0 1 7 36.2L7 22.265A4.8 4.8 0 0 1 8.749 18.56Z" stroke-linejoin="miter"/>
 </g>
 <g data-part="door" data-origin="24 35.5">
 <path d="M19 41L19 31.6A1.6 1.6 0 0 1 20.6 30L27.4 30A1.6 1.6 0 0 1 29 31.6L29 41"/>

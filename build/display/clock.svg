@@ -4,6 +4,7 @@
 </g>
 <g data-part="minute" data-origin="24 24">
 <path d="M24 13L24 24"/>
+<path d="M24 13L24 15.5" stroke-linecap="square"/>
 </g>
 <g data-part="hour" data-origin="24 24">
 <path d="M24 24L30.5 27.75"/>

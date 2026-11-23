@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="pin" data-origin="24 24.125">
-<path d="M10 20A14 14 0 0 1 38 20C38 29 29 38 24 42.25C19 38 10 29 10 20Z"/>
+<g data-part="pin" data-origin="24 23.75">
+<path d="M10 20A14 14 0 0 1 38 20C38 29 29 38 24 41.5C19 38 10 29 10 20Z"/>
+<path d="M25.986 39.983C25.28 40.564 24.61 41.073 24 41.5C23.39 41.073 22.72 40.564 22.014 39.983" stroke-linecap="butt" stroke-linejoin="miter"/>
 <circle cx="24" cy="20" r="5.5"/>
 </g>
 </svg>

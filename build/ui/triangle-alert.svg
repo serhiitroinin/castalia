@@ -4,6 +4,7 @@
 </g>
 <g data-part="mark" data-origin="11.25 13.938">
 <path d="M11.25 9.5L11.25 13.75"/>
+<path d="M11.25 9.5L11.25 11.25" stroke-linecap="square"/>
 <circle cx="11.25" cy="17.25" r="1.125" fill="currentColor" stroke="none"/>
 </g>
 </svg>

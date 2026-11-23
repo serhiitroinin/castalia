@@ -9,7 +9,7 @@ export default defineIcon({
   category: 'account',
   parts: ({ p, r }) => ({
     door: polyline([p(9.75, 3.75), [...p(3.75, 3.75), r.inner], [...p(3.75, 20.25), r.inner], p(9.75, 20.25)]),
-    arrow: part([line(p(8.25, 11.25), p(20.25, 11.25)), polyline([p(15, 6), p(20.25, 11.25), p(15, 16.5)])]),
+    arrow: part([line(p(8.25, 11.25), p(20.25, 11.25)), polyline([p(15, 6), p(20.25, 11.25), p(15, 16.5)], { signature: p(20.25, 11.25) })]),
   }),
   motion: { recipes: [nudge('arrow', [1, 0])] },
 });

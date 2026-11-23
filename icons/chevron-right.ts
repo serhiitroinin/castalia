@@ -8,7 +8,7 @@ export default defineIcon({
   tags: ['next', 'forward', 'expand', 'more', 'caret'],
   category: 'navigation',
   parts: ({ p }) => ({
-    chevron: part(polyline([p(9, 5.25), p(15.75, 12), p(9, 18.75)])),
+    chevron: part(polyline([p(9, 5.25), p(15.75, 12), p(9, 18.75)], { signature: p(15.75, 12) })),
   }),
   motion: { recipes: [nudge('chevron', [1, 0])] },
 });

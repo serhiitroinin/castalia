@@ -4,5 +4,6 @@
 </g>
 <g data-part="stem" data-origin="22.5 22.5">
 <path d="M22.5 9L22.5 36"/>
+<path d="M22.5 9L22.5 11.5" stroke-linecap="square"/>
 </g>
 </svg>

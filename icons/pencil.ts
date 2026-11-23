@@ -24,13 +24,14 @@ export default defineIcon({
         [
           polygon(
             [
-              [...p(...tip), r.detail],
+              // The point is the signature: sharp, not rounded (rulebook, Open forms).
+              p(...tip),
               [...at(pointLen, 1), r.detail],
               at(len, 1),
               at(len, -1),
               [...at(pointLen, -1), r.detail],
             ],
-            { fill: true },
+            { fill: true, signature: p(...tip) },
           ),
           ...(solid ? [] : [line(at(pointLen, -1), at(pointLen, 1))]),
         ],

@@ -2,5 +2,6 @@
 <g data-part="arrow" data-origin="12 11.25">
 <path d="M4.5 11.25L19.5 11.25"/>
 <path d="M13.5 5.25L19.5 11.25L13.5 17.25"/>
+<path d="M18.263 10.013L19.5 11.25L18.263 12.487" stroke-linecap="butt" stroke-linejoin="miter"/>
 </g>
 </svg>

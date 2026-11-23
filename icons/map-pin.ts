@@ -12,7 +12,7 @@ export default defineIcon({
     const n = (v: number): number => s(v);
     const pin =
       `M${n(5)} ${n(10)}A${n(7)} ${n(7)} 0 0 1 ${n(19)} ${n(10)}` +
-      `C${n(19)} ${n(14.5)} ${n(14.5)} ${n(19)} ${n(12)} ${n(21.125)}` +
+      `C${n(19)} ${n(14.5)} ${n(14.5)} ${n(19)} ${n(12)} ${n(20.75)}` +
       `C${n(9.5)} ${n(19)} ${n(5)} ${n(14.5)} ${n(5)} ${n(10)}Z`;
     return {
       pin: part([path(pin, { fill: true }), circle(p(12, 10), s(2.75), { hole: true })]),

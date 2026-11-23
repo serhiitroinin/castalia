@@ -35,6 +35,8 @@ export default defineIcon({
     return {
       heart: path(d, {
         fill: true,
+        // Signature on the point, not the notch between the lobes.
+        signature: p(...tip),
         gap: { at: p(19.43, 6.07), mode: 'break' },
       }),
     };

@@ -2,5 +2,6 @@
 <g data-part="lens" data-origin="23.879 23.879">
 <circle cx="21" cy="21" r="14.04"/>
 <path d="M30.546 30.546L40.799 40.799"/>
+<path d="M39.031 39.031L40.799 40.799" stroke-linecap="square"/>
 </g>
 </svg>
