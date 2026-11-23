@@ -14,23 +14,23 @@
     "bar-low": {
       "origin": [
         16.5,
-        29.25
+        28.5
       ],
-      "pathLength": 7.5
+      "pathLength": 12
     },
     "bar-high": {
       "origin": [
         25.5,
-        23.25
+        22.5
       ],
-      "pathLength": 19.5
+      "pathLength": 24
     },
     "bar-mid": {
       "origin": [
         34.5,
-        26.25
+        25.5
       ],
-      "pathLength": 13.5
+      "pathLength": 18
     }
   },
   "recipes": [

@@ -1,4 +1,5 @@
 import { defineIcon, path } from '@castalia/dsl';
+import { pop } from './_motion.ts';
 
 export interface Lobe {
   readonly cx: number;
@@ -59,4 +60,5 @@ export default defineIcon({
       gap: { at: p(19.83, 11.92), mode: 'break' },
     }),
   }),
+  motion: { recipes: [pop(['cloud'], 'state', 'sync')] },
 });

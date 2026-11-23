@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "icon": "dots",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "a": {
+      "origin": [
+        5.25,
+        12
+      ],
+      "pathLength": 10.996
+    },
+    "b": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 10.996
+    },
+    "c": {
+      "origin": [
+        18.75,
+        12
+      ],
+      "pathLength": 10.996
+    }
+  },
+  "recipes": [
+    {
+      "name": "pulse",
+      "trigger": "loop",
+      "stagger": 150,
+      "tracks": [
+        {
+          "part": "a",
+          "property": "opacity",
+          "duration": "xl",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 1
+            },
+            {
+              "at": 0.5,
+              "value": 0.35
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        },
+        {
+          "part": "b",
+          "property": "opacity",
+          "duration": "xl",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 1
+            },
+            {
+              "at": 0.5,
+              "value": 0.35
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        },
+        {
+          "part": "c",
+          "property": "opacity",
+          "duration": "xl",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 1
+            },
+            {
+              "at": 0.5,
+              "value": 0.35
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

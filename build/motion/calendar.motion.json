@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "icon": "calendar",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "page": {
+      "origin": [
+        12,
+        12.75
+      ],
+      "pathLength": 75.637
+    },
+    "rings": {
+      "origin": [
+        12,
+        4.875
+      ],
+      "pathLength": 7.5
+    }
+  },
+  "recipes": [
+    {
+      "name": "flip",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "rings",
+          "property": "translate",
+          "duration": "md",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": [
+                0,
+                0
+              ]
+            },
+            {
+              "at": 0.45,
+              "value": [
+                0,
+                -1
+              ]
+            },
+            {
+              "at": 1,
+              "value": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

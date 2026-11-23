@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "icon": "sliders-horizontal",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "tracks": {
+      "origin": [
+        24,
+        22.5
+      ],
+      "pathLength": 81
+    },
+    "knob-top": {
+      "origin": [
+        28.5,
+        10.5
+      ],
+      "pathLength": 7
+    },
+    "knob-middle": {
+      "origin": [
+        16.5,
+        22.5
+      ],
+      "pathLength": 7
+    },
+    "knob-bottom": {
+      "origin": [
+        31.5,
+        34.5
+      ],
+      "pathLength": 7
+    }
+  },
+  "recipes": [
+    {
+      "name": "slide",
+      "trigger": "hover",
+      "stagger": 60,
+      "tracks": [
+        {
+          "part": "knob-top",
+          "property": "translate",
+          "duration": "md",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": [
+                0,
+                0
+              ]
+            },
+            {
+              "at": 0.5,
+              "value": [
+                1,
+                0
+              ]
+            },
+            {
+              "at": 1,
+              "value": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "part": "knob-middle",
+          "property": "translate",
+          "duration": "md",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": [
+                0,
+                0
+              ]
+            },
+            {
+              "at": 0.5,
+              "value": [
+                2,
+                0
+              ]
+            },
+            {
+              "at": 1,
+              "value": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "part": "knob-bottom",
+          "property": "translate",
+          "duration": "md",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": [
+                0,
+                0
+              ]
+            },
+            {
+              "at": 0.5,
+              "value": [
+                1,
+                0
+              ]
+            },
+            {
+              "at": 1,
+              "value": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

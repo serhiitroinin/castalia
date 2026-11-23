@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "icon": "mail",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "envelope": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 56.137
+    },
+    "flap": {
+      "origin": [
+        12,
+        10.782
+      ],
+      "pathLength": 19.418
+    }
+  },
+  "recipes": [
+    {
+      "name": "arrive",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "envelope",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        },
+        {
+          "part": "flap",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

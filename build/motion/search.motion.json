@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "icon": "search",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "lens": {
+      "origin": [
+        11.94,
+        11.94
+      ],
+      "pathLength": 51.358
+    }
+  },
+  "recipes": [
+    {
+      "name": "scan",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "lens",
+          "property": "translate",
+          "duration": "md",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": [
+                0,
+                0
+              ]
+            },
+            {
+              "at": 0.45,
+              "value": [
+                -0.7,
+                -0.7
+              ]
+            },
+            {
+              "at": 1,
+              "value": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

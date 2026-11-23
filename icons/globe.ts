@@ -1,4 +1,5 @@
 import { circle, defineIcon, line, path } from '@castalia/dsl';
+import { nudge } from './_motion.ts';
 
 /** Globe: full circle, one lens meridian, the equator. The equator meets the rim on the right. */
 export default defineIcon({
@@ -24,4 +25,5 @@ export default defineIcon({
       }),
     };
   },
+  motion: { recipes: [nudge('meridian', [1, 0], 'hover', 'spin')] },
 });

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="tracks" data-origin="12 11.25">
+<path d="M3.75 5.25L11.25 5.25M14.25 5.25L20.25 5.25M3.75 11.25L5.25 11.25M8.25 11.25L20.25 11.25M3.75 17.25L12.75 17.25M15.75 17.25L20.25 17.25"/>
+</g>
+<g data-part="knob-top" data-origin="14.25 5.25">
+<path d="M14.25 3.5L14.25 7"/>
+</g>
+<g data-part="knob-middle" data-origin="8.25 11.25">
+<path d="M8.25 9.5L8.25 13"/>
+</g>
+<g data-part="knob-bottom" data-origin="15.75 17.25">
+<path d="M15.75 15.5L15.75 19"/>
+</g>
+</svg>

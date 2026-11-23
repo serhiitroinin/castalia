@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "icon": "check",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "mark": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 46.413
+    }
+  },
+  "recipes": [
+    {
+      "name": "tick",
+      "trigger": "state",
+      "stagger": 90,
+      "tracks": [
+        {
+          "part": "mark",
+          "property": "draw",
+          "duration": "lg",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

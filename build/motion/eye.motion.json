@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "icon": "eye",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "eye": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 64.592
+    }
+  },
+  "recipes": [
+    {
+      "name": "blink",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "eye",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 1
+            },
+            {
+              "at": 0.5,
+              "value": 0.85
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

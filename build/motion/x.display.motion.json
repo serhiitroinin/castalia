@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "icon": "x",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "cross": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 73.539
+    }
+  },
+  "recipes": [
+    {
+      "name": "turn",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "cross",
+          "property": "rotate",
+          "duration": "md",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 90
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

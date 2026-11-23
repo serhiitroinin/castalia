@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "icon": "plus",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "bar": {
+      "origin": [
+        11.25,
+        11.25
+      ],
+      "pathLength": 13.5
+    },
+    "stem": {
+      "origin": [
+        11.25,
+        11.25
+      ],
+      "pathLength": 13.5
+    }
+  },
+  "recipes": [
+    {
+      "name": "turn",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "stem",
+          "property": "rotate",
+          "duration": "md",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 90
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

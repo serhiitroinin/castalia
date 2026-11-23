@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="loop" data-origin="24 24">
-<path d="M34.5 13.5A14.849 14.849 0 0 0 10.281 29.683A14.849 14.849 0 0 0 38.849 24"/>
-<path d="M34.5 7.5L34.5 13.5L28.5 13.5"/>
+<path d="M35.667 12.333A16.5 16.5 0 0 0 8.756 30.314A16.5 16.5 0 0 0 40.5 24"/>
+<path d="M35.667 6.333L35.667 12.333L29.667 12.333"/>
 </g>
 </svg>

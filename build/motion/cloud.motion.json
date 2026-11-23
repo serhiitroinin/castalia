@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "icon": "cloud",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "cloud": {
+      "origin": [
+        12.001,
+        12.053
+      ],
+      "pathLength": 51.314
+    }
+  },
+  "recipes": [
+    {
+      "name": "sync",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "cloud",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

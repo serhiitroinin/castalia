@@ -3,8 +3,10 @@ import { circle, defineIcon, motionCharacters, part, polygon } from '@castalia/d
 const { precise, playful } = motionCharacters;
 
 /**
- * Settings gear: six trapezoid teeth around a round hub. Six (not eight) so the
- * tooth gaps stay open at 16px. Solid: filled wheel with the hub cut out.
+ * Settings gear: six wide trapezoid teeth around a small hub. At 16px one tooth is about
+ * two pixels wide and each gap opens to a clear pixel; eight teeth fill in, and five read
+ * as a flower. The 2.5 hub keeps the ring between hub and roots at least one pixel.
+ * Solid: filled wheel with the hub cut out.
  */
 export default defineIcon({
   id: 'gear',
@@ -14,10 +16,10 @@ export default defineIcon({
   solid: true,
   parts: ({ p, s, r }) => {
     const c = 12;
-    const outer = 9.125;
-    const root = 6.75;
-    const tipHalf = (11 * Math.PI) / 180;
-    const rootHalf = (19 * Math.PI) / 180;
+    const outer = 9.25;
+    const root = 6.5;
+    const tipHalf = (14 * Math.PI) / 180;
+    const rootHalf = (17 * Math.PI) / 180;
     const pts: [number, number, number][] = [];
     const at = (rad: number, a: number): readonly [number, number] => p(c + rad * Math.cos(a), c + rad * Math.sin(a));
     for (let k = 0; k < 6; k++) {
@@ -34,7 +36,7 @@ export default defineIcon({
             fill: true,
             gap: { at: at(root, (-60 * Math.PI) / 180), mode: 'break' },
           }),
-          circle(p(12, 12), s(3), { hole: true }),
+          circle(p(12, 12), s(2.5), { hole: true }),
         ],
         { origin: p(12, 12) },
       ),

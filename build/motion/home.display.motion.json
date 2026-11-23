@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "icon": "home",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "house": {
+      "origin": [
+        24,
+        23.736
+      ],
+      "pathLength": 115.197
+    },
+    "door": {
+      "origin": [
+        24,
+        35.5
+      ],
+      "pathLength": 30.627
+    }
+  },
+  "recipes": [
+    {
+      "name": "hop",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "house",
+          "property": "translate",
+          "duration": "md",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": [
+                0,
+                0
+              ]
+            },
+            {
+              "at": 0.45,
+              "value": [
+                0,
+                -1
+              ]
+            },
+            {
+              "at": 1,
+              "value": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

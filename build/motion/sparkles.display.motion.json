@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "icon": "sparkles",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "big": {
+      "origin": [
+        19.5,
+        28.5
+      ],
+      "pathLength": 80.626
+    },
+    "small": {
+      "origin": [
+        35.5,
+        12.5
+      ],
+      "pathLength": 38.973
+    }
+  },
+  "recipes": [
+    {
+      "name": "twinkle",
+      "trigger": "loop",
+      "stagger": 150,
+      "tracks": [
+        {
+          "part": "big",
+          "property": "scale",
+          "duration": "xl",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 1
+            },
+            {
+              "at": 0.5,
+              "value": 0.85
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        },
+        {
+          "part": "small",
+          "property": "scale",
+          "duration": "xl",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 1
+            },
+            {
+              "at": 0.5,
+              "value": 0.85
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

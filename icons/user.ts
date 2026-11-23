@@ -1,4 +1,5 @@
 import { circle, defineIcon, path } from '@castalia/dsl';
+import { pop } from './_motion.ts';
 
 /** Person: head and shoulders. Solid: both filled. */
 export default defineIcon({
@@ -17,4 +18,5 @@ export default defineIcon({
       }),
     };
   },
+  motion: { recipes: [pop(['head', 'body'], 'state', 'select', 40)] },
 });

@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "icon": "eye-off",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "eye": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 31.482
+    },
+    "slash": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 25.809
+    }
+  },
+  "recipes": [
+    {
+      "name": "pop",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "eye",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

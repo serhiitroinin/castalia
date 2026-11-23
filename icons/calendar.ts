@@ -1,4 +1,5 @@
 import { container, defineIcon, line, part, roundedRect } from '@castalia/dsl';
+import { nudge } from './_motion.ts';
 
 /** Calendar: square page, header rule, two binder rings. Solid: filled page with "today" cut out. */
 export default defineIcon({
@@ -20,4 +21,5 @@ export default defineIcon({
     ]),
     rings: [line(p(8.25, 3), p(8.25, 6.75)), line(p(15.75, 3), p(15.75, 6.75))],
   }),
+  motion: { recipes: [nudge('rings', [0, -1], 'hover', 'flip')] },
 });

@@ -1,4 +1,5 @@
 import { container, defineIcon, polygon, polyline, roundedRect } from '@castalia/dsl';
+import { nudge } from './_motion.ts';
 
 /** House: pentagon container (roof apex kept) + door. Solid: filled house, door cut out. */
 export default defineIcon({
@@ -33,4 +34,5 @@ export default defineIcon({
           { gap: { at: p(9.5, 20.5), mode: 'meet' } },
         ),
   }),
+  motion: { recipes: [nudge('house', [0, -1], 'hover', 'hop')] },
 });

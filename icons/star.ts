@@ -1,4 +1,5 @@
 import { defineIcon, polygon } from '@castalia/dsl';
+import { pop } from './_motion.ts';
 
 /** Five-point star, points softened with the detail radius; slightly low centre so it sits optically. */
 export default defineIcon({
@@ -9,8 +10,9 @@ export default defineIcon({
   solid: true,
   parts: ({ p, r }) => {
     const c: [number, number] = [12, 12.75];
-    const outer = 9.75;
-    const inner = 4.75;
+    // Rounding the 36° tips with r.detail pulls each apex in by ~2.2, so the outer radius overshoots the keyline.
+    const outer = 10.75;
+    const inner = 5.25;
     const pts: [number, number, number][] = [];
     for (let i = 0; i < 10; i++) {
       const a = ((-90 + i * 36) * Math.PI) / 180;
@@ -24,4 +26,5 @@ export default defineIcon({
       }),
     };
   },
+  motion: { recipes: [pop(['star'], 'state', 'favourite')] },
 });

@@ -6,17 +6,17 @@
   "parts": {
     "shackle": {
       "origin": [
-        16.5,
+        13.5,
         22.5
       ],
-      "pathLength": 38.562
+      "pathLength": 44.987
     },
     "body": {
       "origin": [
         24,
         31.5
       ],
-      "pathLength": 87.819
+      "pathLength": 99.819
     }
   },
   "recipes": [

@@ -1,19 +1,23 @@
 import { defineIcon, line, part, path, polyline } from '@castalia/dsl';
 import { cloudPath } from './cloud.ts';
 
-/** Cloud upload: the base opens around an arrow rising through it. Loops while syncing. */
+/** Cloud upload: the base opens around an arrow rising through it (stem on 11.25, rule 3). Loops while syncing. */
 export default defineIcon({
   id: 'cloud-up',
   tier: 'standard',
   tags: ['upload', 'sync', 'backup', 'cloud'],
   category: 'system',
-  parts: ({ p, s }) => ({
-    cloud: path(cloudPath(s, 9, 15)),
-    arrow: part([
-      line(p(12, 21), p(12, 12.5), { direction: 'as-authored' }),
-      polyline([p(9, 15.5), p(12, 12.5), p(15, 15.5)]),
-    ]),
-  }),
+  parts: ({ p, s, display }) => {
+    // Rule 3: a lone stem sits on the 11.25 pixel column at UI sizes; Display keeps the true axis.
+    const ax = display ? 12 : 11.25;
+    return {
+      cloud: path(cloudPath(s, ax - 3, ax + 3)),
+      arrow: part([
+        line(p(ax, 21), p(ax, 12.5), { direction: 'as-authored' }),
+        polyline([p(ax - 3, 15.5), p(ax, 12.5), p(ax + 3, 15.5)]),
+      ]),
+    };
+  },
   motion: {
     recipes: [
       {

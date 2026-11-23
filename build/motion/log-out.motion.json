@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "icon": "log-out",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "door": {
+      "origin": [
+        6.75,
+        12
+      ],
+      "pathLength": 26.783
+    },
+    "arrow": {
+      "origin": [
+        14.25,
+        11.25
+      ],
+      "pathLength": 26.849
+    }
+  },
+  "recipes": [
+    {
+      "name": "nudge",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "arrow",
+          "property": "translate",
+          "duration": "md",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": [
+                0,
+                0
+              ]
+            },
+            {
+              "at": 0.45,
+              "value": [
+                1,
+                0
+              ]
+            },
+            {
+              "at": 1,
+              "value": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

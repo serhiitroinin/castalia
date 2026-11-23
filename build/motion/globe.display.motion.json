@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "icon": "globe",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "earth": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 114.668
+    },
+    "meridian": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 82.019
+    },
+    "equator": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 36.5
+    }
+  },
+  "recipes": [
+    {
+      "name": "spin",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "meridian",
+          "property": "translate",
+          "duration": "md",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": [
+                0,
+                0
+              ]
+            },
+            {
+              "at": 0.45,
+              "value": [
+                1,
+                0
+              ]
+            },
+            {
+              "at": 1,
+              "value": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

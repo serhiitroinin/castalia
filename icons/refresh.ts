@@ -10,11 +10,12 @@ export default defineIcon({
   tags: ['reload', 'sync', 'update', 'retry', 'rotate'],
   category: 'actions',
   parts: ({ p, s }) => {
-    const R = 5.25 * Math.SQRT2;
+    const R = 8.25;
+    const arm = 3;
     const ex = 12 + R * Math.SQRT1_2;
     const ey = 12 - R * Math.SQRT1_2;
     return {
-      loop: part([arc(p(12, 12), s(R), 0, 315), polyline([p(ex, ey - 3), p(ex, ey), p(ex - 3, ey)])], {
+      loop: part([arc(p(12, 12), s(R), 0, 315), polyline([p(ex, ey - arm), p(ex, ey), p(ex - arm, ey)])], {
         origin: p(12, 12),
       }),
     };
