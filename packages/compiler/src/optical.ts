@@ -4,14 +4,14 @@ import type { OpticalPass, PassContext } from './types.js';
 
 /**
  * Circle overshoot: circles/arcs flagged `overshoot` grow by the rulebook factor so they read
- * as large as flat-edged shapes, clamped so their ink stays inside the live area.
+ * as large as flat-edged shapes, clamped so their ink enters the padding by at most `optical.bleed`.
  */
 export const overshootPass: OpticalPass = {
   name: 'overshoot',
   spec(icon: ResolvedIcon, ctx: PassContext): ResolvedIcon {
     const { grid } = ctx;
-    const lo = grid.padding;
-    const hi = grid.viewBox - grid.padding;
+    const lo = grid.padding - optical.bleed * grid.scale;
+    const hi = grid.viewBox - lo;
     const grow = (el: Element): Element => {
       if ((el.kind !== 'circle' && el.kind !== 'arc') || !el.options.overshoot) return el;
       const hw = (el.options.weight === 'hairline' ? (grid.hairline ?? grid.stroke) : grid.stroke) / 2;
