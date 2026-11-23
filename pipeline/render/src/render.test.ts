@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { compileIcon, compileTarget } from '@castalia/compiler';
 import { defineIcon, line } from '@castalia/dsl';
 import * as samples from '../../../icons/index.ts';
-import { anonymise, elementSvgs, nestSvg, pixelMetrics, rasterize, renderSheetPng, sheetSvg } from './index.js';
+import { anonymise, bakeoffHtml, elementSvgs, nestSvg, pixelMetrics, rasterize, renderSheetPng, sheetSvg, toSymbol } from './index.js';
 
 describe('raster', () => {
   it('renders currentColor ink at the requested pixel size', () => {
@@ -61,5 +61,26 @@ describe('sheet', () => {
     });
     const png = renderSheetPng(svg);
     expect(png.subarray(1, 4).toString()).toBe('PNG');
+  });
+});
+
+describe('bakeoff', () => {
+  const icons = Object.values(samples).map((def) => ({ file: `${def.id}.ts`, def }));
+  const ref = '<?xml version="1.0"?><!-- licence --><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M4 4h16"/></svg>';
+
+  it('turns an SVG into a symbol that keeps its presentation attributes', () => {
+    expect(toSymbol(ref, 'x')).toBe('<symbol id="x" viewBox="0 0 24 24"><g fill="none" stroke="currentColor"><path d="M4 4h16"/></g></symbol>');
+  });
+
+  it('writes a self-contained page with every icon in every variant', () => {
+    const html = bakeoffHtml(icons, { 'lucide/home': ref }, ['control', 'hybrid']);
+    expect(html).not.toMatch(/https?:\/\//);
+    expect(html).not.toMatch(/<(script|link|img)\b[^>]*\b(src|href)=/);
+    for (const v of ['control', 'hybrid']) {
+      for (const { def } of icons) expect(html).toContain(`id="${v}--${def.id}--ui"`);
+    }
+    expect(html).toContain('href="#ref--lucide--home"');
+    const ids = [...html.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]);
+    expect(new Set(ids).size).toBe(ids.length);
   });
 });
