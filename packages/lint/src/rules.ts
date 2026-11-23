@@ -4,6 +4,7 @@ import {
   detailBudgets,
   forbiddenNameWords,
   modifiers,
+  optical,
 } from '@castalia/rulebook';
 import { geometry as G, type ShapeElement, type Vec } from '@castalia/dsl';
 import type { CompiledIcon } from '@castalia/compiler';
@@ -18,7 +19,8 @@ export type RuleName =
   | 'naming'
   | 'parts'
   | 'motion-parts'
-  | 'precision';
+  | 'precision'
+  | 'ink-density';
 
 export interface Issue {
   readonly icon: string;
@@ -58,11 +60,13 @@ function miterTips(shape: ShapeElement, hw: number): Vec[] {
 
 export function liveArea(c: CompiledIcon): Issue[] {
   const { grid } = c;
-  const lo = grid.padding - TOL;
-  const hi = grid.viewBox - grid.padding + TOL;
   const issues: Issue[] = [];
   for (const part of c.parts) {
     for (const el of part.elements) {
+      // Overshoot (round / pointed) ink may bleed into the padding.
+      const bleed = 'options' in el.source && el.source.options.overshoot ? optical.bleed * grid.scale : 0;
+      const lo = grid.padding - bleed - TOL;
+      const hi = grid.viewBox - grid.padding + bleed + TOL;
       const pad = el.kind === 'dot' ? 0 : el.strokeWidth / 2;
       const b = G.subpathBounds([...el.subpaths, ...el.holes], pad);
       if (el.source.kind === 'shape') for (const t of miterTips(el.source, el.strokeWidth / 2)) G.extendBounds(b, t);
@@ -72,7 +76,7 @@ export function liveArea(c: CompiledIcon): Issue[] {
           part: part.name,
           rule: 'live-area',
           severity: 'error',
-          message: `${el.kind} ink spans x ${f(b.minX)}..${f(b.maxX)}, y ${f(b.minY)}..${f(b.maxY)}; live area is ${grid.padding}..${grid.viewBox - grid.padding}`,
+          message: `${el.kind} ink spans x ${f(b.minX)}..${f(b.maxX)}, y ${f(b.minY)}..${f(b.maxY)}; live area is ${grid.padding}..${grid.viewBox - grid.padding}${bleed ? ` (+${bleed} overshoot bleed)` : ''}`,
           fix: 'Move or shrink the element so its centreline sits at least half a stroke inside the live area (use ctx.hw).',
         });
       }
@@ -262,7 +266,8 @@ export function parts(c: CompiledIcon): Issue[] {
       });
     }
   }
-  if (c.motion) {
+  // Motion ships for the outline targets only (see emitIcon), so solid compiles may merge parts away.
+  if (c.motion && c.variant !== 'solid') {
     for (const m of validateMotion(c.motion, c.parts.map((p) => p.name))) {
       issues.push({ icon: c.id, rule: 'motion-parts', severity: 'error', message: `${m.path}: ${m.message}`, fix: 'Reference an existing part, token or trigger.' });
     }

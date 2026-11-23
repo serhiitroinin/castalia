@@ -1,9 +1,11 @@
-import { signature as selected, type SignatureVariant } from '@castalia/rulebook';
+import { goldenIds, signature as selected, type SignatureVariant } from '@castalia/rulebook';
 import type { IconDefinition } from '@castalia/dsl';
 import { compileTarget, targetsFor, type CompiledIcon } from '@castalia/compiler';
+import { inkDensity } from './density.js';
 import { naming, rules, type Issue } from './rules.js';
 
 export * from './rules.js';
+export { inkCoverage, inkDensity, type DensityEntry, type InkCoverage } from './density.js';
 
 /** Run every compiled-output rule on one compiled icon. */
 export function lintCompiled(c: CompiledIcon): Issue[] {
@@ -35,6 +37,23 @@ export function lintIcon(def: IconDefinition, signatures: readonly SignatureVari
     }
   }
   return dedupe(issues);
+}
+
+/**
+ * Lint a whole icon set: every icon on its own, then set-level rules
+ * (ink density against the golden neighbours).
+ */
+export function lintSet(defs: readonly IconDefinition[], golden: readonly string[] = goldenIds): Issue[] {
+  const issues = defs.flatMap((d) => lintIcon(d));
+  const entries = [];
+  for (const def of defs) {
+    try {
+      entries.push({ id: def.id, compiled: compileTarget(def, 'ui') });
+    } catch {
+      /* reported by lintIcon */
+    }
+  }
+  return [...issues, ...inkDensity(entries, golden)];
 }
 
 /** Same rule + part + message across signatures collapses into one issue. */
