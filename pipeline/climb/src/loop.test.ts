@@ -1,0 +1,165 @@
+import { existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { afterAll, beforeAll, describe, expect, it } from 'vitest';
+import type { Scores } from './config.js';
+import { fakeL3Verdict } from './fake.js';
+import { reviewHtml, trajectories } from './history.js';
+import { ingest } from './ingest.js';
+import type { L3Key } from './judging.js';
+import { assessL1, nearCopyBar } from './l1.js';
+import { diffPng } from './pixels.js';
+import type { RoundMeta } from './prepare.js';
+import { roundDir, writeJson, write } from './runs.js';
+import { loadRoundScore, score } from './score.js';
+
+const all = (n: number): Scores => ({ legibility16: n, craft: n, consistency: n, signature: n, distinctiveness: n });
+const square = (x: number): string => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><rect x="${x}" y="4" width="10" height="16" fill="currentColor"/></svg>`;
+
+let tmp: string;
+const B = 'unit';
+
+function seedRound(n: number): L3Key {
+  const meta: RoundMeta = {
+    batch: B,
+    round: n,
+    icons: ['home', 'bell'],
+    files: { home: 'icons/home.ts', bell: 'icons/bell.ts' },
+    parts: { home: ['roof', 'body'], bell: ['dome', 'clapper'] },
+    goldenSource: 'test',
+    references: { home: { noReference: false, equivalent: null, sources: {} }, bell: { noReference: false, equivalent: null, sources: {} } },
+    levels: ['l3'],
+    prepared: 'now',
+  };
+  const dir = roundDir(B, n);
+  writeJson(join(dir, 'meta.json'), meta);
+  writeJson(join(dir, 'l1.json'), []);
+  write(join(dir, 'renders', 'home.svg'), square(4 + n));
+  const key: L3Key = {
+    level: 'l3',
+    arenas: {
+      home: { seed: 1, key: { A: 'lucide', B: 'castalia', C: 'tabler' }, names: {}, noReference: false, equivalent: null },
+      bell: { seed: 2, key: { A: 'castalia', B: 'lucide' }, names: {}, noReference: false, equivalent: null },
+    },
+  };
+  writeJson(join(dir, 'l3', 'key.json'), key);
+  return key;
+}
+
+function verdictFile(judge: string, n: number, homeFirst: boolean, homeScore: number): string {
+  const f = join(tmp, `${judge}-${n}.json`);
+  const v = {
+    level: 'l3',
+    arenas: [
+      {
+        arena: 'home',
+        ranking: homeFirst ? ['B', 'A', 'C'] : ['A', 'B', 'C'],
+        scores: { A: all(8), B: all(homeScore), C: all(7) },
+        feedback: [{ entry: 'B', part: 'roof', issue: 'Roof apex too sharp at 16px', fix: 'Round the apex join' }],
+      },
+      { arena: 'bell', ranking: ['B', 'A'], scores: { A: all(7), B: all(8) }, feedback: [{ entry: 'A', part: 'clapper', issue: 'Clapper merges with the dome', fix: 'Lower the clapper by 1 unit' }] },
+    ],
+  };
+  // judges sometimes wrap JSON in a fence
+  writeFileSync(f, judge === 'b' ? '```json\n' + JSON.stringify(v) + '\n```' : JSON.stringify(v));
+  return f;
+}
+
+beforeAll(() => {
+  tmp = mkdtempSync(join(tmpdir(), 'climb-test-'));
+  process.env.CASTALIA_CLIMB_RUNS = join(tmp, 'runs');
+});
+afterAll(() => {
+  rmSync(tmp, { recursive: true, force: true });
+  delete process.env.CASTALIA_CLIMB_RUNS;
+});
+
+describe('ingest → score → history on disk', () => {
+  it('round 1: pending until all three judges are in, then scores and briefs', () => {
+    seedRound(1);
+    ingest({ batch: B, round: 1, judge: 'a', file: verdictFile('a', 1, false, 7.5) });
+    expect(score({ batch: B, round: 1 }).score.icons.find((i) => i.icon === 'home')!.status).toBe('pending');
+    ingest({ batch: B, round: 1, judge: 'b', file: verdictFile('b', 1, false, 7.5) });
+    ingest({ batch: B, round: 1, judge: 'c', file: verdictFile('c', 1, true, 7.5) });
+    const r = score({ batch: B, round: 1 });
+    const home = r.score.icons.find((i) => i.icon === 'home')!;
+    expect(home.status).toBe('fail');
+    expect(home.result!.medianRank).toBe(2);
+    expect(r.feedback.find((f) => f.icon === 'home')).toMatchObject({ part: 'roof', weight: 1, judges: ['a', 'b', 'c'] });
+    expect(existsSync(join(roundDir(B, 1), 'l3', 'report.md'))).toBe(true);
+    const brief = readFileSync(join(roundDir(B, 1), 'briefs', 'home.md'), 'utf8');
+    expect(brief).toContain('icons/home.ts');
+    expect(brief).toContain('Roof apex too sharp');
+    expect(brief).toContain('corner-tr');
+    // raw verdict kept, unblinded judgement stored
+    expect(existsSync(join(roundDir(B, 1), 'verdicts', 'l3', 'b.raw.json'))).toBe(true);
+  });
+
+  it('round 2: deltas against round 1, pass when the panel agrees', () => {
+    seedRound(2);
+    for (const j of ['a', 'b', 'c']) ingest({ batch: B, round: 2, judge: j, file: verdictFile(j, 2, j !== 'c', 8.5) });
+    const r = score({ batch: B, round: 2 });
+    const home = r.score.icons.find((i) => i.icon === 'home')!;
+    expect(home.status).toBe('pass');
+    expect(home.delta).toBe(1);
+    expect(r.briefs.some((b) => b.endsWith('home.md'))).toBe(false);
+    // bell: ours ranked last by everyone → still failing, still briefed; the batch is not done
+    expect(r.briefs.some((b) => b.endsWith('bell.md'))).toBe(true);
+    expect(r.score.batchPasses).toBe(false);
+    expect(loadRoundScore(B, 2)?.round).toBe(2);
+  });
+
+  it('rejects a verdict for an unknown round or with a bad judge id', () => {
+    expect(() => ingest({ batch: B, round: 9, judge: 'a', file: verdictFile('a', 9, true, 9) })).toThrow(/no round 9/);
+    expect(() => ingest({ batch: B, round: 1, judge: '../x', file: verdictFile('a', 1, true, 9) })).toThrow(/judge id/);
+  });
+
+  it('history: trajectory + self-contained review page with a 48px diff', () => {
+    const t = trajectories(B).find((x) => x.icon === 'home')!;
+    expect(t.rounds.map((r) => [r.round, r.status, r.score])).toEqual([
+      [1, 'fail', 7.5],
+      [2, 'pass', 8.5],
+    ]);
+    const html = reviewHtml(B);
+    expect(html).toContain('data:image/png;base64,');
+    expect(html).toContain('px changed vs r1');
+    expect(html).toContain('Roof apex too sharp'); // feedback applied in round 2
+    expect(html).not.toMatch(/<script|https?:\/\/(?!www\.w3\.org)/);
+  });
+});
+
+describe('fake judges', () => {
+  it('produce valid, key-consistent verdicts', () => {
+    const key = seedRound(3);
+    const v = fakeL3Verdict(key, 'x', 3, { home: ['roof'] });
+    expect(v.arenas.map((a) => a.arena).sort()).toEqual(['bell', 'home']);
+    for (const a of v.arenas) expect([...a.ranking].sort()).toEqual(Object.keys(key.arenas[a.arena]!.key).sort());
+  });
+});
+
+describe('L1', () => {
+  const metrics = { inkDensity: 0.2, blur: 0.5, collisions: 0, collidingPairs: [], opticalOffset: [0, 0] as [number, number] } as never;
+  it('near-copy bar rises above how alike the references are', () => {
+    expect(nearCopyBar(null)).toBe(0.92);
+    expect(nearCopyBar(0.85)).toBe(0.92);
+    expect(nearCopyBar(0.95)).toBe(0.96);
+    const sim = [{ source: 'tabler', name: 'search', value: 0.946 }];
+    expect(assessL1({ lint: [], metrics, neighbourInk: [], similarity: sim }).failures).toHaveLength(1);
+    expect(assessL1({ lint: [], metrics, neighbourInk: [], similarity: sim, referenceFloor: 0.997 }).failures).toHaveLength(0);
+  });
+  it('fails collisions and ink far from the golden neighbours, warns near', () => {
+    const r = assessL1({ lint: [], metrics: { ...(metrics as object), collisions: 3, collidingPairs: ['a+b'] } as never, neighbourInk: [0.1], similarity: [] });
+    expect(r.failures.join()).toMatch(/collisions: 3/);
+    expect(r.failures.join()).toMatch(/2× the golden/);
+    expect(assessL1({ lint: [], metrics, neighbourInk: [0.14], similarity: [] }).warnings.join()).toMatch(/ink density/);
+  });
+});
+
+describe('pixel diff', () => {
+  it('reports no change for identical drawings and some change for a shift', () => {
+    expect(diffPng(square(4), square(4)).changed).toBe(0);
+    const d = diffPng(square(4), square(8));
+    expect(d.changed).toBeGreaterThan(0);
+    expect(d.png.subarray(1, 4).toString()).toBe('PNG');
+  });
+});
