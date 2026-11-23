@@ -1,0 +1,113 @@
+import type { CompiledIcon } from '@castalia/compiler';
+import { rasterize, type Pixels } from './raster.js';
+
+export interface PixelMetrics {
+  readonly icon: string;
+  readonly target: string;
+  readonly px: number;
+  /** Ink coverage: sum of alpha / pixel count (0..1). */
+  readonly inkDensity: number;
+  /** Share of inked pixels that are partially covered (blur/softness; lower = crisper). */
+  readonly blur: number;
+  /** Pixels where two elements that are apart at high resolution touch at `px` (no clear pixel between). */
+  readonly collisions: number;
+  /** Element pairs that merge. */
+  readonly collidingPairs: readonly string[];
+  /** Alpha-weighted ink centroid minus canvas centre, in output pixels (+x right, +y down). */
+  readonly opticalOffset: readonly [number, number];
+}
+
+interface ElementSvg {
+  readonly label: string;
+  readonly svg: string;
+}
+
+/** One standalone SVG per drawn element (labels: `part#index`). Relies on renderSvg's one-element-per-line output. */
+export function elementSvgs(svg: string): ElementSvg[] {
+  const lines = svg.trim().split('\n');
+  const root = lines[0] ?? '';
+  const out: ElementSvg[] = [];
+  let part = '';
+  let idx = 0;
+  for (const line of lines.slice(1)) {
+    const g = /^<g data-part="([^"]+)"/.exec(line);
+    if (g) {
+      part = g[1] ?? '';
+      idx = 0;
+    } else if (/^<(path|circle)\b/.test(line)) {
+      out.push({ label: `${part}#${idx++}`, svg: `${root}\n${line}\n</svg>` });
+    }
+  }
+  return out;
+}
+
+/** Coverage above which a pixel reads as ink rather than antialiasing. */
+const SOLID = 0.5;
+
+const alphaAt = (p: Pixels, i: number): number => (p.data[i * 4 + 3] ?? 0) / 255;
+
+/** Do two elements' inks touch at a resolution where they should be clearly separate? */
+function overlapsAt(a: string, b: string, px: number, threshold: number): boolean {
+  const pa = rasterize(a, px);
+  const pb = rasterize(b, px);
+  const n = pa.width * pa.height;
+  for (let i = 0; i < n; i++) if (alphaAt(pa, i) > threshold && alphaAt(pb, i) > threshold) return true;
+  return false;
+}
+
+export function pixelMetrics(c: CompiledIcon, px = 16, target = ''): PixelMetrics {
+  const img = rasterize(c.svg, px);
+  const n = img.width * img.height;
+  let sum = 0;
+  let inked = 0;
+  let partial = 0;
+  let cx = 0;
+  let cy = 0;
+  for (let i = 0; i < n; i++) {
+    const a = alphaAt(img, i);
+    sum += a;
+    if (a > 0.02) {
+      inked++;
+      if (a < 0.9) partial++;
+    }
+    cx += a * ((i % img.width) + 0.5);
+    cy += a * (Math.floor(i / img.width) + 0.5);
+  }
+
+  // Collisions: element pairs whose inks are apart at 8× but share pixels at `px`.
+  const els = elementSvgs(c.svg);
+  const small = els.map((e) => rasterize(e.svg, px));
+  const pairs: string[] = [];
+  const hit = new Set<number>();
+  for (let i = 0; i < els.length; i++) {
+    for (let j = i + 1; j < els.length; j++) {
+      const a = small[i]!;
+      const b = small[j]!;
+      // Merged = a solid pixel of A sits on or next to a solid pixel of B: no clear pixel left between them.
+      const shared: number[] = [];
+      const w = img.width;
+      for (let k = 0; k < n; k++) {
+        if (alphaAt(a, k) <= SOLID) continue;
+        const x = k % w;
+        const near = [k, x > 0 ? k - 1 : -1, x < w - 1 ? k + 1 : -1, k - w, k + w];
+        if (near.some((q) => q >= 0 && q < n && alphaAt(b, q) > SOLID)) shared.push(k);
+      }
+      if (shared.length === 0) continue;
+      if (overlapsAt(els[i]!.svg, els[j]!.svg, px * 8, 0.5)) continue; // they touch by construction
+      pairs.push(`${els[i]!.label}~${els[j]!.label}`);
+      for (const k of shared) hit.add(k);
+    }
+  }
+
+  const r3 = (x: number): number => Math.round(x * 1000) / 1000;
+  return {
+    icon: c.id,
+    target,
+    px,
+    inkDensity: r3(sum / n),
+    blur: r3(inked ? partial / inked : 0),
+    collisions: hit.size,
+    collidingPairs: pairs,
+    opticalOffset: sum ? [r3(cx / sum - img.width / 2), r3(cy / sum - img.height / 2)] : [0, 0],
+  };
+}

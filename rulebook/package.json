@@ -1,0 +1,18 @@
+{
+  "name": "@castalia/rulebook",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Castalia rulebook tokens: grids, stroke, radii, detail budgets, motion.",
+  "exports": {
+    ".": { "types": "./dist/tokens.d.ts", "default": "./dist/tokens.js" }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "7.0.2"
+  }
+}

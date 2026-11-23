@@ -1,0 +1,233 @@
+/**
+ * Castalia rulebook tokens. The single source for every number the DSL,
+ * compiler, linter and motion generators are allowed to use.
+ *
+ * Conventions
+ * - Geometry is in grid units of the active size (UI: 24 grid, Display: 48 grid).
+ * - Keylines describe INK extents (outer edge of the stroke), not centrelines.
+ * - Motion durations are milliseconds; translate amplitudes are UI grid units.
+ */
+
+export type Size = 'ui' | 'display';
+export type Tier = 'lean' | 'standard' | 'rich';
+export type SignatureVariant = 'control' | 'corner' | 'gaps' | 'hybrid';
+
+export interface RadiusScale {
+  /** Outer corners of containers (cards, pages, bubbles). */
+  readonly outer: number;
+  /** Inner shapes nested in a container (doors, windows, screens). */
+  readonly inner: number;
+  /** Small details (tabs, notches, fold corners). */
+  readonly detail: number;
+}
+
+export interface GridTokens {
+  readonly size: Size;
+  readonly viewBox: number;
+  readonly padding: number;
+  readonly live: number;
+  /** Main stroke width. */
+  readonly stroke: number;
+  /** Hairline stroke width, or null when hairlines are not allowed at this size. */
+  readonly hairline: number | null;
+  /** UI unit → this grid. 1 for UI, 2 for Display. */
+  readonly scale: number;
+  readonly keylines: {
+    /** Diameter of the circle keyline (ink). */
+    readonly circle: number;
+    /** Side of the square keyline (ink). */
+    readonly square: number;
+    /** Portrait rectangle [w, h] (ink). */
+    readonly portrait: readonly [number, number];
+    /** Landscape rectangle [w, h] (ink). */
+    readonly landscape: readonly [number, number];
+  };
+  readonly radii: RadiusScale;
+  /** Minimum ink gap between two parallel strokes. */
+  readonly minGap: number;
+  /** Dot accent radius (filled). */
+  readonly dot: number;
+  readonly badge: {
+    /** Centre of the modifier glyph. */
+    readonly center: readonly [number, number];
+    /** Glyph radius (centreline); every glyph fits inside this circle. */
+    readonly radius: number;
+    /** Ink gap between the badge glyph and the knocked-out base. */
+    readonly gap: number;
+  };
+  readonly signature: {
+    /** Radius for non-signature corners of containers in the `corner` signature. */
+    readonly cornerRadius: number;
+    /** Visible gap length for the `gaps` / `hybrid` signature. */
+    readonly gap: number;
+  };
+}
+
+const UI_STROKE = 1.75;
+
+export const ui: GridTokens = {
+  size: 'ui',
+  viewBox: 24,
+  padding: 2,
+  live: 20,
+  stroke: UI_STROKE,
+  hairline: null,
+  scale: 1,
+  keylines: { circle: 20, square: 18, portrait: [16, 20], landscape: [20, 16] },
+  radii: { outer: 3, inner: 2, detail: 1 },
+  minGap: 1.5,
+  dot: 1.125,
+  badge: { center: [18, 18], radius: 3, gap: 1.5 },
+  signature: { cornerRadius: 3, gap: 1.5 },
+};
+
+/** Display radii are ~1.6x UI (optical), not 2x. */
+const DISPLAY_RADIUS_FACTOR = 1.6;
+
+export const display: GridTokens = {
+  size: 'display',
+  viewBox: 48,
+  padding: 4,
+  live: 40,
+  stroke: 2.5,
+  hairline: 1.25,
+  scale: 2,
+  keylines: { circle: 40, square: 36, portrait: [32, 40], landscape: [40, 32] },
+  radii: {
+    outer: ui.radii.outer * DISPLAY_RADIUS_FACTOR,
+    inner: ui.radii.inner * DISPLAY_RADIUS_FACTOR,
+    detail: ui.radii.detail * DISPLAY_RADIUS_FACTOR,
+  },
+  minGap: 2.5,
+  dot: 1.75,
+  badge: { center: [36, 36], radius: 6, gap: 2.4 },
+  signature: { cornerRadius: ui.signature.cornerRadius * DISPLAY_RADIUS_FACTOR, gap: 2.4 },
+};
+
+export const grids: Readonly<Record<Size, GridTokens>> = { ui, display };
+
+/** Every radius a construction may use at a given size (0 = sharp). */
+export function allowedRadii(size: Size): readonly number[] {
+  const g = grids[size];
+  return [0, g.radii.detail, g.radii.inner, g.radii.outer, g.signature.cornerRadius];
+}
+
+/** Every stroke width a compiled SVG may contain at a given size. */
+export function allowedStrokeWidths(size: Size): readonly number[] {
+  const g = grids[size];
+  return g.hairline === null ? [g.stroke] : [g.stroke, g.hairline];
+}
+
+// ---------------------------------------------------------------------------
+// Detail budgets — maximum drawn elements per tier and size.
+// ---------------------------------------------------------------------------
+
+export const detailBudgets: Readonly<Record<Tier, Readonly<Record<Size, number>>>> = {
+  lean: { ui: 4, display: 6 },
+  standard: { ui: 7, display: 10 },
+  rich: { ui: 9, display: 14 },
+};
+
+/** Hairlines are a Display / rich-tier tool only. */
+export function hairlineAllowed(size: Size, tier: Tier): boolean {
+  return size === 'display' && tier === 'rich';
+}
+
+// ---------------------------------------------------------------------------
+// Optical tokens.
+// ---------------------------------------------------------------------------
+
+export const optical = {
+  /** Circles flagged `overshoot` grow by this factor to read as large as flat-edged shapes. */
+  overshoot: 1.04,
+} as const;
+
+// ---------------------------------------------------------------------------
+// Naming grammar.
+// ---------------------------------------------------------------------------
+
+/** Closed modifier vocabulary (suffixes). */
+export const modifiers = [
+  'plus',
+  'minus',
+  'x',
+  'check',
+  'alert',
+  'off',
+  'lock',
+  'search',
+  'edit',
+  'share',
+  'sync',
+  'up',
+  'down',
+  'left',
+  'right',
+] as const;
+export type ModifierName = (typeof modifiers)[number];
+
+/** Words that are never allowed in ids: use the modifier vocabulary or drop them. */
+export const forbiddenNameWords = [
+  'add',
+  'remove',
+  'delete',
+  'new',
+  'close',
+  'outline',
+  'outlined',
+  'filled',
+  'solid',
+  'fill',
+  'alt',
+  'icon',
+  'line',
+] as const;
+
+// ---------------------------------------------------------------------------
+// Motion tokens.
+// ---------------------------------------------------------------------------
+
+export const durations = { xs: 120, sm: 200, md: 320, lg: 520, xl: 900 } as const;
+export type DurationToken = keyof typeof durations;
+
+export const easings = {
+  linear: 'linear',
+  'ease.out': 'cubic-bezier(0.22, 1, 0.36, 1)',
+  'ease.in': 'cubic-bezier(0.55, 0, 1, 0.45)',
+  'ease.in-out': 'cubic-bezier(0.65, 0, 0.35, 1)',
+  'ease.back-out': 'cubic-bezier(0.34, 1.56, 0.64, 1)',
+} as const;
+
+export interface SpringPreset {
+  readonly stiffness: number;
+  readonly damping: number;
+  readonly mass: number;
+}
+
+export const springs = {
+  'spring.snappy': { stiffness: 420, damping: 30, mass: 1 },
+  'spring.gentle': { stiffness: 170, damping: 22, mass: 1 },
+  'spring.bouncy': { stiffness: 300, damping: 12, mass: 1 },
+} as const satisfies Record<string, SpringPreset>;
+
+export type CurveEasingToken = keyof typeof easings;
+export type SpringToken = keyof typeof springs;
+export type EasingToken = CurveEasingToken | SpringToken;
+
+/** Amplitudes: rotate in degrees, translate in UI units, scale as a delta from 1. */
+export const amplitudes = {
+  rotate: { sm: 8, md: 15, lg: 25 },
+  translate: { sm: 0.5, md: 1, lg: 2 },
+  scale: { sm: 0.04, md: 0.08, lg: 0.15 },
+} as const;
+
+// ---------------------------------------------------------------------------
+// Signature selection (placeholder until the Phase 2 bake-off picks a winner).
+// ---------------------------------------------------------------------------
+
+export const signatureVariants: readonly SignatureVariant[] = ['control', 'corner', 'gaps', 'hybrid'];
+
+export const signature: { selected: SignatureVariant | null } = {
+  // TODO(phase-2): set to the bake-off winner.
+  selected: null,
+};

@@ -1,0 +1,65 @@
+import { describe, expect, it } from 'vitest';
+import { compileIcon, compileTarget } from '@castalia/compiler';
+import { defineIcon, line } from '@castalia/dsl';
+import * as samples from '../../../icons/index.ts';
+import { anonymise, elementSvgs, nestSvg, pixelMetrics, rasterize, renderSheetPng, sheetSvg } from './index.js';
+
+describe('raster', () => {
+  it('renders currentColor ink at the requested pixel size', () => {
+    const px = rasterize(compileTarget(samples.search, 'ui', 'control').svg, 16);
+    expect(px.width).toBe(16);
+    let ink = 0;
+    for (let i = 3; i < px.data.length; i += 4) ink += px.data[i]!;
+    expect(ink).toBeGreaterThan(0);
+  });
+});
+
+describe('metrics', () => {
+  it('splits elements and measures a horizontal bar exactly', () => {
+    const bar = compileIcon(defineIcon({ id: 'bar', tier: 'lean', parts: () => ({ body: line([4, 12], [20, 12]) }) }));
+    expect(elementSvgs(bar.svg)).toHaveLength(1);
+    const m = pixelMetrics(bar, 24);
+    expect(m.collisions).toBe(0);
+    expect(Math.abs(m.opticalOffset[0])).toBeLessThan(0.15);
+    expect(Math.abs(m.opticalOffset[1])).toBeLessThan(0.15);
+    expect(m.inkDensity).toBeGreaterThan(0.04);
+  });
+
+  it('detects strokes that merge at 16px', () => {
+    const tight = compileIcon(
+      defineIcon({ id: 'tight', tier: 'lean', parts: () => ({ a: line([4, 11], [20, 11]), b: line([4, 13], [20, 13]) }) }),
+    );
+    expect(pixelMetrics(tight, 16).collidingPairs).toEqual(['a#0~b#0']);
+    const airy = compileIcon(
+      defineIcon({ id: 'airy', tier: 'lean', parts: () => ({ a: line([4, 9], [20, 9]), b: line([4, 15], [20, 15]) }) }),
+    );
+    expect(pixelMetrics(airy, 16).collisions).toBe(0);
+  });
+});
+
+describe('sheet', () => {
+  it('nests arbitrary svg documents (viewBox inferred from width/height)', () => {
+    const out = nestSvg('<?xml version="1.0"?><svg width="32" height="32"><path d="M0 0h32"/></svg>', 10, 20, 16, '#000');
+    expect(out).toContain('viewBox="0 0 32 32" x="10" y="20" width="16" height="16"');
+    expect(out).toContain('<path d="M0 0h32"/>');
+  });
+
+  it('anonymises deterministically and returns a key', () => {
+    const cols = ['control', 'corner', 'gaps', 'hybrid', 'lucide', 'phosphor'].map((label) => ({ label, cells: [] }));
+    const a = anonymise(cols, 3);
+    expect(a.columns.map((c) => c.label)).toEqual(['A', 'B', 'C', 'D', 'E', 'F']);
+    expect(Object.values(a.key).sort()).toEqual(cols.map((c) => c.label).sort());
+    expect(anonymise(cols, 3).key).toEqual(a.key);
+  });
+
+  it('renders a labelled contact sheet PNG', () => {
+    const svg = sheetSvg({
+      title: 't',
+      rows: ['bell'],
+      columns: [{ label: 'control', cells: [compileTarget(samples.bell, 'ui', 'control').svg] }],
+      sizes: [16, 24],
+    });
+    const png = renderSheetPng(svg);
+    expect(png.subarray(1, 4).toString()).toBe('PNG');
+  });
+});

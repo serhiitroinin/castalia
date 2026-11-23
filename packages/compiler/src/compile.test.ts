@@ -1,0 +1,108 @@
+import { describe, expect, it } from 'vitest';
+import { signatureVariants } from '@castalia/rulebook';
+import { container, defineIcon, line, polygon, roundedRect } from '@castalia/dsl';
+import * as samples from '../../../icons/index.ts';
+import { compileIcon, compileTarget, emitIcon, gapCandidates, signatureVertex, targetsFor } from './index.js';
+
+const icons = Object.values(samples);
+
+describe('sample snapshots', () => {
+  for (const def of icons) {
+    for (const target of targetsFor(def)) {
+      for (const sig of signatureVariants) {
+        it(`${def.id} ${target}/${sig}`, () => {
+          expect(compileTarget(def, target, sig).svg).toMatchSnapshot();
+        });
+      }
+    }
+  }
+});
+
+describe('svg output rules', () => {
+  it('root carries currentColor, viewBox, round caps; parts are named groups with origins', () => {
+    const { svg } = compileTarget(samples.bell, 'ui', 'control');
+    expect(svg).toMatch(/^<svg xmlns="http:\/\/www.w3.org\/2000\/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">/);
+    expect(svg).toContain('<g data-part="body" data-origin="12 4">');
+    expect(svg).toContain('<g data-part="clapper" data-origin="12 16.5">');
+    expect(svg).not.toMatch(/\d\.\d{4,}/);
+    expect(svg).not.toMatch(/#[0-9a-f]{3,6}|transform=/i);
+  });
+
+  it('display doubles the grid', () => {
+    const c = compileTarget(samples.home, 'display', 'control');
+    expect(c.svg).toContain('viewBox="0 0 48 48"');
+    expect(c.svg).toContain('stroke-width="2.5"');
+  });
+
+  it('solid fills closed shapes with currentColor and cuts holes evenodd', () => {
+    const { svg } = compileTarget(samples.home, 'ui-solid', 'control');
+    expect(svg).toContain('fill="currentColor" fill-rule="evenodd"');
+  });
+
+  it('is deterministic', () => {
+    for (const def of icons) expect(compileTarget(def, 'ui', 'hybrid').svg).toBe(compileTarget(def, 'ui', 'hybrid').svg);
+  });
+});
+
+describe('signature passes', () => {
+  const box = defineIcon({
+    id: 'box',
+    tier: 'lean',
+    parts: () => ({ body: container(roundedRect(4, 4, 16, 16, 2), {}) }),
+  });
+
+  it('corner sharpens the bottom-left vertex with a mitre join', () => {
+    const shape = container(roundedRect(4, 4, 16, 16, 2));
+    expect(signatureVertex(shape)).toBe(3);
+    const c = compileIcon(box, { signature: 'corner' });
+    expect(c.svg).toContain('stroke-linejoin="miter"');
+    expect(compileIcon(box, { signature: 'control' }).svg).not.toContain('miter');
+  });
+
+  it('corner respects keep', () => {
+    const roof = container(polygon([[4, 20], [12, 4], [20, 20]]), { keep: [0] });
+    expect(signatureVertex(roof)).toBe(2);
+  });
+
+  it('gaps cut exactly one site, highest priority first', () => {
+    const two = defineIcon({
+      id: 'two',
+      tier: 'lean',
+      parts: () => ({
+        a: line([4, 8], [20, 8], { gap: { at: [12, 8], mode: 'break' } }),
+        b: line([4, 16], [20, 16], { gap: { at: [12, 16], mode: 'break', priority: 2 } }),
+      }),
+    });
+    const c = compileIcon(two, { signature: 'gaps' });
+    expect(c.gap?.part).toBe('b');
+    expect(c.parts[0]!.elements[0]!.subpaths).toHaveLength(1);
+    expect(c.parts[1]!.elements[0]!.subpaths).toHaveLength(2);
+  });
+
+  it('hybrid never cuts a container break', () => {
+    expect(compileTarget(samples.chat, 'ui', 'gaps').gap).not.toBeNull();
+    expect(compileTarget(samples.chat, 'ui', 'hybrid').gap).toBeNull();
+  });
+
+  it('gapCandidates orders by priority, stable', () => {
+    const els = [
+      { role: 'base', filled: false, source: { options: { gap: { at: [0, 0], mode: 'meet' } } } },
+      { role: 'base', filled: false, source: { options: { gap: { at: [1, 1], mode: 'meet', priority: 1 } } } },
+      { role: 'base', filled: false, source: { options: { gap: { at: [2, 2], mode: 'meet' } } } },
+    ] as never[];
+    expect(gapCandidates(els, () => true).map((c) => c.site.at[0])).toEqual([1, 0, 2]);
+  });
+});
+
+describe('emit', () => {
+  it('writes svg per target × signature plus motion json for animated outline targets', () => {
+    const files = emitIcon(samples.bell).map((f) => f.path);
+    expect(files).toContain('ui/corner/bell.svg');
+    expect(files).toContain('ui-solid/gaps/bell.svg');
+    expect(files).toContain('display/hybrid/bell.motion.json');
+    expect(files).not.toContain('ui-solid/gaps/bell.motion.json');
+    const motion = JSON.parse(emitIcon(samples.trash).find((f) => f.path === 'ui/control/trash.motion.json')!.contents);
+    expect(motion.parts.lid.origin).toEqual([3.5, 6.5]);
+    expect(motion.recipes[0].trigger).toBe('hover');
+  });
+});

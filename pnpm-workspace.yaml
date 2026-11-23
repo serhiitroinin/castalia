@@ -2,3 +2,5 @@ packages:
   - "packages/*"
   - "pipeline/*"
   - "apps/*"
+  - "rulebook"
+  - "icons"
