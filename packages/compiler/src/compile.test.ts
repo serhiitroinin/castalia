@@ -163,3 +163,16 @@ describe('emit', () => {
     expect(motion.recipes[0].trigger).toBe('hover');
   });
 });
+
+describe('solid holes', () => {
+  it('cuts holes from the fill but strokes only the outer contour, so a hole keeps its authored size', () => {
+    const svg = compileTarget(samples.info, 'ui-solid').svg;
+    const paths = svg.split('\n').filter((l) => l.startsWith('<path'));
+    expect(paths).toHaveLength(2);
+    expect(paths[0]).toContain('fill-rule="evenodd"');
+    expect(paths[0]).toContain('stroke="none"');
+    expect(paths[1]).not.toContain('fill=');
+    // The outline path carries only the ring, not the mark's holes.
+    expect(paths[1]!.match(/M/g)).toHaveLength(1);
+  });
+});

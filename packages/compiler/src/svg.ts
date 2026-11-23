@@ -26,6 +26,14 @@ function elementSvg(el: CompiledElement, grid: GridTokens): string {
   const extra = attrs.length ? ' ' + attrs.join(' ') : '';
   const c = el.holes.length ? null : asCircle(el.subpaths);
   if (c) return `<circle cx="${f(c.cx)}" cy="${f(c.cy)}" r="${f(c.r)}"${extra}/>`;
+  if (el.filled && el.holes.length && el.strokeWidth > 0) {
+    // Holes are authored as the visible counter: fill with them cut out (even-odd), but stroke
+    // only the outer contour, so the stroke's half-width never closes a hole back up.
+    const stroke = attrs.filter((a) => !a.startsWith('fill'));
+    const sx = stroke.length ? ' ' + stroke.join(' ') : '';
+    const fill = `<path d="${G.subpathsToD([...el.subpaths, ...el.holes])}" fill="currentColor" fill-rule="evenodd" stroke="none"/>`;
+    return `${fill}\n<path d="${G.subpathsToD(el.subpaths)}"${sx}/>`;
+  }
   const d = G.subpathsToD([...el.subpaths, ...el.holes]);
   return `<path d="${d}"${extra}/>`;
 }
