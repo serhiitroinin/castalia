@@ -1,6 +1,7 @@
 import { lintIcon, type Issue } from '@castalia/lint';
 import { pixelMetrics, type PixelMetrics } from '@castalia/render';
 import type { IconDefinition } from '@castalia/dsl';
+import type { Tier } from '@castalia/rulebook';
 import { l1Rules, SIGNATURE } from './config.js';
 import { compileUi } from './icons.js';
 import { similarity } from './pixels.js';
@@ -34,6 +35,8 @@ export interface L1Inputs {
   readonly similarity: readonly SimilarityHit[];
   /** Highest similarity between two references of this concept (null with fewer than two). */
   readonly referenceFloor?: number | null;
+  /** Detail tier of the icon under test. */
+  readonly tier?: Tier;
 }
 
 /** Similarity at which an icon counts as a near-copy, given how alike the references are to each other. */
@@ -62,7 +65,9 @@ export function assessL1(x: L1Inputs): { failures: string[]; warnings: string[];
     const mean = x.neighbourInk.reduce((a, b) => a + b, 0) / x.neighbourInk.length;
     inkRatio = Math.round((m.inkDensity / mean) * 100) / 100;
     const msg = `ink density ${f2(m.inkDensity)} is ${inkRatio}× the golden neighbours' ${f2(mean)}`;
-    if (inkRatio < l1Rules.inkRatioFail[0] || inkRatio > l1Rules.inkRatioFail[1]) failures.push(msg);
+    // A lean glyph (minus, chevron) cannot gain ink without a longer stroke or a heavier weight, so light is only a warning there.
+    const tooLight = inkRatio < l1Rules.inkRatioFail[0] && x.tier !== 'lean';
+    if (tooLight || inkRatio > l1Rules.inkRatioFail[1]) failures.push(msg);
     else if (inkRatio < l1Rules.inkRatioWarn[0] || inkRatio > l1Rules.inkRatioWarn[1]) warnings.push(msg);
   }
   const bar = nearCopyBar(x.referenceFloor);
@@ -90,7 +95,7 @@ export function runL1(def: IconDefinition, file: string, parts: readonly string[
   let referenceFloor: number | null = null;
   for (let i = 0; i < refs.length; i++)
     for (let j = i + 1; j < refs.length; j++) referenceFloor = Math.max(referenceFloor ?? 0, similarity(refs[i]!.svg, refs[j]!.svg));
-  const { failures, warnings, inkRatio } = assessL1({ lint, metrics, neighbourInk: neighbours.map((n) => n.ink), similarity: sims, referenceFloor });
+  const { failures, warnings, inkRatio } = assessL1({ lint, metrics, neighbourInk: neighbours.map((n) => n.ink), similarity: sims, referenceFloor, tier: def.tier });
   return { icon: def.id, file, ok: failures.length === 0, failures, warnings, lint, metrics, inkRatio, neighbours: neighbours.map((n) => n.id), similarity: sims, parts };
 }
 

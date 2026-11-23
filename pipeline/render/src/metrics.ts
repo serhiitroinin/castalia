@@ -13,8 +13,15 @@ export interface PixelMetrics {
   readonly collisions: number;
   /** Element pairs that merge. */
   readonly collidingPairs: readonly string[];
-  /** Alpha-weighted ink centroid minus canvas centre, in output pixels (+x right, +y down). */
+  /**
+   * Optical centre minus canvas centre, in output pixels (+x right, +y down): the midpoint of the ink
+   * bounding-box centre and the alpha-weighted ink centroid.
+   */
   readonly opticalOffset: readonly [number, number];
+  /** Alpha-weighted ink centroid minus canvas centre, in output pixels. */
+  readonly centroidOffset: readonly [number, number];
+  /** Ink bounding-box centre (pixels with coverage > INK_EDGE) minus canvas centre, in output pixels. */
+  readonly boxOffset: readonly [number, number];
 }
 
 interface ElementSvg {
@@ -44,6 +51,9 @@ export function elementSvgs(svg: string): ElementSvg[] {
 /** Coverage above which a pixel reads as ink rather than antialiasing. */
 const SOLID = 0.5;
 
+/** Coverage above which a pixel counts toward the ink bounding box (ignores faint antialiasing fringes). */
+const INK_EDGE = 0.25;
+
 const alphaAt = (p: Pixels, i: number): number => (p.data[i * 4 + 3] ?? 0) / 255;
 
 /** Do two elements' inks touch at a resolution where they should be clearly separate? */
@@ -63,9 +73,21 @@ export function pixelMetrics(c: CompiledIcon, px = 16, target = ''): PixelMetric
   let partial = 0;
   let cx = 0;
   let cy = 0;
+  let x0 = Infinity;
+  let y0 = Infinity;
+  let x1 = -Infinity;
+  let y1 = -Infinity;
   for (let i = 0; i < n; i++) {
     const a = alphaAt(img, i);
     sum += a;
+    if (a > INK_EDGE) {
+      const x = i % img.width;
+      const y = Math.floor(i / img.width);
+      x0 = Math.min(x0, x);
+      y0 = Math.min(y0, y);
+      x1 = Math.max(x1, x + 1);
+      y1 = Math.max(y1, y + 1);
+    }
     if (a > 0.02) {
       inked++;
       if (a < 0.9) partial++;
@@ -100,6 +122,11 @@ export function pixelMetrics(c: CompiledIcon, px = 16, target = ''): PixelMetric
   }
 
   const r3 = (x: number): number => Math.round(x * 1000) / 1000;
+  const centroid: [number, number] = sum ? [cx / sum - img.width / 2, cy / sum - img.height / 2] : [0, 0];
+  const box: [number, number] = x1 > x0 ? [(x0 + x1) / 2 - img.width / 2, (y0 + y1) / 2 - img.height / 2] : [0, 0];
+  // The eye places a figure between its outline's centre and its centre of mass: a pure centroid
+  // flags every arrowhead, tray and triangle apex, a pure box centre misses lopsided mass. Average both.
+  const optical: [number, number] = [(centroid[0] + box[0]) / 2, (centroid[1] + box[1]) / 2];
   return {
     icon: c.id,
     target,
@@ -108,6 +135,8 @@ export function pixelMetrics(c: CompiledIcon, px = 16, target = ''): PixelMetric
     blur: r3(inked ? partial / inked : 0),
     collisions: hit.size,
     collidingPairs: pairs,
-    opticalOffset: sum ? [r3(cx / sum - img.width / 2), r3(cy / sum - img.height / 2)] : [0, 0],
+    opticalOffset: [r3(optical[0]), r3(optical[1])],
+    centroidOffset: [r3(centroid[0]), r3(centroid[1])],
+    boxOffset: [r3(box[0]), r3(box[1])],
   };
 }

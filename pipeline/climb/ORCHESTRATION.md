@@ -8,7 +8,7 @@ Run commands from the repo root: `pnpm climb <cmd> …`. It builds `@castalia/cl
 
 | level | judges | when | passes if |
 | --- | --- | --- | --- |
-| L1 | the CLI (lint + pixel metrics) | every `prepare` | no lint error, no 16px collision, optical centre ≤ 1px, ink 0.55–1.8× golden neighbours, not a near-copy of a reference |
+| L1 | the CLI (lint + pixel metrics) | every `prepare` | no lint error, no 16px collision, optical centre (midpoint of ink box centre and centroid) ≤ 1px, ink 0.55–1.8× golden neighbours (lean tier: light only warns), not a near-copy of a reference |
 | L2 | 1 fast judge: Claude Opus 5.5 | every round | every category ≥ 8 → `l2-pass` (ready for the council) |
 | L3 | council of 3: Opus 5.5, Codex (GPT), Muse Wonder | once an icon is `l2-pass`, or every round if you prefer | see "Pass rule" |
 

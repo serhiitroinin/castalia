@@ -25,6 +25,15 @@ describe('metrics', () => {
     expect(m.inkDensity).toBeGreaterThan(0.04);
   });
 
+  it('places the optical centre between the ink box centre and the centroid', () => {
+    // An L: box centred, mass pulled to the bottom-left corner.
+    const ell = compileIcon(defineIcon({ id: 'ell', tier: 'lean', parts: () => ({ a: line([4, 4], [4, 20]), b: line([4, 20], [20, 20]) }) }));
+    const m = pixelMetrics(ell, 24);
+    expect(Math.abs(m.boxOffset[0])).toBeLessThan(0.15);
+    expect(m.centroidOffset[0]).toBeLessThan(-3);
+    for (const k of [0, 1]) expect(m.opticalOffset[k]).toBeCloseTo((m.boxOffset[k]! + m.centroidOffset[k]!) / 2, 2);
+  });
+
   it('detects strokes that merge at 16px', () => {
     const tight = compileIcon(
       defineIcon({ id: 'tight', tier: 'lean', parts: () => ({ a: line([4, 11], [20, 11]), b: line([4, 13], [20, 13]) }) }),

@@ -153,6 +153,15 @@ describe('L1', () => {
     expect(r.failures.join()).toMatch(/2× the golden/);
     expect(assessL1({ lint: [], metrics, neighbourInk: [0.14], similarity: [] }).warnings.join()).toMatch(/ink density/);
   });
+
+  it('only warns when a lean glyph is light, but still fails a heavy one', () => {
+    const light = { ...(metrics as object), inkDensity: 0.04 } as never;
+    expect(assessL1({ lint: [], metrics: light, neighbourInk: [0.1], similarity: [] }).failures.join()).toMatch(/ink density/);
+    const lean = assessL1({ lint: [], metrics: light, neighbourInk: [0.1], similarity: [], tier: 'lean' });
+    expect(lean.failures).toHaveLength(0);
+    expect(lean.warnings.join()).toMatch(/ink density/);
+    expect(assessL1({ lint: [], metrics, neighbourInk: [0.05], similarity: [], tier: 'lean' }).failures.join()).toMatch(/ink density/);
+  });
 });
 
 describe('pixel diff', () => {
