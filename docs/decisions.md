@@ -19,6 +19,7 @@ Captured during the planning interview on 2026-11-23. Each line is a settled dec
 - Four layers: Precision (always) · Signature (always, rule-based) · Character (library-wide, uniform) · Detail (variable by tier: lean / standard / rich, explicit detail budget).
 - Hairline detail (former direction F) = Display/rich-tier tool. Dot accent (former D) = solid/active + status indicators.
 - **Signature (2026-11-23 bake-off winner): `corner-tr`** — containers get one sharp top-right corner (miter), other corners r3; a corner the icon needs to read correctly (bookmark notch, dog-ear, folder tab, chat tail) overrides the signature. Other variants stay in the compiler for history only.
+- **Signature extended (2026-11-23, after golden round 1):** icons without a container get the same idea: the stroke terminal or joint furthest to the top-right is squared (butt cap / mitre); everything else stays round. Containers keep the sharp top-right corner. Reason: round 1 scored signature/distinctiveness ~4–5 on every non-container icon.
 - **Motion character: precise by default** (short, eased, small amplitude); `playful` (longer, springy, larger) ships as an opt-in preset.
 - Signature bake-off: ran all 6 — C signature corner, B breathing gaps, C+B hybrid, A control. User picks from side-by-side gallery.
 
@@ -37,6 +38,7 @@ Captured during the planning interview on 2026-11-23. Each line is a settled dec
 - Compute: subscriptions only, $0 API through Phase 3; revisit capped AI Gateway fallback if Phase 4 throughput is too slow.
   - L3 council: Claude Opus 5.5 · Codex (GPT) · Muse Wonder Full 1.0 (high effort). Blind arena per icon: ours vs same concept from Lucide, Phosphor, Tabler, Material Symbols, Iconoir (each at its own best default weight), shuffled A–F, 16/24/48px, light/dark.
 - Icon passes: median rank #1 across the 3 judges AND ≥2 of 3 rank it first AND no rubric category < 8/10 (16px legibility, craft, golden-set consistency, signature, distinctiveness). No-reference concepts: closest equivalent + absolute bar ≥ 8.5 all categories.
+- **Lean glyphs** (x, plus, minus, check, chevron, arrow, menu, dots, play, pause and similar lean-tier glyphs): signature and distinctiveness don't count; they must rank in the top 2 (median) and score ≥8.5 on legibility, craft and consistency. (2026-11-23)
 - Batch passes when every icon passes.
 - Fast-iteration infra (Phase 1): watch-mode rebuild+render of a batch < ~2s; judge feedback as `{icon, part, issue, fix}` tied to DSL named parts; feedback merged/deduped and weighted by judge agreement; per-round render history + diffs on review site; plateau detection → flag to user.
 
