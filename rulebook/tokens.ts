@@ -76,7 +76,7 @@ export const ui: GridTokens = {
   stroke: UI_STROKE,
   hairline: null,
   scale: 1,
-  keylines: { circle: 20, square: 18, portrait: [16, 20], landscape: [20, 16] },
+  keylines: { circle: 20, square: 18.25, portrait: [15.25, 20], landscape: [18.25, 15.25] },
   radii: { outer: 3, inner: 2, detail: 1 },
   minGap: 1.5,
   dot: 1.125,
@@ -95,7 +95,7 @@ export const display: GridTokens = {
   stroke: 2.5,
   hairline: 1.25,
   scale: 2,
-  keylines: { circle: 40, square: 36, portrait: [32, 40], landscape: [40, 32] },
+  keylines: { circle: 40, square: 36.5, portrait: [30.5, 40], landscape: [36.5, 30.5] },
   radii: {
     outer: ui.radii.outer * DISPLAY_RADIUS_FACTOR,
     inner: ui.radii.inner * DISPLAY_RADIUS_FACTOR,
@@ -143,6 +143,26 @@ export function hairlineAllowed(size: Size, tier: Tier): boolean {
 export const optical = {
   /** Circles flagged `overshoot` grow by this factor to read as large as flat-edged shapes. */
   overshoot: 1.04,
+  /**
+   * How far (UI units; ×scale at Display) ink of an `overshoot` element may enter the padding.
+   * Round and pointed ink reads smaller than flat ink of the same extent, so it may bleed.
+   */
+  bleed: 0.375,
+  /**
+   * The 16px pixel grid in UI units. At 16px one pixel is 1.5 units, so a 1.75 stroke whose
+   * centreline sits on `offset + k·step` (… 3.75, 5.25, …, 11.25, 12.75, …, 20.25) fills one
+   * whole pixel column/row; on 12.0 it smears over two half-grey ones. Axis-aligned strokes snap here.
+   */
+  pixelGrid: { step: 1.5, offset: 0.75 },
+  /**
+   * Ink density (geometric ink coverage of the 24 canvas, 0..1).
+   * - `neighbours`: an icon is compared with the median of its k golden neighbours of closest footprint.
+   * - `band`: allowed ratio to that median (lint warning outside it). Wide on purpose: a check and a
+   *   globe share a footprint but not a structure, so in-set density only flags 2× outliers. The real
+   *   calibration is `reference`, measured per concept in the golden gallery.
+   * - `reference`: target ratio to the median of Lucide / Phosphor / Tabler / Iconoir for the same concept.
+   */
+  density: { neighbours: 6, band: [0.5, 1.7], reference: [0.88, 1.15] },
 } as const;
 
 // ---------------------------------------------------------------------------
@@ -275,3 +295,19 @@ export const signatureVariants: readonly SignatureVariant[] = [
 export const signature: { readonly selected: SignatureVariant } = {
   selected: 'corner-tr',
 };
+
+// ---------------------------------------------------------------------------
+// Golden set: the icons rulebook v1 is judged by (notes in rulebook/golden.md).
+// Gallery order: objects & places, then actions & controls, then status.
+// ---------------------------------------------------------------------------
+
+export const goldenIds = [
+  'home', 'search', 'bell', 'chat', 'mail', 'user', 'calendar', 'clock', 'folder', 'file',
+  'image', 'bookmark', 'heart', 'star', 'gear', 'globe', 'map-pin', 'phone', 'credit-card', 'chart-bar',
+  'lock', 'lock-open', 'eye', 'eye-off', 'cloud', 'cloud-up', 'download', 'link', 'trash', 'copy',
+  'pencil', 'share', 'filter', 'sliders-horizontal', 'external-link', 'log-out', 'refresh', 'play', 'pause',
+  'x', 'check', 'plus', 'minus', 'chevron-right', 'arrow-right', 'menu', 'dots',
+  'info', 'triangle-alert', 'sparkles',
+] as const;
+
+export type GoldenId = (typeof goldenIds)[number];
