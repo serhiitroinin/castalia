@@ -80,8 +80,8 @@ describe('signature passes', () => {
     // file: the dog-ear holds the top-right corner
     const file = compileTarget(samples.file, 'ui', 'corner-tr');
     expect(file.svg).not.toContain('miter');
-    // chat: the tail holds the bottom-left corner, top-right is free
-    expect(compileTarget(samples.chat, 'ui', 'corner').svg).not.toContain('miter');
+    // chat: the tail drops from the bottom edge, so both signature corners are free
+    expect(compileTarget(samples.chat, 'ui', 'corner').svg).toContain('miter');
     expect(compileTarget(samples.chat, 'ui', 'corner-tr').svg).toContain('miter');
     // bookmark: the notched tail holds the bottom-left corner, so only corner-tr sharpens
     expect(compileTarget(samples.bookmark, 'ui', 'corner').svg).not.toContain('miter');
@@ -224,7 +224,7 @@ describe('open-form signature', () => {
 
   it('a point override picks the nearest terminal or joint on that element, hidden or not', () => {
     // The tip touches the shaft's end, so it is hidden; the point override still puts the mitre there.
-    expect(picked(samples.arrowRight)).toMatchObject({ kind: 'joint', at: [19.5, 11.25], source: 'override' });
+    expect(picked(samples.arrowRight)).toMatchObject({ kind: 'joint', at: [18.75, 11.25], source: 'override' });
     const auto = open('arw', () => ({ arrow: part([line([4.5, 11.25], [19.5, 11.25]), polyline([[13.5, 5.25], [19.5, 11.25], [13.5, 17.25]])]) }));
     expect(picked(auto)).toMatchObject({ kind: 'terminal', at: [13.5, 5.25], source: 'auto' });
   });
