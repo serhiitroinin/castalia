@@ -138,6 +138,7 @@
    ["^dots-six-vertical$", "grip-vertical"]
   ],
   "heroicons": [
+   ["^window$", "app-window"],
    ["^bars-3$", "menu"],
    ["^bars-2$", "menu"],
    ["^bars-4$", "menu"],
@@ -217,6 +218,7 @@
    ["^h(\\d)$", "heading"]
   ],
   "material": [
+   ["^window$", "app-window"],
    ["^arrow-back$", "arrow-left"],
    ["^arrow-forward$", "arrow-right"],
    ["^arrow-back-ios(-new)?$", "chevron-left"],
@@ -498,6 +500,7 @@
    ["^do-disturb(-on)?$", "ban"]
   ],
   "iconoir": [
+   ["^box-3d-", "cube-"],
    ["^nav-arrow-", "chevron-"],
    ["^bin$", "trash"],
    ["^xmark$", "x"],
@@ -548,6 +551,7 @@
    ["^data-transfer-both$", "arrow-up-down"]
   ],
   "remix": [
+   ["^window(-2)?$", "app-window"],
    ["^arrow-(up|down|left|right)-s$", "chevron-$1"],
    ["^arrow-(up|down|left|right)-double$", "chevrons-$1"],
    ["^arrow-drop-(up|down|left|right)$", "triangle-$1"],
@@ -771,6 +775,7 @@
    ["^activity-log$", "list"]
   ],
   "bootstrap": [
+   ["^window$", "app-window"],
    ["-fill$", ""],
    ["^x-(lg|square|circle|octagon|diamond)$", "x-$1"],
    ["^three-dots$", "dots"],
@@ -989,6 +994,7 @@
    ["^flag$", "flag"]
   ],
   "fluent": [
+   ["^window$", "app-window"],
    ["^navigation$", "menu"],
    ["^line-horizontal-3$", "menu"],
    ["^more-horizontal$", "dots"],
@@ -1379,6 +1385,7 @@
  },
  "concepts": {
   "_doc": "canonicalId -> aliases. Every alias (normalised the same way as library names) is merged into the canonical concept. Aliases become search tags.",
+  "refrigerator": ["fridge"],
   "x": ["close", "cancel", "dismiss", "x-mark", "cross", "times", "multiply"],
   "check": ["done", "tick", "checkmark", "ok", "confirm"],
   "check-check": ["done-all", "check-all", "checks"],

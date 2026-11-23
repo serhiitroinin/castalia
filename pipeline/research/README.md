@@ -50,6 +50,7 @@ Each raw name goes through these steps in order:
    - Fluent: `dismiss`→`x`, `navigation`→`menu`, `document-*`→`file-*`.
    - Hugeicons: `view`→`eye`, `arrow-*-01`→`chevron-*`.
    - Lucide: `delete`→`backspace`, because Lucide's `delete` is the backspace key.
+   - Heroicons, Material, Remix, Bootstrap, Fluent: `window`→`app-window`. Tabler's `window` is a house window and stays apart.
    - react-icons usage: module prefixes (`Bs`, `Md`, `MdOutline`, `Hi`, `Ri`, `Io`, …) are stripped first. The base library's rules then apply.
 3. **Phrase rewrites** (`phraseRewrite`). Multi-word phrases become one word: `question-mark`→`question`, `exclamation-point`→`exclamation`, `magnifying-glass`→`search`, `light-bulb`→`lightbulb`, `sign-out`→`log-out`, …
 4. **Style and size tokens** (`styleTokens`) are dropped: outline, outlined, filled, solid, duotone, twotone, simple, alt, lg, sm, mini, sharp, rounded, …
@@ -87,15 +88,16 @@ Each raw name goes through these steps in order:
 - **Generated id.** Otherwise the id comes from the representative member, which is the library listed first in `conceptIdPreference.order` (lucide > tabler > phosphor > …). Its token order is kept, so the name stays object-first.
 - **Modifier order.** Closed-vocabulary modifiers move to the end in the order `plus minus x check alert off lock search edit share sync up down left right`.
   - Arrows and chevrons keep their directions in place.
-- **No digits.** Digits are spelled out (`3d`→`three-d`, `2fa`→`two-factor`, `4k`→`uhd`).
+- **Digit-free member first.** The representative is the first member whose normalised name has no digit token, so `stars` beats Iconoir's `three-stars`.
+- **No digits, not even spelled out.** Known digit tokens get a word for what they mean (`3d`→`spatial`, `2d`→`flat`, `360`→`panorama`, `2fa`→`mfa`, `4k`→`uhd`, `1x`/`2x`→`single`/`double`). Iconoir's `box-3d-*` becomes `cube-*`. Any other digit is spelled out and the build writes a warning, so the concept gets a real name in `synonyms.json` → `concepts`. Search tags drop bare numbers (`door-01` adds no `door zero one` tag).
 
 ## Tiers (`source`)
 
 - `usage`: the concept is imported somewhere in `~/src`.
   - Lucide names are resolved through lucide-react's alias exports, so `AlertTriangle`, `TriangleAlert` and `Loader2`→`loader-circle` work.
   - react-icons `bs`/`md`/`hi`/`hi2`/`ri` use the matching library's rewrites. Other react-icons sets use the generic rules.
-- `consensus`: the concept appears in at least 5 of the 11 libraries.
-- `review`: the concept appears in 3–4 libraries and is unused.
+- `consensus`: the concept appears in at least 4 of the 11 libraries (`CORE_MIN_LIBS` in `lib/build.mjs`). It was 5 until 2026-11-23; Heroicons and Radix are small sets, so ≥5 undercounted common concepts.
+- `review`: the concept appears in exactly 3 libraries and is unused.
 - Anything else goes to `dropped.json` (`reason: "rare"`).
 
 ## Classification (`classify.mjs`)
@@ -104,11 +106,11 @@ Each raw name goes through these steps in order:
   1. The explicit override map, if it has an entry.
   2. Otherwise, regex rules on the first token, or on the second token when the first is a container shape (`circle-user` → users).
   3. Otherwise, a weighted vote over the library categories, mapped through `LIB_CATEGORY`. Generic buckets (actions, misc, design, devices) get less weight.
-- **tier:**
+- **tier:** `TIER_OVERRIDE` first, then:
   - `lean`: strokes-only heads (arrows, plus/minus, shapes, text formatting) with ≤3 tokens.
-  - `rich`: detailed real-world objects (vehicles, buildings, animals, instruments).
+  - `rich`: detailed real-world objects (vehicles, buildings, animals, instruments). `NOT_RICH_PREFIXES` (`map-pin`, `radio-button`) are exempt.
   - `standard`: everything else.
-- **solid:** a score, applied to core concepts only (threshold `SOLID_MIN`, default 2):
+- **solid:** `SOLID_OVERRIDE` first; otherwise a score, applied to core concepts only (threshold `SOLID_MIN`, default 2):
   - +2 if tabler ships a filled variant.
   - +2 for a head in `SOLID_HEADS` with only allowed modifiers.
   - +1 each for container + modifier, heavy usage, or presence in ≥9 libraries.

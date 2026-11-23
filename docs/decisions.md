@@ -40,7 +40,8 @@ Captured during the planning interview on 2026-11-23. Each line is a settled dec
 
 ## Research & list
 - Harvest metadata from ~11 libraries (Lucide, Tabler, Phosphor, Heroicons, Material Symbols, Iconoir, Remix, Radix, Bootstrap, Fluent, Hugeicons free), merge into concepts.
-- Tiers: (1) user's actual usage — ~486 distinct Lucide icons across 32 projects in ~/src; (2) consensus ≥5/11 libs; (3) 3–4/11 reviewed individually; (4) domain sources for packs; (5) gaps no library covers (esp. AI/dev).
+- Tiers: (1) user's actual usage — ~486 distinct Lucide icons across 32 projects in ~/src; (2) consensus ≥4/11 libs; (3) 3/11 reviewed individually; (4) domain sources for packs; (5) gaps no library covers (esp. AI/dev).
+- 2026-11-23: core cut-off lowered from ≥5/11 to ≥4/11 libs. Heroicons and Radix are small sets, so ≥5 undercounted common concepts.
 - Each concept: name, tags, category, tier, solid y/n, motion kind, source, reference renders.
 
 ## Naming

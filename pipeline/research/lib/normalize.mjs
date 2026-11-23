@@ -92,8 +92,9 @@ export function idFromTokens(tokens) {
 }
 
 const DIGIT_WORDS = { 0: 'zero', 1: 'one', 2: 'two', 3: 'three', 4: 'four', 5: 'five', 6: 'six', 7: 'seven', 8: 'eight', 9: 'nine' };
-const DIGIT_IDS = { '2fa': 'two-factor', '3d': 'three-d', '2d': 'two-d', '4k': 'uhd', '8k': 'uhd-eight-k', '360': 'three-sixty', '24h': 'twenty-four-hours', '1x': 'scale-one', '2x': 'scale-two', '5g': 'five-g', '4g': 'four-g', '3g': 'three-g' };
-/** Castalia ids carry no digits: spell them out. */
+// Digit tokens get a word that names the thing, not the number ("3d" is spatial, not "three-d").
+const DIGIT_IDS = { '2fa': 'mfa', '3d': 'spatial', '2d': 'flat', '4k': 'uhd', '8k': 'uhd-plus', '360': 'panorama', '24h': 'all-day', '1x': 'single', '2x': 'double', '5g': 'cellular-fast', '4g': 'cellular', '3g': 'cellular-slow' };
+/** Castalia ids carry no digits: known tokens get a meaningful word, anything else is spelled out (and flagged by the build). */
 export function dedigit(id) {
   return id
     .split('-')

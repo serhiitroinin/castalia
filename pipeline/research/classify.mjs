@@ -94,6 +94,22 @@ export const CATEGORY_OVERRIDE = {
   power: 'devices', 'log-in': 'navigation', 'log-out': 'navigation', 'external-link': 'navigation', crosshair: 'design',
   pipette: 'design', palette: 'design', brush: 'design', 'swatch-book': 'design', ban: 'status', 'circle-dot': 'status',
   calculator: 'finance',
+  library: 'files', 'shield-settings': 'security', 'solar-panel': 'devices', 'swipe-up': 'users', 'swipe-down': 'users',
+  'swipe-left': 'users', 'swipe-right': 'users', garage: 'buildings', factory: 'buildings', door: 'buildings', 'door-closed': 'buildings',
+  'door-open': 'buildings', oven: 'home', microwave: 'home', refrigerator: 'home', 'washing-machine': 'home', slideshow: 'media',
+  pi: 'math', 'cable-car': 'transport', caravan: 'transport', axe: 'tools', basketball: 'sports', football: 'sports', piano: 'media',
+  sunglasses: 'misc', flashlight: 'tools', 'flashlight-off': 'tools', 'lightbulb-off': 'misc', opacity: 'design', shadow: 'design',
+  'paint-roller': 'design', outlet: 'devices', wheelchair: 'health', 'wave-square': 'media', 'radio-button': 'status', podium: 'status',
+  cursor: 'design', church: 'buildings', mosque: 'buildings', armchair: 'home', atom: 'science', flask: 'science',
+  'test-tube': 'science', 'test-tube-diagonal': 'science', 'zap-off': 'weather', 'cloud-upload': 'actions', 'cloud-download': 'actions',
+};
+// Explicit tier overrides by id (the head-based rule misfires on these).
+export const TIER_OVERRIDE = {
+  'radio-button': 'lean', 'shield-settings': 'standard', 'circle-dollar': 'standard',
+};
+// Explicit solid overrides by id (true/false beats the score).
+export const SOLID_OVERRIDE = {
+  'swipe-up': false, 'swipe-down': false, 'swipe-left': false, 'swipe-right': false,
 };
 
 // Tier: lean = simplest strokes (arrows, plus/minus, shapes), rich = detailed real-world objects.
@@ -110,9 +126,12 @@ export const RICH_HEADS = new Set(['car', 'bus', 'train', 'truck', 'plane', 'shi
   'cookie', 'croissant', 'sandwich', 'burger', 'coffee', 'wine', 'beer', 'martini', 'chef', 'cooking', 'piano', 'guitar', 'drum',
   'trophy', 'medal', 'crown', 'gem', 'gift', 'cassette', 'radio', 'tv', 'projector', 'router', 'server', 'satellite', 'telescope',
   'flask', 'atom', 'dna', 'brain', 'bot', 'keyboard', 'piggy', 'wallet', 'briefcase', 'backpack', 'luggage', 'shirt', 'glasses',
-  'umbrella', 'anchor', 'compass', 'map', 'globe', 'hourglass', 'alarm', 'watch', 'lamp', 'sofa', 'bed', 'bath', 'toilet', 'shower',
+  'umbrella', 'anchor', 'compass', 'map', 'hourglass', 'alarm', 'watch', 'lamp', 'sofa', 'bed', 'bath', 'toilet', 'shower',
   'washing', 'refrigerator', 'microwave', 'oven', 'cooking', 'fuel', 'tractor', 'forklift', 'graduation', 'dumbbell', 'bike',
-  'volleyball', 'football', 'basketball', 'baseball', 'tennis', 'golf', 'swords', 'sword', 'shield', 'castle', 'ghost', 'skull']);
+  'volleyball', 'football', 'basketball', 'baseball', 'tennis', 'golf', 'swords', 'sword', 'castle', 'ghost', 'skull']);
+
+// Two-token prefixes that stay out of `rich` even though their head is in RICH_HEADS.
+export const NOT_RICH_PREFIXES = new Set(['map-pin', 'radio-button']);
 
 // Solid companions: icons whose filled form reads as "active/selected" (nav, toggles, status, favourites).
 export const SOLID_HEADS = new Set(['home', 'user', 'users', 'settings', 'bell', 'heart', 'star', 'bookmark', 'mail', 'message', 'messages',
