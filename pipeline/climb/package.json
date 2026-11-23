@@ -1,0 +1,31 @@
+{
+  "name": "@castalia/climb",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Hill-climbing loop: L1 metrics, blind judge packets, verdict ingest, pass rule, briefs, review page.",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" }
+  },
+  "bin": { "castalia-climb": "./dist/cli.js" },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.test.json",
+    "test": "vitest run",
+    "climb": "node dist/cli.js"
+  },
+  "dependencies": {
+    "@castalia/compiler": "workspace:*",
+    "@castalia/dsl": "workspace:*",
+    "@castalia/lint": "workspace:*",
+    "@castalia/render": "workspace:*",
+    "@castalia/rulebook": "workspace:*",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.5",
+    "typescript": "7.0.2",
+    "vitest": "5.1.1"
+  }
+}

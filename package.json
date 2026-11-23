@@ -12,6 +12,7 @@
     "lint": "turbo run lint",
     "typecheck": "turbo run typecheck",
     "dev": "pnpm --filter @castalia/render dev",
-    "bakeoff": "pnpm --filter @castalia/render... build && pnpm --filter @castalia/render bakeoff"
+    "bakeoff": "pnpm --filter @castalia/render... build && pnpm --filter @castalia/render bakeoff",
+    "climb": "pnpm -s --filter @castalia/climb... build && node pipeline/climb/dist/cli.js"
   }
 }
