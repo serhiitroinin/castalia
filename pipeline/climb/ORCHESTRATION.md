@@ -1,0 +1,104 @@
+# Climb orchestration
+
+This file is for the agent that runs the hill-climbing loop (see docs/decisions.md, "Hill-climbing" and "Batches, judging & pass criterion"). The CLI makes packets and does the arithmetic. You dispatch judges and implementers. Nothing here calls a model API.
+
+Run commands from the repo root: `pnpm climb <cmd> …`. It builds `@castalia/climb` and its dependencies first. Everything is written under `pipeline/climb/.runs/<batch>/` (gitignored). Reference SVGs are cached in `pipeline/climb/.cache/refs/`.
+
+## Judges
+
+| level | judges | when | passes if |
+| --- | --- | --- | --- |
+| L1 | the CLI (lint + pixel metrics) | every `prepare` | no lint error, no 16px collision, optical centre ≤ 1px, ink 0.55–1.8× golden neighbours, not a near-copy of a reference |
+| L2 | 1 fast judge: Claude Opus 5.5 | every round | every category ≥ 8 → `l2-pass` (ready for the council) |
+| L3 | council of 3: Opus 5.5, Codex (GPT), Muse Wonder | once an icon is `l2-pass`, or every round if you prefer | see "Pass rule" |
+
+Use the same judge ids every round (`opus`, `codex`, `muse` for L3; `opus-fast` for L2). Ranks, deltas and disagreement flags are keyed by judge id.
+
+## One round
+
+```
+R=$(next round)        # prepare prints it
+1. pnpm climb prepare --batch B --icons home,chat,…   # first round only; later rounds omit --icons
+   pnpm climb prepare --batch B --level l2            # rounds ≥ 2 (new round from the current icons/*.ts)
+2. dispatch the L2 judge on .runs/B/round-RR/l2/packet → verdict JSON
+3. pnpm climb ingest --batch B --round R --judge opus-fast --file <verdict.json>
+4. pnpm climb score  --batch B --round R --level l2
+5. pnpm climb prepare --batch B --level l3            # same round, arenas for icons that passed L1
+6. dispatch 3 judges in parallel on .runs/B/round-RR/l3/packet → 3 verdict files
+7. pnpm climb ingest --batch B --round R --judge opus  --file …
+   pnpm climb ingest --batch B --round R --judge codex --file …
+   pnpm climb ingest --batch B --round R --judge muse  --file …
+8. pnpm climb score --batch B --round R               # → l3/report.md, l3/feedback.json, briefs/*.md
+9. read the "Flags for the user" section of the report; surface plateaus and disagreements to the user
+10. for every briefs/<icon>.md: dispatch one implementer agent with the brief (one icon per agent)
+11. pnpm climb history --batch B                      # trajectory + .runs/B/review.html
+12. repeat from 1 until score prints BATCH PASSES, or a plateau needs the user
+```
+
+You can skip L3 for icons still failing L2, but the CLI arenas every icon that passed L1. That is cheap, and it shows how far behind the references an icon is. A round is scored at L3 as soon as `l3/key.json` exists. Pass `--level l2` to score the L2 verdict.
+
+If a judge's verdict fails validation, `ingest` exits with code 2 and lists every problem. Send the judge those messages and ask for a corrected file. Do not fix verdicts by hand.
+
+## Keeping judges blind
+
+- **Hand a judge only the `packet/` folder.** Copy it first: `cp -R .runs/B/round-RR/l3/packet "$TMPDIR/judge-opus-RR"`. Give the judge that path and an output path outside it.
+- **Never pass these to a judge:** `l3/key.json`, `l2/manifest.json`, `meta.json`, `l1.json`, `renders/`, `report.md`, `feedback.json`, earlier verdicts, or anything in `.cache/refs/`.
+- **Never name a library** (Lucide, Phosphor, Tabler, Material, Iconoir, Castalia) or say which entry is ours, either in your dispatch message or in a follow-up.
+- **Do not tell a judge the round number, previous scores, or what other judges said.** Each judge starts fresh every round. A new round reshuffles the letters.
+- If a judge asks which entry is ours, answer "it doesn't matter for the verdict".
+
+## Judge instructions (paste as-is)
+
+L2 and L3 use the same text. Fill in the two paths:
+
+> You are a judge. Everything you need is in the folder `<PACKET_DIR>`. Read `prompt.md` there and follow it exactly. Look at every PNG it lists, at real size as well as zoomed. Write your verdict as a single JSON object to `<OUTPUT_FILE>`, validating against `schema.json` in the same folder. Do not read any other files or folders, and do not search the web. Reply with only the output path when done.
+
+Codex: run it with the packet as its working directory and image input enabled. Muse Wonder: attach the PNGs plus `prompt.md` and `schema.json`, then save the JSON it returns to the output file.
+
+## Implementer instructions (paste with the brief)
+
+> Improve one icon. Your brief is below. Edit only the construction file it names. Do not edit the rulebook, the compiler or other icons. Before you finish, run the L1 check from the brief until it says ok. Then report, one line per feedback item, what you changed or why you skipped it.
+>
+> <contents of briefs/<icon>.md>
+
+Implementers may read `report.md`, but must not see `key.json` or raw verdicts. Those tell them which library beat them, and that invites copying. L1 fails near-copies anyway.
+
+## Pass rule (computed by `score`)
+
+For each icon, at L3 with 3 expected judges (`--judges N` to change):
+
+- **median rank = 1**, and
+- **at least 2/3 of the expected judges rank ours first**, and
+- **every category median across judges ≥ 8**. The categories are `legibility16`, `craft`, `consistency`, `signature` and `distinctiveness`.
+- **No reference** (no arena library maps the concept; `noReference` in key.json): rank is ignored and every category median must be ≥ 8.5.
+- **Closest equivalent** (references come from `concept-aliases.json` `equivalents`): the rank rule and ≥ 8.5 both apply. `renames` (e.g. `chat` → `message-square`) are the same concept and use the normal bar.
+- **Fewer verdicts than expected:** the status is `pending`, never pass.
+- The batch passes when every icon passes. An icon that fails L1 counts as not passing.
+
+`score` = the mean of the category medians. The report shows it with Δ against the same level in the previous round.
+
+## Plateau
+
+An icon has plateaued when it has more than 3 scored rounds and the best score of the last 3 beats the best before them by less than 0.25. Thresholds are in `src/config.ts` (`plateauRule`). A plateau is flagged in the report and in `review.html`. Stop dispatching implementers for that icon and ask the user. Usually the metaphor or the construction needs a rethink, not another polish pass.
+
+Other flags to pass on: judge disagreement (rank spread ≥ 3 or a category spread ≥ 3), and feedback on part names the construction does not have. That feedback is kept under `general`, and the judge's wording is preserved.
+
+## Files
+
+```
+.runs/<batch>/
+  batch.json                 icon ids → construction files
+  review.html                written by `history`: self-contained, open in a browser
+  round-NN/
+    meta.json  l1.json  renders/<id>.svg, <id>@<px>-<theme>.png
+    l2/packet/{prompt.md, schema.json, sheet-NN.png}    ← judge sees only this
+    l2/manifest.json  l2/{score.json, feedback.json, report.md}
+    l3/packet/{prompt.md, schema.json, arena-<id>.png}  ← judge sees only this
+    l3/key.json        l3/{score.json, feedback.json, report.md}
+    verdicts/<level>/<judge>.raw.json, <judge>.json     raw + unblinded
+    briefs/<icon>.md    one per non-passing icon, from the last scored level
+```
+
+## Dry run / testing
+
+`pnpm climb fake-verdicts --batch B --round R --level l3 --out <dir>` writes synthetic verdicts for `fake-a`, `fake-b` and `fake-c`. They are generated **from the key**, so they are not blind and must never stand in for a judge. They exist only to exercise the pipeline.
