@@ -1,0 +1,1771 @@
+[
+  {
+    "id": "coffee:cone-dripper",
+    "pack": "coffee",
+    "category": "brew-method",
+    "tags": [
+      "v60",
+      "hario",
+      "pour",
+      "over",
+      "cone"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Conical dripper with spiral ribs and single large hole, side handle; 60-degree flare distinguishes from Kalita.",
+    "refs": [
+      "https://www.hario-usa.com/",
+      "https://www.chemexcoffeemaker.com/",
+      "https://aeropress.com/",
+      "https://www.kalita.co.jp/",
+      "https://origami-coffee.com/",
+      "https://www.bialetti.com/",
+      "https://www.baristahustle.com/"
+    ]
+  },
+  {
+    "id": "coffee:chemex",
+    "pack": "coffee",
+    "category": "brew-method",
+    "tags": [
+      "chemex",
+      "hourglass",
+      "carafe"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Hourglass flask with wooden collar band and leather tie; generic name kept as category term.",
+    "refs": [
+      "https://www.hario-usa.com/",
+      "https://www.chemexcoffeemaker.com/",
+      "https://aeropress.com/",
+      "https://www.kalita.co.jp/",
+      "https://origami-coffee.com/",
+      "https://www.bialetti.com/",
+      "https://www.baristahustle.com/"
+    ]
+  },
+  {
+    "id": "coffee:aeropress",
+    "pack": "coffee",
+    "category": "brew-method",
+    "tags": [
+      "aeropress",
+      "plunger"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Cylindrical chamber with plunger and hex/round cap seated on a mug.",
+    "refs": [
+      "https://www.hario-usa.com/",
+      "https://www.chemexcoffeemaker.com/",
+      "https://aeropress.com/",
+      "https://www.kalita.co.jp/",
+      "https://origami-coffee.com/",
+      "https://www.bialetti.com/",
+      "https://www.baristahustle.com/"
+    ]
+  },
+  {
+    "id": "coffee:french-press",
+    "pack": "coffee",
+    "category": "brew-method",
+    "tags": [
+      "cafetiere",
+      "plunger",
+      "pot"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Glass cylinder with frame, plunger rod knob and mesh line.",
+    "refs": [
+      "https://www.hario-usa.com/",
+      "https://www.chemexcoffeemaker.com/",
+      "https://aeropress.com/",
+      "https://www.kalita.co.jp/",
+      "https://origami-coffee.com/",
+      "https://www.bialetti.com/",
+      "https://www.baristahustle.com/"
+    ]
+  },
+  {
+    "id": "coffee:moka-pot",
+    "pack": "coffee",
+    "category": "brew-method",
+    "tags": [
+      "stovetop",
+      "espresso",
+      "bialetti"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Octagonal waisted pot with lid knob and handle.",
+    "refs": [
+      "https://www.hario-usa.com/",
+      "https://www.chemexcoffeemaker.com/",
+      "https://aeropress.com/",
+      "https://www.kalita.co.jp/",
+      "https://origami-coffee.com/",
+      "https://www.bialetti.com/",
+      "https://www.baristahustle.com/"
+    ]
+  },
+  {
+    "id": "coffee:espresso-machine",
+    "pack": "coffee",
+    "category": "brew-method",
+    "tags": [
+      "espresso",
+      "machine"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Machine body with group head, portafilter handle and cup below.",
+    "refs": [
+      "https://www.hario-usa.com/",
+      "https://www.chemexcoffeemaker.com/",
+      "https://aeropress.com/",
+      "https://www.kalita.co.jp/",
+      "https://origami-coffee.com/",
+      "https://www.bialetti.com/",
+      "https://www.baristahustle.com/"
+    ]
+  },
+  {
+    "id": "coffee:siphon",
+    "pack": "coffee",
+    "category": "brew-method",
+    "tags": [
+      "vacuum",
+      "pot",
+      "syphon"
+    ],
+    "tier": "rich",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Upper globe with tube into lower bulb over burner flame.",
+    "refs": [
+      "https://www.hario-usa.com/",
+      "https://www.chemexcoffeemaker.com/",
+      "https://aeropress.com/",
+      "https://www.kalita.co.jp/",
+      "https://origami-coffee.com/",
+      "https://www.bialetti.com/",
+      "https://www.baristahustle.com/"
+    ]
+  },
+  {
+    "id": "coffee:cold-brew",
+    "pack": "coffee",
+    "category": "brew-method",
+    "tags": [
+      "cold",
+      "brew",
+      "immersion"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Jar with snowflake and filter bag.",
+    "refs": [
+      "https://www.hario-usa.com/",
+      "https://www.chemexcoffeemaker.com/",
+      "https://aeropress.com/",
+      "https://www.kalita.co.jp/",
+      "https://origami-coffee.com/",
+      "https://www.bialetti.com/",
+      "https://www.baristahustle.com/"
+    ]
+  },
+  {
+    "id": "coffee:flat-bottom-dripper",
+    "pack": "coffee",
+    "category": "brew-method",
+    "tags": [
+      "kalita",
+      "wave",
+      "flat",
+      "bed"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Wide dripper with wavy fluted filter and flat base with three holes.",
+    "refs": [
+      "https://www.hario-usa.com/",
+      "https://www.chemexcoffeemaker.com/",
+      "https://aeropress.com/",
+      "https://www.kalita.co.jp/",
+      "https://origami-coffee.com/",
+      "https://www.bialetti.com/",
+      "https://www.baristahustle.com/"
+    ]
+  },
+  {
+    "id": "coffee:origami-dripper",
+    "pack": "coffee",
+    "category": "brew-method",
+    "tags": [
+      "origami",
+      "fluted"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Dripper with deep vertical pleats (zigzag rim).",
+    "refs": [
+      "https://www.hario-usa.com/",
+      "https://www.chemexcoffeemaker.com/",
+      "https://aeropress.com/",
+      "https://www.kalita.co.jp/",
+      "https://origami-coffee.com/",
+      "https://www.bialetti.com/",
+      "https://www.baristahustle.com/"
+    ]
+  },
+  {
+    "id": "coffee:immersion-dripper",
+    "pack": "coffee",
+    "category": "brew-method",
+    "tags": [
+      "clever",
+      "dripper",
+      "valve"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Cone dripper with base valve and drip stopper resting on mug.",
+    "refs": [
+      "https://www.hario-usa.com/",
+      "https://www.chemexcoffeemaker.com/",
+      "https://aeropress.com/",
+      "https://www.kalita.co.jp/",
+      "https://origami-coffee.com/",
+      "https://www.bialetti.com/",
+      "https://www.baristahustle.com/"
+    ]
+  },
+  {
+    "id": "coffee:pour-over",
+    "pack": "coffee",
+    "category": "brew-method",
+    "tags": [
+      "pour",
+      "over",
+      "drip"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "loop",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Kettle spout pouring into dripper over carafe; the act of pour-over.",
+    "refs": [
+      "https://www.hario-usa.com/",
+      "https://www.chemexcoffeemaker.com/",
+      "https://aeropress.com/",
+      "https://www.kalita.co.jp/",
+      "https://origami-coffee.com/",
+      "https://www.bialetti.com/",
+      "https://www.baristahustle.com/"
+    ]
+  },
+  {
+    "id": "coffee:batch-brewer",
+    "pack": "coffee",
+    "category": "brew-method",
+    "tags": [
+      "drip",
+      "machine",
+      "filter",
+      "coffee"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Machine with shower head, basket and carafe on plate.",
+    "refs": [
+      "https://www.hario-usa.com/",
+      "https://www.chemexcoffeemaker.com/",
+      "https://aeropress.com/",
+      "https://www.kalita.co.jp/",
+      "https://origami-coffee.com/",
+      "https://www.bialetti.com/",
+      "https://www.baristahustle.com/"
+    ]
+  },
+  {
+    "id": "coffee:turkish-coffee",
+    "pack": "coffee",
+    "category": "brew-method",
+    "tags": [
+      "cezve",
+      "ibrik"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Long-handled cezve with foam crown.",
+    "refs": [
+      "https://www.hario-usa.com/",
+      "https://www.chemexcoffeemaker.com/",
+      "https://aeropress.com/",
+      "https://www.kalita.co.jp/",
+      "https://origami-coffee.com/",
+      "https://www.bialetti.com/",
+      "https://www.baristahustle.com/"
+    ]
+  },
+  {
+    "id": "coffee:vietnamese-phin",
+    "pack": "coffee",
+    "category": "brew-method",
+    "tags": [
+      "phin",
+      "filter"
+    ],
+    "tier": "rich",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Small metal phin sitting on glass.",
+    "refs": [
+      "https://www.hario-usa.com/",
+      "https://www.chemexcoffeemaker.com/",
+      "https://aeropress.com/",
+      "https://www.kalita.co.jp/",
+      "https://origami-coffee.com/",
+      "https://www.bialetti.com/",
+      "https://www.baristahustle.com/"
+    ]
+  },
+  {
+    "id": "coffee:drip-bag",
+    "pack": "coffee",
+    "category": "brew-method",
+    "tags": [
+      "single",
+      "serve",
+      "drip",
+      "bag"
+    ],
+    "tier": "lean",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Paper bag hooked onto cup rim.",
+    "refs": [
+      "https://www.hario-usa.com/",
+      "https://www.chemexcoffeemaker.com/",
+      "https://aeropress.com/",
+      "https://www.kalita.co.jp/",
+      "https://origami-coffee.com/",
+      "https://www.bialetti.com/",
+      "https://www.baristahustle.com/"
+    ]
+  },
+  {
+    "id": "coffee:burr-grinder",
+    "pack": "coffee",
+    "category": "equipment",
+    "tags": [
+      "grinder",
+      "electric",
+      "burr"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Electric grinder with bean hopper and catch cup.",
+    "refs": [
+      "https://fellowproducts.com/",
+      "https://www.baristahustle.com/",
+      "https://www.comandante.eu/"
+    ]
+  },
+  {
+    "id": "coffee:hand-grinder",
+    "pack": "coffee",
+    "category": "equipment",
+    "tags": [
+      "manual",
+      "grinder",
+      "crank"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Cylinder with side crank arm and knob.",
+    "refs": [
+      "https://fellowproducts.com/",
+      "https://www.baristahustle.com/",
+      "https://www.comandante.eu/"
+    ]
+  },
+  {
+    "id": "coffee:gooseneck-kettle",
+    "pack": "coffee",
+    "category": "equipment",
+    "tags": [
+      "pour",
+      "kettle"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "hover",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Kettle with swan-neck spout and thermometer dial on lid; must not read as teapot.",
+    "refs": [
+      "https://fellowproducts.com/",
+      "https://www.baristahustle.com/",
+      "https://www.comandante.eu/"
+    ]
+  },
+  {
+    "id": "coffee:kettle",
+    "pack": "coffee",
+    "category": "equipment",
+    "tags": [
+      "electric",
+      "kettle"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Electric kettle on base.",
+    "refs": [
+      "https://fellowproducts.com/",
+      "https://www.baristahustle.com/",
+      "https://www.comandante.eu/"
+    ]
+  },
+  {
+    "id": "coffee:coffee-scale",
+    "pack": "coffee",
+    "category": "equipment",
+    "tags": [
+      "brew",
+      "scale",
+      "timer"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Flat scale with display showing timer and grams dots.",
+    "refs": [
+      "https://fellowproducts.com/",
+      "https://www.baristahustle.com/",
+      "https://www.comandante.eu/"
+    ]
+  },
+  {
+    "id": "coffee:thermometer-probe",
+    "pack": "coffee",
+    "category": "equipment",
+    "tags": [
+      "milk",
+      "thermometer"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Probe with dial clipped to pitcher rim.",
+    "refs": [
+      "https://fellowproducts.com/",
+      "https://www.baristahustle.com/",
+      "https://www.comandante.eu/"
+    ]
+  },
+  {
+    "id": "coffee:filter-paper",
+    "pack": "coffee",
+    "category": "equipment",
+    "tags": [
+      "paper",
+      "filter",
+      "cone"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Folded cone filter with crimped seam.",
+    "refs": [
+      "https://fellowproducts.com/",
+      "https://www.baristahustle.com/",
+      "https://www.comandante.eu/"
+    ]
+  },
+  {
+    "id": "coffee:tamper",
+    "pack": "coffee",
+    "category": "equipment",
+    "tags": [
+      "espresso",
+      "tamp"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Flat base puck with handle.",
+    "refs": [
+      "https://fellowproducts.com/",
+      "https://www.baristahustle.com/",
+      "https://www.comandante.eu/"
+    ]
+  },
+  {
+    "id": "coffee:portafilter",
+    "pack": "coffee",
+    "category": "equipment",
+    "tags": [
+      "group",
+      "handle"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Basket with long handle and two spouts.",
+    "refs": [
+      "https://fellowproducts.com/",
+      "https://www.baristahustle.com/",
+      "https://www.comandante.eu/"
+    ]
+  },
+  {
+    "id": "coffee:distribution-tool",
+    "pack": "coffee",
+    "category": "equipment",
+    "tags": [
+      "leveler",
+      "ocd"
+    ],
+    "tier": "rich",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Puck with angled vanes from top.",
+    "refs": [
+      "https://fellowproducts.com/",
+      "https://www.baristahustle.com/",
+      "https://www.comandante.eu/"
+    ]
+  },
+  {
+    "id": "coffee:wdt-tool",
+    "pack": "coffee",
+    "category": "equipment",
+    "tags": [
+      "weiss",
+      "distribution",
+      "needles"
+    ],
+    "tier": "rich",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Handle with fine parallel needles.",
+    "refs": [
+      "https://fellowproducts.com/",
+      "https://www.baristahustle.com/",
+      "https://www.comandante.eu/"
+    ]
+  },
+  {
+    "id": "coffee:milk-pitcher",
+    "pack": "coffee",
+    "category": "equipment",
+    "tags": [
+      "steaming",
+      "jug"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Pitcher with pointed spout and handle.",
+    "refs": [
+      "https://fellowproducts.com/",
+      "https://www.baristahustle.com/",
+      "https://www.comandante.eu/"
+    ]
+  },
+  {
+    "id": "coffee:knock-box",
+    "pack": "coffee",
+    "category": "equipment",
+    "tags": [
+      "dump",
+      "box"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Box with central bar and puck falling.",
+    "refs": [
+      "https://fellowproducts.com/",
+      "https://www.baristahustle.com/",
+      "https://www.comandante.eu/"
+    ]
+  },
+  {
+    "id": "coffee:dosing-cup",
+    "pack": "coffee",
+    "category": "equipment",
+    "tags": [
+      "dosing",
+      "cup"
+    ],
+    "tier": "lean",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Small cup with funnel.",
+    "refs": [
+      "https://fellowproducts.com/",
+      "https://www.baristahustle.com/",
+      "https://www.comandante.eu/"
+    ]
+  },
+  {
+    "id": "coffee:refractometer",
+    "pack": "coffee",
+    "category": "equipment",
+    "tags": [
+      "tds",
+      "meter"
+    ],
+    "tier": "rich",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Handheld meter with prism well and drop.",
+    "refs": [
+      "https://fellowproducts.com/",
+      "https://www.baristahustle.com/",
+      "https://www.comandante.eu/"
+    ]
+  },
+  {
+    "id": "coffee:carafe",
+    "pack": "coffee",
+    "category": "equipment",
+    "tags": [
+      "server",
+      "jug"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Glass server with handle.",
+    "refs": [
+      "https://fellowproducts.com/",
+      "https://www.baristahustle.com/",
+      "https://www.comandante.eu/"
+    ]
+  },
+  {
+    "id": "coffee:mug",
+    "pack": "coffee",
+    "category": "equipment",
+    "tags": [
+      "cup"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Mug with handle.",
+    "refs": [
+      "https://fellowproducts.com/",
+      "https://www.baristahustle.com/",
+      "https://www.comandante.eu/"
+    ]
+  },
+  {
+    "id": "coffee:steam-wand",
+    "pack": "coffee",
+    "category": "equipment",
+    "tags": [
+      "steam",
+      "milk"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "loop",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Angled wand with steam puffs.",
+    "refs": [
+      "https://fellowproducts.com/",
+      "https://www.baristahustle.com/",
+      "https://www.comandante.eu/"
+    ]
+  },
+  {
+    "id": "coffee:coffee-bag",
+    "pack": "coffee",
+    "category": "equipment",
+    "tags": [
+      "beans",
+      "bag",
+      "valve"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Bag with one-way valve circle and label.",
+    "refs": [
+      "https://fellowproducts.com/",
+      "https://www.baristahustle.com/",
+      "https://www.comandante.eu/"
+    ]
+  },
+  {
+    "id": "coffee:bean-canister",
+    "pack": "coffee",
+    "category": "equipment",
+    "tags": [
+      "storage",
+      "vacuum"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Canister with plunger lid.",
+    "refs": [
+      "https://fellowproducts.com/",
+      "https://www.baristahustle.com/",
+      "https://www.comandante.eu/"
+    ]
+  },
+  {
+    "id": "coffee:coffee-bean",
+    "pack": "coffee",
+    "category": "bean",
+    "tags": [
+      "bean"
+    ],
+    "tier": "standard",
+    "solid": true,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Oval bean with S-crease.",
+    "refs": [
+      "https://sca.coffee/research/coffee-standards",
+      "https://www.ncausa.org/About-Coffee/Coffee-Roasts-Guide",
+      "https://www.baristahustle.com/"
+    ]
+  },
+  {
+    "id": "coffee:green-bean",
+    "pack": "coffee",
+    "category": "bean",
+    "tags": [
+      "unroasted",
+      "green",
+      "coffee"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Bean with leaf.",
+    "refs": [
+      "https://sca.coffee/research/coffee-standards",
+      "https://www.ncausa.org/About-Coffee/Coffee-Roasts-Guide",
+      "https://www.baristahustle.com/"
+    ]
+  },
+  {
+    "id": "coffee:roast-light",
+    "pack": "coffee",
+    "category": "bean",
+    "tags": [
+      "light",
+      "roast"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": "coffee:roast-medium",
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Bean with one filled dot of three.",
+    "refs": [
+      "https://sca.coffee/research/coffee-standards",
+      "https://www.ncausa.org/About-Coffee/Coffee-Roasts-Guide",
+      "https://www.baristahustle.com/"
+    ]
+  },
+  {
+    "id": "coffee:roast-medium",
+    "pack": "coffee",
+    "category": "bean",
+    "tags": [
+      "medium",
+      "roast"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Bean with two filled dots.",
+    "refs": [
+      "https://sca.coffee/research/coffee-standards",
+      "https://www.ncausa.org/About-Coffee/Coffee-Roasts-Guide",
+      "https://www.baristahustle.com/"
+    ]
+  },
+  {
+    "id": "coffee:roast-dark",
+    "pack": "coffee",
+    "category": "bean",
+    "tags": [
+      "dark",
+      "roast"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": "coffee:roast-medium",
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Bean with three filled dots.",
+    "refs": [
+      "https://sca.coffee/research/coffee-standards",
+      "https://www.ncausa.org/About-Coffee/Coffee-Roasts-Guide",
+      "https://www.baristahustle.com/"
+    ]
+  },
+  {
+    "id": "coffee:roast-date",
+    "pack": "coffee",
+    "category": "bean",
+    "tags": [
+      "roasted",
+      "on",
+      "freshness"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Bean with calendar.",
+    "refs": [
+      "https://sca.coffee/research/coffee-standards",
+      "https://www.ncausa.org/About-Coffee/Coffee-Roasts-Guide",
+      "https://www.baristahustle.com/"
+    ]
+  },
+  {
+    "id": "coffee:origin",
+    "pack": "coffee",
+    "category": "bean",
+    "tags": [
+      "single",
+      "origin",
+      "farm"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Bean on a pin.",
+    "refs": [
+      "https://sca.coffee/research/coffee-standards",
+      "https://www.ncausa.org/About-Coffee/Coffee-Roasts-Guide",
+      "https://www.baristahustle.com/"
+    ]
+  },
+  {
+    "id": "coffee:coffee-cherry",
+    "pack": "coffee",
+    "category": "bean",
+    "tags": [
+      "cherry",
+      "fruit"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Two round cherries on stem with leaf.",
+    "refs": [
+      "https://sca.coffee/research/coffee-standards",
+      "https://www.ncausa.org/About-Coffee/Coffee-Roasts-Guide",
+      "https://www.baristahustle.com/"
+    ]
+  },
+  {
+    "id": "coffee:coffee-plant",
+    "pack": "coffee",
+    "category": "bean",
+    "tags": [
+      "plant",
+      "arabica"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Branch with leaves and cherries.",
+    "refs": [
+      "https://sca.coffee/research/coffee-standards",
+      "https://www.ncausa.org/About-Coffee/Coffee-Roasts-Guide",
+      "https://www.baristahustle.com/"
+    ]
+  },
+  {
+    "id": "coffee:process-washed",
+    "pack": "coffee",
+    "category": "process",
+    "tags": [
+      "washed",
+      "wet",
+      "process"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Bean with water droplets.",
+    "refs": [
+      "https://sca.coffee/sca-news/25/issue-13/processing-methods",
+      "https://perfectdailygrind.com/2017/09/coffee-processing-washed-natural-honey/"
+    ]
+  },
+  {
+    "id": "coffee:process-natural",
+    "pack": "coffee",
+    "category": "process",
+    "tags": [
+      "natural",
+      "dry",
+      "process"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Cherry with sun.",
+    "refs": [
+      "https://sca.coffee/sca-news/25/issue-13/processing-methods",
+      "https://perfectdailygrind.com/2017/09/coffee-processing-washed-natural-honey/"
+    ]
+  },
+  {
+    "id": "coffee:process-honey",
+    "pack": "coffee",
+    "category": "process",
+    "tags": [
+      "honey",
+      "pulped",
+      "natural"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Bean with honey drip.",
+    "refs": [
+      "https://sca.coffee/sca-news/25/issue-13/processing-methods",
+      "https://perfectdailygrind.com/2017/09/coffee-processing-washed-natural-honey/"
+    ]
+  },
+  {
+    "id": "coffee:process-anaerobic",
+    "pack": "coffee",
+    "category": "process",
+    "tags": [
+      "anaerobic",
+      "fermentation"
+    ],
+    "tier": "rich",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Sealed tank with bubbles.",
+    "refs": [
+      "https://sca.coffee/sca-news/25/issue-13/processing-methods",
+      "https://perfectdailygrind.com/2017/09/coffee-processing-washed-natural-honey/"
+    ]
+  },
+  {
+    "id": "coffee:roaster",
+    "pack": "coffee",
+    "category": "process",
+    "tags": [
+      "roasting",
+      "drum"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Drum roaster with cooling tray.",
+    "refs": [
+      "https://sca.coffee/sca-news/25/issue-13/processing-methods",
+      "https://perfectdailygrind.com/2017/09/coffee-processing-washed-natural-honey/"
+    ]
+  },
+  {
+    "id": "coffee:grind-size",
+    "pack": "coffee",
+    "category": "variable",
+    "tags": [
+      "fine",
+      "coarse",
+      "grind",
+      "setting"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "state",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Three dots of increasing size under a dial.",
+    "refs": [
+      "https://sca.coffee/research/coffee-standards",
+      "https://www.baristahustle.com/"
+    ]
+  },
+  {
+    "id": "coffee:brew-ratio",
+    "pack": "coffee",
+    "category": "variable",
+    "tags": [
+      "ratio",
+      "coffee",
+      "water"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Bean and droplet separated by colon.",
+    "refs": [
+      "https://sca.coffee/research/coffee-standards",
+      "https://www.baristahustle.com/"
+    ]
+  },
+  {
+    "id": "coffee:bloom",
+    "pack": "coffee",
+    "category": "variable",
+    "tags": [
+      "pre-infusion",
+      "degas"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "loop",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Dripper with bubble dome rising.",
+    "refs": [
+      "https://sca.coffee/research/coffee-standards",
+      "https://www.baristahustle.com/"
+    ]
+  },
+  {
+    "id": "coffee:water-temperature",
+    "pack": "coffee",
+    "category": "variable",
+    "tags": [
+      "brew",
+      "temp"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Droplet with thermometer.",
+    "refs": [
+      "https://sca.coffee/research/coffee-standards",
+      "https://www.baristahustle.com/"
+    ]
+  },
+  {
+    "id": "coffee:brew-time",
+    "pack": "coffee",
+    "category": "variable",
+    "tags": [
+      "extraction",
+      "time",
+      "timer"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Stopwatch with droplet.",
+    "refs": [
+      "https://sca.coffee/research/coffee-standards",
+      "https://www.baristahustle.com/"
+    ]
+  },
+  {
+    "id": "coffee:dose",
+    "pack": "coffee",
+    "category": "variable",
+    "tags": [
+      "coffee",
+      "dose",
+      "grams"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Bean on scale pan.",
+    "refs": [
+      "https://sca.coffee/research/coffee-standards",
+      "https://www.baristahustle.com/"
+    ]
+  },
+  {
+    "id": "coffee:yield",
+    "pack": "coffee",
+    "category": "variable",
+    "tags": [
+      "beverage",
+      "yield",
+      "output"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Cup with level marker.",
+    "refs": [
+      "https://sca.coffee/research/coffee-standards",
+      "https://www.baristahustle.com/"
+    ]
+  },
+  {
+    "id": "coffee:tds",
+    "pack": "coffee",
+    "category": "variable",
+    "tags": [
+      "total",
+      "dissolved",
+      "solids",
+      "strength"
+    ],
+    "tier": "rich",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Droplet with prism/refraction lines.",
+    "refs": [
+      "https://sca.coffee/research/coffee-standards",
+      "https://www.baristahustle.com/"
+    ]
+  },
+  {
+    "id": "coffee:extraction",
+    "pack": "coffee",
+    "category": "variable",
+    "tags": [
+      "extraction",
+      "yield"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Bean with arrow into drop.",
+    "refs": [
+      "https://sca.coffee/research/coffee-standards",
+      "https://www.baristahustle.com/"
+    ]
+  },
+  {
+    "id": "coffee:pressure",
+    "pack": "coffee",
+    "category": "variable",
+    "tags": [
+      "bar",
+      "pressure",
+      "espresso"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Gauge with needle and drop.",
+    "refs": [
+      "https://sca.coffee/research/coffee-standards",
+      "https://www.baristahustle.com/"
+    ]
+  },
+  {
+    "id": "coffee:water-hardness",
+    "pack": "coffee",
+    "category": "variable",
+    "tags": [
+      "water",
+      "chemistry",
+      "minerals"
+    ],
+    "tier": "rich",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Droplet with crystal facets.",
+    "refs": [
+      "https://sca.coffee/research/coffee-standards",
+      "https://www.baristahustle.com/"
+    ]
+  },
+  {
+    "id": "coffee:espresso",
+    "pack": "coffee",
+    "category": "drink",
+    "tags": [
+      "shot"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Demitasse with crema line.",
+    "refs": [
+      "https://www.baristahustle.com/",
+      "https://www.ncausa.org/"
+    ]
+  },
+  {
+    "id": "coffee:americano",
+    "pack": "coffee",
+    "category": "drink",
+    "tags": [
+      "long",
+      "black"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Tall cup with water line over espresso.",
+    "refs": [
+      "https://www.baristahustle.com/",
+      "https://www.ncausa.org/"
+    ]
+  },
+  {
+    "id": "coffee:cappuccino",
+    "pack": "coffee",
+    "category": "drink",
+    "tags": [
+      "foam",
+      "milk"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Cup with domed foam.",
+    "refs": [
+      "https://www.baristahustle.com/",
+      "https://www.ncausa.org/"
+    ]
+  },
+  {
+    "id": "coffee:latte",
+    "pack": "coffee",
+    "category": "drink",
+    "tags": [
+      "latte",
+      "art"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Glass with rosetta leaf.",
+    "refs": [
+      "https://www.baristahustle.com/",
+      "https://www.ncausa.org/"
+    ]
+  },
+  {
+    "id": "coffee:flat-white",
+    "pack": "coffee",
+    "category": "drink",
+    "tags": [
+      "microfoam"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Small cup with tulip dot.",
+    "refs": [
+      "https://www.baristahustle.com/",
+      "https://www.ncausa.org/"
+    ]
+  },
+  {
+    "id": "coffee:cortado",
+    "pack": "coffee",
+    "category": "drink",
+    "tags": [
+      "gibraltar"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Short glass half/half.",
+    "refs": [
+      "https://www.baristahustle.com/",
+      "https://www.ncausa.org/"
+    ]
+  },
+  {
+    "id": "coffee:iced-coffee",
+    "pack": "coffee",
+    "category": "drink",
+    "tags": [
+      "cold",
+      "coffee",
+      "ice"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Glass with ice cubes and straw.",
+    "refs": [
+      "https://www.baristahustle.com/",
+      "https://www.ncausa.org/"
+    ]
+  },
+  {
+    "id": "coffee:filter-coffee",
+    "pack": "coffee",
+    "category": "drink",
+    "tags": [
+      "drip",
+      "cup"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Cup with drip from above.",
+    "refs": [
+      "https://www.baristahustle.com/",
+      "https://www.ncausa.org/"
+    ]
+  },
+  {
+    "id": "coffee:cupping",
+    "pack": "coffee",
+    "category": "tasting",
+    "tags": [
+      "cupping",
+      "spoon"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Spoon over bowl.",
+    "refs": [
+      "https://sca.coffee/research/coffee-tasters-flavor-wheel",
+      "https://sca.coffee/research/protocols-best-practices"
+    ]
+  },
+  {
+    "id": "coffee:flavor-wheel",
+    "pack": "coffee",
+    "category": "tasting",
+    "tags": [
+      "tasting",
+      "notes"
+    ],
+    "tier": "rich",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Segmented ring wheel.",
+    "refs": [
+      "https://sca.coffee/research/coffee-tasters-flavor-wheel",
+      "https://sca.coffee/research/protocols-best-practices"
+    ]
+  },
+  {
+    "id": "coffee:acidity",
+    "pack": "coffee",
+    "category": "tasting",
+    "tags": [
+      "bright",
+      "acidic"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Lemon wedge with drop.",
+    "refs": [
+      "https://sca.coffee/research/coffee-tasters-flavor-wheel",
+      "https://sca.coffee/research/protocols-best-practices"
+    ]
+  },
+  {
+    "id": "coffee:body",
+    "pack": "coffee",
+    "category": "tasting",
+    "tags": [
+      "mouthfeel"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Drop with weight lines.",
+    "refs": [
+      "https://sca.coffee/research/coffee-tasters-flavor-wheel",
+      "https://sca.coffee/research/protocols-best-practices"
+    ]
+  },
+  {
+    "id": "coffee:sweetness",
+    "pack": "coffee",
+    "category": "tasting",
+    "tags": [
+      "sweet"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Sugar cube with drop.",
+    "refs": [
+      "https://sca.coffee/research/coffee-tasters-flavor-wheel",
+      "https://sca.coffee/research/protocols-best-practices"
+    ]
+  }
+]

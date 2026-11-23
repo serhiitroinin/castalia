@@ -1,0 +1,14 @@
+{
+  "name": "@castalia/research",
+  "private": true,
+  "type": "module",
+  "description": "Phase 0: harvest icon-library metadata, scan usage, merge into Castalia concepts.",
+  "scripts": {
+    "research": "node run.mjs",
+    "fetch": "node run.mjs fetch",
+    "harvest": "node run.mjs harvest",
+    "usage": "node run.mjs usage",
+    "build": "node run.mjs build"
+  },
+  "engines": { "node": ">=22" }
+}

@@ -1,0 +1,2115 @@
+[
+  {
+    "id": "ai:model",
+    "pack": "ai",
+    "category": "model",
+    "tags": [
+      "llm",
+      "foundation-model",
+      "weights"
+    ],
+    "tier": "standard",
+    "solid": true,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Generic language model: a rounded cube/chip with a single spark; must not read as plain cpu (no pins) or package.",
+    "refs": [
+      "https://huggingface.co/docs/hub/model-cards",
+      "https://openrouter.ai/docs"
+    ]
+  },
+  {
+    "id": "ai:model-router",
+    "pack": "ai",
+    "category": "model",
+    "tags": [
+      "routing",
+      "gateway",
+      "fallback",
+      "dispatch"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "hover",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "One input line forking to three small model glyphs with a switch node; distinct from network router by model cubes at branch ends.",
+    "refs": [
+      "https://huggingface.co/docs/hub/model-cards",
+      "https://openrouter.ai/docs"
+    ]
+  },
+  {
+    "id": "ai:model-weights",
+    "pack": "ai",
+    "category": "model",
+    "tags": [
+      "open-weights",
+      "checkpoint",
+      "safetensors",
+      "download"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Stack of layered slabs with a small download arrow; reads as weights file, not database (no cylinder).",
+    "refs": [
+      "https://huggingface.co/docs/hub/model-cards",
+      "https://openrouter.ai/docs"
+    ]
+  },
+  {
+    "id": "ai:model-card",
+    "pack": "ai",
+    "category": "model",
+    "tags": [
+      "documentation",
+      "datasheet"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Card with mini cube in corner and three text lines; differs from id-card by cube emblem.",
+    "refs": [
+      "https://huggingface.co/docs/hub/model-cards",
+      "https://openrouter.ai/docs"
+    ]
+  },
+  {
+    "id": "ai:model-swap",
+    "pack": "ai",
+    "category": "model",
+    "tags": [
+      "switch",
+      "model",
+      "change"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "hover",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Two model cubes with circular exchange arrows between.",
+    "refs": [
+      "https://huggingface.co/docs/hub/model-cards",
+      "https://openrouter.ai/docs"
+    ]
+  },
+  {
+    "id": "ai:model-small",
+    "pack": "ai",
+    "category": "model",
+    "tags": [
+      "slm",
+      "distilled",
+      "lightweight",
+      "edge"
+    ],
+    "tier": "lean",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Small model cube with feather or reduced size marker beside a larger dashed outline.",
+    "refs": [
+      "https://huggingface.co/docs/hub/model-cards",
+      "https://openrouter.ai/docs"
+    ]
+  },
+  {
+    "id": "ai:neural-network",
+    "pack": "ai",
+    "category": "model",
+    "tags": [
+      "layers",
+      "nodes",
+      "perceptron",
+      "deep-learning"
+    ],
+    "tier": "rich",
+    "solid": false,
+    "motion": "reveal",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Three columns of nodes (3-4-2) with connecting lines; keep 16px legible by limiting edges.",
+    "refs": [
+      "https://huggingface.co/docs/hub/model-cards",
+      "https://openrouter.ai/docs"
+    ]
+  },
+  {
+    "id": "ai:attention",
+    "pack": "ai",
+    "category": "model",
+    "tags": [
+      "transformer",
+      "self-attention",
+      "heads"
+    ],
+    "tier": "rich",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Grid of query/key cells with one highlighted row of arcs; abstract transformer attention.",
+    "refs": [
+      "https://huggingface.co/docs/hub/model-cards",
+      "https://openrouter.ai/docs"
+    ]
+  },
+  {
+    "id": "ai:inference",
+    "pack": "ai",
+    "category": "model",
+    "tags": [
+      "run",
+      "serve",
+      "predict"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "loop",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Model cube with a forward play-chevron emitting a spark; inference/serving.",
+    "refs": [
+      "https://huggingface.co/docs/hub/model-cards",
+      "https://openrouter.ai/docs"
+    ]
+  },
+  {
+    "id": "ai:gpu-cluster",
+    "pack": "ai",
+    "category": "model",
+    "tags": [
+      "compute",
+      "accelerator",
+      "datacenter"
+    ],
+    "tier": "rich",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Three stacked GPU cards with fans; differs from cpu/server by cooling fan circles.",
+    "refs": [
+      "https://huggingface.co/docs/hub/model-cards",
+      "https://openrouter.ai/docs"
+    ]
+  },
+  {
+    "id": "ai:prompt",
+    "pack": "ai",
+    "category": "chat",
+    "tags": [
+      "input",
+      "instruction",
+      "text"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Text box with a chevron-underscore caret and spark; the act of writing a prompt.",
+    "refs": [
+      "https://docs.claude.com/en/docs/build-with-claude/streaming"
+    ]
+  },
+  {
+    "id": "ai:system-prompt",
+    "pack": "ai",
+    "category": "chat",
+    "tags": [
+      "instructions",
+      "persona",
+      "preamble"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Document with a gear tab and a chevron prompt line on top; system-level instructions.",
+    "refs": [
+      "https://docs.claude.com/en/docs/build-with-claude/streaming"
+    ]
+  },
+  {
+    "id": "ai:prompt-library",
+    "pack": "ai",
+    "category": "chat",
+    "tags": [
+      "templates",
+      "saved",
+      "prompts"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Stack of prompt cards with chevron glyph on front card.",
+    "refs": [
+      "https://docs.claude.com/en/docs/build-with-claude/streaming"
+    ]
+  },
+  {
+    "id": "ai:prompt-enhance",
+    "pack": "ai",
+    "category": "chat",
+    "tags": [
+      "improve",
+      "rewrite",
+      "magic"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "hover",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Prompt box with wand sparkle at corner.",
+    "refs": [
+      "https://docs.claude.com/en/docs/build-with-claude/streaming"
+    ]
+  },
+  {
+    "id": "ai:stream",
+    "pack": "ai",
+    "category": "chat",
+    "tags": [
+      "streaming",
+      "tokens",
+      "typing",
+      "generation"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "loop",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Three text lines with the last one partially drawn and a blinking block cursor.",
+    "refs": [
+      "https://docs.claude.com/en/docs/build-with-claude/streaming"
+    ]
+  },
+  {
+    "id": "ai:generation-stop",
+    "pack": "ai",
+    "category": "chat",
+    "tags": [
+      "stop",
+      "halt",
+      "cancel",
+      "generation"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": "ai:stream",
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Circle with rounded square inside next to stopped stream lines; must not duplicate media stop: add sparkle tick.",
+    "refs": [
+      "https://docs.claude.com/en/docs/build-with-claude/streaming"
+    ]
+  },
+  {
+    "id": "ai:response-regenerate",
+    "pack": "ai",
+    "category": "chat",
+    "tags": [
+      "retry",
+      "reroll",
+      "redo"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "hover",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Spark inside circular arrow.",
+    "refs": [
+      "https://docs.claude.com/en/docs/build-with-claude/streaming"
+    ]
+  },
+  {
+    "id": "ai:conversation-branch",
+    "pack": "ai",
+    "category": "chat",
+    "tags": [
+      "fork",
+      "edit",
+      "message",
+      "alternate"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Chat bubble with a branching line into two smaller bubbles.",
+    "refs": [
+      "https://docs.claude.com/en/docs/build-with-claude/streaming"
+    ]
+  },
+  {
+    "id": "ai:message-assistant",
+    "pack": "ai",
+    "category": "chat",
+    "tags": [
+      "reply",
+      "bot",
+      "answer"
+    ],
+    "tier": "standard",
+    "solid": true,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Speech bubble containing a spark; assistant turn.",
+    "refs": [
+      "https://docs.claude.com/en/docs/build-with-claude/streaming"
+    ]
+  },
+  {
+    "id": "ai:persona",
+    "pack": "ai",
+    "category": "chat",
+    "tags": [
+      "character",
+      "role",
+      "custom",
+      "gpt"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Head silhouette with mask outline and spark; configurable assistant persona.",
+    "refs": [
+      "https://docs.claude.com/en/docs/build-with-claude/streaming"
+    ]
+  },
+  {
+    "id": "ai:temperature",
+    "pack": "ai",
+    "category": "chat",
+    "tags": [
+      "creativity",
+      "randomness",
+      "sampling"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Thermometer whose bulb is a spark/dice pip; distinguish from weather thermometer.",
+    "refs": [
+      "https://docs.claude.com/en/docs/build-with-claude/streaming"
+    ]
+  },
+  {
+    "id": "ai:structured-output",
+    "pack": "ai",
+    "category": "chat",
+    "tags": [
+      "json",
+      "schema",
+      "format"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Curly braces enclosing a checklist of fields; schema-constrained output.",
+    "refs": [
+      "https://docs.claude.com/en/docs/build-with-claude/streaming"
+    ]
+  },
+  {
+    "id": "ai:citation",
+    "pack": "ai",
+    "category": "chat",
+    "tags": [
+      "source",
+      "footnote",
+      "grounding"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Text lines with a superscript bracket marker [ ] linking to a small document.",
+    "refs": [
+      "https://docs.claude.com/en/docs/build-with-claude/streaming"
+    ]
+  },
+  {
+    "id": "ai:agent",
+    "pack": "ai",
+    "category": "agent",
+    "tags": [
+      "autonomous",
+      "assistant",
+      "worker"
+    ],
+    "tier": "standard",
+    "solid": true,
+    "motion": "loop",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Robot head with a looped arrow orbit; autonomous agent vs plain bot.",
+    "refs": [
+      "https://www.anthropic.com/engineering/building-effective-agents",
+      "https://openai.github.io/openai-agents-python/handoffs/"
+    ]
+  },
+  {
+    "id": "ai:subagent",
+    "pack": "ai",
+    "category": "agent",
+    "tags": [
+      "child",
+      "agent",
+      "delegate",
+      "worker"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Large agent node with a dotted connector to a smaller agent node below.",
+    "refs": [
+      "https://www.anthropic.com/engineering/building-effective-agents",
+      "https://openai.github.io/openai-agents-python/handoffs/"
+    ]
+  },
+  {
+    "id": "ai:agent-handoff",
+    "pack": "ai",
+    "category": "agent",
+    "tags": [
+      "transfer",
+      "delegate",
+      "escalate"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "hover",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Two agent heads with a baton/arrow passing from left to right.",
+    "refs": [
+      "https://www.anthropic.com/engineering/building-effective-agents",
+      "https://openai.github.io/openai-agents-python/handoffs/"
+    ]
+  },
+  {
+    "id": "ai:agent-loop",
+    "pack": "ai",
+    "category": "agent",
+    "tags": [
+      "plan",
+      "act",
+      "observe",
+      "cycle"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "loop",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Circular three-segment loop (plan, act, observe) with dots at joints.",
+    "refs": [
+      "https://www.anthropic.com/engineering/building-effective-agents",
+      "https://openai.github.io/openai-agents-python/handoffs/"
+    ]
+  },
+  {
+    "id": "ai:agent-team",
+    "pack": "ai",
+    "category": "agent",
+    "tags": [
+      "multi-agent",
+      "swarm",
+      "orchestrator",
+      "crew"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "One orchestrator node fanning to three agent heads.",
+    "refs": [
+      "https://www.anthropic.com/engineering/building-effective-agents",
+      "https://openai.github.io/openai-agents-python/handoffs/"
+    ]
+  },
+  {
+    "id": "ai:agent-trace",
+    "pack": "ai",
+    "category": "agent",
+    "tags": [
+      "observability",
+      "spans",
+      "run",
+      "log"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Vertical timeline of nested span bars with a spark on root; agent run trace.",
+    "refs": [
+      "https://www.anthropic.com/engineering/building-effective-agents",
+      "https://openai.github.io/openai-agents-python/handoffs/"
+    ]
+  },
+  {
+    "id": "ai:plan",
+    "pack": "ai",
+    "category": "agent",
+    "tags": [
+      "todo",
+      "plan",
+      "mode",
+      "steps"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Checklist where items are linked by a down-flowing line with a spark at top; distinct from core checklist by spark.",
+    "refs": [
+      "https://www.anthropic.com/engineering/building-effective-agents",
+      "https://openai.github.io/openai-agents-python/handoffs/"
+    ]
+  },
+  {
+    "id": "ai:approval",
+    "pack": "ai",
+    "category": "agent",
+    "tags": [
+      "human-in-the-loop",
+      "permission",
+      "consent"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "state",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Hand raised beside a check-shield; human approves agent action.",
+    "refs": [
+      "https://www.anthropic.com/engineering/building-effective-agents",
+      "https://openai.github.io/openai-agents-python/handoffs/"
+    ]
+  },
+  {
+    "id": "ai:skill",
+    "pack": "ai",
+    "category": "agent",
+    "tags": [
+      "capability",
+      "plugin",
+      "instructions"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Folded paper with a lightning bolt; packaged agent skill.",
+    "refs": [
+      "https://www.anthropic.com/engineering/building-effective-agents",
+      "https://openai.github.io/openai-agents-python/handoffs/"
+    ]
+  },
+  {
+    "id": "ai:memory",
+    "pack": "ai",
+    "category": "agent",
+    "tags": [
+      "long-term",
+      "recall",
+      "persistent"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Brain outline with a bookmark ribbon; persistent memory (not core brain).",
+    "refs": [
+      "https://www.anthropic.com/engineering/building-effective-agents",
+      "https://openai.github.io/openai-agents-python/handoffs/"
+    ]
+  },
+  {
+    "id": "ai:reasoning",
+    "pack": "ai",
+    "category": "agent",
+    "tags": [
+      "thinking",
+      "chain-of-thought",
+      "deliberation"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "loop",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Thought bubble containing a zigzag path of three dots; extended thinking.",
+    "refs": [
+      "https://www.anthropic.com/engineering/building-effective-agents",
+      "https://openai.github.io/openai-agents-python/handoffs/"
+    ]
+  },
+  {
+    "id": "ai:reasoning-effort",
+    "pack": "ai",
+    "category": "agent",
+    "tags": [
+      "thinking",
+      "budget",
+      "low",
+      "medium",
+      "high"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "state",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Thought bubble beside three-step bar meter, one bar filled per level.",
+    "refs": [
+      "https://www.anthropic.com/engineering/building-effective-agents",
+      "https://openai.github.io/openai-agents-python/handoffs/"
+    ]
+  },
+  {
+    "id": "ai:background-task",
+    "pack": "ai",
+    "category": "agent",
+    "tags": [
+      "async",
+      "job",
+      "running",
+      "detached"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "loop",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Agent glyph behind a translucent card with a small spinner dot.",
+    "refs": [
+      "https://www.anthropic.com/engineering/building-effective-agents",
+      "https://openai.github.io/openai-agents-python/handoffs/"
+    ]
+  },
+  {
+    "id": "ai:computer-use",
+    "pack": "ai",
+    "category": "agent",
+    "tags": [
+      "desktop",
+      "control",
+      "cursor",
+      "automation"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Monitor with a robot-hand cursor clicking; agent operating a GUI.",
+    "refs": [
+      "https://www.anthropic.com/engineering/building-effective-agents",
+      "https://openai.github.io/openai-agents-python/handoffs/"
+    ]
+  },
+  {
+    "id": "ai:browser-agent",
+    "pack": "ai",
+    "category": "agent",
+    "tags": [
+      "web",
+      "automation",
+      "operator"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Browser window with spark cursor.",
+    "refs": [
+      "https://www.anthropic.com/engineering/building-effective-agents",
+      "https://openai.github.io/openai-agents-python/handoffs/"
+    ]
+  },
+  {
+    "id": "ai:coding-agent",
+    "pack": "ai",
+    "category": "agent",
+    "tags": [
+      "code",
+      "assistant",
+      "pair",
+      "programmer"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Code brackets </> with a spark tucked in the slash.",
+    "refs": [
+      "https://www.anthropic.com/engineering/building-effective-agents",
+      "https://openai.github.io/openai-agents-python/handoffs/"
+    ]
+  },
+  {
+    "id": "ai:research",
+    "pack": "ai",
+    "category": "agent",
+    "tags": [
+      "deep",
+      "research",
+      "search",
+      "synthesis"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Magnifier over stacked pages with a spark in lens.",
+    "refs": [
+      "https://www.anthropic.com/engineering/building-effective-agents",
+      "https://openai.github.io/openai-agents-python/handoffs/"
+    ]
+  },
+  {
+    "id": "ai:tool-call",
+    "pack": "ai",
+    "category": "tool",
+    "tags": [
+      "function",
+      "call",
+      "invoke"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "hover",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Wrench inside parentheses ( ) with outgoing arrow; model calling a function.",
+    "refs": [
+      "https://docs.claude.com/en/docs/agents-and-tools/tool-use/overview",
+      "https://docs.claude.com/en/docs/agents-and-tools/computer-use"
+    ]
+  },
+  {
+    "id": "ai:tool-result",
+    "pack": "ai",
+    "category": "tool",
+    "tags": [
+      "function",
+      "output",
+      "return"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": "ai:tool-call",
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Parentheses with return arrow pointing back in and a check.",
+    "refs": [
+      "https://docs.claude.com/en/docs/agents-and-tools/tool-use/overview",
+      "https://docs.claude.com/en/docs/agents-and-tools/computer-use"
+    ]
+  },
+  {
+    "id": "ai:tool-use",
+    "pack": "ai",
+    "category": "tool",
+    "tags": [
+      "tools",
+      "enabled",
+      "toolbox"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Small toolbox with spark; toggle for tool availability.",
+    "refs": [
+      "https://docs.claude.com/en/docs/agents-and-tools/tool-use/overview",
+      "https://docs.claude.com/en/docs/agents-and-tools/computer-use"
+    ]
+  },
+  {
+    "id": "ai:function-schema",
+    "pack": "ai",
+    "category": "tool",
+    "tags": [
+      "json",
+      "schema",
+      "tool",
+      "definition"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Wrench overlaid on braces { }.",
+    "refs": [
+      "https://docs.claude.com/en/docs/agents-and-tools/tool-use/overview",
+      "https://docs.claude.com/en/docs/agents-and-tools/computer-use"
+    ]
+  },
+  {
+    "id": "ai:code-interpreter",
+    "pack": "ai",
+    "category": "tool",
+    "tags": [
+      "python",
+      "execution",
+      "analysis"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Terminal window with a spark and chart bar; code execution tool.",
+    "refs": [
+      "https://docs.claude.com/en/docs/agents-and-tools/tool-use/overview",
+      "https://docs.claude.com/en/docs/agents-and-tools/computer-use"
+    ]
+  },
+  {
+    "id": "ai:web-search",
+    "pack": "ai",
+    "category": "tool",
+    "tags": [
+      "browse",
+      "grounding",
+      "live"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Globe with magnifier and spark.",
+    "refs": [
+      "https://docs.claude.com/en/docs/agents-and-tools/tool-use/overview",
+      "https://docs.claude.com/en/docs/agents-and-tools/computer-use"
+    ]
+  },
+  {
+    "id": "ai:sandbox",
+    "pack": "ai",
+    "category": "tool",
+    "tags": [
+      "isolated",
+      "environment",
+      "container",
+      "safe"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Box with dashed inner boundary containing a terminal chevron.",
+    "refs": [
+      "https://docs.claude.com/en/docs/agents-and-tools/tool-use/overview",
+      "https://docs.claude.com/en/docs/agents-and-tools/computer-use"
+    ]
+  },
+  {
+    "id": "ai:connector",
+    "pack": "ai",
+    "category": "tool",
+    "tags": [
+      "integration",
+      "plug",
+      "app"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Plug joining a spark node to an app square.",
+    "refs": [
+      "https://docs.claude.com/en/docs/agents-and-tools/tool-use/overview",
+      "https://docs.claude.com/en/docs/agents-and-tools/computer-use"
+    ]
+  },
+  {
+    "id": "ai:mcp-server",
+    "pack": "ai",
+    "category": "mcp",
+    "tags": [
+      "model",
+      "context",
+      "protocol",
+      "server"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Server rack unit with three interlinked loops emblem (protocol), not a brand mark.",
+    "refs": [
+      "https://modelcontextprotocol.io/specification/2025-06-18",
+      "https://modelcontextprotocol.io/docs/learn/architecture"
+    ]
+  },
+  {
+    "id": "ai:mcp-client",
+    "pack": "ai",
+    "category": "mcp",
+    "tags": [
+      "host",
+      "client",
+      "connection"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Window with a socket-plug link to a small server unit.",
+    "refs": [
+      "https://modelcontextprotocol.io/specification/2025-06-18",
+      "https://modelcontextprotocol.io/docs/learn/architecture"
+    ]
+  },
+  {
+    "id": "ai:mcp-resource",
+    "pack": "ai",
+    "category": "mcp",
+    "tags": [
+      "context",
+      "resource",
+      "data",
+      "uri"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Document with link-chain corner; resource exposed via protocol.",
+    "refs": [
+      "https://modelcontextprotocol.io/specification/2025-06-18",
+      "https://modelcontextprotocol.io/docs/learn/architecture"
+    ]
+  },
+  {
+    "id": "ai:mcp-prompt",
+    "pack": "ai",
+    "category": "mcp",
+    "tags": [
+      "prompt",
+      "template",
+      "slash",
+      "command"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Slash inside rounded square with chevron; server-provided prompt.",
+    "refs": [
+      "https://modelcontextprotocol.io/specification/2025-06-18",
+      "https://modelcontextprotocol.io/docs/learn/architecture"
+    ]
+  },
+  {
+    "id": "ai:elicitation",
+    "pack": "ai",
+    "category": "mcp",
+    "tags": [
+      "ask",
+      "user",
+      "form",
+      "input",
+      "request"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Speech bubble with a question mark and form field line.",
+    "refs": [
+      "https://modelcontextprotocol.io/specification/2025-06-18",
+      "https://modelcontextprotocol.io/docs/learn/architecture"
+    ]
+  },
+  {
+    "id": "ai:context-window",
+    "pack": "ai",
+    "category": "context",
+    "tags": [
+      "tokens",
+      "limit",
+      "length"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "state",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Horizontal capsule meter with tick marks and partial fill; context usage.",
+    "refs": [
+      "https://docs.claude.com/en/docs/build-with-claude/context-windows",
+      "https://docs.claude.com/en/docs/build-with-claude/prompt-caching"
+    ]
+  },
+  {
+    "id": "ai:context-compact",
+    "pack": "ai",
+    "category": "context",
+    "tags": [
+      "summarize",
+      "compress",
+      "compaction"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "hover",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Context capsule with inward arrows squeezing it.",
+    "refs": [
+      "https://docs.claude.com/en/docs/build-with-claude/context-windows",
+      "https://docs.claude.com/en/docs/build-with-claude/prompt-caching"
+    ]
+  },
+  {
+    "id": "ai:token",
+    "pack": "ai",
+    "category": "context",
+    "tags": [
+      "tokens",
+      "unit",
+      "count"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Hexagonal coin with a T-like split glyph; must not read as currency (no $).",
+    "refs": [
+      "https://docs.claude.com/en/docs/build-with-claude/context-windows",
+      "https://docs.claude.com/en/docs/build-with-claude/prompt-caching"
+    ]
+  },
+  {
+    "id": "ai:prompt-cache",
+    "pack": "ai",
+    "category": "context",
+    "tags": [
+      "cache",
+      "hit",
+      "kv",
+      "cache"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Prompt box with a lightning bolt over a small database cylinder.",
+    "refs": [
+      "https://docs.claude.com/en/docs/build-with-claude/context-windows",
+      "https://docs.claude.com/en/docs/build-with-claude/prompt-caching"
+    ]
+  },
+  {
+    "id": "ai:context-attach",
+    "pack": "ai",
+    "category": "context",
+    "tags": [
+      "add",
+      "context",
+      "file",
+      "mention"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Paperclip with spark; attaching context to prompt.",
+    "refs": [
+      "https://docs.claude.com/en/docs/build-with-claude/context-windows",
+      "https://docs.claude.com/en/docs/build-with-claude/prompt-caching"
+    ]
+  },
+  {
+    "id": "ai:embedding",
+    "pack": "ai",
+    "category": "retrieval",
+    "tags": [
+      "vector",
+      "representation"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Text line converting via arrow into a row of dots/vector bar.",
+    "refs": [
+      "https://www.pinecone.io/learn/retrieval-augmented-generation/",
+      "https://platform.openai.com/docs/guides/embeddings"
+    ]
+  },
+  {
+    "id": "ai:vector-store",
+    "pack": "ai",
+    "category": "retrieval",
+    "tags": [
+      "vector",
+      "database",
+      "index"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Cylinder with three arrows radiating from a point (vectors).",
+    "refs": [
+      "https://www.pinecone.io/learn/retrieval-augmented-generation/",
+      "https://platform.openai.com/docs/guides/embeddings"
+    ]
+  },
+  {
+    "id": "ai:retrieval",
+    "pack": "ai",
+    "category": "retrieval",
+    "tags": [
+      "rag",
+      "fetch",
+      "augment"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Magnifier pulling a document into a spark; retrieval augmented generation.",
+    "refs": [
+      "https://www.pinecone.io/learn/retrieval-augmented-generation/",
+      "https://platform.openai.com/docs/guides/embeddings"
+    ]
+  },
+  {
+    "id": "ai:chunk",
+    "pack": "ai",
+    "category": "retrieval",
+    "tags": [
+      "split",
+      "segment",
+      "document"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Document split into three horizontal pieces with a gap.",
+    "refs": [
+      "https://www.pinecone.io/learn/retrieval-augmented-generation/",
+      "https://platform.openai.com/docs/guides/embeddings"
+    ]
+  },
+  {
+    "id": "ai:rerank",
+    "pack": "ai",
+    "category": "retrieval",
+    "tags": [
+      "reorder",
+      "relevance"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Three bars with swap arrows, top bar highlighted.",
+    "refs": [
+      "https://www.pinecone.io/learn/retrieval-augmented-generation/",
+      "https://platform.openai.com/docs/guides/embeddings"
+    ]
+  },
+  {
+    "id": "ai:knowledge-base",
+    "pack": "ai",
+    "category": "retrieval",
+    "tags": [
+      "kb",
+      "docs",
+      "corpus"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Book stack with a spark on spine.",
+    "refs": [
+      "https://www.pinecone.io/learn/retrieval-augmented-generation/",
+      "https://platform.openai.com/docs/guides/embeddings"
+    ]
+  },
+  {
+    "id": "ai:semantic-search",
+    "pack": "ai",
+    "category": "retrieval",
+    "tags": [
+      "meaning",
+      "similarity"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Magnifier with orbiting dots cluster.",
+    "refs": [
+      "https://www.pinecone.io/learn/retrieval-augmented-generation/",
+      "https://platform.openai.com/docs/guides/embeddings"
+    ]
+  },
+  {
+    "id": "ai:fine-tune",
+    "pack": "ai",
+    "category": "training",
+    "tags": [
+      "training",
+      "adapt",
+      "custom",
+      "model"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Model cube with a tuning slider beneath.",
+    "refs": [
+      "https://huggingface.co/docs/peft/index",
+      "https://huggingface.co/docs/transformers/main/en/quantization/overview"
+    ]
+  },
+  {
+    "id": "ai:adapter",
+    "pack": "ai",
+    "category": "training",
+    "tags": [
+      "lora",
+      "peft",
+      "low",
+      "rank"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Thin slab clipping onto a model cube.",
+    "refs": [
+      "https://huggingface.co/docs/peft/index",
+      "https://huggingface.co/docs/transformers/main/en/quantization/overview"
+    ]
+  },
+  {
+    "id": "ai:dataset",
+    "pack": "ai",
+    "category": "training",
+    "tags": [
+      "training",
+      "data",
+      "corpus"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Table grid stacked as pages with a spark.",
+    "refs": [
+      "https://huggingface.co/docs/peft/index",
+      "https://huggingface.co/docs/transformers/main/en/quantization/overview"
+    ]
+  },
+  {
+    "id": "ai:annotation",
+    "pack": "ai",
+    "category": "training",
+    "tags": [
+      "label",
+      "tag",
+      "data",
+      "labeling"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Image frame with a bounding box and tag label.",
+    "refs": [
+      "https://huggingface.co/docs/peft/index",
+      "https://huggingface.co/docs/transformers/main/en/quantization/overview"
+    ]
+  },
+  {
+    "id": "ai:distillation",
+    "pack": "ai",
+    "category": "training",
+    "tags": [
+      "teacher",
+      "student",
+      "compress"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Large cube funnelling to a small cube.",
+    "refs": [
+      "https://huggingface.co/docs/peft/index",
+      "https://huggingface.co/docs/transformers/main/en/quantization/overview"
+    ]
+  },
+  {
+    "id": "ai:quantization",
+    "pack": "ai",
+    "category": "training",
+    "tags": [
+      "int",
+      "bits",
+      "compress",
+      "precision"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Smooth wave becoming stair steps.",
+    "refs": [
+      "https://huggingface.co/docs/peft/index",
+      "https://huggingface.co/docs/transformers/main/en/quantization/overview"
+    ]
+  },
+  {
+    "id": "ai:training-run",
+    "pack": "ai",
+    "category": "training",
+    "tags": [
+      "loss",
+      "curve",
+      "epochs"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "reveal",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Decreasing loss curve with epoch ticks and a spark.",
+    "refs": [
+      "https://huggingface.co/docs/peft/index",
+      "https://huggingface.co/docs/transformers/main/en/quantization/overview"
+    ]
+  },
+  {
+    "id": "ai:feedback-pair",
+    "pack": "ai",
+    "category": "training",
+    "tags": [
+      "preference",
+      "rlhf",
+      "compare"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Two response cards with a thumbs-up on one.",
+    "refs": [
+      "https://huggingface.co/docs/peft/index",
+      "https://huggingface.co/docs/transformers/main/en/quantization/overview"
+    ]
+  },
+  {
+    "id": "ai:eval",
+    "pack": "ai",
+    "category": "eval",
+    "tags": [
+      "evaluation",
+      "test",
+      "benchmark"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Clipboard with a gauge arc and check.",
+    "refs": [
+      "https://github.com/openai/evals",
+      "https://docs.claude.com/en/docs/test-and-evaluate/develop-tests"
+    ]
+  },
+  {
+    "id": "ai:eval-judge",
+    "pack": "ai",
+    "category": "eval",
+    "tags": [
+      "llm",
+      "as",
+      "judge",
+      "grader"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Gavel with a spark head.",
+    "refs": [
+      "https://github.com/openai/evals",
+      "https://docs.claude.com/en/docs/test-and-evaluate/develop-tests"
+    ]
+  },
+  {
+    "id": "ai:benchmark",
+    "pack": "ai",
+    "category": "eval",
+    "tags": [
+      "leaderboard",
+      "score"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Podium bars with a spark on tallest.",
+    "refs": [
+      "https://github.com/openai/evals",
+      "https://docs.claude.com/en/docs/test-and-evaluate/develop-tests"
+    ]
+  },
+  {
+    "id": "ai:red-team",
+    "pack": "ai",
+    "category": "eval",
+    "tags": [
+      "adversarial",
+      "attack",
+      "probe"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Target reticle over a model cube.",
+    "refs": [
+      "https://github.com/openai/evals",
+      "https://docs.claude.com/en/docs/test-and-evaluate/develop-tests"
+    ]
+  },
+  {
+    "id": "ai:guardrail",
+    "pack": "ai",
+    "category": "safety",
+    "tags": [
+      "safety",
+      "filter",
+      "moderation"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Shield with a horizontal rail across a path line.",
+    "refs": [
+      "https://docs.claude.com/en/docs/test-and-evaluate/strengthen-guardrails/reduce-hallucinations",
+      "https://owasp.org/www-project-top-10-for-large-language-model-applications/"
+    ]
+  },
+  {
+    "id": "ai:hallucination",
+    "pack": "ai",
+    "category": "safety",
+    "tags": [
+      "confabulation",
+      "wrong",
+      "made-up"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Spark with a wavy dashed shadow / question mark.",
+    "refs": [
+      "https://docs.claude.com/en/docs/test-and-evaluate/strengthen-guardrails/reduce-hallucinations",
+      "https://owasp.org/www-project-top-10-for-large-language-model-applications/"
+    ]
+  },
+  {
+    "id": "ai:jailbreak",
+    "pack": "ai",
+    "category": "safety",
+    "tags": [
+      "prompt",
+      "injection",
+      "bypass"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Broken shield with a chevron prompt glyph escaping.",
+    "refs": [
+      "https://docs.claude.com/en/docs/test-and-evaluate/strengthen-guardrails/reduce-hallucinations",
+      "https://owasp.org/www-project-top-10-for-large-language-model-applications/"
+    ]
+  },
+  {
+    "id": "ai:watermark-ai",
+    "pack": "ai",
+    "category": "safety",
+    "tags": [
+      "synthetic",
+      "content",
+      "provenance"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Image frame with spark watermark in corner.",
+    "refs": [
+      "https://docs.claude.com/en/docs/test-and-evaluate/strengthen-guardrails/reduce-hallucinations",
+      "https://owasp.org/www-project-top-10-for-large-language-model-applications/"
+    ]
+  },
+  {
+    "id": "ai:content-moderation",
+    "pack": "ai",
+    "category": "safety",
+    "tags": [
+      "flag",
+      "filter",
+      "nsfw"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Eye with a filter funnel.",
+    "refs": [
+      "https://docs.claude.com/en/docs/test-and-evaluate/strengthen-guardrails/reduce-hallucinations",
+      "https://owasp.org/www-project-top-10-for-large-language-model-applications/"
+    ]
+  },
+  {
+    "id": "ai:voice-mode",
+    "pack": "ai",
+    "category": "modality",
+    "tags": [
+      "realtime",
+      "speech",
+      "conversation"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "loop",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Circle containing animated waveform bars with spark.",
+    "refs": [
+      "https://docs.claude.com/en/docs/build-with-claude/vision",
+      "https://platform.openai.com/docs/guides/realtime"
+    ]
+  },
+  {
+    "id": "ai:transcription",
+    "pack": "ai",
+    "category": "modality",
+    "tags": [
+      "speech",
+      "to",
+      "text",
+      "stt"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Waveform arrow into text lines.",
+    "refs": [
+      "https://docs.claude.com/en/docs/build-with-claude/vision",
+      "https://platform.openai.com/docs/guides/realtime"
+    ]
+  },
+  {
+    "id": "ai:text-to-speech",
+    "pack": "ai",
+    "category": "modality",
+    "tags": [
+      "tts",
+      "read",
+      "aloud"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Text lines arrow into speaker waves.",
+    "refs": [
+      "https://docs.claude.com/en/docs/build-with-claude/vision",
+      "https://platform.openai.com/docs/guides/realtime"
+    ]
+  },
+  {
+    "id": "ai:image-generation",
+    "pack": "ai",
+    "category": "modality",
+    "tags": [
+      "text",
+      "to",
+      "image",
+      "diffusion"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Picture frame with spark brush.",
+    "refs": [
+      "https://docs.claude.com/en/docs/build-with-claude/vision",
+      "https://platform.openai.com/docs/guides/realtime"
+    ]
+  },
+  {
+    "id": "ai:video-generation",
+    "pack": "ai",
+    "category": "modality",
+    "tags": [
+      "text",
+      "to",
+      "video"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Film frame with spark.",
+    "refs": [
+      "https://docs.claude.com/en/docs/build-with-claude/vision",
+      "https://platform.openai.com/docs/guides/realtime"
+    ]
+  },
+  {
+    "id": "ai:vision",
+    "pack": "ai",
+    "category": "modality",
+    "tags": [
+      "image",
+      "understanding",
+      "multimodal"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Eye with spark in pupil.",
+    "refs": [
+      "https://docs.claude.com/en/docs/build-with-claude/vision",
+      "https://platform.openai.com/docs/guides/realtime"
+    ]
+  },
+  {
+    "id": "ai:multimodal",
+    "pack": "ai",
+    "category": "modality",
+    "tags": [
+      "text",
+      "image",
+      "audio",
+      "inputs"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Three small glyphs (T, image, wave) merging into a spark.",
+    "refs": [
+      "https://docs.claude.com/en/docs/build-with-claude/vision",
+      "https://platform.openai.com/docs/guides/realtime"
+    ]
+  },
+  {
+    "id": "ai:artifact",
+    "pack": "ai",
+    "category": "modality",
+    "tags": [
+      "canvas",
+      "generated",
+      "document",
+      "app"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Rounded panel with a spark tab and code/preview split; generated artifact.",
+    "refs": [
+      "https://docs.claude.com/en/docs/build-with-claude/vision",
+      "https://platform.openai.com/docs/guides/realtime"
+    ]
+  },
+  {
+    "id": "ai:diffusion",
+    "pack": "ai",
+    "category": "modality",
+    "tags": [
+      "denoise",
+      "noise",
+      "to",
+      "image"
+    ],
+    "tier": "rich",
+    "solid": false,
+    "motion": "reveal",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Noisy dot field resolving into a solid shape.",
+    "refs": [
+      "https://docs.claude.com/en/docs/build-with-claude/vision",
+      "https://platform.openai.com/docs/guides/realtime"
+    ]
+  }
+]

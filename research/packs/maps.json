@@ -1,0 +1,2435 @@
+[
+  {
+    "id": "maps:pin-drop",
+    "pack": "maps",
+    "category": "map-ui",
+    "tags": [
+      "drop",
+      "pin",
+      "place",
+      "marker"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "hover",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Pin descending onto a small ground ellipse.",
+    "refs": [
+      "https://docs.mapbox.com/mapbox-gl-js/api/",
+      "https://developers.google.com/maps/documentation/javascript/controls"
+    ]
+  },
+  {
+    "id": "maps:pin-cluster",
+    "pack": "maps",
+    "category": "map-ui",
+    "tags": [
+      "marker",
+      "cluster",
+      "group"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Circle with three small pins grouped.",
+    "refs": [
+      "https://docs.mapbox.com/mapbox-gl-js/api/",
+      "https://developers.google.com/maps/documentation/javascript/controls"
+    ]
+  },
+  {
+    "id": "maps:current-location",
+    "pack": "maps",
+    "category": "map-ui",
+    "tags": [
+      "gps",
+      "locate",
+      "me"
+    ],
+    "tier": "standard",
+    "solid": true,
+    "motion": "loop",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Crosshair with filled centre dot.",
+    "refs": [
+      "https://docs.mapbox.com/mapbox-gl-js/api/",
+      "https://developers.google.com/maps/documentation/javascript/controls"
+    ]
+  },
+  {
+    "id": "maps:heading",
+    "pack": "maps",
+    "category": "map-ui",
+    "tags": [
+      "bearing",
+      "direction",
+      "cone"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Dot with a translucent view cone.",
+    "refs": [
+      "https://docs.mapbox.com/mapbox-gl-js/api/",
+      "https://developers.google.com/maps/documentation/javascript/controls"
+    ]
+  },
+  {
+    "id": "maps:recenter",
+    "pack": "maps",
+    "category": "map-ui",
+    "tags": [
+      "re-center",
+      "map"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Navigation arrow inside brackets.",
+    "refs": [
+      "https://docs.mapbox.com/mapbox-gl-js/api/",
+      "https://developers.google.com/maps/documentation/javascript/controls"
+    ]
+  },
+  {
+    "id": "maps:map-layers",
+    "pack": "maps",
+    "category": "map-ui",
+    "tags": [
+      "layers",
+      "overlay"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Three stacked diamonds.",
+    "refs": [
+      "https://docs.mapbox.com/mapbox-gl-js/api/",
+      "https://developers.google.com/maps/documentation/javascript/controls"
+    ]
+  },
+  {
+    "id": "maps:satellite-view",
+    "pack": "maps",
+    "category": "map-ui",
+    "tags": [
+      "satellite",
+      "imagery"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Map tile with satellite.",
+    "refs": [
+      "https://docs.mapbox.com/mapbox-gl-js/api/",
+      "https://developers.google.com/maps/documentation/javascript/controls"
+    ]
+  },
+  {
+    "id": "maps:terrain-view",
+    "pack": "maps",
+    "category": "map-ui",
+    "tags": [
+      "topographic",
+      "relief"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Contour lines in a tile.",
+    "refs": [
+      "https://docs.mapbox.com/mapbox-gl-js/api/",
+      "https://developers.google.com/maps/documentation/javascript/controls"
+    ]
+  },
+  {
+    "id": "maps:traffic-layer",
+    "pack": "maps",
+    "category": "map-ui",
+    "tags": [
+      "traffic",
+      "congestion"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Traffic light on map tile.",
+    "refs": [
+      "https://docs.mapbox.com/mapbox-gl-js/api/",
+      "https://developers.google.com/maps/documentation/javascript/controls"
+    ]
+  },
+  {
+    "id": "maps:street-view",
+    "pack": "maps",
+    "category": "map-ui",
+    "tags": [
+      "pegman",
+      "panorama"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Small person over a 360 ring.",
+    "refs": [
+      "https://docs.mapbox.com/mapbox-gl-js/api/",
+      "https://developers.google.com/maps/documentation/javascript/controls"
+    ]
+  },
+  {
+    "id": "maps:map-offline",
+    "pack": "maps",
+    "category": "map-ui",
+    "tags": [
+      "download",
+      "map"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Folded map with down arrow.",
+    "refs": [
+      "https://docs.mapbox.com/mapbox-gl-js/api/",
+      "https://developers.google.com/maps/documentation/javascript/controls"
+    ]
+  },
+  {
+    "id": "maps:measure-distance",
+    "pack": "maps",
+    "category": "map-ui",
+    "tags": [
+      "ruler",
+      "measure"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Two pins with dashed ruler line.",
+    "refs": [
+      "https://docs.mapbox.com/mapbox-gl-js/api/",
+      "https://developers.google.com/maps/documentation/javascript/controls"
+    ]
+  },
+  {
+    "id": "maps:isochrone",
+    "pack": "maps",
+    "category": "map-ui",
+    "tags": [
+      "reachability",
+      "travel",
+      "time"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Concentric irregular rings around a pin.",
+    "refs": [
+      "https://docs.mapbox.com/mapbox-gl-js/api/",
+      "https://developers.google.com/maps/documentation/javascript/controls"
+    ]
+  },
+  {
+    "id": "maps:geofence",
+    "pack": "maps",
+    "category": "map-ui",
+    "tags": [
+      "fence",
+      "boundary",
+      "area"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Dashed polygon with pin inside.",
+    "refs": [
+      "https://docs.mapbox.com/mapbox-gl-js/api/",
+      "https://developers.google.com/maps/documentation/javascript/controls"
+    ]
+  },
+  {
+    "id": "maps:scale-bar",
+    "pack": "maps",
+    "category": "map-ui",
+    "tags": [
+      "map",
+      "scale"
+    ],
+    "tier": "lean",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Segmented ruler bar.",
+    "refs": [
+      "https://docs.mapbox.com/mapbox-gl-js/api/",
+      "https://developers.google.com/maps/documentation/javascript/controls"
+    ]
+  },
+  {
+    "id": "maps:north-arrow",
+    "pack": "maps",
+    "category": "map-ui",
+    "tags": [
+      "compass",
+      "north"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Arrow with N-like notch.",
+    "refs": [
+      "https://docs.mapbox.com/mapbox-gl-js/api/",
+      "https://developers.google.com/maps/documentation/javascript/controls"
+    ]
+  },
+  {
+    "id": "maps:coordinates",
+    "pack": "maps",
+    "category": "map-ui",
+    "tags": [
+      "lat",
+      "long",
+      "gps"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Globe grid with crosshair.",
+    "refs": [
+      "https://docs.mapbox.com/mapbox-gl-js/api/",
+      "https://developers.google.com/maps/documentation/javascript/controls"
+    ]
+  },
+  {
+    "id": "maps:area-polygon",
+    "pack": "maps",
+    "category": "map-ui",
+    "tags": [
+      "draw",
+      "area"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Polygon with vertex handles.",
+    "refs": [
+      "https://docs.mapbox.com/mapbox-gl-js/api/",
+      "https://developers.google.com/maps/documentation/javascript/controls"
+    ]
+  },
+  {
+    "id": "maps:route",
+    "pack": "maps",
+    "category": "nav",
+    "tags": [
+      "directions",
+      "path"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Two dots joined by S-curve path.",
+    "refs": [
+      "https://developers.google.com/maps/documentation/routes/reference/rest/v2/TopLevel/computeRoutes",
+      "https://docs.mapbox.com/api/navigation/directions/"
+    ]
+  },
+  {
+    "id": "maps:turn-left",
+    "pack": "maps",
+    "category": "nav",
+    "tags": [
+      "direction",
+      "turn"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Arrow turning left at corner.",
+    "refs": [
+      "https://developers.google.com/maps/documentation/routes/reference/rest/v2/TopLevel/computeRoutes",
+      "https://docs.mapbox.com/api/navigation/directions/"
+    ]
+  },
+  {
+    "id": "maps:turn-right",
+    "pack": "maps",
+    "category": "nav",
+    "tags": [
+      "direction",
+      "turn"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Arrow turning right at corner.",
+    "refs": [
+      "https://developers.google.com/maps/documentation/routes/reference/rest/v2/TopLevel/computeRoutes",
+      "https://docs.mapbox.com/api/navigation/directions/"
+    ]
+  },
+  {
+    "id": "maps:turn-sharp-left",
+    "pack": "maps",
+    "category": "nav",
+    "tags": [
+      "sharp",
+      "turn"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Arrow hairpinning left.",
+    "refs": [
+      "https://developers.google.com/maps/documentation/routes/reference/rest/v2/TopLevel/computeRoutes",
+      "https://docs.mapbox.com/api/navigation/directions/"
+    ]
+  },
+  {
+    "id": "maps:turn-sharp-right",
+    "pack": "maps",
+    "category": "nav",
+    "tags": [
+      "sharp",
+      "turn"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Arrow hairpinning right.",
+    "refs": [
+      "https://developers.google.com/maps/documentation/routes/reference/rest/v2/TopLevel/computeRoutes",
+      "https://docs.mapbox.com/api/navigation/directions/"
+    ]
+  },
+  {
+    "id": "maps:turn-slight-left",
+    "pack": "maps",
+    "category": "nav",
+    "tags": [
+      "bear",
+      "left"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Arrow veering slightly left.",
+    "refs": [
+      "https://developers.google.com/maps/documentation/routes/reference/rest/v2/TopLevel/computeRoutes",
+      "https://docs.mapbox.com/api/navigation/directions/"
+    ]
+  },
+  {
+    "id": "maps:turn-slight-right",
+    "pack": "maps",
+    "category": "nav",
+    "tags": [
+      "bear",
+      "right"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Arrow veering slightly right.",
+    "refs": [
+      "https://developers.google.com/maps/documentation/routes/reference/rest/v2/TopLevel/computeRoutes",
+      "https://docs.mapbox.com/api/navigation/directions/"
+    ]
+  },
+  {
+    "id": "maps:u-turn",
+    "pack": "maps",
+    "category": "nav",
+    "tags": [
+      "uturn"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "U-shaped arrow.",
+    "refs": [
+      "https://developers.google.com/maps/documentation/routes/reference/rest/v2/TopLevel/computeRoutes",
+      "https://docs.mapbox.com/api/navigation/directions/"
+    ]
+  },
+  {
+    "id": "maps:roundabout",
+    "pack": "maps",
+    "category": "nav",
+    "tags": [
+      "traffic",
+      "circle"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Circle with exit arrow.",
+    "refs": [
+      "https://developers.google.com/maps/documentation/routes/reference/rest/v2/TopLevel/computeRoutes",
+      "https://docs.mapbox.com/api/navigation/directions/"
+    ]
+  },
+  {
+    "id": "maps:merge-lane",
+    "pack": "maps",
+    "category": "nav",
+    "tags": [
+      "merge"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Two lanes joining.",
+    "refs": [
+      "https://developers.google.com/maps/documentation/routes/reference/rest/v2/TopLevel/computeRoutes",
+      "https://docs.mapbox.com/api/navigation/directions/"
+    ]
+  },
+  {
+    "id": "maps:fork-left",
+    "pack": "maps",
+    "category": "nav",
+    "tags": [
+      "keep",
+      "left"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Y split with left arm bold.",
+    "refs": [
+      "https://developers.google.com/maps/documentation/routes/reference/rest/v2/TopLevel/computeRoutes",
+      "https://docs.mapbox.com/api/navigation/directions/"
+    ]
+  },
+  {
+    "id": "maps:fork-right",
+    "pack": "maps",
+    "category": "nav",
+    "tags": [
+      "keep",
+      "right"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Y split with right arm bold.",
+    "refs": [
+      "https://developers.google.com/maps/documentation/routes/reference/rest/v2/TopLevel/computeRoutes",
+      "https://docs.mapbox.com/api/navigation/directions/"
+    ]
+  },
+  {
+    "id": "maps:ramp-exit",
+    "pack": "maps",
+    "category": "nav",
+    "tags": [
+      "exit",
+      "off",
+      "ramp"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Highway with exit arrow.",
+    "refs": [
+      "https://developers.google.com/maps/documentation/routes/reference/rest/v2/TopLevel/computeRoutes",
+      "https://docs.mapbox.com/api/navigation/directions/"
+    ]
+  },
+  {
+    "id": "maps:lane-guidance",
+    "pack": "maps",
+    "category": "nav",
+    "tags": [
+      "lanes"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Three lane arrows, one highlighted.",
+    "refs": [
+      "https://developers.google.com/maps/documentation/routes/reference/rest/v2/TopLevel/computeRoutes",
+      "https://docs.mapbox.com/api/navigation/directions/"
+    ]
+  },
+  {
+    "id": "maps:waypoint",
+    "pack": "maps",
+    "category": "nav",
+    "tags": [
+      "stop",
+      "via"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Route with intermediate dot.",
+    "refs": [
+      "https://developers.google.com/maps/documentation/routes/reference/rest/v2/TopLevel/computeRoutes",
+      "https://docs.mapbox.com/api/navigation/directions/"
+    ]
+  },
+  {
+    "id": "maps:destination",
+    "pack": "maps",
+    "category": "nav",
+    "tags": [
+      "finish",
+      "arrive"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Checkered flag on pin.",
+    "refs": [
+      "https://developers.google.com/maps/documentation/routes/reference/rest/v2/TopLevel/computeRoutes",
+      "https://docs.mapbox.com/api/navigation/directions/"
+    ]
+  },
+  {
+    "id": "maps:eta",
+    "pack": "maps",
+    "category": "nav",
+    "tags": [
+      "arrival",
+      "time"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Clock with flag.",
+    "refs": [
+      "https://developers.google.com/maps/documentation/routes/reference/rest/v2/TopLevel/computeRoutes",
+      "https://docs.mapbox.com/api/navigation/directions/"
+    ]
+  },
+  {
+    "id": "maps:reroute",
+    "pack": "maps",
+    "category": "nav",
+    "tags": [
+      "recalculate"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "loop",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Route with circular arrow.",
+    "refs": [
+      "https://developers.google.com/maps/documentation/routes/reference/rest/v2/TopLevel/computeRoutes",
+      "https://docs.mapbox.com/api/navigation/directions/"
+    ]
+  },
+  {
+    "id": "maps:avoid-tolls",
+    "pack": "maps",
+    "category": "nav",
+    "tags": [
+      "toll",
+      "road"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Coin with slash.",
+    "refs": [
+      "https://developers.google.com/maps/documentation/routes/reference/rest/v2/TopLevel/computeRoutes",
+      "https://docs.mapbox.com/api/navigation/directions/"
+    ]
+  },
+  {
+    "id": "maps:avoid-highways",
+    "pack": "maps",
+    "category": "nav",
+    "tags": [
+      "highway"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Highway sign with slash.",
+    "refs": [
+      "https://developers.google.com/maps/documentation/routes/reference/rest/v2/TopLevel/computeRoutes",
+      "https://docs.mapbox.com/api/navigation/directions/"
+    ]
+  },
+  {
+    "id": "maps:speed-limit",
+    "pack": "maps",
+    "category": "nav",
+    "tags": [
+      "speed",
+      "sign"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Circular sign ring.",
+    "refs": [
+      "https://developers.google.com/maps/documentation/routes/reference/rest/v2/TopLevel/computeRoutes",
+      "https://docs.mapbox.com/api/navigation/directions/"
+    ]
+  },
+  {
+    "id": "maps:speed-camera",
+    "pack": "maps",
+    "category": "nav",
+    "tags": [
+      "radar",
+      "camera"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Camera on pole with waves.",
+    "refs": [
+      "https://developers.google.com/maps/documentation/routes/reference/rest/v2/TopLevel/computeRoutes",
+      "https://docs.mapbox.com/api/navigation/directions/"
+    ]
+  },
+  {
+    "id": "maps:road-closure",
+    "pack": "maps",
+    "category": "nav",
+    "tags": [
+      "closed",
+      "road"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Barrier with stripes.",
+    "refs": [
+      "https://developers.google.com/maps/documentation/routes/reference/rest/v2/TopLevel/computeRoutes",
+      "https://docs.mapbox.com/api/navigation/directions/"
+    ]
+  },
+  {
+    "id": "maps:construction",
+    "pack": "maps",
+    "category": "nav",
+    "tags": [
+      "roadwork"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Traffic cone.",
+    "refs": [
+      "https://developers.google.com/maps/documentation/routes/reference/rest/v2/TopLevel/computeRoutes",
+      "https://docs.mapbox.com/api/navigation/directions/"
+    ]
+  },
+  {
+    "id": "maps:traffic-jam",
+    "pack": "maps",
+    "category": "nav",
+    "tags": [
+      "congestion"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Three cars queued.",
+    "refs": [
+      "https://developers.google.com/maps/documentation/routes/reference/rest/v2/TopLevel/computeRoutes",
+      "https://docs.mapbox.com/api/navigation/directions/"
+    ]
+  },
+  {
+    "id": "maps:bus",
+    "pack": "maps",
+    "category": "transit",
+    "tags": [
+      "bus",
+      "coach"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Bus front.",
+    "refs": [
+      "https://gtfs.org/documentation/schedule/reference/#routestxt",
+      "https://wiki.openstreetmap.org/wiki/Public_transport"
+    ]
+  },
+  {
+    "id": "maps:tram",
+    "pack": "maps",
+    "category": "transit",
+    "tags": [
+      "streetcar",
+      "light",
+      "rail"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Tram with pantograph.",
+    "refs": [
+      "https://gtfs.org/documentation/schedule/reference/#routestxt",
+      "https://wiki.openstreetmap.org/wiki/Public_transport"
+    ]
+  },
+  {
+    "id": "maps:metro",
+    "pack": "maps",
+    "category": "transit",
+    "tags": [
+      "subway",
+      "underground"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Metro train front in tunnel arch.",
+    "refs": [
+      "https://gtfs.org/documentation/schedule/reference/#routestxt",
+      "https://wiki.openstreetmap.org/wiki/Public_transport"
+    ]
+  },
+  {
+    "id": "maps:train",
+    "pack": "maps",
+    "category": "transit",
+    "tags": [
+      "rail",
+      "railway"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Train front.",
+    "refs": [
+      "https://gtfs.org/documentation/schedule/reference/#routestxt",
+      "https://wiki.openstreetmap.org/wiki/Public_transport"
+    ]
+  },
+  {
+    "id": "maps:high-speed-train",
+    "pack": "maps",
+    "category": "transit",
+    "tags": [
+      "bullet",
+      "train"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Streamlined nose.",
+    "refs": [
+      "https://gtfs.org/documentation/schedule/reference/#routestxt",
+      "https://wiki.openstreetmap.org/wiki/Public_transport"
+    ]
+  },
+  {
+    "id": "maps:ferry",
+    "pack": "maps",
+    "category": "transit",
+    "tags": [
+      "boat",
+      "ferry"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Ferry with wake.",
+    "refs": [
+      "https://gtfs.org/documentation/schedule/reference/#routestxt",
+      "https://wiki.openstreetmap.org/wiki/Public_transport"
+    ]
+  },
+  {
+    "id": "maps:cable-car",
+    "pack": "maps",
+    "category": "transit",
+    "tags": [
+      "gondola",
+      "aerial"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Cabin hanging on cable.",
+    "refs": [
+      "https://gtfs.org/documentation/schedule/reference/#routestxt",
+      "https://wiki.openstreetmap.org/wiki/Public_transport"
+    ]
+  },
+  {
+    "id": "maps:funicular",
+    "pack": "maps",
+    "category": "transit",
+    "tags": [
+      "incline",
+      "railway"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Car on steep track.",
+    "refs": [
+      "https://gtfs.org/documentation/schedule/reference/#routestxt",
+      "https://wiki.openstreetmap.org/wiki/Public_transport"
+    ]
+  },
+  {
+    "id": "maps:monorail",
+    "pack": "maps",
+    "category": "transit",
+    "tags": [
+      "monorail"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Car on single beam.",
+    "refs": [
+      "https://gtfs.org/documentation/schedule/reference/#routestxt",
+      "https://wiki.openstreetmap.org/wiki/Public_transport"
+    ]
+  },
+  {
+    "id": "maps:trolleybus",
+    "pack": "maps",
+    "category": "transit",
+    "tags": [
+      "trolley"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Bus with poles to wires.",
+    "refs": [
+      "https://gtfs.org/documentation/schedule/reference/#routestxt",
+      "https://wiki.openstreetmap.org/wiki/Public_transport"
+    ]
+  },
+  {
+    "id": "maps:taxi",
+    "pack": "maps",
+    "category": "transit",
+    "tags": [
+      "cab"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Car with roof sign.",
+    "refs": [
+      "https://gtfs.org/documentation/schedule/reference/#routestxt",
+      "https://wiki.openstreetmap.org/wiki/Public_transport"
+    ]
+  },
+  {
+    "id": "maps:rideshare",
+    "pack": "maps",
+    "category": "transit",
+    "tags": [
+      "ride",
+      "hail"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Car with person pin.",
+    "refs": [
+      "https://gtfs.org/documentation/schedule/reference/#routestxt",
+      "https://wiki.openstreetmap.org/wiki/Public_transport"
+    ]
+  },
+  {
+    "id": "maps:scooter-share",
+    "pack": "maps",
+    "category": "transit",
+    "tags": [
+      "e-scooter",
+      "micromobility"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Kick scooter with bolt.",
+    "refs": [
+      "https://gtfs.org/documentation/schedule/reference/#routestxt",
+      "https://wiki.openstreetmap.org/wiki/Public_transport"
+    ]
+  },
+  {
+    "id": "maps:bike-share",
+    "pack": "maps",
+    "category": "transit",
+    "tags": [
+      "bike",
+      "dock"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Bike with dock station.",
+    "refs": [
+      "https://gtfs.org/documentation/schedule/reference/#routestxt",
+      "https://wiki.openstreetmap.org/wiki/Public_transport"
+    ]
+  },
+  {
+    "id": "maps:carpool",
+    "pack": "maps",
+    "category": "transit",
+    "tags": [
+      "hov"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Car with two heads.",
+    "refs": [
+      "https://gtfs.org/documentation/schedule/reference/#routestxt",
+      "https://wiki.openstreetmap.org/wiki/Public_transport"
+    ]
+  },
+  {
+    "id": "maps:ev-charging",
+    "pack": "maps",
+    "category": "transit",
+    "tags": [
+      "charger",
+      "electric",
+      "vehicle"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Charger pillar with plug.",
+    "refs": [
+      "https://gtfs.org/documentation/schedule/reference/#routestxt",
+      "https://wiki.openstreetmap.org/wiki/Public_transport"
+    ]
+  },
+  {
+    "id": "maps:parking",
+    "pack": "maps",
+    "category": "transit",
+    "tags": [
+      "park",
+      "garage"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "P-free: car under roof with letter-less bay lines.",
+    "refs": [
+      "https://gtfs.org/documentation/schedule/reference/#routestxt",
+      "https://wiki.openstreetmap.org/wiki/Public_transport"
+    ]
+  },
+  {
+    "id": "maps:transit-stop",
+    "pack": "maps",
+    "category": "transit",
+    "tags": [
+      "bus",
+      "stop",
+      "station"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Pole sign with bus glyph.",
+    "refs": [
+      "https://gtfs.org/documentation/schedule/reference/#routestxt",
+      "https://wiki.openstreetmap.org/wiki/Public_transport"
+    ]
+  },
+  {
+    "id": "maps:platform",
+    "pack": "maps",
+    "category": "transit",
+    "tags": [
+      "track",
+      "platform"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Platform edge with train.",
+    "refs": [
+      "https://gtfs.org/documentation/schedule/reference/#routestxt",
+      "https://wiki.openstreetmap.org/wiki/Public_transport"
+    ]
+  },
+  {
+    "id": "maps:transit-transfer",
+    "pack": "maps",
+    "category": "transit",
+    "tags": [
+      "interchange",
+      "connection"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Two crossing lines with dot.",
+    "refs": [
+      "https://gtfs.org/documentation/schedule/reference/#routestxt",
+      "https://wiki.openstreetmap.org/wiki/Public_transport"
+    ]
+  },
+  {
+    "id": "maps:ticket-transit",
+    "pack": "maps",
+    "category": "transit",
+    "tags": [
+      "fare",
+      "card",
+      "pass"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Card with contactless waves.",
+    "refs": [
+      "https://gtfs.org/documentation/schedule/reference/#routestxt",
+      "https://wiki.openstreetmap.org/wiki/Public_transport"
+    ]
+  },
+  {
+    "id": "maps:walking-directions",
+    "pack": "maps",
+    "category": "transit",
+    "tags": [
+      "walk",
+      "route"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Footprints along dashed path.",
+    "refs": [
+      "https://gtfs.org/documentation/schedule/reference/#routestxt",
+      "https://wiki.openstreetmap.org/wiki/Public_transport"
+    ]
+  },
+  {
+    "id": "maps:flight-departure",
+    "pack": "maps",
+    "category": "travel",
+    "tags": [
+      "takeoff",
+      "departure"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Plane ascending.",
+    "refs": [
+      "https://www.iata.org/en/programs/passenger/",
+      "https://developers.google.com/maps/documentation/places/web-service/place-types"
+    ]
+  },
+  {
+    "id": "maps:flight-arrival",
+    "pack": "maps",
+    "category": "travel",
+    "tags": [
+      "landing",
+      "arrival"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Plane descending.",
+    "refs": [
+      "https://www.iata.org/en/programs/passenger/",
+      "https://developers.google.com/maps/documentation/places/web-service/place-types"
+    ]
+  },
+  {
+    "id": "maps:boarding-pass",
+    "pack": "maps",
+    "category": "travel",
+    "tags": [
+      "ticket",
+      "flight"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Pass with plane and barcode stub.",
+    "refs": [
+      "https://www.iata.org/en/programs/passenger/",
+      "https://developers.google.com/maps/documentation/places/web-service/place-types"
+    ]
+  },
+  {
+    "id": "maps:passport",
+    "pack": "maps",
+    "category": "travel",
+    "tags": [
+      "passport",
+      "id"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Booklet with globe.",
+    "refs": [
+      "https://www.iata.org/en/programs/passenger/",
+      "https://developers.google.com/maps/documentation/places/web-service/place-types"
+    ]
+  },
+  {
+    "id": "maps:luggage",
+    "pack": "maps",
+    "category": "travel",
+    "tags": [
+      "suitcase",
+      "bag"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Rolling suitcase.",
+    "refs": [
+      "https://www.iata.org/en/programs/passenger/",
+      "https://developers.google.com/maps/documentation/places/web-service/place-types"
+    ]
+  },
+  {
+    "id": "maps:baggage-claim",
+    "pack": "maps",
+    "category": "travel",
+    "tags": [
+      "carousel"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Suitcase on conveyor.",
+    "refs": [
+      "https://www.iata.org/en/programs/passenger/",
+      "https://developers.google.com/maps/documentation/places/web-service/place-types"
+    ]
+  },
+  {
+    "id": "maps:gate",
+    "pack": "maps",
+    "category": "travel",
+    "tags": [
+      "airport",
+      "gate"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Doorway with plane.",
+    "refs": [
+      "https://www.iata.org/en/programs/passenger/",
+      "https://developers.google.com/maps/documentation/places/web-service/place-types"
+    ]
+  },
+  {
+    "id": "maps:seat",
+    "pack": "maps",
+    "category": "travel",
+    "tags": [
+      "seat",
+      "selection"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Airline seat side.",
+    "refs": [
+      "https://www.iata.org/en/programs/passenger/",
+      "https://developers.google.com/maps/documentation/places/web-service/place-types"
+    ]
+  },
+  {
+    "id": "maps:hotel",
+    "pack": "maps",
+    "category": "travel",
+    "tags": [
+      "lodging",
+      "stay"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Bed under roof.",
+    "refs": [
+      "https://www.iata.org/en/programs/passenger/",
+      "https://developers.google.com/maps/documentation/places/web-service/place-types"
+    ]
+  },
+  {
+    "id": "maps:check-in",
+    "pack": "maps",
+    "category": "travel",
+    "tags": [
+      "checkin",
+      "desk"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Desk with bell.",
+    "refs": [
+      "https://www.iata.org/en/programs/passenger/",
+      "https://developers.google.com/maps/documentation/places/web-service/place-types"
+    ]
+  },
+  {
+    "id": "maps:visa",
+    "pack": "maps",
+    "category": "travel",
+    "tags": [
+      "visa",
+      "stamp"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Passport page with stamp.",
+    "refs": [
+      "https://www.iata.org/en/programs/passenger/",
+      "https://developers.google.com/maps/documentation/places/web-service/place-types"
+    ]
+  },
+  {
+    "id": "maps:currency-exchange",
+    "pack": "maps",
+    "category": "travel",
+    "tags": [
+      "money",
+      "exchange"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Two coins with swap arrows.",
+    "refs": [
+      "https://www.iata.org/en/programs/passenger/",
+      "https://developers.google.com/maps/documentation/places/web-service/place-types"
+    ]
+  },
+  {
+    "id": "maps:itinerary",
+    "pack": "maps",
+    "category": "travel",
+    "tags": [
+      "trip",
+      "plan"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Timeline with pins.",
+    "refs": [
+      "https://www.iata.org/en/programs/passenger/",
+      "https://developers.google.com/maps/documentation/places/web-service/place-types"
+    ]
+  },
+  {
+    "id": "maps:travel-insurance",
+    "pack": "maps",
+    "category": "travel",
+    "tags": [
+      "insurance"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Suitcase with shield.",
+    "refs": [
+      "https://www.iata.org/en/programs/passenger/",
+      "https://developers.google.com/maps/documentation/places/web-service/place-types"
+    ]
+  },
+  {
+    "id": "maps:camping",
+    "pack": "maps",
+    "category": "travel",
+    "tags": [
+      "campsite",
+      "tent"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Tent.",
+    "refs": [
+      "https://www.iata.org/en/programs/passenger/",
+      "https://developers.google.com/maps/documentation/places/web-service/place-types"
+    ]
+  },
+  {
+    "id": "maps:rv",
+    "pack": "maps",
+    "category": "travel",
+    "tags": [
+      "campervan",
+      "motorhome"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Camper van.",
+    "refs": [
+      "https://www.iata.org/en/programs/passenger/",
+      "https://developers.google.com/maps/documentation/places/web-service/place-types"
+    ]
+  },
+  {
+    "id": "maps:restaurant",
+    "pack": "maps",
+    "category": "poi",
+    "tags": [
+      "food",
+      "dining"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Fork and knife.",
+    "refs": [
+      "https://wiki.openstreetmap.org/wiki/Map_features",
+      "https://developers.google.com/maps/documentation/places/web-service/place-types"
+    ]
+  },
+  {
+    "id": "maps:cafe",
+    "pack": "maps",
+    "category": "poi",
+    "tags": [
+      "coffee",
+      "shop"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Cup on saucer with steam.",
+    "refs": [
+      "https://wiki.openstreetmap.org/wiki/Map_features",
+      "https://developers.google.com/maps/documentation/places/web-service/place-types"
+    ]
+  },
+  {
+    "id": "maps:bar",
+    "pack": "maps",
+    "category": "poi",
+    "tags": [
+      "pub",
+      "drinks"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Cocktail glass.",
+    "refs": [
+      "https://wiki.openstreetmap.org/wiki/Map_features",
+      "https://developers.google.com/maps/documentation/places/web-service/place-types"
+    ]
+  },
+  {
+    "id": "maps:fuel",
+    "pack": "maps",
+    "category": "poi",
+    "tags": [
+      "gas",
+      "station",
+      "petrol"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Fuel pump.",
+    "refs": [
+      "https://wiki.openstreetmap.org/wiki/Map_features",
+      "https://developers.google.com/maps/documentation/places/web-service/place-types"
+    ]
+  },
+  {
+    "id": "maps:hospital",
+    "pack": "maps",
+    "category": "poi",
+    "tags": [
+      "emergency"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Building with cross.",
+    "refs": [
+      "https://wiki.openstreetmap.org/wiki/Map_features",
+      "https://developers.google.com/maps/documentation/places/web-service/place-types"
+    ]
+  },
+  {
+    "id": "maps:pharmacy",
+    "pack": "maps",
+    "category": "poi",
+    "tags": [
+      "chemist"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Mortar and pestle.",
+    "refs": [
+      "https://wiki.openstreetmap.org/wiki/Map_features",
+      "https://developers.google.com/maps/documentation/places/web-service/place-types"
+    ]
+  },
+  {
+    "id": "maps:atm",
+    "pack": "maps",
+    "category": "poi",
+    "tags": [
+      "cash",
+      "machine"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Card slot with banknote.",
+    "refs": [
+      "https://wiki.openstreetmap.org/wiki/Map_features",
+      "https://developers.google.com/maps/documentation/places/web-service/place-types"
+    ]
+  },
+  {
+    "id": "maps:museum",
+    "pack": "maps",
+    "category": "poi",
+    "tags": [
+      "gallery"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Columned facade.",
+    "refs": [
+      "https://wiki.openstreetmap.org/wiki/Map_features",
+      "https://developers.google.com/maps/documentation/places/web-service/place-types"
+    ]
+  },
+  {
+    "id": "maps:landmark",
+    "pack": "maps",
+    "category": "poi",
+    "tags": [
+      "monument"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Obelisk.",
+    "refs": [
+      "https://wiki.openstreetmap.org/wiki/Map_features",
+      "https://developers.google.com/maps/documentation/places/web-service/place-types"
+    ]
+  },
+  {
+    "id": "maps:viewpoint",
+    "pack": "maps",
+    "category": "poi",
+    "tags": [
+      "scenic",
+      "lookout"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Binoculars.",
+    "refs": [
+      "https://wiki.openstreetmap.org/wiki/Map_features",
+      "https://developers.google.com/maps/documentation/places/web-service/place-types"
+    ]
+  },
+  {
+    "id": "maps:beach",
+    "pack": "maps",
+    "category": "poi",
+    "tags": [
+      "sea",
+      "beach"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Umbrella over sand line.",
+    "refs": [
+      "https://wiki.openstreetmap.org/wiki/Map_features",
+      "https://developers.google.com/maps/documentation/places/web-service/place-types"
+    ]
+  },
+  {
+    "id": "maps:park",
+    "pack": "maps",
+    "category": "poi",
+    "tags": [
+      "garden",
+      "green"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Tree with bench.",
+    "refs": [
+      "https://wiki.openstreetmap.org/wiki/Map_features",
+      "https://developers.google.com/maps/documentation/places/web-service/place-types"
+    ]
+  },
+  {
+    "id": "maps:playground",
+    "pack": "maps",
+    "category": "poi",
+    "tags": [
+      "kids",
+      "play"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Slide.",
+    "refs": [
+      "https://wiki.openstreetmap.org/wiki/Map_features",
+      "https://developers.google.com/maps/documentation/places/web-service/place-types"
+    ]
+  },
+  {
+    "id": "maps:toilet",
+    "pack": "maps",
+    "category": "poi",
+    "tags": [
+      "restroom",
+      "wc"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Two person figures split.",
+    "refs": [
+      "https://wiki.openstreetmap.org/wiki/Map_features",
+      "https://developers.google.com/maps/documentation/places/web-service/place-types"
+    ]
+  },
+  {
+    "id": "maps:drinking-water",
+    "pack": "maps",
+    "category": "poi",
+    "tags": [
+      "fountain",
+      "tap"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Tap with droplet.",
+    "refs": [
+      "https://wiki.openstreetmap.org/wiki/Map_features",
+      "https://developers.google.com/maps/documentation/places/web-service/place-types"
+    ]
+  },
+  {
+    "id": "maps:place-of-worship",
+    "pack": "maps",
+    "category": "poi",
+    "tags": [
+      "religion"
+    ],
+    "tier": "lean",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Generic dome-and-spire neutral building.",
+    "refs": [
+      "https://wiki.openstreetmap.org/wiki/Map_features",
+      "https://developers.google.com/maps/documentation/places/web-service/place-types"
+    ]
+  },
+  {
+    "id": "maps:school",
+    "pack": "maps",
+    "category": "poi",
+    "tags": [
+      "education"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Building with flag.",
+    "refs": [
+      "https://wiki.openstreetmap.org/wiki/Map_features",
+      "https://developers.google.com/maps/documentation/places/web-service/place-types"
+    ]
+  },
+  {
+    "id": "maps:supermarket",
+    "pack": "maps",
+    "category": "poi",
+    "tags": [
+      "grocery"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Basket.",
+    "refs": [
+      "https://wiki.openstreetmap.org/wiki/Map_features",
+      "https://developers.google.com/maps/documentation/places/web-service/place-types"
+    ]
+  },
+  {
+    "id": "maps:police",
+    "pack": "maps",
+    "category": "poi",
+    "tags": [
+      "police",
+      "station"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Badge.",
+    "refs": [
+      "https://wiki.openstreetmap.org/wiki/Map_features",
+      "https://developers.google.com/maps/documentation/places/web-service/place-types"
+    ]
+  },
+  {
+    "id": "maps:post-office",
+    "pack": "maps",
+    "category": "poi",
+    "tags": [
+      "mail"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Envelope on building.",
+    "refs": [
+      "https://wiki.openstreetmap.org/wiki/Map_features",
+      "https://developers.google.com/maps/documentation/places/web-service/place-types"
+    ]
+  },
+  {
+    "id": "maps:stadium",
+    "pack": "maps",
+    "category": "poi",
+    "tags": [
+      "arena",
+      "sports"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Oval bowl.",
+    "refs": [
+      "https://wiki.openstreetmap.org/wiki/Map_features",
+      "https://developers.google.com/maps/documentation/places/web-service/place-types"
+    ]
+  },
+  {
+    "id": "maps:cinema",
+    "pack": "maps",
+    "category": "poi",
+    "tags": [
+      "movie",
+      "theater"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Film clapper.",
+    "refs": [
+      "https://wiki.openstreetmap.org/wiki/Map_features",
+      "https://developers.google.com/maps/documentation/places/web-service/place-types"
+    ]
+  },
+  {
+    "id": "maps:peak",
+    "pack": "maps",
+    "category": "outdoor",
+    "tags": [
+      "mountain",
+      "summit"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Mountain with flag on top.",
+    "refs": [
+      "https://wiki.openstreetmap.org/wiki/Map_features",
+      "https://wiki.openstreetmap.org/wiki/Key:natural"
+    ]
+  },
+  {
+    "id": "maps:trailhead",
+    "pack": "maps",
+    "category": "outdoor",
+    "tags": [
+      "trail",
+      "start"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Signpost with hiker.",
+    "refs": [
+      "https://wiki.openstreetmap.org/wiki/Map_features",
+      "https://wiki.openstreetmap.org/wiki/Key:natural"
+    ]
+  },
+  {
+    "id": "maps:waterfall",
+    "pack": "maps",
+    "category": "outdoor",
+    "tags": [
+      "falls"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Cliff with falling water lines.",
+    "refs": [
+      "https://wiki.openstreetmap.org/wiki/Map_features",
+      "https://wiki.openstreetmap.org/wiki/Key:natural"
+    ]
+  },
+  {
+    "id": "maps:lake",
+    "pack": "maps",
+    "category": "outdoor",
+    "tags": [
+      "water",
+      "body"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Irregular water ellipse with ripples.",
+    "refs": [
+      "https://wiki.openstreetmap.org/wiki/Map_features",
+      "https://wiki.openstreetmap.org/wiki/Key:natural"
+    ]
+  },
+  {
+    "id": "maps:forest",
+    "pack": "maps",
+    "category": "outdoor",
+    "tags": [
+      "woods"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Three pine trees.",
+    "refs": [
+      "https://wiki.openstreetmap.org/wiki/Map_features",
+      "https://wiki.openstreetmap.org/wiki/Key:natural"
+    ]
+  },
+  {
+    "id": "maps:campfire",
+    "pack": "maps",
+    "category": "outdoor",
+    "tags": [
+      "fire",
+      "pit"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Crossed logs with flame.",
+    "refs": [
+      "https://wiki.openstreetmap.org/wiki/Map_features",
+      "https://wiki.openstreetmap.org/wiki/Key:natural"
+    ]
+  },
+  {
+    "id": "maps:shelter",
+    "pack": "maps",
+    "category": "outdoor",
+    "tags": [
+      "hut",
+      "refuge"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "A-frame hut.",
+    "refs": [
+      "https://wiki.openstreetmap.org/wiki/Map_features",
+      "https://wiki.openstreetmap.org/wiki/Key:natural"
+    ]
+  },
+  {
+    "id": "maps:picnic",
+    "pack": "maps",
+    "category": "outdoor",
+    "tags": [
+      "picnic",
+      "table"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Table with benches.",
+    "refs": [
+      "https://wiki.openstreetmap.org/wiki/Map_features",
+      "https://wiki.openstreetmap.org/wiki/Key:natural"
+    ]
+  }
+]

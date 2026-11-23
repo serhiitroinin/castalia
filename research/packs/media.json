@@ -1,0 +1,1741 @@
+[
+  {
+    "id": "media:queue-add",
+    "pack": "media",
+    "category": "playback",
+    "tags": [
+      "add",
+      "to",
+      "queue",
+      "up",
+      "next"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "List with plus and note.",
+    "refs": [
+      "https://developer.apple.com/design/human-interface-guidelines/playing-audio",
+      "https://developer.spotify.com/documentation/web-api"
+    ]
+  },
+  {
+    "id": "media:play-next",
+    "pack": "media",
+    "category": "playback",
+    "tags": [
+      "up",
+      "next"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "List with play arrow at top.",
+    "refs": [
+      "https://developer.apple.com/design/human-interface-guidelines/playing-audio",
+      "https://developer.spotify.com/documentation/web-api"
+    ]
+  },
+  {
+    "id": "media:crossfade",
+    "pack": "media",
+    "category": "playback",
+    "tags": [
+      "crossfade",
+      "transition"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Two overlapping triangles crossing.",
+    "refs": [
+      "https://developer.apple.com/design/human-interface-guidelines/playing-audio",
+      "https://developer.spotify.com/documentation/web-api"
+    ]
+  },
+  {
+    "id": "media:playback-speed",
+    "pack": "media",
+    "category": "playback",
+    "tags": [
+      "speed",
+      "rate"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Gauge with play triangle.",
+    "refs": [
+      "https://developer.apple.com/design/human-interface-guidelines/playing-audio",
+      "https://developer.spotify.com/documentation/web-api"
+    ]
+  },
+  {
+    "id": "media:sleep-timer",
+    "pack": "media",
+    "category": "playback",
+    "tags": [
+      "timer",
+      "stop"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Moon with clock.",
+    "refs": [
+      "https://developer.apple.com/design/human-interface-guidelines/playing-audio",
+      "https://developer.spotify.com/documentation/web-api"
+    ]
+  },
+  {
+    "id": "media:lyrics",
+    "pack": "media",
+    "category": "playback",
+    "tags": [
+      "lyrics",
+      "text"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Speech bubble with note and lines.",
+    "refs": [
+      "https://developer.apple.com/design/human-interface-guidelines/playing-audio",
+      "https://developer.spotify.com/documentation/web-api"
+    ]
+  },
+  {
+    "id": "media:audio-output",
+    "pack": "media",
+    "category": "playback",
+    "tags": [
+      "airplay",
+      "cast",
+      "output",
+      "device"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Speaker with triangle base.",
+    "refs": [
+      "https://developer.apple.com/design/human-interface-guidelines/playing-audio",
+      "https://developer.spotify.com/documentation/web-api"
+    ]
+  },
+  {
+    "id": "media:spatial-audio",
+    "pack": "media",
+    "category": "playback",
+    "tags": [
+      "dolby",
+      "atmos",
+      "surround"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Head with radiating arcs around.",
+    "refs": [
+      "https://developer.apple.com/design/human-interface-guidelines/playing-audio",
+      "https://developer.spotify.com/documentation/web-api"
+    ]
+  },
+  {
+    "id": "media:lossless",
+    "pack": "media",
+    "category": "playback",
+    "tags": [
+      "hi-res",
+      "audio",
+      "flac"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Waveform in diamond badge.",
+    "refs": [
+      "https://developer.apple.com/design/human-interface-guidelines/playing-audio",
+      "https://developer.spotify.com/documentation/web-api"
+    ]
+  },
+  {
+    "id": "media:playlist",
+    "pack": "media",
+    "category": "playback",
+    "tags": [
+      "playlist",
+      "list"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Lines with note.",
+    "refs": [
+      "https://developer.apple.com/design/human-interface-guidelines/playing-audio",
+      "https://developer.spotify.com/documentation/web-api"
+    ]
+  },
+  {
+    "id": "media:album",
+    "pack": "media",
+    "category": "playback",
+    "tags": [
+      "record",
+      "album",
+      "art"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Square sleeve with disc peeking.",
+    "refs": [
+      "https://developer.apple.com/design/human-interface-guidelines/playing-audio",
+      "https://developer.spotify.com/documentation/web-api"
+    ]
+  },
+  {
+    "id": "media:artist",
+    "pack": "media",
+    "category": "playback",
+    "tags": [
+      "musician"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Person with mic.",
+    "refs": [
+      "https://developer.apple.com/design/human-interface-guidelines/playing-audio",
+      "https://developer.spotify.com/documentation/web-api"
+    ]
+  },
+  {
+    "id": "media:radio-station",
+    "pack": "media",
+    "category": "playback",
+    "tags": [
+      "radio",
+      "live"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Tower with waves.",
+    "refs": [
+      "https://developer.apple.com/design/human-interface-guidelines/playing-audio",
+      "https://developer.spotify.com/documentation/web-api"
+    ]
+  },
+  {
+    "id": "media:vinyl",
+    "pack": "media",
+    "category": "playback",
+    "tags": [
+      "record",
+      "lp"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Disc with grooves and label.",
+    "refs": [
+      "https://developer.apple.com/design/human-interface-guidelines/playing-audio",
+      "https://developer.spotify.com/documentation/web-api"
+    ]
+  },
+  {
+    "id": "media:cassette",
+    "pack": "media",
+    "category": "playback",
+    "tags": [
+      "tape"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Cassette with two reels.",
+    "refs": [
+      "https://developer.apple.com/design/human-interface-guidelines/playing-audio",
+      "https://developer.spotify.com/documentation/web-api"
+    ]
+  },
+  {
+    "id": "media:audiobook",
+    "pack": "media",
+    "category": "playback",
+    "tags": [
+      "listen",
+      "book"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Book with headphones.",
+    "refs": [
+      "https://developer.apple.com/design/human-interface-guidelines/playing-audio",
+      "https://developer.spotify.com/documentation/web-api"
+    ]
+  },
+  {
+    "id": "media:equalizer",
+    "pack": "media",
+    "category": "playback",
+    "tags": [
+      "eq",
+      "bands"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "loop",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Vertical sliders at varied heights.",
+    "refs": [
+      "https://developer.apple.com/design/human-interface-guidelines/playing-audio",
+      "https://developer.spotify.com/documentation/web-api"
+    ]
+  },
+  {
+    "id": "media:waveform",
+    "pack": "media",
+    "category": "daw",
+    "tags": [
+      "audio",
+      "wave"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "loop",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Mirrored vertical bars.",
+    "refs": [
+      "https://www.ableton.com/en/manual/",
+      "https://support.apple.com/guide/logicpro/welcome/mac",
+      "https://www.reaper.fm/userguide.php"
+    ]
+  },
+  {
+    "id": "media:track-audio",
+    "pack": "media",
+    "category": "daw",
+    "tags": [
+      "audio",
+      "track"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Lane with waveform clip.",
+    "refs": [
+      "https://www.ableton.com/en/manual/",
+      "https://support.apple.com/guide/logicpro/welcome/mac",
+      "https://www.reaper.fm/userguide.php"
+    ]
+  },
+  {
+    "id": "media:track-midi",
+    "pack": "media",
+    "category": "daw",
+    "tags": [
+      "midi",
+      "track"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Lane with note blocks.",
+    "refs": [
+      "https://www.ableton.com/en/manual/",
+      "https://support.apple.com/guide/logicpro/welcome/mac",
+      "https://www.reaper.fm/userguide.php"
+    ]
+  },
+  {
+    "id": "media:clip",
+    "pack": "media",
+    "category": "daw",
+    "tags": [
+      "region",
+      "clip"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Rounded block with mini waveform.",
+    "refs": [
+      "https://www.ableton.com/en/manual/",
+      "https://support.apple.com/guide/logicpro/welcome/mac",
+      "https://www.reaper.fm/userguide.php"
+    ]
+  },
+  {
+    "id": "media:mixer",
+    "pack": "media",
+    "category": "daw",
+    "tags": [
+      "mixing",
+      "console"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Three channel strips with faders.",
+    "refs": [
+      "https://www.ableton.com/en/manual/",
+      "https://support.apple.com/guide/logicpro/welcome/mac",
+      "https://www.reaper.fm/userguide.php"
+    ]
+  },
+  {
+    "id": "media:fader",
+    "pack": "media",
+    "category": "daw",
+    "tags": [
+      "volume",
+      "slider",
+      "channel"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Single vertical slot with cap.",
+    "refs": [
+      "https://www.ableton.com/en/manual/",
+      "https://support.apple.com/guide/logicpro/welcome/mac",
+      "https://www.reaper.fm/userguide.php"
+    ]
+  },
+  {
+    "id": "media:knob",
+    "pack": "media",
+    "category": "daw",
+    "tags": [
+      "rotary",
+      "pot"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "state",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Circle with pointer notch and tick arc.",
+    "refs": [
+      "https://www.ableton.com/en/manual/",
+      "https://support.apple.com/guide/logicpro/welcome/mac",
+      "https://www.reaper.fm/userguide.php"
+    ]
+  },
+  {
+    "id": "media:pan",
+    "pack": "media",
+    "category": "daw",
+    "tags": [
+      "stereo",
+      "pan"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Knob with L-R arc arrows.",
+    "refs": [
+      "https://www.ableton.com/en/manual/",
+      "https://support.apple.com/guide/logicpro/welcome/mac",
+      "https://www.reaper.fm/userguide.php"
+    ]
+  },
+  {
+    "id": "media:mute-track",
+    "pack": "media",
+    "category": "daw",
+    "tags": [
+      "mute",
+      "channel"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Small rounded box with M-free speaker slash.",
+    "refs": [
+      "https://www.ableton.com/en/manual/",
+      "https://support.apple.com/guide/logicpro/welcome/mac",
+      "https://www.reaper.fm/userguide.php"
+    ]
+  },
+  {
+    "id": "media:solo-track",
+    "pack": "media",
+    "category": "daw",
+    "tags": [
+      "solo",
+      "channel"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Headphone in rounded box.",
+    "refs": [
+      "https://www.ableton.com/en/manual/",
+      "https://support.apple.com/guide/logicpro/welcome/mac",
+      "https://www.reaper.fm/userguide.php"
+    ]
+  },
+  {
+    "id": "media:record-arm",
+    "pack": "media",
+    "category": "daw",
+    "tags": [
+      "arm",
+      "record"
+    ],
+    "tier": "standard",
+    "solid": true,
+    "motion": "state",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Circle filled inside ring.",
+    "refs": [
+      "https://www.ableton.com/en/manual/",
+      "https://support.apple.com/guide/logicpro/welcome/mac",
+      "https://www.reaper.fm/userguide.php"
+    ]
+  },
+  {
+    "id": "media:loop-region",
+    "pack": "media",
+    "category": "daw",
+    "tags": [
+      "cycle",
+      "loop"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Bracket bar with circular arrow.",
+    "refs": [
+      "https://www.ableton.com/en/manual/",
+      "https://support.apple.com/guide/logicpro/welcome/mac",
+      "https://www.reaper.fm/userguide.php"
+    ]
+  },
+  {
+    "id": "media:metronome",
+    "pack": "media",
+    "category": "daw",
+    "tags": [
+      "click",
+      "tempo"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "loop",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Metronome pendulum.",
+    "refs": [
+      "https://www.ableton.com/en/manual/",
+      "https://support.apple.com/guide/logicpro/welcome/mac",
+      "https://www.reaper.fm/userguide.php"
+    ]
+  },
+  {
+    "id": "media:tempo",
+    "pack": "media",
+    "category": "daw",
+    "tags": [
+      "bpm"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Note with gauge.",
+    "refs": [
+      "https://www.ableton.com/en/manual/",
+      "https://support.apple.com/guide/logicpro/welcome/mac",
+      "https://www.reaper.fm/userguide.php"
+    ]
+  },
+  {
+    "id": "media:time-signature",
+    "pack": "media",
+    "category": "daw",
+    "tags": [
+      "meter"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Stacked fraction bars.",
+    "refs": [
+      "https://www.ableton.com/en/manual/",
+      "https://support.apple.com/guide/logicpro/welcome/mac",
+      "https://www.reaper.fm/userguide.php"
+    ]
+  },
+  {
+    "id": "media:piano-roll",
+    "pack": "media",
+    "category": "daw",
+    "tags": [
+      "midi",
+      "editor"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Keys strip with note blocks.",
+    "refs": [
+      "https://www.ableton.com/en/manual/",
+      "https://support.apple.com/guide/logicpro/welcome/mac",
+      "https://www.reaper.fm/userguide.php"
+    ]
+  },
+  {
+    "id": "media:automation",
+    "pack": "media",
+    "category": "daw",
+    "tags": [
+      "envelope",
+      "lane"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Line with breakpoints.",
+    "refs": [
+      "https://www.ableton.com/en/manual/",
+      "https://support.apple.com/guide/logicpro/welcome/mac",
+      "https://www.reaper.fm/userguide.php"
+    ]
+  },
+  {
+    "id": "media:plugin-effect",
+    "pack": "media",
+    "category": "daw",
+    "tags": [
+      "fx",
+      "vst"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Pedal box with knob.",
+    "refs": [
+      "https://www.ableton.com/en/manual/",
+      "https://support.apple.com/guide/logicpro/welcome/mac",
+      "https://www.reaper.fm/userguide.php"
+    ]
+  },
+  {
+    "id": "media:compressor",
+    "pack": "media",
+    "category": "daw",
+    "tags": [
+      "dynamics"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Waveform squeezed by arrows.",
+    "refs": [
+      "https://www.ableton.com/en/manual/",
+      "https://support.apple.com/guide/logicpro/welcome/mac",
+      "https://www.reaper.fm/userguide.php"
+    ]
+  },
+  {
+    "id": "media:reverb",
+    "pack": "media",
+    "category": "daw",
+    "tags": [
+      "room",
+      "space"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Decaying arcs.",
+    "refs": [
+      "https://www.ableton.com/en/manual/",
+      "https://support.apple.com/guide/logicpro/welcome/mac",
+      "https://www.reaper.fm/userguide.php"
+    ]
+  },
+  {
+    "id": "media:delay-echo",
+    "pack": "media",
+    "category": "daw",
+    "tags": [
+      "echo"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Repeating fading bars.",
+    "refs": [
+      "https://www.ableton.com/en/manual/",
+      "https://support.apple.com/guide/logicpro/welcome/mac",
+      "https://www.reaper.fm/userguide.php"
+    ]
+  },
+  {
+    "id": "media:filter-audio",
+    "pack": "media",
+    "category": "daw",
+    "tags": [
+      "lowpass",
+      "highpass"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Curve dropping off.",
+    "refs": [
+      "https://www.ableton.com/en/manual/",
+      "https://support.apple.com/guide/logicpro/welcome/mac",
+      "https://www.reaper.fm/userguide.php"
+    ]
+  },
+  {
+    "id": "media:sampler",
+    "pack": "media",
+    "category": "daw",
+    "tags": [
+      "sample",
+      "pads"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Grid of four pads.",
+    "refs": [
+      "https://www.ableton.com/en/manual/",
+      "https://support.apple.com/guide/logicpro/welcome/mac",
+      "https://www.reaper.fm/userguide.php"
+    ]
+  },
+  {
+    "id": "media:drum-machine",
+    "pack": "media",
+    "category": "daw",
+    "tags": [
+      "beat",
+      "pads",
+      "sequencer"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Pads grid with step row.",
+    "refs": [
+      "https://www.ableton.com/en/manual/",
+      "https://support.apple.com/guide/logicpro/welcome/mac",
+      "https://www.reaper.fm/userguide.php"
+    ]
+  },
+  {
+    "id": "media:step-sequencer",
+    "pack": "media",
+    "category": "daw",
+    "tags": [
+      "sequencer",
+      "steps"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Row of 8 squares some filled.",
+    "refs": [
+      "https://www.ableton.com/en/manual/",
+      "https://support.apple.com/guide/logicpro/welcome/mac",
+      "https://www.reaper.fm/userguide.php"
+    ]
+  },
+  {
+    "id": "media:synth",
+    "pack": "media",
+    "category": "daw",
+    "tags": [
+      "synthesizer"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Keyboard with knobs.",
+    "refs": [
+      "https://www.ableton.com/en/manual/",
+      "https://support.apple.com/guide/logicpro/welcome/mac",
+      "https://www.reaper.fm/userguide.php"
+    ]
+  },
+  {
+    "id": "media:marker",
+    "pack": "media",
+    "category": "daw",
+    "tags": [
+      "locator",
+      "cue"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Flag on timeline.",
+    "refs": [
+      "https://www.ableton.com/en/manual/",
+      "https://support.apple.com/guide/logicpro/welcome/mac",
+      "https://www.reaper.fm/userguide.php"
+    ]
+  },
+  {
+    "id": "media:bounce",
+    "pack": "media",
+    "category": "daw",
+    "tags": [
+      "export",
+      "mixdown",
+      "render"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Waveform with down arrow.",
+    "refs": [
+      "https://www.ableton.com/en/manual/",
+      "https://support.apple.com/guide/logicpro/welcome/mac",
+      "https://www.reaper.fm/userguide.php"
+    ]
+  },
+  {
+    "id": "media:audio-interface",
+    "pack": "media",
+    "category": "daw",
+    "tags": [
+      "sound",
+      "card"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Box with two jacks and meters.",
+    "refs": [
+      "https://www.ableton.com/en/manual/",
+      "https://support.apple.com/guide/logicpro/welcome/mac",
+      "https://www.reaper.fm/userguide.php"
+    ]
+  },
+  {
+    "id": "media:level-meter",
+    "pack": "media",
+    "category": "daw",
+    "tags": [
+      "vu",
+      "meter",
+      "peak"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "loop",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Two vertical meter bars.",
+    "refs": [
+      "https://www.ableton.com/en/manual/",
+      "https://support.apple.com/guide/logicpro/welcome/mac",
+      "https://www.reaper.fm/userguide.php"
+    ]
+  },
+  {
+    "id": "media:podcast",
+    "pack": "media",
+    "category": "podcast",
+    "tags": [
+      "show",
+      "episode"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Mic with broadcast arcs.",
+    "refs": [
+      "https://podcasters.apple.com/support",
+      "https://riverside.fm/help",
+      "https://help.descript.com/"
+    ]
+  },
+  {
+    "id": "media:microphone-studio",
+    "pack": "media",
+    "category": "podcast",
+    "tags": [
+      "condenser",
+      "mic"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Studio mic on shock mount.",
+    "refs": [
+      "https://podcasters.apple.com/support",
+      "https://riverside.fm/help",
+      "https://help.descript.com/"
+    ]
+  },
+  {
+    "id": "media:pop-filter",
+    "pack": "media",
+    "category": "podcast",
+    "tags": [
+      "pop",
+      "shield"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Mic with round screen.",
+    "refs": [
+      "https://podcasters.apple.com/support",
+      "https://riverside.fm/help",
+      "https://help.descript.com/"
+    ]
+  },
+  {
+    "id": "media:episode",
+    "pack": "media",
+    "category": "podcast",
+    "tags": [
+      "episode"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Card with play and mic.",
+    "refs": [
+      "https://podcasters.apple.com/support",
+      "https://riverside.fm/help",
+      "https://help.descript.com/"
+    ]
+  },
+  {
+    "id": "media:transcript",
+    "pack": "media",
+    "category": "podcast",
+    "tags": [
+      "text",
+      "transcript"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Waveform beside text lines.",
+    "refs": [
+      "https://podcasters.apple.com/support",
+      "https://riverside.fm/help",
+      "https://help.descript.com/"
+    ]
+  },
+  {
+    "id": "media:chapter",
+    "pack": "media",
+    "category": "podcast",
+    "tags": [
+      "chapters",
+      "markers"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Timeline with section ticks.",
+    "refs": [
+      "https://podcasters.apple.com/support",
+      "https://riverside.fm/help",
+      "https://help.descript.com/"
+    ]
+  },
+  {
+    "id": "media:remote-guest",
+    "pack": "media",
+    "category": "podcast",
+    "tags": [
+      "remote",
+      "recording"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Two heads with waveform link.",
+    "refs": [
+      "https://podcasters.apple.com/support",
+      "https://riverside.fm/help",
+      "https://help.descript.com/"
+    ]
+  },
+  {
+    "id": "media:soundboard",
+    "pack": "media",
+    "category": "podcast",
+    "tags": [
+      "sound",
+      "effects",
+      "pads"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Pads with note.",
+    "refs": [
+      "https://podcasters.apple.com/support",
+      "https://riverside.fm/help",
+      "https://help.descript.com/"
+    ]
+  },
+  {
+    "id": "media:noise-reduction",
+    "pack": "media",
+    "category": "podcast",
+    "tags": [
+      "denoise"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Waveform with sparkle eraser.",
+    "refs": [
+      "https://podcasters.apple.com/support",
+      "https://riverside.fm/help",
+      "https://help.descript.com/"
+    ]
+  },
+  {
+    "id": "media:silence-trim",
+    "pack": "media",
+    "category": "podcast",
+    "tags": [
+      "remove",
+      "silence"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Waveform with gap cut.",
+    "refs": [
+      "https://podcasters.apple.com/support",
+      "https://riverside.fm/help",
+      "https://help.descript.com/"
+    ]
+  },
+  {
+    "id": "media:rss-feed",
+    "pack": "media",
+    "category": "podcast",
+    "tags": [
+      "rss"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Arcs from dot.",
+    "refs": [
+      "https://podcasters.apple.com/support",
+      "https://riverside.fm/help",
+      "https://help.descript.com/"
+    ]
+  },
+  {
+    "id": "media:timeline",
+    "pack": "media",
+    "category": "video",
+    "tags": [
+      "edit",
+      "timeline"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Tracks with playhead.",
+    "refs": [
+      "https://helpx.adobe.com/premiere-pro/user-guide.html",
+      "https://support.apple.com/guide/final-cut-pro/welcome/mac"
+    ]
+  },
+  {
+    "id": "media:playhead",
+    "pack": "media",
+    "category": "video",
+    "tags": [
+      "scrubber"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Vertical line with diamond top.",
+    "refs": [
+      "https://helpx.adobe.com/premiere-pro/user-guide.html",
+      "https://support.apple.com/guide/final-cut-pro/welcome/mac"
+    ]
+  },
+  {
+    "id": "media:cut",
+    "pack": "media",
+    "category": "video",
+    "tags": [
+      "razor",
+      "blade",
+      "split"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Razor over clip.",
+    "refs": [
+      "https://helpx.adobe.com/premiere-pro/user-guide.html",
+      "https://support.apple.com/guide/final-cut-pro/welcome/mac"
+    ]
+  },
+  {
+    "id": "media:trim",
+    "pack": "media",
+    "category": "video",
+    "tags": [
+      "trim",
+      "clip"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Clip with bracket handles.",
+    "refs": [
+      "https://helpx.adobe.com/premiere-pro/user-guide.html",
+      "https://support.apple.com/guide/final-cut-pro/welcome/mac"
+    ]
+  },
+  {
+    "id": "media:transition",
+    "pack": "media",
+    "category": "video",
+    "tags": [
+      "dissolve",
+      "wipe"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Two frames overlapping diagonal.",
+    "refs": [
+      "https://helpx.adobe.com/premiere-pro/user-guide.html",
+      "https://support.apple.com/guide/final-cut-pro/welcome/mac"
+    ]
+  },
+  {
+    "id": "media:keyframe",
+    "pack": "media",
+    "category": "video",
+    "tags": [
+      "animation",
+      "key"
+    ],
+    "tier": "standard",
+    "solid": true,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Diamond.",
+    "refs": [
+      "https://helpx.adobe.com/premiere-pro/user-guide.html",
+      "https://support.apple.com/guide/final-cut-pro/welcome/mac"
+    ]
+  },
+  {
+    "id": "media:color-grade",
+    "pack": "media",
+    "category": "video",
+    "tags": [
+      "lut",
+      "color",
+      "correction"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Wheel with three sliders.",
+    "refs": [
+      "https://helpx.adobe.com/premiere-pro/user-guide.html",
+      "https://support.apple.com/guide/final-cut-pro/welcome/mac"
+    ]
+  },
+  {
+    "id": "media:aspect-ratio",
+    "pack": "media",
+    "category": "video",
+    "tags": [
+      "crop",
+      "ratio"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Nested rectangles.",
+    "refs": [
+      "https://helpx.adobe.com/premiere-pro/user-guide.html",
+      "https://support.apple.com/guide/final-cut-pro/welcome/mac"
+    ]
+  },
+  {
+    "id": "media:subtitles",
+    "pack": "media",
+    "category": "video",
+    "tags": [
+      "captions",
+      "cc"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Box with two text lines.",
+    "refs": [
+      "https://helpx.adobe.com/premiere-pro/user-guide.html",
+      "https://support.apple.com/guide/final-cut-pro/welcome/mac"
+    ]
+  },
+  {
+    "id": "media:green-screen",
+    "pack": "media",
+    "category": "video",
+    "tags": [
+      "chroma",
+      "key"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Frame with person and grid.",
+    "refs": [
+      "https://helpx.adobe.com/premiere-pro/user-guide.html",
+      "https://support.apple.com/guide/final-cut-pro/welcome/mac"
+    ]
+  },
+  {
+    "id": "media:multicam",
+    "pack": "media",
+    "category": "video",
+    "tags": [
+      "multi",
+      "camera"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Grid of four frames.",
+    "refs": [
+      "https://helpx.adobe.com/premiere-pro/user-guide.html",
+      "https://support.apple.com/guide/final-cut-pro/welcome/mac"
+    ]
+  },
+  {
+    "id": "media:render-queue",
+    "pack": "media",
+    "category": "video",
+    "tags": [
+      "export",
+      "queue"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Stacked frames with progress.",
+    "refs": [
+      "https://helpx.adobe.com/premiere-pro/user-guide.html",
+      "https://support.apple.com/guide/final-cut-pro/welcome/mac"
+    ]
+  },
+  {
+    "id": "media:live",
+    "pack": "media",
+    "category": "stream",
+    "tags": [
+      "live",
+      "broadcast"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "loop",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Dot with radiating arcs.",
+    "refs": [
+      "https://obsproject.com/kb/",
+      "https://help.twitch.tv/"
+    ]
+  },
+  {
+    "id": "media:scene",
+    "pack": "media",
+    "category": "stream",
+    "tags": [
+      "scene",
+      "switch",
+      "obs"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Two stacked frames.",
+    "refs": [
+      "https://obsproject.com/kb/",
+      "https://help.twitch.tv/"
+    ]
+  },
+  {
+    "id": "media:stream-source",
+    "pack": "media",
+    "category": "stream",
+    "tags": [
+      "source",
+      "capture"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Camera feeding into frame.",
+    "refs": [
+      "https://obsproject.com/kb/",
+      "https://help.twitch.tv/"
+    ]
+  },
+  {
+    "id": "media:go-live",
+    "pack": "media",
+    "category": "stream",
+    "tags": [
+      "start",
+      "stream"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "state",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Broadcast tower with play.",
+    "refs": [
+      "https://obsproject.com/kb/",
+      "https://help.twitch.tv/"
+    ]
+  },
+  {
+    "id": "media:viewer-count",
+    "pack": "media",
+    "category": "stream",
+    "tags": [
+      "viewers"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Eye with person.",
+    "refs": [
+      "https://obsproject.com/kb/",
+      "https://help.twitch.tv/"
+    ]
+  },
+  {
+    "id": "media:chat-overlay",
+    "pack": "media",
+    "category": "stream",
+    "tags": [
+      "overlay",
+      "chat"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Frame with chat bubble in corner.",
+    "refs": [
+      "https://obsproject.com/kb/",
+      "https://help.twitch.tv/"
+    ]
+  },
+  {
+    "id": "media:clip-capture",
+    "pack": "media",
+    "category": "stream",
+    "tags": [
+      "clip",
+      "moment"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Scissors over frame.",
+    "refs": [
+      "https://obsproject.com/kb/",
+      "https://help.twitch.tv/"
+    ]
+  }
+]

@@ -1,0 +1,105 @@
+{
+  "libraries": {
+    "lucide": {
+      "package": "lucide-static",
+      "version": "1.78.0",
+      "count": 2102,
+      "withTags": 2102,
+      "withCategories": 2102
+    },
+    "tabler": {
+      "package": "@tabler/icons",
+      "version": "3.52.0",
+      "count": 5491,
+      "withTags": 5491,
+      "withCategories": 5491
+    },
+    "phosphor": {
+      "package": "@phosphor-icons/core",
+      "version": "2.1.1",
+      "count": 1512,
+      "withTags": 1512,
+      "withCategories": 1512
+    },
+    "heroicons": {
+      "package": "heroicons",
+      "version": "2.2.0",
+      "count": 324,
+      "withTags": 0,
+      "withCategories": 0
+    },
+    "material": {
+      "package": "@material-symbols/svg-400",
+      "version": "0.49.0",
+      "count": 3944,
+      "withTags": 3944,
+      "withCategories": 3944
+    },
+    "iconoir": {
+      "package": "iconoir",
+      "version": "7.12.2",
+      "count": 1383,
+      "withTags": 0,
+      "withCategories": 0
+    },
+    "remix": {
+      "package": "remixicon",
+      "version": "4.9.1",
+      "count": 1689,
+      "withTags": 1645,
+      "withCategories": 1689
+    },
+    "radix": {
+      "package": "@radix-ui/react-icons",
+      "version": "1.3.2",
+      "count": 318,
+      "withTags": 0,
+      "withCategories": 0
+    },
+    "bootstrap": {
+      "package": "bootstrap-icons",
+      "version": "1.13.2",
+      "count": 2078,
+      "withTags": 2078,
+      "withCategories": 2078
+    },
+    "fluent": {
+      "package": "@fluentui/svg-icons",
+      "version": "1.1.347",
+      "count": 3145,
+      "withTags": 0,
+      "withCategories": 0
+    },
+    "hugeicons": {
+      "package": "@hugeicons/core-free-icons",
+      "version": "4.4.0",
+      "count": 6100,
+      "withTags": 0,
+      "withCategories": 0
+    }
+  },
+  "extra": {
+    "lucideReact": {
+      "pkg": "lucide-react",
+      "version": "1.78.0",
+      "path": "dist/esm/lucide-react.mjs",
+      "note": "export alias map (old names → current icon file)"
+    },
+    "lucideCategories": {
+      "url": "https://lucide.dev/api/categories",
+      "note": "lucide.dev live API (not version-pinned); fetched once and cached"
+    },
+    "materialMeta": {
+      "url": "https://fonts.google.com/metadata/icons?key=material_symbols&incomplete=true",
+      "note": "Google Fonts live metadata (not version-pinned); filtered to Material Symbols Outlined"
+    },
+    "remixTags": {
+      "url": "https://raw.githubusercontent.com/Remix-Design/RemixIcon/v4.9.1/tags.json",
+      "fallback": "https://raw.githubusercontent.com/Remix-Design/RemixIcon/master/tags.json"
+    },
+    "bootstrapDocs": {
+      "url": "https://codeload.github.com/twbs/icons/tar.gz/refs/tags/v1.13.2",
+      "note": "only docs/content/icons/*.md front-matter is extracted"
+    }
+  }
+}

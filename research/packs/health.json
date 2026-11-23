@@ -1,0 +1,2405 @@
+[
+  {
+    "id": "health:run",
+    "pack": "health",
+    "category": "running",
+    "tags": [
+      "running",
+      "activity",
+      "jog"
+    ],
+    "tier": "standard",
+    "solid": true,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Running figure mid-stride, forward lean, legs clearly separated.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://support.strava.com/hc/en-us/articles/216919487-Pace-Analysis",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/running-dynamics/"
+    ]
+  },
+  {
+    "id": "health:pace",
+    "pack": "health",
+    "category": "running",
+    "tags": [
+      "min",
+      "per",
+      "km",
+      "speed",
+      "tempo"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Stopwatch with a forward chevron trail; pace not speed (speed uses gauge).",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://support.strava.com/hc/en-us/articles/216919487-Pace-Analysis",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/running-dynamics/"
+    ]
+  },
+  {
+    "id": "health:cadence",
+    "pack": "health",
+    "category": "running",
+    "tags": [
+      "steps",
+      "per",
+      "minute",
+      "spm"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "loop",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Two footprints with metronome tick arc above.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://support.strava.com/hc/en-us/articles/216919487-Pace-Analysis",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/running-dynamics/"
+    ]
+  },
+  {
+    "id": "health:stride-length",
+    "pack": "health",
+    "category": "running",
+    "tags": [
+      "step",
+      "length"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Two footprints with dimension arrow between.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://support.strava.com/hc/en-us/articles/216919487-Pace-Analysis",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/running-dynamics/"
+    ]
+  },
+  {
+    "id": "health:split",
+    "pack": "health",
+    "category": "running",
+    "tags": [
+      "lap",
+      "split",
+      "km",
+      "mile"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Track line cut by two vertical ticks with stopwatch.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://support.strava.com/hc/en-us/articles/216919487-Pace-Analysis",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/running-dynamics/"
+    ]
+  },
+  {
+    "id": "health:lap",
+    "pack": "health",
+    "category": "running",
+    "tags": [
+      "lap",
+      "button"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Oval track with circular arrow.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://support.strava.com/hc/en-us/articles/216919487-Pace-Analysis",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/running-dynamics/"
+    ]
+  },
+  {
+    "id": "health:interval",
+    "pack": "health",
+    "category": "running",
+    "tags": [
+      "intervals",
+      "repeats",
+      "workout"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Bars alternating tall/short (work/rest) beneath a timer.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://support.strava.com/hc/en-us/articles/216919487-Pace-Analysis",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/running-dynamics/"
+    ]
+  },
+  {
+    "id": "health:tempo-run",
+    "pack": "health",
+    "category": "running",
+    "tags": [
+      "threshold",
+      "steady"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Runner with flat steady line.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://support.strava.com/hc/en-us/articles/216919487-Pace-Analysis",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/running-dynamics/"
+    ]
+  },
+  {
+    "id": "health:long-run",
+    "pack": "health",
+    "category": "running",
+    "tags": [
+      "endurance",
+      "distance"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Runner with long dashed road behind.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://support.strava.com/hc/en-us/articles/216919487-Pace-Analysis",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/running-dynamics/"
+    ]
+  },
+  {
+    "id": "health:recovery-run",
+    "pack": "health",
+    "category": "running",
+    "tags": [
+      "easy",
+      "run"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Runner with leaf.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://support.strava.com/hc/en-us/articles/216919487-Pace-Analysis",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/running-dynamics/"
+    ]
+  },
+  {
+    "id": "health:race",
+    "pack": "health",
+    "category": "running",
+    "tags": [
+      "race",
+      "bib",
+      "event"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Race bib with safety pins.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://support.strava.com/hc/en-us/articles/216919487-Pace-Analysis",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/running-dynamics/"
+    ]
+  },
+  {
+    "id": "health:finish-line",
+    "pack": "health",
+    "category": "running",
+    "tags": [
+      "finish",
+      "goal"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Checkered banner on two posts.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://support.strava.com/hc/en-us/articles/216919487-Pace-Analysis",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/running-dynamics/"
+    ]
+  },
+  {
+    "id": "health:start-line",
+    "pack": "health",
+    "category": "running",
+    "tags": [
+      "start",
+      "gun"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Starting line with arrow.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://support.strava.com/hc/en-us/articles/216919487-Pace-Analysis",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/running-dynamics/"
+    ]
+  },
+  {
+    "id": "health:personal-record",
+    "pack": "health",
+    "category": "running",
+    "tags": [
+      "pr",
+      "pb",
+      "best"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Medal with up arrow.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://support.strava.com/hc/en-us/articles/216919487-Pace-Analysis",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/running-dynamics/"
+    ]
+  },
+  {
+    "id": "health:track",
+    "pack": "health",
+    "category": "running",
+    "tags": [
+      "athletics",
+      "track",
+      "oval"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Oval running track with lanes.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://support.strava.com/hc/en-us/articles/216919487-Pace-Analysis",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/running-dynamics/"
+    ]
+  },
+  {
+    "id": "health:trail",
+    "pack": "health",
+    "category": "running",
+    "tags": [
+      "trail",
+      "run",
+      "off-road"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Winding path between two pine trees.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://support.strava.com/hc/en-us/articles/216919487-Pace-Analysis",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/running-dynamics/"
+    ]
+  },
+  {
+    "id": "health:treadmill",
+    "pack": "health",
+    "category": "running",
+    "tags": [
+      "indoor",
+      "run"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Treadmill side view with belt and console.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://support.strava.com/hc/en-us/articles/216919487-Pace-Analysis",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/running-dynamics/"
+    ]
+  },
+  {
+    "id": "health:running-shoe",
+    "pack": "health",
+    "category": "running",
+    "tags": [
+      "sneaker",
+      "trainer"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Running shoe side profile with sole tread and heel tab.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://support.strava.com/hc/en-us/articles/216919487-Pace-Analysis",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/running-dynamics/"
+    ]
+  },
+  {
+    "id": "health:shoe-mileage",
+    "pack": "health",
+    "category": "running",
+    "tags": [
+      "shoe",
+      "wear",
+      "distance"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Running shoe with odometer arc.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://support.strava.com/hc/en-us/articles/216919487-Pace-Analysis",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/running-dynamics/"
+    ]
+  },
+  {
+    "id": "health:elevation-gain",
+    "pack": "health",
+    "category": "running",
+    "tags": [
+      "climb",
+      "ascent"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Mountain profile with up arrow.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://support.strava.com/hc/en-us/articles/216919487-Pace-Analysis",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/running-dynamics/"
+    ]
+  },
+  {
+    "id": "health:elevation-loss",
+    "pack": "health",
+    "category": "running",
+    "tags": [
+      "descent"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": "health:elevation-gain",
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Mountain profile with down arrow.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://support.strava.com/hc/en-us/articles/216919487-Pace-Analysis",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/running-dynamics/"
+    ]
+  },
+  {
+    "id": "health:elevation-profile",
+    "pack": "health",
+    "category": "running",
+    "tags": [
+      "altitude",
+      "chart"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "reveal",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Area chart of terrain profile.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://support.strava.com/hc/en-us/articles/216919487-Pace-Analysis",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/running-dynamics/"
+    ]
+  },
+  {
+    "id": "health:ground-contact",
+    "pack": "health",
+    "category": "running",
+    "tags": [
+      "gct",
+      "running",
+      "dynamics"
+    ],
+    "tier": "rich",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Footprint touching ground line with timer tick.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://support.strava.com/hc/en-us/articles/216919487-Pace-Analysis",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/running-dynamics/"
+    ]
+  },
+  {
+    "id": "health:vertical-oscillation",
+    "pack": "health",
+    "category": "running",
+    "tags": [
+      "bounce",
+      "running",
+      "dynamics"
+    ],
+    "tier": "rich",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Runner with vertical double arrow.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://support.strava.com/hc/en-us/articles/216919487-Pace-Analysis",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/running-dynamics/"
+    ]
+  },
+  {
+    "id": "health:negative-split",
+    "pack": "health",
+    "category": "running",
+    "tags": [
+      "faster",
+      "second",
+      "half"
+    ],
+    "tier": "rich",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Two bars, second shorter, with down arrow.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://support.strava.com/hc/en-us/articles/216919487-Pace-Analysis",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/running-dynamics/"
+    ]
+  },
+  {
+    "id": "health:grade-adjusted-pace",
+    "pack": "health",
+    "category": "running",
+    "tags": [
+      "gap",
+      "hill",
+      "pace"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Stopwatch on slope.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://support.strava.com/hc/en-us/articles/216919487-Pace-Analysis",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/running-dynamics/"
+    ]
+  },
+  {
+    "id": "health:route-loop",
+    "pack": "health",
+    "category": "running",
+    "tags": [
+      "loop",
+      "route",
+      "out",
+      "and",
+      "back"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Closed loop path with start dot.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://support.strava.com/hc/en-us/articles/216919487-Pace-Analysis",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/running-dynamics/"
+    ]
+  },
+  {
+    "id": "health:footstrike",
+    "pack": "health",
+    "category": "running",
+    "tags": [
+      "heel",
+      "midfoot",
+      "forefoot"
+    ],
+    "tier": "rich",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Shoe sole with three zone markers.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://support.strava.com/hc/en-us/articles/216919487-Pace-Analysis",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/running-dynamics/"
+    ]
+  },
+  {
+    "id": "health:heart-rate",
+    "pack": "health",
+    "category": "metric",
+    "tags": [
+      "bpm",
+      "pulse"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "loop",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Heart with ECG line through it.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/physiological-measurements/vo2-max/"
+    ]
+  },
+  {
+    "id": "health:heart-rate-zone",
+    "pack": "health",
+    "category": "metric",
+    "tags": [
+      "zones",
+      "z1",
+      "z5",
+      "intensity"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "state",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Heart beside a five-segment stacked bar with one segment highlighted.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/physiological-measurements/vo2-max/"
+    ]
+  },
+  {
+    "id": "health:heart-rate-variability",
+    "pack": "health",
+    "category": "metric",
+    "tags": [
+      "hrv"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Heart with irregular spaced tick marks.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/physiological-measurements/vo2-max/"
+    ]
+  },
+  {
+    "id": "health:resting-heart-rate",
+    "pack": "health",
+    "category": "metric",
+    "tags": [
+      "rhr"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Heart with crescent moon.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/physiological-measurements/vo2-max/"
+    ]
+  },
+  {
+    "id": "health:aerobic-capacity",
+    "pack": "health",
+    "category": "metric",
+    "tags": [
+      "vo2max",
+      "vo2",
+      "max",
+      "fitness"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Lungs with an upward capacity gauge needle.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/physiological-measurements/vo2-max/"
+    ]
+  },
+  {
+    "id": "health:lactate-threshold",
+    "pack": "health",
+    "category": "metric",
+    "tags": [
+      "threshold",
+      "lt"
+    ],
+    "tier": "rich",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Curve with a knee point marked.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/physiological-measurements/vo2-max/"
+    ]
+  },
+  {
+    "id": "health:training-load",
+    "pack": "health",
+    "category": "metric",
+    "tags": [
+      "load",
+      "acute",
+      "chronic"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Weight bar on rising chart.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/physiological-measurements/vo2-max/"
+    ]
+  },
+  {
+    "id": "health:training-effect",
+    "pack": "health",
+    "category": "metric",
+    "tags": [
+      "aerobic",
+      "anaerobic",
+      "effect"
+    ],
+    "tier": "rich",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Two-part gauge arc.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/physiological-measurements/vo2-max/"
+    ]
+  },
+  {
+    "id": "health:recovery-time",
+    "pack": "health",
+    "category": "metric",
+    "tags": [
+      "rest",
+      "hours"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Hourglass with heart.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/physiological-measurements/vo2-max/"
+    ]
+  },
+  {
+    "id": "health:readiness",
+    "pack": "health",
+    "category": "metric",
+    "tags": [
+      "body",
+      "battery",
+      "readiness"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "state",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Battery shaped body/heart charging.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/physiological-measurements/vo2-max/"
+    ]
+  },
+  {
+    "id": "health:stress",
+    "pack": "health",
+    "category": "metric",
+    "tags": [
+      "stress",
+      "level"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Head with zigzag.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/physiological-measurements/vo2-max/"
+    ]
+  },
+  {
+    "id": "health:race-predictor",
+    "pack": "health",
+    "category": "metric",
+    "tags": [
+      "predicted",
+      "time"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Stopwatch with crystal ball sparkle / dashed future arrow.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/physiological-measurements/vo2-max/"
+    ]
+  },
+  {
+    "id": "health:performance-condition",
+    "pack": "health",
+    "category": "metric",
+    "tags": [
+      "form",
+      "fitness",
+      "freshness"
+    ],
+    "tier": "rich",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Plus/minus gauge.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/physiological-measurements/vo2-max/"
+    ]
+  },
+  {
+    "id": "health:steps",
+    "pack": "health",
+    "category": "metric",
+    "tags": [
+      "step",
+      "count",
+      "pedometer"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Two footprints.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/physiological-measurements/vo2-max/"
+    ]
+  },
+  {
+    "id": "health:distance",
+    "pack": "health",
+    "category": "metric",
+    "tags": [
+      "km",
+      "miles"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Two pins joined by dashed line with ruler ticks.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/physiological-measurements/vo2-max/"
+    ]
+  },
+  {
+    "id": "health:calories",
+    "pack": "health",
+    "category": "metric",
+    "tags": [
+      "energy",
+      "burn",
+      "kcal"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Flame.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/physiological-measurements/vo2-max/"
+    ]
+  },
+  {
+    "id": "health:active-minutes",
+    "pack": "health",
+    "category": "metric",
+    "tags": [
+      "intensity",
+      "minutes"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Clock with flame.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/physiological-measurements/vo2-max/"
+    ]
+  },
+  {
+    "id": "health:power",
+    "pack": "health",
+    "category": "metric",
+    "tags": [
+      "watts",
+      "cycling",
+      "power",
+      "running",
+      "power"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Lightning bolt on crank.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/physiological-measurements/vo2-max/"
+    ]
+  },
+  {
+    "id": "health:speed",
+    "pack": "health",
+    "category": "metric",
+    "tags": [
+      "velocity",
+      "kmh"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Gauge with needle.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/physiological-measurements/vo2-max/"
+    ]
+  },
+  {
+    "id": "health:moving-time",
+    "pack": "health",
+    "category": "metric",
+    "tags": [
+      "elapsed",
+      "moving"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Stopwatch with motion lines.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/physiological-measurements/vo2-max/"
+    ]
+  },
+  {
+    "id": "health:blood-oxygen",
+    "pack": "health",
+    "category": "metric",
+    "tags": [
+      "spo2",
+      "pulse",
+      "ox"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Droplet with O ring.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/physiological-measurements/vo2-max/"
+    ]
+  },
+  {
+    "id": "health:respiration",
+    "pack": "health",
+    "category": "metric",
+    "tags": [
+      "breathing",
+      "rate"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Lungs with wave.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/physiological-measurements/vo2-max/"
+    ]
+  },
+  {
+    "id": "health:temperature-body",
+    "pack": "health",
+    "category": "metric",
+    "tags": [
+      "skin",
+      "temperature"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Thermometer with person.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/",
+      "https://www.garmin.com/en-US/garmin-technology/running-science/physiological-measurements/vo2-max/"
+    ]
+  },
+  {
+    "id": "health:cycling",
+    "pack": "health",
+    "category": "activity",
+    "tags": [
+      "ride",
+      "bike"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Cyclist on bike.",
+    "refs": [
+      "https://developers.strava.com/docs/reference/#api-models-SportType"
+    ]
+  },
+  {
+    "id": "health:mountain-bike",
+    "pack": "health",
+    "category": "activity",
+    "tags": [
+      "mtb"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Cyclist on knobby wheels on slope.",
+    "refs": [
+      "https://developers.strava.com/docs/reference/#api-models-SportType"
+    ]
+  },
+  {
+    "id": "health:swim",
+    "pack": "health",
+    "category": "activity",
+    "tags": [
+      "swimming",
+      "pool"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Swimmer stroke above waves.",
+    "refs": [
+      "https://developers.strava.com/docs/reference/#api-models-SportType"
+    ]
+  },
+  {
+    "id": "health:open-water",
+    "pack": "health",
+    "category": "activity",
+    "tags": [
+      "ocean",
+      "swim"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Swimmer head with buoy and waves.",
+    "refs": [
+      "https://developers.strava.com/docs/reference/#api-models-SportType"
+    ]
+  },
+  {
+    "id": "health:hike",
+    "pack": "health",
+    "category": "activity",
+    "tags": [
+      "hiking",
+      "walk"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Hiker with pole and backpack.",
+    "refs": [
+      "https://developers.strava.com/docs/reference/#api-models-SportType"
+    ]
+  },
+  {
+    "id": "health:walk",
+    "pack": "health",
+    "category": "activity",
+    "tags": [
+      "walking"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Walking figure.",
+    "refs": [
+      "https://developers.strava.com/docs/reference/#api-models-SportType"
+    ]
+  },
+  {
+    "id": "health:strength",
+    "pack": "health",
+    "category": "activity",
+    "tags": [
+      "weights",
+      "gym",
+      "lifting"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Dumbbell.",
+    "refs": [
+      "https://developers.strava.com/docs/reference/#api-models-SportType"
+    ]
+  },
+  {
+    "id": "health:yoga",
+    "pack": "health",
+    "category": "activity",
+    "tags": [
+      "yoga",
+      "stretch"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Figure in tree pose.",
+    "refs": [
+      "https://developers.strava.com/docs/reference/#api-models-SportType"
+    ]
+  },
+  {
+    "id": "health:rowing",
+    "pack": "health",
+    "category": "activity",
+    "tags": [
+      "row",
+      "erg"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Rower in shell with oars.",
+    "refs": [
+      "https://developers.strava.com/docs/reference/#api-models-SportType"
+    ]
+  },
+  {
+    "id": "health:ski",
+    "pack": "health",
+    "category": "activity",
+    "tags": [
+      "alpine",
+      "ski"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Skier downhill.",
+    "refs": [
+      "https://developers.strava.com/docs/reference/#api-models-SportType"
+    ]
+  },
+  {
+    "id": "health:nordic-ski",
+    "pack": "health",
+    "category": "activity",
+    "tags": [
+      "cross",
+      "country",
+      "ski"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Skier gliding with poles.",
+    "refs": [
+      "https://developers.strava.com/docs/reference/#api-models-SportType"
+    ]
+  },
+  {
+    "id": "health:climb",
+    "pack": "health",
+    "category": "activity",
+    "tags": [
+      "climbing",
+      "bouldering"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Hand on climbing hold.",
+    "refs": [
+      "https://developers.strava.com/docs/reference/#api-models-SportType"
+    ]
+  },
+  {
+    "id": "health:triathlon",
+    "pack": "health",
+    "category": "activity",
+    "tags": [
+      "swim",
+      "bike",
+      "run",
+      "multisport"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Three linked glyphs in a row.",
+    "refs": [
+      "https://developers.strava.com/docs/reference/#api-models-SportType"
+    ]
+  },
+  {
+    "id": "health:hiit",
+    "pack": "health",
+    "category": "activity",
+    "tags": [
+      "high",
+      "intensity"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Figure jumping with lightning.",
+    "refs": [
+      "https://developers.strava.com/docs/reference/#api-models-SportType"
+    ]
+  },
+  {
+    "id": "health:elliptical",
+    "pack": "health",
+    "category": "activity",
+    "tags": [
+      "cross",
+      "trainer"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Elliptical machine.",
+    "refs": [
+      "https://developers.strava.com/docs/reference/#api-models-SportType"
+    ]
+  },
+  {
+    "id": "health:pilates",
+    "pack": "health",
+    "category": "activity",
+    "tags": [
+      "core",
+      "reformer"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Figure on mat with ring.",
+    "refs": [
+      "https://developers.strava.com/docs/reference/#api-models-SportType"
+    ]
+  },
+  {
+    "id": "health:surf",
+    "pack": "health",
+    "category": "activity",
+    "tags": [
+      "surfing",
+      "wave"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Board under curl wave.",
+    "refs": [
+      "https://developers.strava.com/docs/reference/#api-models-SportType"
+    ]
+  },
+  {
+    "id": "health:kayak",
+    "pack": "health",
+    "category": "activity",
+    "tags": [
+      "paddle",
+      "canoe"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Kayak with paddle.",
+    "refs": [
+      "https://developers.strava.com/docs/reference/#api-models-SportType"
+    ]
+  },
+  {
+    "id": "health:golf",
+    "pack": "health",
+    "category": "activity",
+    "tags": [
+      "golf"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Ball on tee with flag.",
+    "refs": [
+      "https://developers.strava.com/docs/reference/#api-models-SportType"
+    ]
+  },
+  {
+    "id": "health:tennis",
+    "pack": "health",
+    "category": "activity",
+    "tags": [
+      "racket"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Racket with ball.",
+    "refs": [
+      "https://developers.strava.com/docs/reference/#api-models-SportType"
+    ]
+  },
+  {
+    "id": "health:workout",
+    "pack": "health",
+    "category": "activity",
+    "tags": [
+      "session",
+      "exercise"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Stopwatch with dumbbell.",
+    "refs": [
+      "https://developers.strava.com/docs/reference/#api-models-SportType"
+    ]
+  },
+  {
+    "id": "health:fitness-watch",
+    "pack": "health",
+    "category": "gear",
+    "tags": [
+      "sports",
+      "watch",
+      "wearable"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Round watch face with strap and GPS dot.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/"
+    ]
+  },
+  {
+    "id": "health:chest-strap",
+    "pack": "health",
+    "category": "gear",
+    "tags": [
+      "hr",
+      "strap",
+      "sensor"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Strap band with a heart pod.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/"
+    ]
+  },
+  {
+    "id": "health:foot-pod",
+    "pack": "health",
+    "category": "gear",
+    "tags": [
+      "stride",
+      "sensor"
+    ],
+    "tier": "rich",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Shoe with small pod clip.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/"
+    ]
+  },
+  {
+    "id": "health:smart-ring",
+    "pack": "health",
+    "category": "gear",
+    "tags": [
+      "ring",
+      "wearable"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Ring with sensor dome.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/"
+    ]
+  },
+  {
+    "id": "health:gps-signal",
+    "pack": "health",
+    "category": "gear",
+    "tags": [
+      "satellite",
+      "lock"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "loop",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Satellite with check signal arcs.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/"
+    ]
+  },
+  {
+    "id": "health:hydration",
+    "pack": "health",
+    "category": "gear",
+    "tags": [
+      "water",
+      "bottle",
+      "drink"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Squeeze bottle with droplet.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/"
+    ]
+  },
+  {
+    "id": "health:energy-gel",
+    "pack": "health",
+    "category": "gear",
+    "tags": [
+      "gel",
+      "nutrition",
+      "fuel"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Gel pouch with tear notch.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/running-science/"
+    ]
+  },
+  {
+    "id": "health:weight",
+    "pack": "health",
+    "category": "body",
+    "tags": [
+      "scale",
+      "body",
+      "mass"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Bathroom scale.",
+    "refs": [
+      "https://www.apple.com/health/",
+      "https://developer.apple.com/documentation/healthkit/data_types"
+    ]
+  },
+  {
+    "id": "health:body-fat",
+    "pack": "health",
+    "category": "body",
+    "tags": [
+      "composition"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Figure outline with percentage dial.",
+    "refs": [
+      "https://www.apple.com/health/",
+      "https://developer.apple.com/documentation/healthkit/data_types"
+    ]
+  },
+  {
+    "id": "health:bmi",
+    "pack": "health",
+    "category": "body",
+    "tags": [
+      "body",
+      "mass",
+      "index"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Figure with ruler and scale.",
+    "refs": [
+      "https://www.apple.com/health/",
+      "https://developer.apple.com/documentation/healthkit/data_types"
+    ]
+  },
+  {
+    "id": "health:blood-pressure",
+    "pack": "health",
+    "category": "medical",
+    "tags": [
+      "bp",
+      "cuff"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Cuff with gauge bulb.",
+    "refs": [
+      "https://www.nhs.uk/conditions/",
+      "https://developer.apple.com/documentation/healthkit/data_types"
+    ]
+  },
+  {
+    "id": "health:blood-glucose",
+    "pack": "health",
+    "category": "medical",
+    "tags": [
+      "sugar",
+      "cgm"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Droplet with glucose meter.",
+    "refs": [
+      "https://www.nhs.uk/conditions/",
+      "https://developer.apple.com/documentation/healthkit/data_types"
+    ]
+  },
+  {
+    "id": "health:medication",
+    "pack": "health",
+    "category": "medical",
+    "tags": [
+      "pill",
+      "capsule"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Capsule.",
+    "refs": [
+      "https://www.nhs.uk/conditions/",
+      "https://developer.apple.com/documentation/healthkit/data_types"
+    ]
+  },
+  {
+    "id": "health:pill-reminder",
+    "pack": "health",
+    "category": "medical",
+    "tags": [
+      "dose",
+      "schedule"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Capsule with clock.",
+    "refs": [
+      "https://www.nhs.uk/conditions/",
+      "https://developer.apple.com/documentation/healthkit/data_types"
+    ]
+  },
+  {
+    "id": "health:vaccine",
+    "pack": "health",
+    "category": "medical",
+    "tags": [
+      "injection",
+      "jab"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Syringe with shield.",
+    "refs": [
+      "https://www.nhs.uk/conditions/",
+      "https://developer.apple.com/documentation/healthkit/data_types"
+    ]
+  },
+  {
+    "id": "health:ecg",
+    "pack": "health",
+    "category": "medical",
+    "tags": [
+      "ekg",
+      "electrocardiogram"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "reveal",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Grid with PQRST waveform.",
+    "refs": [
+      "https://www.nhs.uk/conditions/",
+      "https://developer.apple.com/documentation/healthkit/data_types"
+    ]
+  },
+  {
+    "id": "health:lab-result",
+    "pack": "health",
+    "category": "medical",
+    "tags": [
+      "test",
+      "results",
+      "blood"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Test tube with document.",
+    "refs": [
+      "https://www.nhs.uk/conditions/",
+      "https://developer.apple.com/documentation/healthkit/data_types"
+    ]
+  },
+  {
+    "id": "health:symptom",
+    "pack": "health",
+    "category": "medical",
+    "tags": [
+      "sick",
+      "feel"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Person with thermometer.",
+    "refs": [
+      "https://www.nhs.uk/conditions/",
+      "https://developer.apple.com/documentation/healthkit/data_types"
+    ]
+  },
+  {
+    "id": "health:allergy",
+    "pack": "health",
+    "category": "medical",
+    "tags": [
+      "allergen"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Flower with alert.",
+    "refs": [
+      "https://www.nhs.uk/conditions/",
+      "https://developer.apple.com/documentation/healthkit/data_types"
+    ]
+  },
+  {
+    "id": "health:cycle-tracking",
+    "pack": "health",
+    "category": "medical",
+    "tags": [
+      "menstrual",
+      "period"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Ring of dots with one filled droplet.",
+    "refs": [
+      "https://www.nhs.uk/conditions/",
+      "https://developer.apple.com/documentation/healthkit/data_types"
+    ]
+  },
+  {
+    "id": "health:pregnancy",
+    "pack": "health",
+    "category": "medical",
+    "tags": [
+      "maternity"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Profile with bump.",
+    "refs": [
+      "https://www.nhs.uk/conditions/",
+      "https://developer.apple.com/documentation/healthkit/data_types"
+    ]
+  },
+  {
+    "id": "health:mental-health",
+    "pack": "health",
+    "category": "medical",
+    "tags": [
+      "mood",
+      "mind"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Head with heart.",
+    "refs": [
+      "https://www.nhs.uk/conditions/",
+      "https://developer.apple.com/documentation/healthkit/data_types"
+    ]
+  },
+  {
+    "id": "health:mood",
+    "pack": "health",
+    "category": "medical",
+    "tags": [
+      "emotion",
+      "log"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Three faces scale.",
+    "refs": [
+      "https://www.nhs.uk/conditions/",
+      "https://developer.apple.com/documentation/healthkit/data_types"
+    ]
+  },
+  {
+    "id": "health:mindfulness",
+    "pack": "health",
+    "category": "medical",
+    "tags": [
+      "meditate",
+      "breathe"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "loop",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Seated figure with breath circle.",
+    "refs": [
+      "https://www.nhs.uk/conditions/",
+      "https://developer.apple.com/documentation/healthkit/data_types"
+    ]
+  },
+  {
+    "id": "health:first-aid",
+    "pack": "health",
+    "category": "medical",
+    "tags": [
+      "emergency",
+      "kit"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Box with cross.",
+    "refs": [
+      "https://www.nhs.uk/conditions/",
+      "https://developer.apple.com/documentation/healthkit/data_types"
+    ]
+  },
+  {
+    "id": "health:doctor",
+    "pack": "health",
+    "category": "medical",
+    "tags": [
+      "physician",
+      "clinician"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Person with stethoscope.",
+    "refs": [
+      "https://www.nhs.uk/conditions/",
+      "https://developer.apple.com/documentation/healthkit/data_types"
+    ]
+  },
+  {
+    "id": "health:water-intake",
+    "pack": "health",
+    "category": "nutrition",
+    "tags": [
+      "hydration",
+      "glass"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "state",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Glass with level lines.",
+    "refs": [
+      "https://developer.apple.com/documentation/healthkit/data_types"
+    ]
+  },
+  {
+    "id": "health:meal-log",
+    "pack": "health",
+    "category": "nutrition",
+    "tags": [
+      "food",
+      "diary"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Plate with fork and pencil.",
+    "refs": [
+      "https://developer.apple.com/documentation/healthkit/data_types"
+    ]
+  },
+  {
+    "id": "health:macros",
+    "pack": "health",
+    "category": "nutrition",
+    "tags": [
+      "protein",
+      "carbs",
+      "fat"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Pie of three segments.",
+    "refs": [
+      "https://developer.apple.com/documentation/healthkit/data_types"
+    ]
+  },
+  {
+    "id": "health:protein",
+    "pack": "health",
+    "category": "nutrition",
+    "tags": [
+      "protein"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Drumstick.",
+    "refs": [
+      "https://developer.apple.com/documentation/healthkit/data_types"
+    ]
+  },
+  {
+    "id": "health:fasting",
+    "pack": "health",
+    "category": "nutrition",
+    "tags": [
+      "intermittent",
+      "fasting"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Plate with clock.",
+    "refs": [
+      "https://developer.apple.com/documentation/healthkit/data_types"
+    ]
+  },
+  {
+    "id": "health:sleep",
+    "pack": "health",
+    "category": "sleep",
+    "tags": [
+      "sleep",
+      "tracking"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Bed with crescent moon.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/health-science/sleep-tracking/"
+    ]
+  },
+  {
+    "id": "health:sleep-stage",
+    "pack": "health",
+    "category": "sleep",
+    "tags": [
+      "rem",
+      "deep",
+      "light"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Hypnogram step chart.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/health-science/sleep-tracking/"
+    ]
+  },
+  {
+    "id": "health:sleep-score",
+    "pack": "health",
+    "category": "sleep",
+    "tags": [
+      "sleep",
+      "quality"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Moon in a ring gauge.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/health-science/sleep-tracking/"
+    ]
+  },
+  {
+    "id": "health:bedtime",
+    "pack": "health",
+    "category": "sleep",
+    "tags": [
+      "wind",
+      "down"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Clock with moon.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/health-science/sleep-tracking/"
+    ]
+  },
+  {
+    "id": "health:nap",
+    "pack": "health",
+    "category": "sleep",
+    "tags": [
+      "nap"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Cloud pillow with Zz.",
+    "refs": [
+      "https://www.garmin.com/en-US/garmin-technology/health-science/sleep-tracking/"
+    ]
+  }
+]

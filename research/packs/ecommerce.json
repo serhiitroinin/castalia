@@ -1,0 +1,1699 @@
+[
+  {
+    "id": "ecommerce:product",
+    "pack": "ecommerce",
+    "category": "catalog",
+    "tags": [
+      "item",
+      "sku"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Box with tag on corner.",
+    "refs": [
+      "https://shopify.dev/docs/api/admin-graphql/latest/objects/Product"
+    ]
+  },
+  {
+    "id": "ecommerce:product-variant",
+    "pack": "ecommerce",
+    "category": "catalog",
+    "tags": [
+      "variant",
+      "size",
+      "color",
+      "option"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Product box with three swatch dots.",
+    "refs": [
+      "https://shopify.dev/docs/api/admin-graphql/latest/objects/Product"
+    ]
+  },
+  {
+    "id": "ecommerce:sku",
+    "pack": "ecommerce",
+    "category": "catalog",
+    "tags": [
+      "stock",
+      "keeping",
+      "unit",
+      "barcode"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Tag with barcode lines.",
+    "refs": [
+      "https://shopify.dev/docs/api/admin-graphql/latest/objects/Product"
+    ]
+  },
+  {
+    "id": "ecommerce:collection",
+    "pack": "ecommerce",
+    "category": "catalog",
+    "tags": [
+      "category",
+      "group"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Three overlapping product cards.",
+    "refs": [
+      "https://shopify.dev/docs/api/admin-graphql/latest/objects/Product"
+    ]
+  },
+  {
+    "id": "ecommerce:inventory",
+    "pack": "ecommerce",
+    "category": "catalog",
+    "tags": [
+      "stock",
+      "warehouse",
+      "count"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Shelf with boxes.",
+    "refs": [
+      "https://shopify.dev/docs/api/admin-graphql/latest/objects/Product"
+    ]
+  },
+  {
+    "id": "ecommerce:stock-low",
+    "pack": "ecommerce",
+    "category": "catalog",
+    "tags": [
+      "low",
+      "stock",
+      "alert"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Box with near-empty level bar.",
+    "refs": [
+      "https://shopify.dev/docs/api/admin-graphql/latest/objects/Product"
+    ]
+  },
+  {
+    "id": "ecommerce:out-of-stock",
+    "pack": "ecommerce",
+    "category": "catalog",
+    "tags": [
+      "sold",
+      "out",
+      "unavailable"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Box with slash.",
+    "refs": [
+      "https://shopify.dev/docs/api/admin-graphql/latest/objects/Product"
+    ]
+  },
+  {
+    "id": "ecommerce:size-guide",
+    "pack": "ecommerce",
+    "category": "catalog",
+    "tags": [
+      "sizing",
+      "chart"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Tape measure with shirt.",
+    "refs": [
+      "https://shopify.dev/docs/api/admin-graphql/latest/objects/Product"
+    ]
+  },
+  {
+    "id": "ecommerce:color-swatch",
+    "pack": "ecommerce",
+    "category": "catalog",
+    "tags": [
+      "swatches"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Three overlapping circles.",
+    "refs": [
+      "https://shopify.dev/docs/api/admin-graphql/latest/objects/Product"
+    ]
+  },
+  {
+    "id": "ecommerce:compare-products",
+    "pack": "ecommerce",
+    "category": "catalog",
+    "tags": [
+      "compare"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Two product cards with balance arrows.",
+    "refs": [
+      "https://shopify.dev/docs/api/admin-graphql/latest/objects/Product"
+    ]
+  },
+  {
+    "id": "ecommerce:wishlist",
+    "pack": "ecommerce",
+    "category": "catalog",
+    "tags": [
+      "save",
+      "for",
+      "later"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Bookmark with heart.",
+    "refs": [
+      "https://shopify.dev/docs/api/admin-graphql/latest/objects/Product"
+    ]
+  },
+  {
+    "id": "ecommerce:recently-viewed",
+    "pack": "ecommerce",
+    "category": "catalog",
+    "tags": [
+      "history"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Product box with clock.",
+    "refs": [
+      "https://shopify.dev/docs/api/admin-graphql/latest/objects/Product"
+    ]
+  },
+  {
+    "id": "ecommerce:review-stars",
+    "pack": "ecommerce",
+    "category": "catalog",
+    "tags": [
+      "rating",
+      "reviews"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Speech bubble with star.",
+    "refs": [
+      "https://shopify.dev/docs/api/admin-graphql/latest/objects/Product"
+    ]
+  },
+  {
+    "id": "ecommerce:price-tag",
+    "pack": "ecommerce",
+    "category": "catalog",
+    "tags": [
+      "price"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Tag with hole and dollar-free coin dot.",
+    "refs": [
+      "https://shopify.dev/docs/api/admin-graphql/latest/objects/Product"
+    ]
+  },
+  {
+    "id": "ecommerce:price-drop",
+    "pack": "ecommerce",
+    "category": "catalog",
+    "tags": [
+      "price",
+      "reduced"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Tag with down arrow.",
+    "refs": [
+      "https://shopify.dev/docs/api/admin-graphql/latest/objects/Product"
+    ]
+  },
+  {
+    "id": "ecommerce:digital-product",
+    "pack": "ecommerce",
+    "category": "catalog",
+    "tags": [
+      "download",
+      "file"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Product box with cloud download.",
+    "refs": [
+      "https://shopify.dev/docs/api/admin-graphql/latest/objects/Product"
+    ]
+  },
+  {
+    "id": "ecommerce:gift-card",
+    "pack": "ecommerce",
+    "category": "catalog",
+    "tags": [
+      "voucher"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Card with ribbon bow.",
+    "refs": [
+      "https://shopify.dev/docs/api/admin-graphql/latest/objects/Product"
+    ]
+  },
+  {
+    "id": "ecommerce:bundle",
+    "pack": "ecommerce",
+    "category": "catalog",
+    "tags": [
+      "bundle",
+      "kit"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Two boxes tied.",
+    "refs": [
+      "https://shopify.dev/docs/api/admin-graphql/latest/objects/Product"
+    ]
+  },
+  {
+    "id": "ecommerce:cart-add",
+    "pack": "ecommerce",
+    "category": "checkout",
+    "tags": [
+      "add",
+      "to",
+      "cart"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "hover",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Cart with plus. Overlaps core cart-plus.",
+    "refs": [
+      "https://shopify.dev/docs/storefronts/headless/building-with-the-storefront-api/cart",
+      "https://docs.stripe.com/payments/checkout"
+    ]
+  },
+  {
+    "id": "ecommerce:basket",
+    "pack": "ecommerce",
+    "category": "checkout",
+    "tags": [
+      "shopping",
+      "basket"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Woven basket with handle.",
+    "refs": [
+      "https://shopify.dev/docs/storefronts/headless/building-with-the-storefront-api/cart",
+      "https://docs.stripe.com/payments/checkout"
+    ]
+  },
+  {
+    "id": "ecommerce:bag",
+    "pack": "ecommerce",
+    "category": "checkout",
+    "tags": [
+      "shopping",
+      "bag"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Bag with handles.",
+    "refs": [
+      "https://shopify.dev/docs/storefronts/headless/building-with-the-storefront-api/cart",
+      "https://docs.stripe.com/payments/checkout"
+    ]
+  },
+  {
+    "id": "ecommerce:checkout",
+    "pack": "ecommerce",
+    "category": "checkout",
+    "tags": [
+      "pay",
+      "now"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "hover",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Cart with forward arrow into card.",
+    "refs": [
+      "https://shopify.dev/docs/storefronts/headless/building-with-the-storefront-api/cart",
+      "https://docs.stripe.com/payments/checkout"
+    ]
+  },
+  {
+    "id": "ecommerce:express-checkout",
+    "pack": "ecommerce",
+    "category": "checkout",
+    "tags": [
+      "one",
+      "click",
+      "buy"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Card with lightning.",
+    "refs": [
+      "https://shopify.dev/docs/storefronts/headless/building-with-the-storefront-api/cart",
+      "https://docs.stripe.com/payments/checkout"
+    ]
+  },
+  {
+    "id": "ecommerce:guest-checkout",
+    "pack": "ecommerce",
+    "category": "checkout",
+    "tags": [
+      "no",
+      "account"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Person outline dashed with cart.",
+    "refs": [
+      "https://shopify.dev/docs/storefronts/headless/building-with-the-storefront-api/cart",
+      "https://docs.stripe.com/payments/checkout"
+    ]
+  },
+  {
+    "id": "ecommerce:shipping-address",
+    "pack": "ecommerce",
+    "category": "checkout",
+    "tags": [
+      "address",
+      "delivery"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "House with pin.",
+    "refs": [
+      "https://shopify.dev/docs/storefronts/headless/building-with-the-storefront-api/cart",
+      "https://docs.stripe.com/payments/checkout"
+    ]
+  },
+  {
+    "id": "ecommerce:billing-address",
+    "pack": "ecommerce",
+    "category": "checkout",
+    "tags": [
+      "address",
+      "billing"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Card with pin.",
+    "refs": [
+      "https://shopify.dev/docs/storefronts/headless/building-with-the-storefront-api/cart",
+      "https://docs.stripe.com/payments/checkout"
+    ]
+  },
+  {
+    "id": "ecommerce:delivery-method",
+    "pack": "ecommerce",
+    "category": "checkout",
+    "tags": [
+      "shipping",
+      "options"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Truck with radio dots.",
+    "refs": [
+      "https://shopify.dev/docs/storefronts/headless/building-with-the-storefront-api/cart",
+      "https://docs.stripe.com/payments/checkout"
+    ]
+  },
+  {
+    "id": "ecommerce:order-summary",
+    "pack": "ecommerce",
+    "category": "checkout",
+    "tags": [
+      "summary",
+      "totals"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Receipt with sum bar.",
+    "refs": [
+      "https://shopify.dev/docs/storefronts/headless/building-with-the-storefront-api/cart",
+      "https://docs.stripe.com/payments/checkout"
+    ]
+  },
+  {
+    "id": "ecommerce:promo-code",
+    "pack": "ecommerce",
+    "category": "promo",
+    "tags": [
+      "coupon",
+      "code",
+      "discount"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Ticket with percent sign.",
+    "refs": [
+      "https://shopify.dev/docs/apps/build/discounts"
+    ]
+  },
+  {
+    "id": "ecommerce:coupon",
+    "pack": "ecommerce",
+    "category": "promo",
+    "tags": [
+      "voucher"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Ticket stub with perforation and scissors.",
+    "refs": [
+      "https://shopify.dev/docs/apps/build/discounts"
+    ]
+  },
+  {
+    "id": "ecommerce:sale",
+    "pack": "ecommerce",
+    "category": "promo",
+    "tags": [
+      "discount",
+      "sale"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Burst badge with percent.",
+    "refs": [
+      "https://shopify.dev/docs/apps/build/discounts"
+    ]
+  },
+  {
+    "id": "ecommerce:loyalty",
+    "pack": "ecommerce",
+    "category": "promo",
+    "tags": [
+      "rewards",
+      "points"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Star in a coin.",
+    "refs": [
+      "https://shopify.dev/docs/apps/build/discounts"
+    ]
+  },
+  {
+    "id": "ecommerce:flash-sale",
+    "pack": "ecommerce",
+    "category": "promo",
+    "tags": [
+      "limited",
+      "time",
+      "deal"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Tag with lightning and clock.",
+    "refs": [
+      "https://shopify.dev/docs/apps/build/discounts"
+    ]
+  },
+  {
+    "id": "ecommerce:free-shipping",
+    "pack": "ecommerce",
+    "category": "promo",
+    "tags": [
+      "free",
+      "delivery"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Truck with tag.",
+    "refs": [
+      "https://shopify.dev/docs/apps/build/discounts"
+    ]
+  },
+  {
+    "id": "ecommerce:cashback",
+    "pack": "ecommerce",
+    "category": "promo",
+    "tags": [
+      "money",
+      "back"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Coin with return arrow.",
+    "refs": [
+      "https://shopify.dev/docs/apps/build/discounts"
+    ]
+  },
+  {
+    "id": "ecommerce:referral",
+    "pack": "ecommerce",
+    "category": "promo",
+    "tags": [
+      "refer",
+      "friend"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Two people with gift.",
+    "refs": [
+      "https://shopify.dev/docs/apps/build/discounts"
+    ]
+  },
+  {
+    "id": "ecommerce:card-payment",
+    "pack": "ecommerce",
+    "category": "payment",
+    "tags": [
+      "credit",
+      "card",
+      "debit"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Card with chip.",
+    "refs": [
+      "https://docs.stripe.com/payments/paymentintents/lifecycle",
+      "https://docs.stripe.com/payments/payment-methods/overview"
+    ]
+  },
+  {
+    "id": "ecommerce:contactless",
+    "pack": "ecommerce",
+    "category": "payment",
+    "tags": [
+      "tap",
+      "to",
+      "pay",
+      "nfc"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "hover",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Card with four arcs.",
+    "refs": [
+      "https://docs.stripe.com/payments/paymentintents/lifecycle",
+      "https://docs.stripe.com/payments/payment-methods/overview"
+    ]
+  },
+  {
+    "id": "ecommerce:wallet-digital",
+    "pack": "ecommerce",
+    "category": "payment",
+    "tags": [
+      "mobile",
+      "wallet"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Phone with card slot.",
+    "refs": [
+      "https://docs.stripe.com/payments/paymentintents/lifecycle",
+      "https://docs.stripe.com/payments/payment-methods/overview"
+    ]
+  },
+  {
+    "id": "ecommerce:bank-transfer",
+    "pack": "ecommerce",
+    "category": "payment",
+    "tags": [
+      "wire",
+      "ach",
+      "sepa"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Bank columns with arrow.",
+    "refs": [
+      "https://docs.stripe.com/payments/paymentintents/lifecycle",
+      "https://docs.stripe.com/payments/payment-methods/overview"
+    ]
+  },
+  {
+    "id": "ecommerce:buy-now-pay-later",
+    "pack": "ecommerce",
+    "category": "payment",
+    "tags": [
+      "bnpl",
+      "installments",
+      "klarna"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Card split into four segments with clock.",
+    "refs": [
+      "https://docs.stripe.com/payments/paymentintents/lifecycle",
+      "https://docs.stripe.com/payments/payment-methods/overview"
+    ]
+  },
+  {
+    "id": "ecommerce:cash-on-delivery",
+    "pack": "ecommerce",
+    "category": "payment",
+    "tags": [
+      "cod"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Banknote with truck.",
+    "refs": [
+      "https://docs.stripe.com/payments/paymentintents/lifecycle",
+      "https://docs.stripe.com/payments/payment-methods/overview"
+    ]
+  },
+  {
+    "id": "ecommerce:payment-pending",
+    "pack": "ecommerce",
+    "category": "payment",
+    "tags": [
+      "processing",
+      "requires",
+      "action"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "loop",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Card with hourglass.",
+    "refs": [
+      "https://docs.stripe.com/payments/paymentintents/lifecycle",
+      "https://docs.stripe.com/payments/payment-methods/overview"
+    ]
+  },
+  {
+    "id": "ecommerce:payment-check",
+    "pack": "ecommerce",
+    "category": "payment",
+    "tags": [
+      "payment",
+      "succeeded"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": "ecommerce:payment-pending",
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Card with check.",
+    "refs": [
+      "https://docs.stripe.com/payments/paymentintents/lifecycle",
+      "https://docs.stripe.com/payments/payment-methods/overview"
+    ]
+  },
+  {
+    "id": "ecommerce:payment-x",
+    "pack": "ecommerce",
+    "category": "payment",
+    "tags": [
+      "payment",
+      "failed",
+      "declined"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Card with x.",
+    "refs": [
+      "https://docs.stripe.com/payments/paymentintents/lifecycle",
+      "https://docs.stripe.com/payments/payment-methods/overview"
+    ]
+  },
+  {
+    "id": "ecommerce:three-d-secure",
+    "pack": "ecommerce",
+    "category": "payment",
+    "tags": [
+      "sca",
+      "authentication"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Card with shield and phone.",
+    "refs": [
+      "https://docs.stripe.com/payments/paymentintents/lifecycle",
+      "https://docs.stripe.com/payments/payment-methods/overview"
+    ]
+  },
+  {
+    "id": "ecommerce:refund",
+    "pack": "ecommerce",
+    "category": "payment",
+    "tags": [
+      "money",
+      "return"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Coin with counter-clockwise arrow.",
+    "refs": [
+      "https://docs.stripe.com/payments/paymentintents/lifecycle",
+      "https://docs.stripe.com/payments/payment-methods/overview"
+    ]
+  },
+  {
+    "id": "ecommerce:chargeback",
+    "pack": "ecommerce",
+    "category": "payment",
+    "tags": [
+      "dispute"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Card with gavel.",
+    "refs": [
+      "https://docs.stripe.com/payments/paymentintents/lifecycle",
+      "https://docs.stripe.com/payments/payment-methods/overview"
+    ]
+  },
+  {
+    "id": "ecommerce:payout",
+    "pack": "ecommerce",
+    "category": "payment",
+    "tags": [
+      "merchant",
+      "payout"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Bank with outgoing coin.",
+    "refs": [
+      "https://docs.stripe.com/payments/paymentintents/lifecycle",
+      "https://docs.stripe.com/payments/payment-methods/overview"
+    ]
+  },
+  {
+    "id": "ecommerce:split-payment",
+    "pack": "ecommerce",
+    "category": "payment",
+    "tags": [
+      "split",
+      "bill"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Coin split into two.",
+    "refs": [
+      "https://docs.stripe.com/payments/paymentintents/lifecycle",
+      "https://docs.stripe.com/payments/payment-methods/overview"
+    ]
+  },
+  {
+    "id": "ecommerce:tip",
+    "pack": "ecommerce",
+    "category": "payment",
+    "tags": [
+      "gratuity"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Jar with coin.",
+    "refs": [
+      "https://docs.stripe.com/payments/paymentintents/lifecycle",
+      "https://docs.stripe.com/payments/payment-methods/overview"
+    ]
+  },
+  {
+    "id": "ecommerce:currency",
+    "pack": "ecommerce",
+    "category": "payment",
+    "tags": [
+      "multi-currency"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Coins with globe.",
+    "refs": [
+      "https://docs.stripe.com/payments/paymentintents/lifecycle",
+      "https://docs.stripe.com/payments/payment-methods/overview"
+    ]
+  },
+  {
+    "id": "ecommerce:tax",
+    "pack": "ecommerce",
+    "category": "payment",
+    "tags": [
+      "vat",
+      "sales",
+      "tax"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Document with percent.",
+    "refs": [
+      "https://docs.stripe.com/payments/paymentintents/lifecycle",
+      "https://docs.stripe.com/payments/payment-methods/overview"
+    ]
+  },
+  {
+    "id": "ecommerce:point-of-sale",
+    "pack": "ecommerce",
+    "category": "payment",
+    "tags": [
+      "pos",
+      "terminal"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Card terminal with receipt.",
+    "refs": [
+      "https://docs.stripe.com/payments/paymentintents/lifecycle",
+      "https://docs.stripe.com/payments/payment-methods/overview"
+    ]
+  },
+  {
+    "id": "ecommerce:subscription",
+    "pack": "ecommerce",
+    "category": "billing",
+    "tags": [
+      "recurring",
+      "plan"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Calendar with circular arrow.",
+    "refs": [
+      "https://docs.stripe.com/billing/subscriptions/overview",
+      "https://docs.stripe.com/invoicing"
+    ]
+  },
+  {
+    "id": "ecommerce:invoice",
+    "pack": "ecommerce",
+    "category": "billing",
+    "tags": [
+      "bill"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Document with dollar-free coin and lines.",
+    "refs": [
+      "https://docs.stripe.com/billing/subscriptions/overview",
+      "https://docs.stripe.com/invoicing"
+    ]
+  },
+  {
+    "id": "ecommerce:receipt",
+    "pack": "ecommerce",
+    "category": "billing",
+    "tags": [
+      "proof",
+      "of",
+      "purchase"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Zigzag-bottom paper.",
+    "refs": [
+      "https://docs.stripe.com/billing/subscriptions/overview",
+      "https://docs.stripe.com/invoicing"
+    ]
+  },
+  {
+    "id": "ecommerce:pricing-plan",
+    "pack": "ecommerce",
+    "category": "billing",
+    "tags": [
+      "tiers",
+      "plans"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Three stacked cards ascending.",
+    "refs": [
+      "https://docs.stripe.com/billing/subscriptions/overview",
+      "https://docs.stripe.com/invoicing"
+    ]
+  },
+  {
+    "id": "ecommerce:trial",
+    "pack": "ecommerce",
+    "category": "billing",
+    "tags": [
+      "free",
+      "trial"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Hourglass with gift.",
+    "refs": [
+      "https://docs.stripe.com/billing/subscriptions/overview",
+      "https://docs.stripe.com/invoicing"
+    ]
+  },
+  {
+    "id": "ecommerce:usage-billing",
+    "pack": "ecommerce",
+    "category": "billing",
+    "tags": [
+      "metered",
+      "usage"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Gauge with coin.",
+    "refs": [
+      "https://docs.stripe.com/billing/subscriptions/overview",
+      "https://docs.stripe.com/invoicing"
+    ]
+  },
+  {
+    "id": "ecommerce:dunning",
+    "pack": "ecommerce",
+    "category": "billing",
+    "tags": [
+      "failed",
+      "renewal",
+      "retry"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Calendar with alert and card.",
+    "refs": [
+      "https://docs.stripe.com/billing/subscriptions/overview",
+      "https://docs.stripe.com/invoicing"
+    ]
+  },
+  {
+    "id": "ecommerce:order",
+    "pack": "ecommerce",
+    "category": "order",
+    "tags": [
+      "purchase",
+      "order"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Clipboard with box.",
+    "refs": [
+      "https://shopify.dev/docs/api/admin-graphql/latest/objects/Order",
+      "https://shopify.dev/docs/api/admin-graphql/latest/objects/Fulfillment"
+    ]
+  },
+  {
+    "id": "ecommerce:order-history",
+    "pack": "ecommerce",
+    "category": "order",
+    "tags": [
+      "past",
+      "orders"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Box with clock arrow.",
+    "refs": [
+      "https://shopify.dev/docs/api/admin-graphql/latest/objects/Order",
+      "https://shopify.dev/docs/api/admin-graphql/latest/objects/Fulfillment"
+    ]
+  },
+  {
+    "id": "ecommerce:order-tracking",
+    "pack": "ecommerce",
+    "category": "fulfillment",
+    "tags": [
+      "track",
+      "shipment"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "reveal",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Box with pin path.",
+    "refs": [
+      "https://shopify.dev/docs/apps/build/orders-fulfillment",
+      "https://shopify.dev/docs/api/admin-graphql/latest/enums/FulfillmentDisplayStatus"
+    ]
+  },
+  {
+    "id": "ecommerce:shipment",
+    "pack": "ecommerce",
+    "category": "fulfillment",
+    "tags": [
+      "parcel",
+      "shipping"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Box with wing/motion lines.",
+    "refs": [
+      "https://shopify.dev/docs/apps/build/orders-fulfillment",
+      "https://shopify.dev/docs/api/admin-graphql/latest/enums/FulfillmentDisplayStatus"
+    ]
+  },
+  {
+    "id": "ecommerce:package-open",
+    "pack": "ecommerce",
+    "category": "fulfillment",
+    "tags": [
+      "unboxing"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Open box flaps.",
+    "refs": [
+      "https://shopify.dev/docs/apps/build/orders-fulfillment",
+      "https://shopify.dev/docs/api/admin-graphql/latest/enums/FulfillmentDisplayStatus"
+    ]
+  },
+  {
+    "id": "ecommerce:delivery-truck",
+    "pack": "ecommerce",
+    "category": "fulfillment",
+    "tags": [
+      "delivery",
+      "van"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Delivery van.",
+    "refs": [
+      "https://shopify.dev/docs/apps/build/orders-fulfillment",
+      "https://shopify.dev/docs/api/admin-graphql/latest/enums/FulfillmentDisplayStatus"
+    ]
+  },
+  {
+    "id": "ecommerce:delivered",
+    "pack": "ecommerce",
+    "category": "fulfillment",
+    "tags": [
+      "delivered",
+      "complete"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Box with check at doorstep.",
+    "refs": [
+      "https://shopify.dev/docs/apps/build/orders-fulfillment",
+      "https://shopify.dev/docs/api/admin-graphql/latest/enums/FulfillmentDisplayStatus"
+    ]
+  },
+  {
+    "id": "ecommerce:pickup-point",
+    "pack": "ecommerce",
+    "category": "fulfillment",
+    "tags": [
+      "click",
+      "and",
+      "collect",
+      "locker"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Locker grid with pin.",
+    "refs": [
+      "https://shopify.dev/docs/apps/build/orders-fulfillment",
+      "https://shopify.dev/docs/api/admin-graphql/latest/enums/FulfillmentDisplayStatus"
+    ]
+  },
+  {
+    "id": "ecommerce:return",
+    "pack": "ecommerce",
+    "category": "fulfillment",
+    "tags": [
+      "return",
+      "item",
+      "rma"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Box with back arrow.",
+    "refs": [
+      "https://shopify.dev/docs/apps/build/orders-fulfillment",
+      "https://shopify.dev/docs/api/admin-graphql/latest/enums/FulfillmentDisplayStatus"
+    ]
+  },
+  {
+    "id": "ecommerce:exchange",
+    "pack": "ecommerce",
+    "category": "fulfillment",
+    "tags": [
+      "swap",
+      "item"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Two boxes with swap arrows.",
+    "refs": [
+      "https://shopify.dev/docs/apps/build/orders-fulfillment",
+      "https://shopify.dev/docs/api/admin-graphql/latest/enums/FulfillmentDisplayStatus"
+    ]
+  },
+  {
+    "id": "ecommerce:warehouse",
+    "pack": "ecommerce",
+    "category": "fulfillment",
+    "tags": [
+      "fulfillment",
+      "center"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Warehouse roof with shelves.",
+    "refs": [
+      "https://shopify.dev/docs/apps/build/orders-fulfillment",
+      "https://shopify.dev/docs/api/admin-graphql/latest/enums/FulfillmentDisplayStatus"
+    ]
+  },
+  {
+    "id": "ecommerce:label-print",
+    "pack": "ecommerce",
+    "category": "fulfillment",
+    "tags": [
+      "shipping",
+      "label"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Label with barcode and printer.",
+    "refs": [
+      "https://shopify.dev/docs/apps/build/orders-fulfillment",
+      "https://shopify.dev/docs/api/admin-graphql/latest/enums/FulfillmentDisplayStatus"
+    ]
+  },
+  {
+    "id": "ecommerce:customs",
+    "pack": "ecommerce",
+    "category": "fulfillment",
+    "tags": [
+      "duties",
+      "border"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Box with stamp.",
+    "refs": [
+      "https://shopify.dev/docs/apps/build/orders-fulfillment",
+      "https://shopify.dev/docs/api/admin-graphql/latest/enums/FulfillmentDisplayStatus"
+    ]
+  },
+  {
+    "id": "ecommerce:storefront",
+    "pack": "ecommerce",
+    "category": "store",
+    "tags": [
+      "shop"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Shop with awning.",
+    "refs": [
+      "https://help.shopify.com/en/manual"
+    ]
+  },
+  {
+    "id": "ecommerce:marketplace",
+    "pack": "ecommerce",
+    "category": "store",
+    "tags": [
+      "multi",
+      "vendor"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Three small storefronts.",
+    "refs": [
+      "https://help.shopify.com/en/manual"
+    ]
+  },
+  {
+    "id": "ecommerce:seller",
+    "pack": "ecommerce",
+    "category": "store",
+    "tags": [
+      "vendor",
+      "merchant"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Person with storefront.",
+    "refs": [
+      "https://help.shopify.com/en/manual"
+    ]
+  },
+  {
+    "id": "ecommerce:customer",
+    "pack": "ecommerce",
+    "category": "store",
+    "tags": [
+      "buyer"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Person with bag.",
+    "refs": [
+      "https://help.shopify.com/en/manual"
+    ]
+  }
+]

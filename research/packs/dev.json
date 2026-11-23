@@ -1,0 +1,3239 @@
+[
+  {
+    "id": "dev:repository",
+    "pack": "dev",
+    "category": "git",
+    "tags": [
+      "repo",
+      "project",
+      "source"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Book/box with a git commit node on its spine.",
+    "refs": [
+      "https://git-scm.com/docs",
+      "https://git-scm.com/docs/git-worktree",
+      "https://docs.github.com/en/pull-requests"
+    ]
+  },
+  {
+    "id": "dev:commit",
+    "pack": "dev",
+    "category": "git",
+    "tags": [
+      "git",
+      "snapshot"
+    ],
+    "tier": "standard",
+    "solid": true,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Horizontal line through a circle node.",
+    "refs": [
+      "https://git-scm.com/docs",
+      "https://git-scm.com/docs/git-worktree",
+      "https://docs.github.com/en/pull-requests"
+    ]
+  },
+  {
+    "id": "dev:branch",
+    "pack": "dev",
+    "category": "git",
+    "tags": [
+      "git",
+      "branch"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Main line with one curved branch to a node.",
+    "refs": [
+      "https://git-scm.com/docs",
+      "https://git-scm.com/docs/git-worktree",
+      "https://docs.github.com/en/pull-requests"
+    ]
+  },
+  {
+    "id": "dev:branch-merge",
+    "pack": "dev",
+    "category": "git",
+    "tags": [
+      "merge",
+      "git"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Two lines converging into a node.",
+    "refs": [
+      "https://git-scm.com/docs",
+      "https://git-scm.com/docs/git-worktree",
+      "https://docs.github.com/en/pull-requests"
+    ]
+  },
+  {
+    "id": "dev:pull-request",
+    "pack": "dev",
+    "category": "git",
+    "tags": [
+      "pr",
+      "merge",
+      "request",
+      "review"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "state",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Two nodes with arrow from branch to main.",
+    "refs": [
+      "https://git-scm.com/docs",
+      "https://git-scm.com/docs/git-worktree",
+      "https://docs.github.com/en/pull-requests"
+    ]
+  },
+  {
+    "id": "dev:pull-request-draft",
+    "pack": "dev",
+    "category": "git",
+    "tags": [
+      "draft",
+      "pr",
+      "wip"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": "dev:pull-request",
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Pull request glyph with dashed connector.",
+    "refs": [
+      "https://git-scm.com/docs",
+      "https://git-scm.com/docs/git-worktree",
+      "https://docs.github.com/en/pull-requests"
+    ]
+  },
+  {
+    "id": "dev:pull-request-check",
+    "pack": "dev",
+    "category": "git",
+    "tags": [
+      "approved",
+      "merged"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Pull request glyph with check badge.",
+    "refs": [
+      "https://git-scm.com/docs",
+      "https://git-scm.com/docs/git-worktree",
+      "https://docs.github.com/en/pull-requests"
+    ]
+  },
+  {
+    "id": "dev:pull-request-x",
+    "pack": "dev",
+    "category": "git",
+    "tags": [
+      "closed",
+      "rejected"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Pull request glyph with x badge.",
+    "refs": [
+      "https://git-scm.com/docs",
+      "https://git-scm.com/docs/git-worktree",
+      "https://docs.github.com/en/pull-requests"
+    ]
+  },
+  {
+    "id": "dev:worktree",
+    "pack": "dev",
+    "category": "git",
+    "tags": [
+      "git",
+      "worktree",
+      "checkout",
+      "multiple"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Single repo trunk branching to two folder glyphs side by side.",
+    "refs": [
+      "https://git-scm.com/docs",
+      "https://git-scm.com/docs/git-worktree",
+      "https://docs.github.com/en/pull-requests"
+    ]
+  },
+  {
+    "id": "dev:rebase",
+    "pack": "dev",
+    "category": "git",
+    "tags": [
+      "rebase",
+      "replay",
+      "commits"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "hover",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Commits lifted along an arc onto a new base line.",
+    "refs": [
+      "https://git-scm.com/docs",
+      "https://git-scm.com/docs/git-worktree",
+      "https://docs.github.com/en/pull-requests"
+    ]
+  },
+  {
+    "id": "dev:cherry-pick",
+    "pack": "dev",
+    "category": "git",
+    "tags": [
+      "pick",
+      "commit"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Commit node plucked with a pick arrow onto another branch.",
+    "refs": [
+      "https://git-scm.com/docs",
+      "https://git-scm.com/docs/git-worktree",
+      "https://docs.github.com/en/pull-requests"
+    ]
+  },
+  {
+    "id": "dev:stash",
+    "pack": "dev",
+    "category": "git",
+    "tags": [
+      "shelve",
+      "save",
+      "changes"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Drawer tray with a diff +/- card going in.",
+    "refs": [
+      "https://git-scm.com/docs",
+      "https://git-scm.com/docs/git-worktree",
+      "https://docs.github.com/en/pull-requests"
+    ]
+  },
+  {
+    "id": "dev:tag-release",
+    "pack": "dev",
+    "category": "git",
+    "tags": [
+      "version",
+      "tag",
+      "release"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Tag shape tied to a commit node.",
+    "refs": [
+      "https://git-scm.com/docs",
+      "https://git-scm.com/docs/git-worktree",
+      "https://docs.github.com/en/pull-requests"
+    ]
+  },
+  {
+    "id": "dev:diff",
+    "pack": "dev",
+    "category": "git",
+    "tags": [
+      "changes",
+      "compare",
+      "plus",
+      "minus"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Split document with + and - lines.",
+    "refs": [
+      "https://git-scm.com/docs",
+      "https://git-scm.com/docs/git-worktree",
+      "https://docs.github.com/en/pull-requests"
+    ]
+  },
+  {
+    "id": "dev:conflict",
+    "pack": "dev",
+    "category": "git",
+    "tags": [
+      "merge",
+      "conflict"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Two converging lines with lightning at merge node.",
+    "refs": [
+      "https://git-scm.com/docs",
+      "https://git-scm.com/docs/git-worktree",
+      "https://docs.github.com/en/pull-requests"
+    ]
+  },
+  {
+    "id": "dev:fork",
+    "pack": "dev",
+    "category": "git",
+    "tags": [
+      "fork",
+      "repository"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Y fork of nodes.",
+    "refs": [
+      "https://git-scm.com/docs",
+      "https://git-scm.com/docs/git-worktree",
+      "https://docs.github.com/en/pull-requests"
+    ]
+  },
+  {
+    "id": "dev:blame",
+    "pack": "dev",
+    "category": "git",
+    "tags": [
+      "annotate",
+      "author",
+      "line"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Code lines with a small avatar beside one line.",
+    "refs": [
+      "https://git-scm.com/docs",
+      "https://git-scm.com/docs/git-worktree",
+      "https://docs.github.com/en/pull-requests"
+    ]
+  },
+  {
+    "id": "dev:code-review",
+    "pack": "dev",
+    "category": "git",
+    "tags": [
+      "review",
+      "comments"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Code brackets with speech bubble.",
+    "refs": [
+      "https://git-scm.com/docs",
+      "https://git-scm.com/docs/git-worktree",
+      "https://docs.github.com/en/pull-requests"
+    ]
+  },
+  {
+    "id": "dev:monorepo",
+    "pack": "dev",
+    "category": "git",
+    "tags": [
+      "workspace",
+      "packages",
+      "turborepo"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "One large box containing a grid of four smaller boxes, shared root line.",
+    "refs": [
+      "https://git-scm.com/docs",
+      "https://git-scm.com/docs/git-worktree",
+      "https://docs.github.com/en/pull-requests"
+    ]
+  },
+  {
+    "id": "dev:submodule",
+    "pack": "dev",
+    "category": "git",
+    "tags": [
+      "nested",
+      "repo"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Repository box inside another with link chain.",
+    "refs": [
+      "https://git-scm.com/docs",
+      "https://git-scm.com/docs/git-worktree",
+      "https://docs.github.com/en/pull-requests"
+    ]
+  },
+  {
+    "id": "dev:issue",
+    "pack": "dev",
+    "category": "git",
+    "tags": [
+      "bug",
+      "ticket",
+      "open"
+    ],
+    "tier": "standard",
+    "solid": true,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Circle with centre dot.",
+    "refs": [
+      "https://git-scm.com/docs",
+      "https://git-scm.com/docs/git-worktree",
+      "https://docs.github.com/en/pull-requests"
+    ]
+  },
+  {
+    "id": "dev:changelog",
+    "pack": "dev",
+    "category": "git",
+    "tags": [
+      "release",
+      "notes",
+      "history"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Document with version tag and bullet lines.",
+    "refs": [
+      "https://git-scm.com/docs",
+      "https://git-scm.com/docs/git-worktree",
+      "https://docs.github.com/en/pull-requests"
+    ]
+  },
+  {
+    "id": "dev:code-block",
+    "pack": "dev",
+    "category": "code",
+    "tags": [
+      "snippet",
+      "source"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Brackets </> in a rounded rect.",
+    "refs": [
+      "https://code.visualstudio.com/docs",
+      "https://microsoft.github.io/language-server-protocol/"
+    ]
+  },
+  {
+    "id": "dev:terminal-session",
+    "pack": "dev",
+    "category": "code",
+    "tags": [
+      "shell",
+      "tty",
+      "prompt"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Window with >_ and a tab strip; multiple sessions.",
+    "refs": [
+      "https://code.visualstudio.com/docs",
+      "https://microsoft.github.io/language-server-protocol/"
+    ]
+  },
+  {
+    "id": "dev:debug",
+    "pack": "dev",
+    "category": "code",
+    "tags": [
+      "debugger",
+      "breakpoint"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Bug with play triangle.",
+    "refs": [
+      "https://code.visualstudio.com/docs",
+      "https://microsoft.github.io/language-server-protocol/"
+    ]
+  },
+  {
+    "id": "dev:breakpoint",
+    "pack": "dev",
+    "category": "code",
+    "tags": [
+      "debug",
+      "stop",
+      "line"
+    ],
+    "tier": "standard",
+    "solid": true,
+    "motion": "state",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Red-dot style filled circle beside a code line gutter.",
+    "refs": [
+      "https://code.visualstudio.com/docs",
+      "https://microsoft.github.io/language-server-protocol/"
+    ]
+  },
+  {
+    "id": "dev:step-over",
+    "pack": "dev",
+    "category": "code",
+    "tags": [
+      "debug",
+      "step"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Arc arrow over a dot.",
+    "refs": [
+      "https://code.visualstudio.com/docs",
+      "https://microsoft.github.io/language-server-protocol/"
+    ]
+  },
+  {
+    "id": "dev:step-into",
+    "pack": "dev",
+    "category": "code",
+    "tags": [
+      "debug",
+      "step"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Arrow descending into a dot.",
+    "refs": [
+      "https://code.visualstudio.com/docs",
+      "https://microsoft.github.io/language-server-protocol/"
+    ]
+  },
+  {
+    "id": "dev:linter",
+    "pack": "dev",
+    "category": "code",
+    "tags": [
+      "lint",
+      "style",
+      "check"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Code lines with a squiggly underline.",
+    "refs": [
+      "https://code.visualstudio.com/docs",
+      "https://microsoft.github.io/language-server-protocol/"
+    ]
+  },
+  {
+    "id": "dev:formatter",
+    "pack": "dev",
+    "category": "code",
+    "tags": [
+      "prettier",
+      "format",
+      "align"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "hover",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Messy lines becoming aligned lines.",
+    "refs": [
+      "https://code.visualstudio.com/docs",
+      "https://microsoft.github.io/language-server-protocol/"
+    ]
+  },
+  {
+    "id": "dev:type-check",
+    "pack": "dev",
+    "category": "code",
+    "tags": [
+      "typescript",
+      "types"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "T in a box with check.",
+    "refs": [
+      "https://code.visualstudio.com/docs",
+      "https://microsoft.github.io/language-server-protocol/"
+    ]
+  },
+  {
+    "id": "dev:test-run",
+    "pack": "dev",
+    "category": "code",
+    "tags": [
+      "unit",
+      "test",
+      "pass"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "state",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Flask with play triangle.",
+    "refs": [
+      "https://code.visualstudio.com/docs",
+      "https://microsoft.github.io/language-server-protocol/"
+    ]
+  },
+  {
+    "id": "dev:test-pass",
+    "pack": "dev",
+    "category": "code",
+    "tags": [
+      "test",
+      "green"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Flask with check.",
+    "refs": [
+      "https://code.visualstudio.com/docs",
+      "https://microsoft.github.io/language-server-protocol/"
+    ]
+  },
+  {
+    "id": "dev:test-fail",
+    "pack": "dev",
+    "category": "code",
+    "tags": [
+      "test",
+      "red"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Flask with x.",
+    "refs": [
+      "https://code.visualstudio.com/docs",
+      "https://microsoft.github.io/language-server-protocol/"
+    ]
+  },
+  {
+    "id": "dev:coverage",
+    "pack": "dev",
+    "category": "code",
+    "tags": [
+      "code",
+      "coverage",
+      "percent"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Shield-like ring partially filled over code lines.",
+    "refs": [
+      "https://code.visualstudio.com/docs",
+      "https://microsoft.github.io/language-server-protocol/"
+    ]
+  },
+  {
+    "id": "dev:snippet",
+    "pack": "dev",
+    "category": "code",
+    "tags": [
+      "gist",
+      "fragment"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Scissors with brackets.",
+    "refs": [
+      "https://code.visualstudio.com/docs",
+      "https://microsoft.github.io/language-server-protocol/"
+    ]
+  },
+  {
+    "id": "dev:regex",
+    "pack": "dev",
+    "category": "code",
+    "tags": [
+      "regular",
+      "expression",
+      "pattern"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Dot and asterisk .* in brackets.",
+    "refs": [
+      "https://code.visualstudio.com/docs",
+      "https://microsoft.github.io/language-server-protocol/"
+    ]
+  },
+  {
+    "id": "dev:variable",
+    "pack": "dev",
+    "category": "code",
+    "tags": [
+      "var",
+      "symbol"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Italic x inside brackets.",
+    "refs": [
+      "https://code.visualstudio.com/docs",
+      "https://microsoft.github.io/language-server-protocol/"
+    ]
+  },
+  {
+    "id": "dev:api-endpoint",
+    "pack": "dev",
+    "category": "code",
+    "tags": [
+      "rest",
+      "route",
+      "path"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Slash path with a plug terminus.",
+    "refs": [
+      "https://code.visualstudio.com/docs",
+      "https://microsoft.github.io/language-server-protocol/"
+    ]
+  },
+  {
+    "id": "dev:graphql",
+    "pack": "dev",
+    "category": "code",
+    "tags": [
+      "query",
+      "schema",
+      "graph"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Hexagon with inscribed triangle and nodes (generic, not the GraphQL logo).",
+    "refs": [
+      "https://code.visualstudio.com/docs",
+      "https://microsoft.github.io/language-server-protocol/"
+    ]
+  },
+  {
+    "id": "dev:package",
+    "pack": "dev",
+    "category": "code",
+    "tags": [
+      "npm",
+      "dependency",
+      "module"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Box with hexagon seal.",
+    "refs": [
+      "https://code.visualstudio.com/docs",
+      "https://microsoft.github.io/language-server-protocol/"
+    ]
+  },
+  {
+    "id": "dev:dependency-graph",
+    "pack": "dev",
+    "category": "code",
+    "tags": [
+      "dependencies",
+      "tree"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Node with arrows to three child nodes.",
+    "refs": [
+      "https://code.visualstudio.com/docs",
+      "https://microsoft.github.io/language-server-protocol/"
+    ]
+  },
+  {
+    "id": "dev:lockfile",
+    "pack": "dev",
+    "category": "code",
+    "tags": [
+      "lock",
+      "dependencies",
+      "pinned"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Document with padlock and list lines.",
+    "refs": [
+      "https://code.visualstudio.com/docs",
+      "https://microsoft.github.io/language-server-protocol/"
+    ]
+  },
+  {
+    "id": "dev:build",
+    "pack": "dev",
+    "category": "code",
+    "tags": [
+      "compile",
+      "bundle"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "loop",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Hammer over code brackets.",
+    "refs": [
+      "https://code.visualstudio.com/docs",
+      "https://microsoft.github.io/language-server-protocol/"
+    ]
+  },
+  {
+    "id": "dev:bundle",
+    "pack": "dev",
+    "category": "code",
+    "tags": [
+      "bundler",
+      "output",
+      "chunks"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Stacked boxes tied with string.",
+    "refs": [
+      "https://code.visualstudio.com/docs",
+      "https://microsoft.github.io/language-server-protocol/"
+    ]
+  },
+  {
+    "id": "dev:hot-reload",
+    "pack": "dev",
+    "category": "code",
+    "tags": [
+      "hmr",
+      "fast",
+      "refresh"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "loop",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Flame inside circular arrow.",
+    "refs": [
+      "https://code.visualstudio.com/docs",
+      "https://microsoft.github.io/language-server-protocol/"
+    ]
+  },
+  {
+    "id": "dev:language-server",
+    "pack": "dev",
+    "category": "code",
+    "tags": [
+      "lsp",
+      "intellisense"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Code bubble with a lightbulb and connector.",
+    "refs": [
+      "https://code.visualstudio.com/docs",
+      "https://microsoft.github.io/language-server-protocol/"
+    ]
+  },
+  {
+    "id": "dev:playground",
+    "pack": "dev",
+    "category": "code",
+    "tags": [
+      "repl",
+      "try"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Code window with play button.",
+    "refs": [
+      "https://code.visualstudio.com/docs",
+      "https://microsoft.github.io/language-server-protocol/"
+    ]
+  },
+  {
+    "id": "dev:environment-variable",
+    "pack": "dev",
+    "category": "code",
+    "tags": [
+      "env",
+      "dotenv",
+      "secret",
+      "config"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Key on a $ sign document.",
+    "refs": [
+      "https://code.visualstudio.com/docs",
+      "https://microsoft.github.io/language-server-protocol/"
+    ]
+  },
+  {
+    "id": "dev:secret",
+    "pack": "dev",
+    "category": "code",
+    "tags": [
+      "api",
+      "key",
+      "token",
+      "vault"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Key inside a dashed masked field ••••.",
+    "refs": [
+      "https://code.visualstudio.com/docs",
+      "https://microsoft.github.io/language-server-protocol/"
+    ]
+  },
+  {
+    "id": "dev:deployment",
+    "pack": "dev",
+    "category": "deploy",
+    "tags": [
+      "deploy",
+      "ship",
+      "release"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "hover",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Rocket from a cloud.",
+    "refs": [
+      "https://vercel.com/docs/deployments",
+      "https://docs.github.com/en/actions"
+    ]
+  },
+  {
+    "id": "dev:preview-deployment",
+    "pack": "dev",
+    "category": "deploy",
+    "tags": [
+      "preview",
+      "branch",
+      "url"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Browser window with eye and a branch glyph in title bar.",
+    "refs": [
+      "https://vercel.com/docs/deployments",
+      "https://docs.github.com/en/actions"
+    ]
+  },
+  {
+    "id": "dev:rollback",
+    "pack": "dev",
+    "category": "deploy",
+    "tags": [
+      "revert",
+      "deploy"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "hover",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Stack with counter-clockwise arrow.",
+    "refs": [
+      "https://vercel.com/docs/deployments",
+      "https://docs.github.com/en/actions"
+    ]
+  },
+  {
+    "id": "dev:promote",
+    "pack": "dev",
+    "category": "deploy",
+    "tags": [
+      "promote",
+      "production"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Stack with upward arrow into star.",
+    "refs": [
+      "https://vercel.com/docs/deployments",
+      "https://docs.github.com/en/actions"
+    ]
+  },
+  {
+    "id": "dev:pipeline",
+    "pack": "dev",
+    "category": "deploy",
+    "tags": [
+      "ci",
+      "cd",
+      "workflow"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "reveal",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Three connected stage boxes left-to-right.",
+    "refs": [
+      "https://vercel.com/docs/deployments",
+      "https://docs.github.com/en/actions"
+    ]
+  },
+  {
+    "id": "dev:pipeline-running",
+    "pack": "dev",
+    "category": "deploy",
+    "tags": [
+      "ci",
+      "running",
+      "in",
+      "progress"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "loop",
+    "morphWith": "dev:pipeline",
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Pipeline with middle stage spinning.",
+    "refs": [
+      "https://vercel.com/docs/deployments",
+      "https://docs.github.com/en/actions"
+    ]
+  },
+  {
+    "id": "dev:pipeline-check",
+    "pack": "dev",
+    "category": "deploy",
+    "tags": [
+      "ci",
+      "passed"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Pipeline with check on last stage.",
+    "refs": [
+      "https://vercel.com/docs/deployments",
+      "https://docs.github.com/en/actions"
+    ]
+  },
+  {
+    "id": "dev:pipeline-x",
+    "pack": "dev",
+    "category": "deploy",
+    "tags": [
+      "ci",
+      "failed"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Pipeline with x on failed stage.",
+    "refs": [
+      "https://vercel.com/docs/deployments",
+      "https://docs.github.com/en/actions"
+    ]
+  },
+  {
+    "id": "dev:runner",
+    "pack": "dev",
+    "category": "deploy",
+    "tags": [
+      "ci",
+      "runner",
+      "agent"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Server unit with running figure-free play arrow.",
+    "refs": [
+      "https://vercel.com/docs/deployments",
+      "https://docs.github.com/en/actions"
+    ]
+  },
+  {
+    "id": "dev:artifact-build",
+    "pack": "dev",
+    "category": "deploy",
+    "tags": [
+      "build",
+      "artifact",
+      "output"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Package box with download chevron and gear.",
+    "refs": [
+      "https://vercel.com/docs/deployments",
+      "https://docs.github.com/en/actions"
+    ]
+  },
+  {
+    "id": "dev:feature-flag",
+    "pack": "dev",
+    "category": "deploy",
+    "tags": [
+      "toggle",
+      "flag",
+      "rollout"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "state",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Flag whose pole is a toggle switch.",
+    "refs": [
+      "https://vercel.com/docs/deployments",
+      "https://docs.github.com/en/actions"
+    ]
+  },
+  {
+    "id": "dev:canary",
+    "pack": "dev",
+    "category": "deploy",
+    "tags": [
+      "canary",
+      "release"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Small bird above a stacked deploy bar.",
+    "refs": [
+      "https://vercel.com/docs/deployments",
+      "https://docs.github.com/en/actions"
+    ]
+  },
+  {
+    "id": "dev:rollout",
+    "pack": "dev",
+    "category": "deploy",
+    "tags": [
+      "gradual",
+      "percentage"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "reveal",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Segmented bar progressively filled with an arrow.",
+    "refs": [
+      "https://vercel.com/docs/deployments",
+      "https://docs.github.com/en/actions"
+    ]
+  },
+  {
+    "id": "dev:blue-green",
+    "pack": "dev",
+    "category": "deploy",
+    "tags": [
+      "switch",
+      "traffic"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Two stacks with a toggle arrow between.",
+    "refs": [
+      "https://vercel.com/docs/deployments",
+      "https://docs.github.com/en/actions"
+    ]
+  },
+  {
+    "id": "dev:release",
+    "pack": "dev",
+    "category": "deploy",
+    "tags": [
+      "ship",
+      "version"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Box with tag and outgoing arrow.",
+    "refs": [
+      "https://vercel.com/docs/deployments",
+      "https://docs.github.com/en/actions"
+    ]
+  },
+  {
+    "id": "dev:environment",
+    "pack": "dev",
+    "category": "deploy",
+    "tags": [
+      "staging",
+      "production",
+      "stage"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Three stacked layers labelled with dots: dev, staging, prod.",
+    "refs": [
+      "https://vercel.com/docs/deployments",
+      "https://docs.github.com/en/actions"
+    ]
+  },
+  {
+    "id": "dev:cloud-server",
+    "pack": "dev",
+    "category": "cloud",
+    "tags": [
+      "vm",
+      "instance"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Server unit beneath a cloud.",
+    "refs": [
+      "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/",
+      "https://cloud.google.com/docs/overview"
+    ]
+  },
+  {
+    "id": "dev:server-rack",
+    "pack": "dev",
+    "category": "cloud",
+    "tags": [
+      "datacenter",
+      "rack"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Tall rack with four units and LED dots.",
+    "refs": [
+      "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/",
+      "https://cloud.google.com/docs/overview"
+    ]
+  },
+  {
+    "id": "dev:serverless-function",
+    "pack": "dev",
+    "category": "cloud",
+    "tags": [
+      "lambda",
+      "function",
+      "faas"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Lambda λ inside a cloud.",
+    "refs": [
+      "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/",
+      "https://cloud.google.com/docs/overview"
+    ]
+  },
+  {
+    "id": "dev:edge-region",
+    "pack": "dev",
+    "category": "cloud",
+    "tags": [
+      "edge",
+      "network",
+      "pop",
+      "region"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Globe with three pinned nodes at the rim.",
+    "refs": [
+      "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/",
+      "https://cloud.google.com/docs/overview"
+    ]
+  },
+  {
+    "id": "dev:region",
+    "pack": "dev",
+    "category": "cloud",
+    "tags": [
+      "availability",
+      "zone",
+      "location"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Globe slice with a map pin.",
+    "refs": [
+      "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/",
+      "https://cloud.google.com/docs/overview"
+    ]
+  },
+  {
+    "id": "dev:cdn",
+    "pack": "dev",
+    "category": "cloud",
+    "tags": [
+      "content",
+      "delivery",
+      "cache"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Central node radiating to globe points.",
+    "refs": [
+      "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/",
+      "https://cloud.google.com/docs/overview"
+    ]
+  },
+  {
+    "id": "dev:load-balancer",
+    "pack": "dev",
+    "category": "cloud",
+    "tags": [
+      "lb",
+      "traffic",
+      "distribute"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "One line splitting evenly into three servers.",
+    "refs": [
+      "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/",
+      "https://cloud.google.com/docs/overview"
+    ]
+  },
+  {
+    "id": "dev:autoscale",
+    "pack": "dev",
+    "category": "cloud",
+    "tags": [
+      "scale",
+      "out",
+      "horizontal"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "hover",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Server units with outward arrows.",
+    "refs": [
+      "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/",
+      "https://cloud.google.com/docs/overview"
+    ]
+  },
+  {
+    "id": "dev:virtual-machine",
+    "pack": "dev",
+    "category": "cloud",
+    "tags": [
+      "vm",
+      "hypervisor"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Monitor inside a dashed box.",
+    "refs": [
+      "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/",
+      "https://cloud.google.com/docs/overview"
+    ]
+  },
+  {
+    "id": "dev:storage-bucket",
+    "pack": "dev",
+    "category": "cloud",
+    "tags": [
+      "object",
+      "storage",
+      "s3",
+      "blob"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Bucket with stack of files.",
+    "refs": [
+      "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/",
+      "https://cloud.google.com/docs/overview"
+    ]
+  },
+  {
+    "id": "dev:blob",
+    "pack": "dev",
+    "category": "cloud",
+    "tags": [
+      "binary",
+      "object",
+      "file"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Amorphous blob containing 01.",
+    "refs": [
+      "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/",
+      "https://cloud.google.com/docs/overview"
+    ]
+  },
+  {
+    "id": "dev:infrastructure-as-code",
+    "pack": "dev",
+    "category": "cloud",
+    "tags": [
+      "iac",
+      "terraform",
+      "config"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Server unit with code brackets overlay.",
+    "refs": [
+      "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/",
+      "https://cloud.google.com/docs/overview"
+    ]
+  },
+  {
+    "id": "dev:cost",
+    "pack": "dev",
+    "category": "cloud",
+    "tags": [
+      "billing",
+      "spend",
+      "finops"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Cloud with coin.",
+    "refs": [
+      "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/",
+      "https://cloud.google.com/docs/overview"
+    ]
+  },
+  {
+    "id": "dev:quota",
+    "pack": "dev",
+    "category": "cloud",
+    "tags": [
+      "limit",
+      "usage"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Gauge with limit marker.",
+    "refs": [
+      "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/",
+      "https://cloud.google.com/docs/overview"
+    ]
+  },
+  {
+    "id": "dev:vpc",
+    "pack": "dev",
+    "category": "cloud",
+    "tags": [
+      "private",
+      "network",
+      "vnet"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Dashed boundary rectangle with lock and nodes inside.",
+    "refs": [
+      "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/",
+      "https://cloud.google.com/docs/overview"
+    ]
+  },
+  {
+    "id": "dev:container",
+    "pack": "dev",
+    "category": "k8s",
+    "tags": [
+      "docker",
+      "image",
+      "container"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Shipping container with ribs.",
+    "refs": [
+      "https://kubernetes.io/docs/reference/glossary/",
+      "https://kubernetes.io/docs/concepts/"
+    ]
+  },
+  {
+    "id": "dev:container-image",
+    "pack": "dev",
+    "category": "k8s",
+    "tags": [
+      "image",
+      "layers",
+      "registry"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Stacked layers with box.",
+    "refs": [
+      "https://kubernetes.io/docs/reference/glossary/",
+      "https://kubernetes.io/docs/concepts/"
+    ]
+  },
+  {
+    "id": "dev:registry",
+    "pack": "dev",
+    "category": "k8s",
+    "tags": [
+      "container",
+      "registry"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Shelf of container boxes.",
+    "refs": [
+      "https://kubernetes.io/docs/reference/glossary/",
+      "https://kubernetes.io/docs/concepts/"
+    ]
+  },
+  {
+    "id": "dev:pod",
+    "pack": "dev",
+    "category": "k8s",
+    "tags": [
+      "kubernetes",
+      "pod"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Pea-pod style rounded hull with two container cubes.",
+    "refs": [
+      "https://kubernetes.io/docs/reference/glossary/",
+      "https://kubernetes.io/docs/concepts/"
+    ]
+  },
+  {
+    "id": "dev:cluster",
+    "pack": "dev",
+    "category": "k8s",
+    "tags": [
+      "kubernetes",
+      "cluster",
+      "nodes"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Hexagon of six small node cubes around centre.",
+    "refs": [
+      "https://kubernetes.io/docs/reference/glossary/",
+      "https://kubernetes.io/docs/concepts/"
+    ]
+  },
+  {
+    "id": "dev:cluster-node",
+    "pack": "dev",
+    "category": "k8s",
+    "tags": [
+      "worker",
+      "node"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Server cube with hexagon badge.",
+    "refs": [
+      "https://kubernetes.io/docs/reference/glossary/",
+      "https://kubernetes.io/docs/concepts/"
+    ]
+  },
+  {
+    "id": "dev:namespace",
+    "pack": "dev",
+    "category": "k8s",
+    "tags": [
+      "scope",
+      "isolation"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Dashed rounded rect labelled with ns brackets.",
+    "refs": [
+      "https://kubernetes.io/docs/reference/glossary/",
+      "https://kubernetes.io/docs/concepts/"
+    ]
+  },
+  {
+    "id": "dev:helm-chart",
+    "pack": "dev",
+    "category": "k8s",
+    "tags": [
+      "chart",
+      "package",
+      "manager"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Ship wheel with a document.",
+    "refs": [
+      "https://kubernetes.io/docs/reference/glossary/",
+      "https://kubernetes.io/docs/concepts/"
+    ]
+  },
+  {
+    "id": "dev:replica",
+    "pack": "dev",
+    "category": "k8s",
+    "tags": [
+      "replicas",
+      "copies"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Three overlapping cubes.",
+    "refs": [
+      "https://kubernetes.io/docs/reference/glossary/",
+      "https://kubernetes.io/docs/concepts/"
+    ]
+  },
+  {
+    "id": "dev:service-mesh",
+    "pack": "dev",
+    "category": "k8s",
+    "tags": [
+      "mesh",
+      "sidecar",
+      "istio"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Grid of nodes fully meshed with edges.",
+    "refs": [
+      "https://kubernetes.io/docs/reference/glossary/",
+      "https://kubernetes.io/docs/concepts/"
+    ]
+  },
+  {
+    "id": "dev:sidecar",
+    "pack": "dev",
+    "category": "k8s",
+    "tags": [
+      "sidecar",
+      "proxy"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Main container with small attached container.",
+    "refs": [
+      "https://kubernetes.io/docs/reference/glossary/",
+      "https://kubernetes.io/docs/concepts/"
+    ]
+  },
+  {
+    "id": "dev:orchestration",
+    "pack": "dev",
+    "category": "k8s",
+    "tags": [
+      "scheduling",
+      "conductor"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Conductor baton over three cubes.",
+    "refs": [
+      "https://kubernetes.io/docs/reference/glossary/",
+      "https://kubernetes.io/docs/concepts/"
+    ]
+  },
+  {
+    "id": "dev:database",
+    "pack": "dev",
+    "category": "data",
+    "tags": [
+      "db",
+      "sql",
+      "storage"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Cylinder.",
+    "refs": [
+      "https://www.postgresql.org/docs/current/",
+      "https://redis.io/docs/latest/"
+    ]
+  },
+  {
+    "id": "dev:database-replica",
+    "pack": "dev",
+    "category": "data",
+    "tags": [
+      "replication",
+      "read",
+      "replica"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Two cylinders with sync arrows.",
+    "refs": [
+      "https://www.postgresql.org/docs/current/",
+      "https://redis.io/docs/latest/"
+    ]
+  },
+  {
+    "id": "dev:database-migration",
+    "pack": "dev",
+    "category": "data",
+    "tags": [
+      "schema",
+      "migration"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Cylinder with forward arrow and version step.",
+    "refs": [
+      "https://www.postgresql.org/docs/current/",
+      "https://redis.io/docs/latest/"
+    ]
+  },
+  {
+    "id": "dev:table-schema",
+    "pack": "dev",
+    "category": "data",
+    "tags": [
+      "schema",
+      "columns"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Table with key icon in header.",
+    "refs": [
+      "https://www.postgresql.org/docs/current/",
+      "https://redis.io/docs/latest/"
+    ]
+  },
+  {
+    "id": "dev:query",
+    "pack": "dev",
+    "category": "data",
+    "tags": [
+      "sql",
+      "query",
+      "select"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Cylinder with magnifier.",
+    "refs": [
+      "https://www.postgresql.org/docs/current/",
+      "https://redis.io/docs/latest/"
+    ]
+  },
+  {
+    "id": "dev:index",
+    "pack": "dev",
+    "category": "data",
+    "tags": [
+      "database",
+      "index",
+      "btree"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Tree of nodes beside cylinder.",
+    "refs": [
+      "https://www.postgresql.org/docs/current/",
+      "https://redis.io/docs/latest/"
+    ]
+  },
+  {
+    "id": "dev:cache",
+    "pack": "dev",
+    "category": "data",
+    "tags": [
+      "redis",
+      "cache",
+      "memory"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Lightning bolt over stacked layers.",
+    "refs": [
+      "https://www.postgresql.org/docs/current/",
+      "https://redis.io/docs/latest/"
+    ]
+  },
+  {
+    "id": "dev:queue",
+    "pack": "dev",
+    "category": "data",
+    "tags": [
+      "message",
+      "queue",
+      "fifo"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "loop",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Row of envelopes entering a tube.",
+    "refs": [
+      "https://www.postgresql.org/docs/current/",
+      "https://redis.io/docs/latest/"
+    ]
+  },
+  {
+    "id": "dev:pub-sub",
+    "pack": "dev",
+    "category": "data",
+    "tags": [
+      "publish",
+      "subscribe",
+      "topic"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Broadcast node fanning to three subscribers.",
+    "refs": [
+      "https://www.postgresql.org/docs/current/",
+      "https://redis.io/docs/latest/"
+    ]
+  },
+  {
+    "id": "dev:stream-events",
+    "pack": "dev",
+    "category": "data",
+    "tags": [
+      "event",
+      "stream",
+      "kafka",
+      "log"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "loop",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Parallel lines of dots flowing.",
+    "refs": [
+      "https://www.postgresql.org/docs/current/",
+      "https://redis.io/docs/latest/"
+    ]
+  },
+  {
+    "id": "dev:dead-letter",
+    "pack": "dev",
+    "category": "data",
+    "tags": [
+      "dlq",
+      "failed",
+      "messages"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Envelope with x in a tray.",
+    "refs": [
+      "https://www.postgresql.org/docs/current/",
+      "https://redis.io/docs/latest/"
+    ]
+  },
+  {
+    "id": "dev:backup",
+    "pack": "dev",
+    "category": "data",
+    "tags": [
+      "snapshot",
+      "restore"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Cylinder with clock arrow.",
+    "refs": [
+      "https://www.postgresql.org/docs/current/",
+      "https://redis.io/docs/latest/"
+    ]
+  },
+  {
+    "id": "dev:etl",
+    "pack": "dev",
+    "category": "data",
+    "tags": [
+      "extract",
+      "transform",
+      "load"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Three-stage funnel-cylinder chain.",
+    "refs": [
+      "https://www.postgresql.org/docs/current/",
+      "https://redis.io/docs/latest/"
+    ]
+  },
+  {
+    "id": "dev:data-warehouse",
+    "pack": "dev",
+    "category": "data",
+    "tags": [
+      "olap",
+      "analytics"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Building made of stacked cylinders.",
+    "refs": [
+      "https://www.postgresql.org/docs/current/",
+      "https://redis.io/docs/latest/"
+    ]
+  },
+  {
+    "id": "dev:cron",
+    "pack": "dev",
+    "category": "data",
+    "tags": [
+      "scheduled",
+      "job",
+      "crontab"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Clock with five asterisk dots under it.",
+    "refs": [
+      "https://www.postgresql.org/docs/current/",
+      "https://redis.io/docs/latest/"
+    ]
+  },
+  {
+    "id": "dev:job",
+    "pack": "dev",
+    "category": "data",
+    "tags": [
+      "background",
+      "job",
+      "worker",
+      "task"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Gear inside a card with progress tick.",
+    "refs": [
+      "https://www.postgresql.org/docs/current/",
+      "https://redis.io/docs/latest/"
+    ]
+  },
+  {
+    "id": "dev:rate-limit",
+    "pack": "dev",
+    "category": "data",
+    "tags": [
+      "throttle",
+      "limit",
+      "429"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Gauge with stopper bar.",
+    "refs": [
+      "https://www.postgresql.org/docs/current/",
+      "https://redis.io/docs/latest/"
+    ]
+  },
+  {
+    "id": "dev:idempotency",
+    "pack": "dev",
+    "category": "data",
+    "tags": [
+      "retry-safe",
+      "key"
+    ],
+    "tier": "rich",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Key with equal sign and loop.",
+    "refs": [
+      "https://www.postgresql.org/docs/current/",
+      "https://redis.io/docs/latest/"
+    ]
+  },
+  {
+    "id": "dev:webhook",
+    "pack": "dev",
+    "category": "net",
+    "tags": [
+      "callback",
+      "http",
+      "event"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Hook-shaped arrow linking two nodes.",
+    "refs": [
+      "https://developer.mozilla.org/en-US/docs/Web/HTTP",
+      "https://www.cloudflare.com/learning/"
+    ]
+  },
+  {
+    "id": "dev:websocket",
+    "pack": "dev",
+    "category": "net",
+    "tags": [
+      "realtime",
+      "socket"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Two-way arrows inside a socket ring.",
+    "refs": [
+      "https://developer.mozilla.org/en-US/docs/Web/HTTP",
+      "https://www.cloudflare.com/learning/"
+    ]
+  },
+  {
+    "id": "dev:dns",
+    "pack": "dev",
+    "category": "net",
+    "tags": [
+      "domain",
+      "name",
+      "resolution"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Globe with label tag.",
+    "refs": [
+      "https://developer.mozilla.org/en-US/docs/Web/HTTP",
+      "https://www.cloudflare.com/learning/"
+    ]
+  },
+  {
+    "id": "dev:domain",
+    "pack": "dev",
+    "category": "net",
+    "tags": [
+      "url",
+      "custom",
+      "domain"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "www text bar with globe.",
+    "refs": [
+      "https://developer.mozilla.org/en-US/docs/Web/HTTP",
+      "https://www.cloudflare.com/learning/"
+    ]
+  },
+  {
+    "id": "dev:certificate",
+    "pack": "dev",
+    "category": "net",
+    "tags": [
+      "ssl",
+      "tls",
+      "cert"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Rosette ribbon with lock.",
+    "refs": [
+      "https://developer.mozilla.org/en-US/docs/Web/HTTP",
+      "https://www.cloudflare.com/learning/"
+    ]
+  },
+  {
+    "id": "dev:firewall",
+    "pack": "dev",
+    "category": "net",
+    "tags": [
+      "waf",
+      "block",
+      "traffic"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Brick wall with flame.",
+    "refs": [
+      "https://developer.mozilla.org/en-US/docs/Web/HTTP",
+      "https://www.cloudflare.com/learning/"
+    ]
+  },
+  {
+    "id": "dev:proxy",
+    "pack": "dev",
+    "category": "net",
+    "tags": [
+      "reverse",
+      "proxy"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Arrow passing through an intermediary box.",
+    "refs": [
+      "https://developer.mozilla.org/en-US/docs/Web/HTTP",
+      "https://www.cloudflare.com/learning/"
+    ]
+  },
+  {
+    "id": "dev:http-request",
+    "pack": "dev",
+    "category": "net",
+    "tags": [
+      "request",
+      "response"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Two opposite arrows between client and server.",
+    "refs": [
+      "https://developer.mozilla.org/en-US/docs/Web/HTTP",
+      "https://www.cloudflare.com/learning/"
+    ]
+  },
+  {
+    "id": "dev:status-code",
+    "pack": "dev",
+    "category": "net",
+    "tags": [
+      "http",
+      "status"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Three-digit tag with dots (no digits in glyph naming).",
+    "refs": [
+      "https://developer.mozilla.org/en-US/docs/Web/HTTP",
+      "https://www.cloudflare.com/learning/"
+    ]
+  },
+  {
+    "id": "dev:latency",
+    "pack": "dev",
+    "category": "net",
+    "tags": [
+      "ping",
+      "rtt"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Stopwatch with dashed arrow.",
+    "refs": [
+      "https://developer.mozilla.org/en-US/docs/Web/HTTP",
+      "https://www.cloudflare.com/learning/"
+    ]
+  },
+  {
+    "id": "dev:ip-address",
+    "pack": "dev",
+    "category": "net",
+    "tags": [
+      "ip",
+      "network",
+      "address"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Pin with dotted quad.",
+    "refs": [
+      "https://developer.mozilla.org/en-US/docs/Web/HTTP",
+      "https://www.cloudflare.com/learning/"
+    ]
+  },
+  {
+    "id": "dev:tunnel",
+    "pack": "dev",
+    "category": "net",
+    "tags": [
+      "ngrok",
+      "tunnel",
+      "expose"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Arched tunnel with arrow through.",
+    "refs": [
+      "https://developer.mozilla.org/en-US/docs/Web/HTTP",
+      "https://www.cloudflare.com/learning/"
+    ]
+  },
+  {
+    "id": "dev:api-gateway",
+    "pack": "dev",
+    "category": "net",
+    "tags": [
+      "gateway"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Archway with three backend lines.",
+    "refs": [
+      "https://developer.mozilla.org/en-US/docs/Web/HTTP",
+      "https://www.cloudflare.com/learning/"
+    ]
+  },
+  {
+    "id": "dev:oidc",
+    "pack": "dev",
+    "category": "auth",
+    "tags": [
+      "openid",
+      "connect",
+      "sso",
+      "identity",
+      "token"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Id badge with an open circle O and key bit.",
+    "refs": [
+      "https://openid.net/developers/how-connect-works/",
+      "https://datatracker.ietf.org/doc/html/rfc6749"
+    ]
+  },
+  {
+    "id": "dev:oauth",
+    "pack": "dev",
+    "category": "auth",
+    "tags": [
+      "authorization",
+      "delegate"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Key passing between two app squares.",
+    "refs": [
+      "https://openid.net/developers/how-connect-works/",
+      "https://datatracker.ietf.org/doc/html/rfc6749"
+    ]
+  },
+  {
+    "id": "dev:sso",
+    "pack": "dev",
+    "category": "auth",
+    "tags": [
+      "single",
+      "sign",
+      "on"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Key into multiple door outlines.",
+    "refs": [
+      "https://openid.net/developers/how-connect-works/",
+      "https://datatracker.ietf.org/doc/html/rfc6749"
+    ]
+  },
+  {
+    "id": "dev:jwt",
+    "pack": "dev",
+    "category": "auth",
+    "tags": [
+      "json",
+      "web",
+      "token"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "gap"
+    ],
+    "coreCandidate": false,
+    "description": "Three-segment token bar separated by dots.",
+    "refs": [
+      "https://openid.net/developers/how-connect-works/",
+      "https://datatracker.ietf.org/doc/html/rfc6749"
+    ]
+  },
+  {
+    "id": "dev:passkey",
+    "pack": "dev",
+    "category": "auth",
+    "tags": [
+      "webauthn",
+      "fido"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Key with a person head bow.",
+    "refs": [
+      "https://openid.net/developers/how-connect-works/",
+      "https://datatracker.ietf.org/doc/html/rfc6749"
+    ]
+  },
+  {
+    "id": "dev:mfa",
+    "pack": "dev",
+    "category": "auth",
+    "tags": [
+      "two",
+      "factor",
+      "otp"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Phone with shield and code dots.",
+    "refs": [
+      "https://openid.net/developers/how-connect-works/",
+      "https://datatracker.ietf.org/doc/html/rfc6749"
+    ]
+  },
+  {
+    "id": "dev:rbac",
+    "pack": "dev",
+    "category": "auth",
+    "tags": [
+      "roles",
+      "permissions"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Person with three stacked role chips.",
+    "refs": [
+      "https://openid.net/developers/how-connect-works/",
+      "https://datatracker.ietf.org/doc/html/rfc6749"
+    ]
+  },
+  {
+    "id": "dev:service-account",
+    "pack": "dev",
+    "category": "auth",
+    "tags": [
+      "machine",
+      "identity",
+      "bot"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Gear-headed person badge.",
+    "refs": [
+      "https://openid.net/developers/how-connect-works/",
+      "https://datatracker.ietf.org/doc/html/rfc6749"
+    ]
+  },
+  {
+    "id": "dev:audit-log",
+    "pack": "dev",
+    "category": "auth",
+    "tags": [
+      "audit",
+      "trail"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Scroll with check marks and clock.",
+    "refs": [
+      "https://openid.net/developers/how-connect-works/",
+      "https://datatracker.ietf.org/doc/html/rfc6749"
+    ]
+  },
+  {
+    "id": "dev:log",
+    "pack": "dev",
+    "category": "obs",
+    "tags": [
+      "logs",
+      "stdout"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Stacked text lines with timestamp dots.",
+    "refs": [
+      "https://opentelemetry.io/docs/concepts/signals/",
+      "https://sre.google/sre-book/monitoring-distributed-systems/"
+    ]
+  },
+  {
+    "id": "dev:metric",
+    "pack": "dev",
+    "category": "obs",
+    "tags": [
+      "metrics",
+      "time",
+      "series"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Line chart with axis and spark points.",
+    "refs": [
+      "https://opentelemetry.io/docs/concepts/signals/",
+      "https://sre.google/sre-book/monitoring-distributed-systems/"
+    ]
+  },
+  {
+    "id": "dev:trace",
+    "pack": "dev",
+    "category": "obs",
+    "tags": [
+      "distributed",
+      "tracing",
+      "span"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Waterfall of offset bars.",
+    "refs": [
+      "https://opentelemetry.io/docs/concepts/signals/",
+      "https://sre.google/sre-book/monitoring-distributed-systems/"
+    ]
+  },
+  {
+    "id": "dev:alert-rule",
+    "pack": "dev",
+    "category": "obs",
+    "tags": [
+      "alerting",
+      "pager"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Bell with threshold line.",
+    "refs": [
+      "https://opentelemetry.io/docs/concepts/signals/",
+      "https://sre.google/sre-book/monitoring-distributed-systems/"
+    ]
+  },
+  {
+    "id": "dev:incident",
+    "pack": "dev",
+    "category": "obs",
+    "tags": [
+      "outage",
+      "oncall"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "loop",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": true,
+    "description": "Siren light.",
+    "refs": [
+      "https://opentelemetry.io/docs/concepts/signals/",
+      "https://sre.google/sre-book/monitoring-distributed-systems/"
+    ]
+  },
+  {
+    "id": "dev:uptime",
+    "pack": "dev",
+    "category": "obs",
+    "tags": [
+      "availability",
+      "status"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Row of green bars with one gap.",
+    "refs": [
+      "https://opentelemetry.io/docs/concepts/signals/",
+      "https://sre.google/sre-book/monitoring-distributed-systems/"
+    ]
+  },
+  {
+    "id": "dev:health-check",
+    "pack": "dev",
+    "category": "obs",
+    "tags": [
+      "liveness",
+      "readiness",
+      "probe"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Heartbeat line in a server.",
+    "refs": [
+      "https://opentelemetry.io/docs/concepts/signals/",
+      "https://sre.google/sre-book/monitoring-distributed-systems/"
+    ]
+  },
+  {
+    "id": "dev:slo",
+    "pack": "dev",
+    "category": "obs",
+    "tags": [
+      "error",
+      "budget",
+      "objective"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Gauge with target notch.",
+    "refs": [
+      "https://opentelemetry.io/docs/concepts/signals/",
+      "https://sre.google/sre-book/monitoring-distributed-systems/"
+    ]
+  },
+  {
+    "id": "dev:on-call",
+    "pack": "dev",
+    "category": "obs",
+    "tags": [
+      "pager",
+      "rotation"
+    ],
+    "tier": "standard",
+    "solid": false,
+    "motion": "none",
+    "morphWith": null,
+    "source": [
+      "domain"
+    ],
+    "coreCandidate": false,
+    "description": "Pager device with calendar.",
+    "refs": [
+      "https://opentelemetry.io/docs/concepts/signals/",
+      "https://sre.google/sre-book/monitoring-distributed-systems/"
+    ]
+  }
+]
