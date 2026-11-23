@@ -3,7 +3,8 @@ import { amplitudes, defineIcon, motionCharacters, path } from '@castalia/dsl';
 const { precise, playful } = motionCharacters;
 
 /**
- * Heart: two overlapping lobes (r 4.5) joined to a point by their tangent lines.
+ * Heart: two lobes (r 4.625) whose centres sit almost a diameter apart, so they barely overlap and
+ * the notch between them dips deep; tangent lines join them to a point.
  * Hover: `beat` (precise) or `pop` (playful). The `like` state pairs with the solid heart.
  */
 export default defineIcon({
@@ -13,10 +14,11 @@ export default defineIcon({
   category: 'social',
   solid: true,
   parts: ({ p, s }) => {
-    const r = 4.5;
-    const cy = 9.25;
-    const tip: [number, number] = [12, 20.25];
-    // Tangent from the tip to the left lobe (centre 7.75): the outer tangent point.
+    const r = 4.625;
+    const half = 4.5;
+    const cy = 9;
+    const tip: [number, number] = [12, 20.5];
+    // Tangent from the tip to a lobe: the outer tangent point.
     const tangent = (cx: number, side: -1 | 1): [number, number] => {
       const dx = cx - tip[0];
       const dy = cy - tip[1];
@@ -25,9 +27,9 @@ export default defineIcon({
       const t = Math.sqrt(d * d - r * r);
       return [tip[0] + t * Math.cos(a), tip[1] + t * Math.sin(a)];
     };
-    const left = tangent(7.75, -1);
-    const right = tangent(16.25, 1);
-    const notchY = cy - Math.sqrt(r * r - 4.25 * 4.25);
+    const left = tangent(12 - half, -1);
+    const right = tangent(12 + half, 1);
+    const notchY = cy - Math.sqrt(r * r - half * half);
     const n = (v: number): string => String(s(v));
     const pt = ([x, y]: [number, number]): string => `${n(x)} ${n(y)}`;
     const d =

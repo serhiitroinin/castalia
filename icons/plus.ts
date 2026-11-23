@@ -11,8 +11,8 @@ export default defineIcon({
   tags: ['add', 'new', 'create', 'more', 'increase'],
   category: 'actions',
   parts: ({ p }) => ({
-    bar: line(p(4.5, 11.25), p(18, 11.25)),
-    stem: part(line(p(11.25, 4.5), p(11.25, 18)), { origin: p(11.25, 11.25) }),
+    bar: line(p(3.875, 11.25), p(18.625, 11.25)),
+    stem: part(line(p(11.25, 3.875), p(11.25, 18.625)), { origin: p(11.25, 11.25) }),
   }),
   motion: { recipes: [turn('stem', 90)] },
 });

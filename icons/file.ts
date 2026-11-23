@@ -1,6 +1,10 @@
 import { container, defineIcon, hairline, line, polygon, polyline, roundedRect } from '@castalia/dsl';
 
-/** Page with a folded corner and text lines. Display (rich) adds a hairline signature line. */
+/**
+ * Page with a folded corner and two text lines. Every edge and line sits on the 16px pixel grid;
+ * the fold is a third of the page width so the sheet, not the fold, carries the shape.
+ * Display (rich) adds a hairline third line.
+ */
 export default defineIcon({
   id: 'file',
   tier: 'rich',
@@ -11,11 +15,11 @@ export default defineIcon({
     page: container(
       polygon(
         [
-          [...p(4.875, 2.875), r.inner],
-          p(14, 2.875),
-          p(19.125, 8),
-          [...p(19.125, 21.125), r.inner],
-          [...p(4.875, 21.125), r.inner],
+          [...p(5.25, 3.75), r.inner],
+          p(14.25, 3.75),
+          p(18.75, 8.25),
+          [...p(18.75, 20.25), r.inner],
+          [...p(5.25, 20.25), r.inner],
         ],
         { fill: true },
       ),
@@ -25,19 +29,21 @@ export default defineIcon({
       ? {
           // Solid: the two text lines are cut out as pills (holes are the visible counter).
           text: [
-            roundedRect(s(7.625), s(11.625), s(8.75), s(1.75), r.detail, { hole: true }),
-            roundedRect(s(7.625), s(15.625), s(6.25), s(1.75), r.detail, { hole: true }),
+            roundedRect(s(8.25), s(10.5), s(7.5), s(1.75), r.detail, { hole: true }),
+            roundedRect(s(8.25), s(15), s(4.5), s(1.75), r.detail, { hole: true }),
           ],
         }
       : {
-          fold: polyline([p(14, 2.875), [...p(14, 8), r.detail], p(19.125, 8)], {
-            gap: { at: p(19.125, 8), mode: 'meet', priority: 1 },
+          fold: polyline([p(14.25, 3.75), [...p(14.25, 8.25), r.detail], p(18.75, 8.25)], {
+            gap: { at: p(18.75, 8.25), mode: 'meet', priority: 1 },
           }),
-          text: [
-            line(p(8.5, 12.5), p(15.5, 12.5)),
-            line(p(8.5, 16.5), p(13, 16.5)),
-            ...(display ? [hairline(line(p(8.5, 18.75), p(15.5, 18.75)))] : []),
-          ],
+          text: display
+            ? [
+                line(p(8.25, 11.25), p(15.75, 11.25)),
+                line(p(8.25, 14.25), p(15.75, 14.25)),
+                hairline(line(p(8.25, 17.25), p(12.75, 17.25))),
+              ]
+            : [line(p(8.25, 11.25), p(15.75, 11.25)), line(p(8.25, 15.75), p(12.75, 15.75))],
         }),
   }),
 });

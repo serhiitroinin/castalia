@@ -1,7 +1,7 @@
 import { circle, defineIcon, part, path } from '@castalia/dsl';
 import { nudge } from './_motion.ts';
 
-/** Map pin: round head tapering to a point, a hole for the place. Solid: filled pin, hole cut out. Hover: a hop. */
+/** Map pin: round head (sides on the 5.25/18.75 pixel columns) tapering to a long point, a generous hole set 0.5 below the head centre so it sits optically centred in the drop. Solid: filled pin, hole cut out. Hover: a hop. */
 export default defineIcon({
   id: 'map-pin',
   tier: 'lean',
@@ -10,12 +10,19 @@ export default defineIcon({
   solid: true,
   parts: ({ p, s }) => {
     const n = (v: number): number => s(v);
+    const R = 6.75;
+    const cy = 9.75;
+    const tip = 20.75;
+    const l = 12 - R;
+    const rt = 12 + R;
+    // The flanks leave the head vertically and curve into the point.
+    const k = cy + (tip - cy) * 0.45;
     const pin =
-      `M${n(5)} ${n(10)}A${n(7)} ${n(7)} 0 0 1 ${n(19)} ${n(10)}` +
-      `C${n(19)} ${n(14.5)} ${n(14.5)} ${n(19)} ${n(12)} ${n(20.75)}` +
-      `C${n(9.5)} ${n(19)} ${n(5)} ${n(14.5)} ${n(5)} ${n(10)}Z`;
+      `M${n(l)} ${n(cy)}A${n(R)} ${n(R)} 0 0 1 ${n(rt)} ${n(cy)}` +
+      `C${n(rt)} ${n(k)} ${n(14.5)} ${n(tip - 1.75)} ${n(12)} ${n(tip)}` +
+      `C${n(9.5)} ${n(tip - 1.75)} ${n(l)} ${n(k)} ${n(l)} ${n(cy)}Z`;
     return {
-      pin: part([path(pin, { fill: true }), circle(p(12, 10), s(2.75), { hole: true })]),
+      pin: part([path(pin, { fill: true }), circle(p(12, 10.25), s(3), { hole: true })]),
     };
   },
   motion: { recipes: [nudge('pin', [0, -1])] },

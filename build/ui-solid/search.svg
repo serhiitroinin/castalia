@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="lens" data-origin="11.94 11.94">
+<g data-part="lens" data-origin="12.117 12.117">
 <circle cx="10.5" cy="10.5" r="7.02" fill="currentColor"/>
-<path d="M15.273 15.273L20.399 20.399"/>
-<path d="M19.162 19.162L20.399 20.399" stroke-linecap="square"/>
+<path d="M15.273 15.273L20.753 20.753"/>
+<path d="M19.516 19.516L20.753 20.753" stroke-linecap="square"/>
 </g>
 </svg>

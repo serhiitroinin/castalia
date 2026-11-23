@@ -2,13 +2,13 @@
 <g data-part="axis" data-origin="24 24">
 <path d="M7.5 7.5L7.5 35.7A4.8 4.8 0 0 0 12.3 40.5L40.5 40.5"/>
 </g>
-<g data-part="bar-low" data-origin="16.5 28.5">
-<path d="M16.5 34.5L16.5 22.5"/>
+<g data-part="bar-low" data-origin="19.5 27">
+<path d="M19.5 34.5L19.5 19.5"/>
 </g>
-<g data-part="bar-high" data-origin="25.5 22.5">
-<path d="M25.5 34.5L25.5 10.5"/>
+<g data-part="bar-high" data-origin="28.5 21">
+<path d="M28.5 34.5L28.5 7.5"/>
 </g>
-<g data-part="bar-mid" data-origin="34.5 25.5">
-<path d="M34.5 34.5L34.5 16.5"/>
+<g data-part="bar-mid" data-origin="37.5 24">
+<path d="M37.5 34.5L37.5 13.5"/>
 </g>
 </svg>

@@ -8,9 +8,9 @@ export default defineIcon({
   tags: ['hamburger', 'navigation', 'list', 'sidebar', 'more'],
   category: 'navigation',
   parts: ({ p }) => ({
-    top: part(line(p(3.75, 5.25), p(20.25, 5.25))),
-    middle: part(line(p(3.75, 11.25), p(20.25, 11.25))),
-    bottom: part(line(p(3.75, 17.25), p(20.25, 17.25))),
+    top: part(line(p(3.875, 5.25), p(20.125, 5.25))),
+    middle: part(line(p(3.875, 11.25), p(20.125, 11.25))),
+    bottom: part(line(p(3.875, 17.25), p(20.125, 17.25))),
   }),
   motion: {
     recipes: [

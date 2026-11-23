@@ -1,24 +1,27 @@
-import { circle, container, defineIcon, part, polygon, polyline, roundedRect } from '@castalia/dsl';
+import { circle, container, defineIcon, dot, part, polygon, polyline, roundedRect } from '@castalia/dsl';
 
-/** Picture: square frame, sun, one hill that meets the right edge. */
+/**
+ * Picture: square frame, sun, one hill. The hill lands on the bottom edge clear of the left corner
+ * and on the right wall above the corner arc, so no wedge forms; the sun keeps a 1.5 gap to the frame.
+ */
 export default defineIcon({
   id: 'image',
   tier: 'standard',
   tags: ['picture', 'photo', 'media', 'gallery'],
   category: 'media',
   solid: true,
-  parts: ({ p, s, r, solid }) =>
+  parts: ({ p, s, r, solid, display }) =>
     solid
       ? {
           // Solid: filled frame; sun and hill cut out, the hill kept clear of the frame edge.
           frame: part([
             container(roundedRect(s(3.75), s(3.75), s(16.5), s(16.5), r.outer, { fill: true })),
-            circle(p(8.75, 8.75), s(2), { hole: true }),
+            circle(p(9, 9), s(2), { hole: true }),
             polygon(
               [
-                [...p(6, 18.25), r.detail],
-                [...p(14.25, 11), r.inner],
-                [...p(18.25, 14.5), r.detail],
+                [...p(6.5, 18.25), r.detail],
+                [...p(14.25, 10.75), r.inner],
+                [...p(18.25, 13.75), r.detail],
                 [...p(18.25, 18.25), r.detail],
               ],
               { hole: true },
@@ -27,9 +30,10 @@ export default defineIcon({
         }
       : {
           frame: container(roundedRect(s(3.75), s(3.75), s(16.5), s(16.5), r.outer)),
-          sun: circle(p(8.75, 8.75), s(2)),
-          hill: polyline([p(7.5, 20.25), [...p(14.25, 13.5), r.inner], p(20.25, 19.5)], {
-            gap: { at: p(20.25, 19.5), mode: 'meet', priority: 1 },
+          // UI: a filled sun stays a crisp disc at 16px, where a 2-unit ring fills in to grey. Display keeps the ring.
+          sun: display ? circle(p(9, 9), s(2)) : dot(p(9, 9), s(2)),
+          hill: polyline([p(7.5, 20.25), [...p(14.25, 12.75), r.inner], p(20.25, 16.5)], {
+            gap: { at: p(20.25, 16.5), mode: 'meet', priority: 1 },
           }),
         },
 });

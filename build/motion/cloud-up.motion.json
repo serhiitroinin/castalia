@@ -6,17 +6,17 @@
   "parts": {
     "cloud": {
       "origin": [
-        12.001,
-        12.053
+        12.26,
+        11.125
       ],
-      "pathLength": 45.314
+      "pathLength": 39.619
     },
     "arrow": {
       "origin": [
         11.25,
-        16.75
+        15.75
       ],
-      "pathLength": 16.985
+      "pathLength": 17.485
     }
   },
   "recipes": [

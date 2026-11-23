@@ -15,8 +15,8 @@ export default defineIcon({
     ring: part(circle(p(12, 12), s(9.125), { fill: true, overshoot: true })),
     mark: part(
       solid
-        ? [roundedRect(s(ax - 0.875), s(10.5), s(1.75), s(6.75), r.detail, { hole: true }), circle(p(ax, 7.75), s(1.125), { hole: true })]
-        : [line(p(ax, 11.25), p(ax, 16.5)), dot(p(ax, 7.75))],
+        ? [roundedRect(s(ax - 0.875), s(10.5), s(1.75), s(6), r.detail, { hole: true }), circle(p(ax, 7.5), s(1.125), { hole: true })]
+        : [line(p(ax, 11.375), p(ax, 15.625)), dot(p(ax, 7.5), s(1))],
     ),
     };
   },

@@ -2,10 +2,10 @@
 <g data-part="frame" data-origin="24 24">
 <path d="M12.3 7.5L40.5 7.5L40.5 35.7A4.8 4.8 0 0 1 35.7 40.5L12.3 40.5A4.8 4.8 0 0 1 7.5 35.7L7.5 12.3A4.8 4.8 0 0 1 12.3 7.5Z" stroke-linejoin="miter"/>
 </g>
-<g data-part="sun" data-origin="17.5 17.5">
-<circle cx="17.5" cy="17.5" r="4"/>
+<g data-part="sun" data-origin="18 18">
+<circle cx="18" cy="18" r="4"/>
 </g>
-<g data-part="hill" data-origin="27.75 34.413">
-<path d="M40.5 39L30.763 29.263A3.2 3.2 0 0 0 26.237 29.263L15 40.5"/>
+<g data-part="hill" data-origin="27.75 33.469">
+<path d="M40.5 33L30.778 26.924A3.2 3.2 0 0 0 26.703 27.496L15 40.5"/>
 </g>
 </svg>

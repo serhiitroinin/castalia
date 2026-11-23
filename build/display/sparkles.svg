@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="big" data-origin="19.5 28.5">
-<path d="M19.5 15C21.333 22.167 25.833 26.667 33 28.5C25.833 30.333 21.333 34.833 19.5 42C17.667 34.833 13.167 30.333 6 28.5C13.167 26.667 17.667 22.167 19.5 15Z"/>
+<g data-part="big" data-origin="18.5 29.5">
+<path d="M18.5 17C19.833 24 24 28.167 31 29.5C24 30.833 19.833 35 18.5 42C17.167 35 13 30.833 6 29.5C13 28.167 17.167 24 18.5 17Z"/>
 </g>
-<g data-part="small" data-origin="35.5 12.5">
-<path d="M35.5 6C36.333 9.5 38.5 11.667 42 12.5C38.5 13.333 36.333 15.5 35.5 19C34.667 15.5 32.5 13.333 29 12.5C32.5 11.667 34.667 9.5 35.5 6Z"/>
-<path d="M34.643 8.342C35.009 7.642 35.295 6.861 35.5 6C35.705 6.861 35.991 7.642 36.357 8.342" stroke-linecap="butt" stroke-linejoin="miter"/>
+<g data-part="small" data-origin="34.5 15.5">
+<path d="M34.5 8C36.167 11.333 38.667 13.833 42 15.5C38.667 17.167 36.167 19.667 34.5 23C32.833 19.667 30.333 17.167 27 15.5C30.333 13.833 32.833 11.333 34.5 8Z"/>
+<path d="M33.23 10.151C33.696 9.477 34.12 8.76 34.5 8C34.88 8.76 35.304 9.477 35.77 10.151" stroke-linecap="butt" stroke-linejoin="miter"/>
 </g>
 </svg>

@@ -13,13 +13,13 @@ export default defineIcon({
     const ax = display ? 12 : 11.25;
     return {
       arrow: part([
-        line(p(ax, 3.75), p(ax, 15), {
-          gap: { at: p(ax, 15), mode: 'meet', priority: 1 },
+        line(p(ax, 3.75), p(ax, 14.25), {
+          gap: { at: p(ax, 14.25), mode: 'meet', priority: 1 },
         }),
-        polyline([p(ax - 4.5, 10.5), p(ax, 15), p(ax + 4.5, 10.5)]),
+        polyline([p(ax - 4.5, 9.75), p(ax, 14.25), p(ax + 4.5, 9.75)]),
       ]),
       tray: container(
-        polyline([p(3.75, 14.25), [...p(3.75, 20.25), r.inner], [...p(20.25, 20.25), r.inner], p(20.25, 14.25)]),
+        polyline([p(3.75, 12.75), [...p(3.75, 18.75), r.inner], [...p(20.25, 18.75), r.inner], p(20.25, 12.75)]),
       ),
     };
   },

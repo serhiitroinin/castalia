@@ -1,7 +1,7 @@
 import { defineIcon, lens } from '@castalia/dsl';
 import { nudge } from './_motion.ts';
 
-/** Magnifier: overshooting lens + 45° handle (the handle/rim junction is a gap site). Solid: filled lens. */
+/** Magnifier: pixel-aligned overshooting lens (rim on 3.75/17.25) + a long 45° handle whose squared end stays solid at 16px. Solid: filled lens. */
 export default defineIcon({
   id: 'search',
   tier: 'lean',
@@ -9,7 +9,7 @@ export default defineIcon({
   category: 'actions',
   solid: true,
   parts: ({ p, s }) => ({
-    lens: lens(p(10.5, 10.5), s(6.75), { handle: s(7.25), fill: true }),
+    lens: lens(p(10.5, 10.5), s(6.75), { handle: s(7.75), fill: true }),
   }),
   motion: { recipes: [nudge('lens', [-0.7, -0.7], 'hover', 'scan')] },
 });

@@ -12,9 +12,9 @@ export default defineIcon({
     triangle: part(
       polygon(
         [
-          [...p(5.25, 2.875), r.inner],
-          [...p(21.125, 12), r.inner],
-          [...p(5.25, 21.125), r.inner],
+          [...p(5.25, 2.875), r.detail],
+          [...p(21.125, 12), r.detail],
+          [...p(5.25, 21.125), r.detail],
         ],
         { fill: true },
       ),

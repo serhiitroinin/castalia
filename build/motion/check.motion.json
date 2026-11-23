@@ -6,10 +6,10 @@
   "parts": {
     "mark": {
       "origin": [
-        12,
-        12
+        11.625,
+        11.25
       ],
-      "pathLength": 23.206
+      "pathLength": 22.274
     }
   },
   "recipes": [

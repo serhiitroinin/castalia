@@ -1,7 +1,13 @@
 import { defineIcon, part, path } from '@castalia/dsl';
 import { pulse } from './_motion.ts';
 
-/** Four-point star with concave sides, plus a small one at the top-right. Loop: they twinkle in turn. */
+/**
+ * Four-point star with concave sides, plus a small one at the top-right. The small star is
+ * large (R 3.75) and less pinched (k/R 0.33) so its counter stays open at 16px; the big one is
+ * more pinched (k/R 0.16) so it reads as a sparkle, not a gem. The small star sits low enough
+ * that its mitred top tip (the signature) clears the live area at UI and Display, with at least
+ * 1.5 of ink gap to the big star. Loop: they twinkle in turn.
+ */
 export default defineIcon({
   id: 'sparkles',
   tier: 'standard',
@@ -14,8 +20,8 @@ export default defineIcon({
       `M${n(cx)} ${n(cy - R)}Q${n(cx + k)} ${n(cy - k)} ${n(cx + R)} ${n(cy)}Q${n(cx + k)} ${n(cy + k)} ${n(cx)} ${n(cy + R)}` +
       `Q${n(cx - k)} ${n(cy + k)} ${n(cx - R)} ${n(cy)}Q${n(cx - k)} ${n(cy - k)} ${n(cx)} ${n(cy - R)}Z`;
     return {
-      big: part(path(star(9.75, 14.25, 6.75, 1.375), { fill: true })),
-      small: part(path(star(17.75, 6.25, 3.25, 0.625), { fill: true })),
+      big: part(path(star(9.25, 14.75, 6.25, 1), { fill: true })),
+      small: part(path(star(17.25, 7.75, 3.75, 1.25), { fill: true })),
     };
   },
   motion: { recipes: [pulse(['big', 'small'], 'scale', 'twinkle')] },

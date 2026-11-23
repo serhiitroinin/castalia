@@ -13,8 +13,8 @@ export default defineIcon({
   solid: true,
   parts: ({ p, r, solid }) => {
     const k = Math.SQRT1_2;
-    const tip: [number, number] = [3.5, 20.5];
-    const hw = 2.75;
+    const tip: [number, number] = [4.25, 19.75];
+    const hw = 2.25 * Math.SQRT2;
     const at = (t: number, side: number): readonly [number, number] =>
       p(tip[0] + k * t + k * hw * side, tip[1] - k * t + k * hw * side);
     const pointLen = 5;

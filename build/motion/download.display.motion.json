@@ -7,14 +7,14 @@
     "arrow": {
       "origin": [
         24,
-        18.75
+        18
       ],
-      "pathLength": 47.956
+      "pathLength": 46.456
     },
     "tray": {
       "origin": [
         24,
-        34.5
+        31.5
       ],
       "pathLength": 52.88
     }

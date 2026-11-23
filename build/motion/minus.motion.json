@@ -6,10 +6,10 @@
   "parts": {
     "bar": {
       "origin": [
-        11.25,
+        12,
         11.25
       ],
-      "pathLength": 13.5
+      "pathLength": 13.25
     }
   },
   "recipes": [

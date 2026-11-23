@@ -1,15 +1,15 @@
 import { circle, defineIcon, line, path } from '@castalia/dsl';
 import { nudge } from './_motion.ts';
 
-/** Globe: full circle, one lens meridian, the equator. The equator meets the rim on the right. */
+/** Globe: full circle, one lens meridian, the equator. Rim (3.75/20.25) and the meridian's widest points (8.25/15.75) sit on the 16px pixel grid; the smaller globe keeps ink density near its neighbours. The equator meets the rim on the right. */
 export default defineIcon({
   id: 'globe',
   tier: 'lean',
   tags: ['world', 'web', 'internet', 'language', 'earth', 'public'],
   category: 'navigation',
   parts: ({ p, s }) => {
-    const R = 9.125;
-    const bulge = 4;
+    const R = 8.25;
+    const bulge = 3.75;
     const mr = (R * R + bulge * bulge) / (2 * bulge);
     const n = (v: number): number => s(v);
     const top = 12 - R;
