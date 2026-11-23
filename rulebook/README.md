@@ -1,8 +1,9 @@
-# Castalia rulebook (draft)
+# Castalia rulebook v1
 
 `tokens.ts` holds every number the DSL, compiler, linter and motion generators may
-use. Change a token here, not in an icon. This draft covers Phase 1. The signature
-will be chosen in the bake-off (`signature.selected` is `null` until then).
+use. Change a token here, not in an icon. v1 is locked: the signature is
+`corner-tr` (`signature.selected`), and the 50 icons in `goldenIds` are the set the
+rules are judged by (notes in [golden.md](golden.md); gallery: `pnpm golden`).
 
 ## Grid
 
@@ -16,8 +17,9 @@ will be chosen in the bake-off (`signature.selected` is `null` until then).
 | min parallel ink gap | 1.5 | 2.5 |
 | badge centre / radius / knockout gap | (18,18) / 3 / 1.5 | (36,36) / 6 / 2.4 |
 
-Keylines (circle 20, square 18, portrait 16×20, landscape 20×16 at UI) measure
-**ink**, not centreline. A stroke centreline sits half a stroke inside its keyline.
+Keylines (circle 20, square 18.25, portrait 15.25×20, landscape 18.25×15.25 at UI)
+measure **ink**, not centreline. Square and portrait sizes are snapped so their
+strokes land on the 16px pixel grid (rule 1). A stroke centreline sits half a stroke inside its keyline.
 The linter checks ink extents, including mitre tips.
 
 ## Tiers
@@ -25,7 +27,13 @@ The linter checks ink extents, including mitre tips.
 Element budget (UI / Display): lean 4 / 6, standard 7 / 10, rich 9 / 14.
 Display may add detail and hairlines (rich only). It never changes the metaphor.
 
-## Signature variants (bake-off)
+## Signature
+
+**Locked: `corner-tr`.** Every container takes the outer radius on all corners
+except the top-right, which is sharp with a mitre join. The bake-off variants
+below stay in the compiler for comparison only.
+
+### Bake-off variants
 
 - **control**: no signature.
 - **corner**: every container gets the signature radius on all corners except the
@@ -70,11 +78,41 @@ corner, the same applies: there is nothing to sharpen.
 The compiler exposes this as `cornerOccupant(shape, corner)` →
 `vertex | feature | opening`.
 
-## Optical
+## Optical rules
 
-Round shapes marked `overshoot` grow by ×1.04, clamped to the live area.
-Visual-centre and density passes are TODO hooks. They will use the 16px metrics
-from `pipeline/render`.
+The stroke stays 1.75 (UI) / 2.5 (Display). Optical correction moves geometry,
+never weight.
+
+1. **Pixel grid.** At 16px one pixel is 1.5 units, so an axis-aligned 1.75 stroke
+   is crisp only when its centreline sits on 0.75 + 1.5k (… 3.75, 5.25, 11.25,
+   12.75, … 20.25). Keylines, container edges and bars snap there
+   (`optical.pixelGrid`).
+2. **Overshoot and bleed.** Round shapes marked `overshoot` grow ×1.04 and may
+   enter the padding by up to 0.375 (×scale at Display, `optical.bleed`); round and
+   pointed ink reads smaller than flat ink of the same extent. Lint's
+   `live-area` check allows the bleed only on `overshoot` elements.
+3. **A lone vertical stem sits on 11.25 at UI sizes**, not 12: on 12 it smears into
+   two grey pixel columns (the download and cloud-up stems, the info and alert
+   marks, the lock keyhole). Display keeps 12. Symmetric pairs (x, check) stay
+   centred.
+4. **Gear at 16px:** six wide trapezoid teeth (outer 9.25, root 6.5, hub 2.5).
+   Eight teeth fill in at 16px; six keep one clear pixel between teeth.
+5. **Solid holes are the visible counter.** A `hole` on a filled element is
+   authored at the size it should *appear*. The compiler fills outer + holes
+   even-odd and strokes only the outer contour, so the stroke's half-width never
+   closes a counter (the info dot, lock keyhole and mail flap used to vanish).
+6. **Ink density.** Two measures, both on geometric or raster ink coverage:
+   - *In-set* (lint `ink-density`, warning): each icon against the median of its 6
+     golden neighbours of closest footprint, band 0.5–1.7. Wide on purpose: a check
+     and a globe share a footprint but not a structure, so it only flags 2× outliers.
+   - *Reference* (golden gallery): raster coverage at 48px against the median of
+     Lucide, Phosphor, Tabler and Iconoir for the same concept. Target 0.88–1.15.
+     Phase 3a moved the set median from 0.92 to 0.94 and the minimum from 0.72 to
+     0.78: folder 0.76→0.84, chart-bar 0.76→0.85, star 0.81→0.90, lock-open
+     0.83→0.95, refresh 0.72→0.78. Five icons remain below the band; see golden.md.
+7. **Motion character:** `precise` is the default and ships; `playful` is opt-in.
+   Shared recipe builders live in `icons/_motion.ts`; the loader skips
+   `_`-prefixed modules, so helpers never register as icons.
 
 ## Naming
 
@@ -91,8 +129,8 @@ Triggers: hover, state (`.is-active`), loop (`.is-loading`), once, reveal. Every
 recipe respects `prefers-reduced-motion`.
 
 Amplitudes: rotate 8 / 15 / 25°, translate 0.5 / 1 / 2 units, scale 4 / 8 / 15 %
-(sm / md / lg). Motion characters bundle them: `precise` (md, ease.out, sm amplitude)
-and `playful` (lg, spring.bouncy, lg amplitude). A recipe that sets `character` must
+(sm / md / lg). Motion characters bundle them: `precise` (md, ease.out, sm amplitude,
+the default) and `playful` (lg, spring.bouncy, lg amplitude). A recipe that sets `character` must
 use that character's duration and easing on every track; the schema check enforces it.
 Bell (swing / shake), gear (turn / spin) and heart (beat / pop) ship one hover recipe
 of each character so the two can be compared.
