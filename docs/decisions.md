@@ -18,7 +18,9 @@ Captured during the planning interview on 2026-11-23. Each line is a settled dec
 ## Style
 - Four layers: Precision (always) · Signature (always, rule-based) · Character (library-wide, uniform) · Detail (variable by tier: lean / standard / rich, explicit detail budget).
 - Hairline detail (former direction F) = Display/rich-tier tool. Dot accent (former D) = solid/active + status indicators.
-- Signature bake-off: run all 4 — C signature corner, B breathing gaps, C+B hybrid, A control. User picks from side-by-side gallery.
+- **Signature (2026-11-23 bake-off winner): `corner-tr`** — containers get one sharp top-right corner (miter), other corners r3; a corner the icon needs to read correctly (bookmark notch, dog-ear, folder tab, chat tail) overrides the signature. Other variants stay in the compiler for history only.
+- **Motion character: precise by default** (short, eased, small amplitude); `playful` (longer, springy, larger) ships as an opt-in preset.
+- Signature bake-off: ran all 6 — C signature corner, B breathing gaps, C+B hybrid, A control. User picks from side-by-side gallery.
 
 ## Authoring
 - Source of truth: TypeScript construction DSL (rulebook primitives → compiler → SVG). Rules enforced by compiler/linter.
