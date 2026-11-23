@@ -30,7 +30,9 @@ Display may add detail and hairlines (rich only). It never changes the metaphor.
 ## Signature
 
 **Locked: `corner-tr`.** Every container takes the outer radius on all corners
-except the top-right, which is sharp with a mitre join. The bake-off variants
+except the top-right, which is sharp with a mitre join. Icons without a
+container square their top-right stroke terminal or mitre their top-right joint
+instead (see Open forms). The bake-off variants
 below stay in the compiler for comparison only.
 
 ### Bake-off variants
@@ -77,6 +79,99 @@ corner, the same applies: there is nothing to sharpen.
 
 The compiler exposes this as `cornerOccupant(shape, corner)` →
 `vertex | feature | opening`.
+
+### Open forms: icons without a container
+
+An icon with no container (an arrow, a check, a cross, a cloud outline) has no
+corner to sharpen, so the signature moves to its strokes: **the stroke terminal or
+joint furthest toward the top-right is squared; everything else stays round.**
+Icons with a container use the container rule above and nothing else. The goal
+is that every icon shows exactly one sharp feature, in the top-right where it
+has one, unless it opts out.
+
+**Candidates.** Base strokes at the full stroke weight only. Dots, badges and
+hairlines never carry it.
+
+- A *terminal* is either end of an open subpath.
+- A *joint* is a point where the stroke turns by 20° or more. Fillets and
+  arc-to-line tangencies are smooth, so a vertex rounded with `r.detail` or
+  `r.inner` is not a joint.
+
+**Measure.** Each candidate scores (x − y) in UI units (Display coordinates are
+divided by the grid scale, so the same icon picks the same feature at 24 and 48).
+In words: walk a 45° line in from the top-right corner of the 24 grid; the first
+candidate it touches wins.
+
+```
+  (x − y) grows this way  ↗
+  ┌────────────────────┐
+  │        13.5,5.25 ● │  arrow head top  : 13.5 − 5.25  = 8.25
+  │                  ◆ │  arrow tip (joint): 19.5 − 11.25 = 8.25
+  │ ●──────────────◆   │  shaft start      : 4.5 − 11.25  = −6.75
+  │                    │
+  └────────────────────┘
+```
+
+**Margin and tie-break.** Every candidate within **0.5 UI** of the best score
+ties. A tie goes to the top-most point (smallest y), then the right-most
+(largest x), then a terminal over a joint, then construction order. So the
+arrow above picks the head's top terminal by default (both score 8.25; y 5.25 is
+higher). `arrow-right` overrides that to the tip, see below.
+
+**Hidden ends.** A candidate that touches another stroke (its distance to
+another centreline is under the two half-widths plus 0.05 UI, or it sits inside
+a dot or the badge knockout) is skipped: a square cap buried in a junction
+cannot be seen. External-link's tip and the arrowhead tips are hidden this way,
+which is why they need an override.
+
+**What gets drawn.** The compiler leaves the element's round caps and joins
+alone and adds one short overlay path right after it, so the change stays local
+and follows any user `stroke-width`:
+
+- terminal: the last L = min(stroke, length / 2) of the stroke, drawn with
+  `stroke-linecap="square"`. A square cap is a butt cap extended by hw, the
+  same reach as the round cap it covers, so the stroke keeps its optical length
+  (the butt-cap compensation). At UI that is L = 1.75 and a reach of 0.875 past
+  the endpoint.
+- joint: L either side of the joint with `stroke-linecap="butt"
+  stroke-linejoin="miter"`. The mitre tip sits hw / sin(θ/2) out along the
+  bisector (θ is the interior angle). Under the SVG mitre limit of 4 (θ above
+  about 29°) the tip is real ink; sharper joints bevel.
+
+The square-cap corners and the mitre tip count as ink for the live-area lint
+(2..22 UI, 4..44 Display), so a squared end or a mitre can never poke out of
+the live area. If it would, move the geometry in (as `eye` and `map-pin` do) or
+opt out.
+
+**Overrides** (element option `signature`, see packages/dsl):
+
+- `signature: 'here'` puts the signature on this element: its own best
+  candidate by the same measure, hidden ones included.
+- `signature: p(x, y)` puts it on this element's terminal or joint nearest that
+  point. Use it for points that carry meaning: an arrowhead tip, the heart's
+  point, the pencil's tip.
+- `signature: 'none'` on an element, or `part(..., { signature: 'none' })` on a
+  part, removes it from the pool. If nothing is left the icon has no signature.
+
+**Circles and fully rounded forms.** A circle or a closed curve has no terminal
+and no joint. In a circle-only icon the signature moves to an inner element's
+top-right terminal (`clock`: the minute hand's top; `info`, `triangle-alert`:
+the mark's stem top; `search`: the handle's outer end). If there is no such
+element (`dots`, `globe`), or every corner is rounded on purpose (`gear`,
+`star`, `play`, `pause`, `filter`), the icon carries no signature. That is
+deliberate: a rounded star or play button with one mitred tip reads as a defect,
+not a family mark.
+
+**Solid.** The same rule runs on the solid geometry: the sharp feature is the
+outer corner or terminal of the silhouette (`heart` and `map-pin` points, the
+`pencil` tip, the `eye` corner). Strokes cut as holes into a fill are not base
+strokes, so a solid disc with a knockout (`clock`, `info`) has none.
+
+**Display.** Same rule, same picks: scores are in UI units and the stub length
+and mitre follow the Display stroke.
+
+`CompiledIcon.mark` reports the result: `{ kind: corner | feature | opening |
+terminal | joint, part, at, source: auto | override }`, or `null`.
 
 ## Optical rules
 

@@ -296,6 +296,21 @@ export const signature: { readonly selected: SignatureVariant } = {
   selected: 'corner-tr',
 };
 
+/**
+ * Open-form extension of `corner-tr` (2026-11-23): icons without a container square the stroke
+ * terminal or joint furthest to the top-right. Lengths are UI units (scaled at Display).
+ */
+export const signatureOpen = {
+  /** Candidates within this much of the best (x − y) tie; the tie goes to the top-most, then right-most. */
+  margin: 0.5,
+  /** A vertex is a joint when the stroke turns by at least this many degrees there (smooth tangents are not). */
+  jointAngle: 20,
+  /** SVG default mitre limit: sharper joints fall back to a bevel, so they never spike. */
+  miterLimit: 4,
+  /** Extra clearance (beyond both half-strokes) for a terminal or joint to count as touching another stroke. */
+  touch: 0.05,
+} as const;
+
 // ---------------------------------------------------------------------------
 // Golden set: the icons rulebook v1 is judged by (notes in rulebook/golden.md).
 // Gallery order: objects & places, then actions & controls, then status.

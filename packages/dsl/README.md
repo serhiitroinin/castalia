@@ -70,6 +70,11 @@ Element options (last argument of every primitive):
   signatures choose at most one site per icon: highest priority first, and never
   a cut that would remove half a stroke.
 - `overshoot`: optical overshoot (round shapes grow by the rulebook factor, clamped to the live area)
+- `signature`: open-form signature override for icons without a container
+  (rulebook/README.md, "Open forms"). `'here'` puts the squared terminal or mitred
+  joint on this element; a point (`p(x, y)`) picks this element's terminal or joint
+  nearest it, such as an arrowhead tip; `'none'` keeps it off this element.
+  `part(elements, { signature: 'none' })` opts a whole part out.
 
 ## Parts and motion
 

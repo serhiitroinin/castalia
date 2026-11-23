@@ -30,6 +30,7 @@ exports[`sample snapshots > bell display/corner-tr 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="body" data-origin="24 8">
 <path d="M7.5 34.5L13.5 28.5L13.5 19.5A10.5 10.5 0 0 1 34.5 19.5L34.5 28.5L40.5 34.5"/>
+<path d="M34.5 26L34.5 28.5L36.268 30.268" stroke-linecap="butt" stroke-linejoin="miter"/>
 <path d="M7 34.5L41 34.5"/>
 </g>
 <g data-part="clapper" data-origin="24 34.5">
@@ -108,6 +109,7 @@ exports[`sample snapshots > bell ui/corner-tr 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="body" data-origin="12 4">
 <path d="M3.75 17.25L6.75 14.25L6.75 9.75A5.25 5.25 0 0 1 17.25 9.75L17.25 14.25L20.25 17.25"/>
+<path d="M17.25 12.5L17.25 14.25L18.487 15.487" stroke-linecap="butt" stroke-linejoin="miter"/>
 <path d="M3.5 17.25L20.5 17.25"/>
 </g>
 <g data-part="clapper" data-origin="12 17.25">
@@ -186,6 +188,7 @@ exports[`sample snapshots > bell ui-solid/corner-tr 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="body" data-origin="12 4">
 <path d="M3.75 17.25L6.75 14.25L6.75 9.75A5.25 5.25 0 0 1 17.25 9.75L17.25 14.25L20.25 17.25L3.75 17.25Z" fill="currentColor"/>
+<path d="M17.25 12.5L17.25 14.25L18.487 15.487" stroke-linecap="butt" stroke-linejoin="miter"/>
 <path d="M3.5 17.25L20.5 17.25"/>
 </g>
 <g data-part="clapper" data-origin="12 17.25">
@@ -1255,6 +1258,7 @@ exports[`sample snapshots > search display/corner-tr 1`] = `
 <g data-part="lens" data-origin="23.879 23.879">
 <circle cx="21" cy="21" r="14.04"/>
 <path d="M30.546 30.546L40.799 40.799"/>
+<path d="M39.031 39.031L40.799 40.799" stroke-linecap="square"/>
 </g>
 </svg>
 "
@@ -1315,6 +1319,7 @@ exports[`sample snapshots > search ui/corner-tr 1`] = `
 <g data-part="lens" data-origin="11.94 11.94">
 <circle cx="10.5" cy="10.5" r="7.02"/>
 <path d="M15.273 15.273L20.399 20.399"/>
+<path d="M19.162 19.162L20.399 20.399" stroke-linecap="square"/>
 </g>
 </svg>
 "
@@ -1375,6 +1380,7 @@ exports[`sample snapshots > search ui-solid/corner-tr 1`] = `
 <g data-part="lens" data-origin="11.94 11.94">
 <circle cx="10.5" cy="10.5" r="7.02" fill="currentColor"/>
 <path d="M15.273 15.273L20.399 20.399"/>
+<path d="M19.162 19.162L20.399 20.399" stroke-linecap="square"/>
 </g>
 </svg>
 "

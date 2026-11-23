@@ -151,6 +151,8 @@ export function compileIcon(def: IconDefinition, options: CompileOptions = {}): 
   // (b) optical — geometry level
   for (const pass of opticalPasses) pass.geometry?.(els, ctx());
   knockout(els, icon.grid);
+  // (a) signature — mark the one sharp feature (after knockouts, so a cut end is never squared)
+  const mark = sigPass.mark ? sigPass.mark(els, ctx()) : null;
 
   els = els.filter((e) => e.geometry.length > 0);
 
@@ -167,6 +169,7 @@ export function compileIcon(def: IconDefinition, options: CompileOptions = {}): 
         subpaths: e.geometry,
         holes: e.holes,
         source: e.source,
+        ...(e.mark ? { signature: e.mark } : {}),
       }));
       const pathLength = pe.reduce((acc, e) => acc + e.geometry.reduce((a, sp) => a + G.subpathLength(sp), 0), 0);
       return { name: p.name, origin: partOrigin(pe, p.origin), pathLength, elements };
@@ -175,7 +178,7 @@ export function compileIcon(def: IconDefinition, options: CompileOptions = {}): 
 
   const svg = renderSvg(icon.grid, parts);
   const motion = icon.motion ? motionSkeleton(def.id, icon, parts) : null;
-  return { id: def.id, tier: def.tier, size, variant, signature, grid: icon.grid, svg, parts, resolved: icon, gap, motion };
+  return { id: def.id, tier: def.tier, size, variant, signature, grid: icon.grid, svg, parts, resolved: icon, gap, mark, motion };
 }
 
 const r3 = (n: number): number => Math.round(n * 1000) / 1000;

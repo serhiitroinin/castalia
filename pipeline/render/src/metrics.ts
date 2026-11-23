@@ -29,7 +29,10 @@ interface ElementSvg {
   readonly svg: string;
 }
 
-/** One standalone SVG per drawn element (labels: `part#index`). Relies on renderSvg's one-element-per-line output. */
+/**
+ * One standalone SVG per drawn element (labels: `part#index`). Relies on renderSvg's one-element-per-line output;
+ * a signature stub line (the only element-level `stroke-linecap`) joins the element before it.
+ */
 export function elementSvgs(svg: string): ElementSvg[] {
   const lines = svg.trim().split('\n');
   const root = lines[0] ?? '';
@@ -41,6 +44,10 @@ export function elementSvgs(svg: string): ElementSvg[] {
     if (g) {
       part = g[1] ?? '';
       idx = 0;
+    } else if (/^<path\b[^>]*\bstroke-linecap=/.test(line) && out.length) {
+      // The open-form signature stub (squared end / mitred joint) belongs to the element drawn just before it.
+      const prev = out[out.length - 1]!;
+      out[out.length - 1] = { label: prev.label, svg: prev.svg.replace(/\n<\/svg>$/, `\n${line}\n</svg>`) };
     } else if (/^<(path|circle)\b/.test(line)) {
       out.push({ label: `${part}#${idx++}`, svg: `${root}\n${line}\n</svg>` });
     }

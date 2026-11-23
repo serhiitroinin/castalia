@@ -37,6 +37,8 @@ export interface Ctx {
 
 export interface PartInput {
   readonly origin?: Vec;
+  /** `none`: no element of this part may carry the open-form signature. */
+  readonly signature?: 'none';
   readonly elements: readonly ElementInput[];
 }
 
@@ -69,9 +71,16 @@ export function defineIcon(def: IconDefinition): Icon {
 }
 
 /** Group elements into a named part with an animation origin (pivot). */
-export function part(elements: ElementInput | readonly ElementInput[], opts: { readonly origin?: Vec } = {}): PartInput {
+export function part(
+  elements: ElementInput | readonly ElementInput[],
+  opts: { readonly origin?: Vec; readonly signature?: 'none' } = {},
+): PartInput {
   const els = Array.isArray(elements) ? (elements as readonly ElementInput[]) : [elements as ElementInput];
-  return opts.origin ? { origin: opts.origin, elements: els } : { elements: els };
+  return {
+    ...(opts.origin ? { origin: opts.origin } : {}),
+    ...(opts.signature ? { signature: opts.signature } : {}),
+    elements: els,
+  };
 }
 
 export function createCtx(size: Size, variant: Variant, tier: Tier): Ctx {
@@ -96,6 +105,8 @@ export function createCtx(size: Size, variant: Variant, tier: Tier): Ctx {
 export interface ResolvedPart {
   readonly name: string;
   readonly origin: Vec | undefined;
+  /** `none`: the part opted out of the open-form signature. */
+  readonly signature?: 'none';
   readonly elements: readonly Element[];
 }
 
@@ -121,7 +132,7 @@ export function resolveIcon(icon: IconDefinition, size: Size, variant: Variant =
   let badges = 0;
   for (const [name, value] of Object.entries(input)) {
     if (!PART_RE.test(name)) throw new Error(`${icon.id}: part name "${name}" must be kebab-case letters`);
-    const p = isPartInput(value) ? value : { elements: [value] };
+    const p: PartInput = isPartInput(value) ? value : { elements: [value] };
     const elements = flatten(p.elements as readonly ElementInput[]);
     if (elements.length === 0) throw new Error(`${icon.id}: part "${name}" is empty`);
     for (const el of elements) {
@@ -130,7 +141,7 @@ export function resolveIcon(icon: IconDefinition, size: Size, variant: Variant =
       }
       if (el.kind === 'badge') badges++;
     }
-    parts.push({ name, origin: p.origin, elements });
+    parts.push({ name, origin: p.origin, ...(p.signature ? { signature: p.signature } : {}), elements });
   }
   if (parts.length === 0) throw new Error(`${icon.id}: construction returned no parts`);
   if (badges > 1) throw new Error(`${icon.id}: at most one modifier badge per icon`);

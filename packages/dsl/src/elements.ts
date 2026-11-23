@@ -29,7 +29,18 @@ export interface ElementOptions {
   readonly overshoot?: boolean;
   /** `auto` (default) normalises direction: open strokes start top-most then left-most, closed run clockwise. */
   readonly direction?: 'auto' | 'as-authored';
+  /**
+   * Open-form signature override (icons without a container). `here`: the signature must land on
+   * this element (its own top-right terminal or joint, even one that touches another stroke).
+   * A point (grid coordinates, e.g. `p(19.5, 11.25)`): the signature lands on this element's terminal
+   * or joint nearest that point, such as an arrowhead tip.
+   * `none`: never put the signature on this element.
+   */
+  readonly signature?: SignatureMarker;
 }
+
+/** Construction override for the open-form signature. */
+export type SignatureMarker = 'here' | 'none' | Vec;
 
 /** A polygon vertex with an optional corner radius. */
 export interface Vertex {

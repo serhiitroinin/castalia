@@ -1,6 +1,7 @@
 import type { SignatureCorner, SignatureVariant } from '@castalia/rulebook';
 import { geometry as G, type Element, type GapSite, type ResolvedIcon, type ShapeElement } from '@castalia/dsl';
-import type { ChosenGap, PassContext, SignaturePass, WorkElement } from './types.js';
+import { hasContainer, markOpenForm } from './open.js';
+import type { ChosenGap, PassContext, SignatureMark, SignaturePass, WorkElement } from './types.js';
 
 // ---------------------------------------------------------------------------
 // corner — containers: one corner sharp (mitred), other corners at the signature radius.
@@ -66,6 +67,24 @@ const cornerSpec =
     mapElements(icon, (el) =>
       el.kind === 'shape' && el.container ? sharpenContainer(el, ctx.grid.signature.cornerRadius, corner) : el,
     );
+
+/** The container corner an icon's signature sits on (first container in construction order). */
+export function containerMark(icon: ResolvedIcon, corner: SignatureCorner): SignatureMark | null {
+  for (const p of icon.parts) {
+    for (const el of p.elements) {
+      if (el.kind !== 'shape' || !el.container) continue;
+      const o = cornerOccupant(el, corner);
+      if (!o) continue;
+      const v = el.vertices[o.index]!;
+      return { kind: o.kind === 'vertex' ? 'corner' : o.kind, part: p.name, at: [v.x, v.y], source: 'auto' };
+    }
+  }
+  return null;
+}
+
+/** corner-tr: the container's corner, or on open forms the squared top-right terminal / mitred joint. */
+const markTopRight = (els: WorkElement[], ctx: PassContext): SignatureMark | null =>
+  hasContainer(ctx.icon) ? containerMark(ctx.icon, 'tr') : markOpenForm(els, ctx);
 
 // ---------------------------------------------------------------------------
 // gaps — exactly one rule-picked breathing gap per icon at a construction-marked site.
@@ -146,8 +165,11 @@ export const signaturePasses: Record<SignatureVariant, SignaturePass> = {
   },
   'corner-tr': {
     name: 'corner-tr',
-    description: 'Containers: top-right corner sharp with a mitre join; other corners at the signature radius.',
+    description:
+      'Containers: top-right corner sharp with a mitre join; other corners at the signature radius. ' +
+      'Open forms: the stroke terminal or joint furthest to the top-right is squared (square cap / mitre).',
     spec: cornerSpec('tr'),
+    mark: markTopRight,
   },
   gaps: {
     name: 'gaps',

@@ -14,7 +14,21 @@ function asCircle(sps: readonly Subpath[]): { cx: number; cy: number; r: number 
   return { cx: seg.c[0], cy: seg.c[1], r: seg.r };
 }
 
+/** The signature stub drawn over an element: square cap for a terminal, mitre join for a joint. */
+function stubSvg(el: CompiledElement, grid: GridTokens): string {
+  const m = el.signature!;
+  const attrs = [`d="${G.subpathToD(m.stub)}"`];
+  if (el.strokeWidth !== grid.stroke) attrs.push(`stroke-width="${f(el.strokeWidth)}"`);
+  attrs.push(m.kind === 'terminal' ? 'stroke-linecap="square"' : 'stroke-linecap="butt" stroke-linejoin="miter"');
+  return `<path ${attrs.join(' ')}/>`;
+}
+
 function elementSvg(el: CompiledElement, grid: GridTokens): string {
+  const body = elementBody(el, grid);
+  return el.signature ? `${body}\n${stubSvg(el, grid)}` : body;
+}
+
+function elementBody(el: CompiledElement, grid: GridTokens): string {
   const attrs: string[] = [];
   if (el.strokeWidth !== grid.stroke) attrs.push(`stroke-width="${f(el.strokeWidth)}"`);
   if (el.miter) attrs.push('stroke-linejoin="miter"');

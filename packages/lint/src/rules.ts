@@ -70,6 +70,8 @@ export function liveArea(c: CompiledIcon): Issue[] {
       const pad = el.kind === 'dot' ? 0 : el.strokeWidth / 2;
       const b = G.subpathBounds([...el.subpaths, ...el.holes], pad);
       if (el.source.kind === 'shape') for (const t of miterTips(el.source, el.strokeWidth / 2)) G.extendBounds(b, t);
+      // Open-form signature: square-cap corners and mitre tips poke past the half-stroke envelope.
+      for (const t of el.signature?.tips ?? []) G.extendBounds(b, t);
       if (b.minX < lo || b.minY < lo || b.maxX > hi || b.maxY > hi) {
         issues.push({
           icon: c.id,

@@ -16,6 +16,35 @@ export interface WorkElement {
   holes: Subpath[];
   /** True if a signature or knockout pass cut this element. */
   cut: boolean;
+  /** Open-form signature carried by this element (set by the signature pass). */
+  mark?: ElementMark;
+}
+
+/**
+ * The squared terminal or mitred joint drawn over an element. Emitted as one extra `<path>` right
+ * after the element: a short stub with a square cap (terminal) or a mitre join (joint). The stub
+ * overlays the round cap/join, so the element's own geometry, length and caps stay unchanged.
+ */
+export interface ElementMark {
+  readonly kind: 'terminal' | 'joint';
+  /** Centreline point of the terminal or joint. */
+  readonly at: Vec;
+  readonly stub: Subpath;
+  /** Ink points beyond the half-stroke envelope (square-cap corners, mitre tip) for the live-area lint. */
+  readonly tips: readonly Vec[];
+}
+
+/** Where an icon's one signature feature is, and why. */
+export interface SignatureMark {
+  /**
+   * `corner`: a sharpened container corner. `feature` / `opening`: a container feature holds the corner.
+   * `terminal` / `joint`: the open-form rule squared a stroke end or mitred a joint.
+   */
+  readonly kind: 'corner' | 'feature' | 'opening' | 'terminal' | 'joint';
+  readonly part: string;
+  readonly at: Vec;
+  /** `auto` = the picker's choice; `override` = a `signature: 'here'` marker decided it. */
+  readonly source: 'auto' | 'override';
 }
 
 /** Context every pass receives. */
@@ -32,6 +61,8 @@ export interface SignaturePass {
   spec?(icon: ResolvedIcon, ctx: PassContext): ResolvedIcon;
   /** Geometry-level rewrite (cuts) after direction normalisation. */
   geometry?(els: WorkElement[], ctx: PassContext): ChosenGap | null;
+  /** Last geometry step (after knockouts): mark the icon's one signature feature. */
+  mark?(els: WorkElement[], ctx: PassContext): SignatureMark | null;
 }
 
 export interface OpticalPass {
@@ -59,6 +90,8 @@ export interface CompiledElement {
   readonly filled: boolean;
   readonly miter: boolean;
   readonly subpaths: readonly Subpath[];
+  /** Open-form signature stub drawn over this element. */
+  readonly signature?: ElementMark;
   readonly holes: readonly Subpath[];
   readonly source: Element;
 }
@@ -83,5 +116,7 @@ export interface CompiledIcon {
   /** The construction after spec-level passes (what the linter checks radii against). */
   readonly resolved: ResolvedIcon;
   readonly gap: ChosenGap | null;
+  /** The icon's signature feature; null when it has none (control variant, opt-out, nothing to mark). */
+  readonly mark: SignatureMark | null;
   readonly motion: MotionSpec | null;
 }

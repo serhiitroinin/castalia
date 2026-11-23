@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { signatureVariants } from '@castalia/rulebook';
-import { container, defineIcon, line, polygon, polyline, roundedRect } from '@castalia/dsl';
+import { circle, container, defineIcon, line, part, polygon, polyline, roundedRect } from '@castalia/dsl';
 import * as samples from '../../../icons/index.ts';
-import { compileIcon, compileTarget, cornerOccupant, emitIcon, gapCandidates, signatureVertex, targetsFor } from './index.js';
+import { compileIcon, compileTarget, cornerOccupant, emitIcon, gapCandidates, pickSignature, signatureVertex, targetsFor } from './index.js';
 
 const icons = Object.values(samples);
 /** Snapshot the original samples plus the corner-rule edge cases; the rest are covered by lint. */
@@ -174,5 +174,96 @@ describe('solid holes', () => {
     expect(paths[1]).not.toContain('fill=');
     // The outline path carries only the ring, not the mark's holes.
     expect(paths[1]!.match(/M/g)).toHaveLength(1);
+  });
+});
+
+describe('open-form signature', () => {
+  const open = (id: string, parts: Parameters<typeof defineIcon>[0]['parts']) => defineIcon({ id, tier: 'lean', parts });
+  const picked = (def: ReturnType<typeof defineIcon>) => compileIcon(def, { signature: 'corner-tr' }).mark;
+
+  it('squares the terminal furthest toward the top-right (largest x − y)', () => {
+    // A tick: terminals at (4,12) and (20,6); the joint (10,18) scores low.
+    const tick = open('tick', () => ({ mark: polyline([[4, 12], [10, 18], [20, 6]]) }));
+    const c = compileIcon(tick, { signature: 'corner-tr' });
+    expect(c.mark).toMatchObject({ kind: 'terminal', part: 'mark', at: [20, 6], source: 'auto' });
+    const stub = c.svg.split('\n').find((l) => l.includes('stroke-linecap="square"'));
+    expect(stub).toBeDefined();
+    expect(c.svg.match(/stroke-linecap="square"/g)).toHaveLength(1);
+  });
+
+  it('mitres a joint when it is the top-right feature', () => {
+    const chevron = open('chev', () => ({ mark: polyline([[6, 4], [18, 12], [6, 20]]) }));
+    const c = compileIcon(chevron, { signature: 'corner-tr' });
+    // (6,4) scores 2, the joint (18,12) scores 6.
+    expect(c.mark).toMatchObject({ kind: 'joint', at: [18, 12] });
+    expect(c.svg).toContain('stroke-linecap="butt" stroke-linejoin="miter"');
+  });
+
+  it('candidates within the margin tie; the top-most wins, then the right-most', () => {
+    const k = (kind: 'terminal' | 'joint', at: [number, number], order: number) =>
+      ({ kind, part: 'p', element: 0, subpath: 0, d: 0, at, score: at[0] - at[1], hidden: false, override: false, order }) as const;
+    // Scores 14 and 14.4: within 0.5, so the higher one (y = 4) wins despite the lower score.
+    expect(pickSignature([k('terminal', [20, 6], 0), k('terminal', [18, 4], 1)])!.at).toEqual([18, 4]);
+    // Same y: the right-most wins.
+    expect(pickSignature([k('terminal', [19.8, 6], 0), k('terminal', [20, 6], 1)])!.at).toEqual([20, 6]);
+    // Same point: a terminal beats a joint, then construction order.
+    expect(pickSignature([k('joint', [20, 6], 0), k('terminal', [20, 6], 1)])!.kind).toBe('terminal');
+    // Outside the margin the score decides.
+    expect(pickSignature([k('terminal', [20, 6], 0), k('terminal', [18, 5], 1)])!.at).toEqual([20, 6]);
+    // Hidden candidates never win on their own.
+    expect(pickSignature([{ ...k('terminal', [20, 6], 0), hidden: true }])).toBeNull();
+  });
+
+  it("signature: 'here' forces the pick onto that element", () => {
+    const two = open('two', () => ({
+      a: line([4, 4], [20, 4]),
+      b: line([4, 20], [12, 12], { signature: 'here' }),
+    }));
+    expect(picked(two)).toMatchObject({ part: 'b', at: [12, 12], source: 'override' });
+  });
+
+  it('a point override picks the nearest terminal or joint on that element, hidden or not', () => {
+    // The tip touches the shaft's end, so it is hidden; the point override still puts the mitre there.
+    expect(picked(samples.arrowRight)).toMatchObject({ kind: 'joint', at: [19.5, 11.25], source: 'override' });
+    const auto = open('arw', () => ({ arrow: part([line([4.5, 11.25], [19.5, 11.25]), polyline([[13.5, 5.25], [19.5, 11.25], [13.5, 17.25]])]) }));
+    expect(picked(auto)).toMatchObject({ kind: 'terminal', at: [13.5, 5.25], source: 'auto' });
+  });
+
+  it("signature: 'none' on an element or a part opts it out", () => {
+    const el = open('el', () => ({ a: line([4, 4], [20, 4], { signature: 'none' }), b: line([4, 20], [12, 12]) }));
+    expect(picked(el)).toMatchObject({ part: 'b' });
+    const pt = open('pt', () => ({ a: part(line([4, 4], [20, 4]), { signature: 'none' }), b: line([4, 20], [12, 12]) }));
+    expect(picked(pt)).toMatchObject({ part: 'b' });
+    const all = open('all', () => ({ a: part(line([4, 4], [20, 4]), { signature: 'none' }) }));
+    expect(picked(all)).toBeNull();
+    expect(compileIcon(all, { signature: 'corner-tr' }).svg).not.toContain('stroke-linecap="square"');
+  });
+
+  it('a circle-only icon carries no signature; an inner stroke takes it when there is one', () => {
+    const ring = open('ring', () => ({ ring: circle([12, 12], 9) }));
+    expect(picked(ring)).toBeNull();
+    const clock = open('clk', () => ({ ring: circle([12, 12], 9), hands: polyline([[12, 7], [12, 12], [15, 14]]) }));
+    expect(picked(clock)).toMatchObject({ part: 'hands', at: [12, 7] });
+    expect(picked(samples.clock)).toMatchObject({ kind: 'terminal', part: 'minute' });
+  });
+
+  it('a terminal that runs into another stroke is hidden and skipped', () => {
+    // Two strokes meet at (18,6): neither end would show a square cap, so the pick falls to (6,6).
+    const ell = open('ell', () => ({ a: line([6, 6], [18, 6]), b: line([18, 6], [18, 18]) }));
+    expect(picked(ell)).toMatchObject({ part: 'a', at: [6, 6] });
+  });
+
+  it('icons with a container keep the container corner', () => {
+    expect(picked(samples.file)).toMatchObject({ source: 'auto' });
+    expect(['corner', 'feature', 'opening']).toContain(picked(samples.file)!.kind);
+  });
+
+  it('the stub tips feed the live-area bounds', () => {
+    const tick = open('tock', () => ({ mark: polyline([[4, 12], [10, 18], [20, 6]]) }));
+    const el = compileIcon(tick, { signature: 'corner-tr' }).parts.flatMap((p) => p.elements).find((e) => e.signature);
+    expect(el!.signature!.tips).toHaveLength(2);
+    // The square cap reaches hw past the end along the stroke direction.
+    const far = Math.max(...el!.signature!.tips.map((p) => p[0]));
+    expect(far).toBeGreaterThan(20);
   });
 });

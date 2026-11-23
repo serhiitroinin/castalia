@@ -16,8 +16,13 @@ describe('raster', () => {
 
 describe('metrics', () => {
   it('splits elements and measures a horizontal bar exactly', () => {
-    const bar = compileIcon(defineIcon({ id: 'bar', tier: 'lean', parts: () => ({ body: line([4, 12], [20, 12]) }) }));
+    // Opted out of the open-form signature so both ends stay round and the bar is symmetric.
+    const bar = compileIcon(defineIcon({ id: 'bar', tier: 'lean', parts: () => ({ body: line([4, 12], [20, 12], { signature: 'none' }) }) }));
     expect(elementSvgs(bar.svg)).toHaveLength(1);
+    // With the signature, the squared-end stub joins its element instead of counting as a second one.
+    const marked = compileIcon(defineIcon({ id: 'marked', tier: 'lean', parts: () => ({ body: line([4, 12], [20, 12]) }) }));
+    expect(marked.svg).toMatch(/stroke-linecap="square"/);
+    expect(elementSvgs(marked.svg)).toHaveLength(1);
     const m = pixelMetrics(bar, 24);
     expect(m.collisions).toBe(0);
     expect(Math.abs(m.opticalOffset[0])).toBeLessThan(0.15);
