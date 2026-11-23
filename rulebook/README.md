@@ -89,3 +89,10 @@ Durations: xs 120, sm 200, md 320, lg 520, xl 900 ms. Easings: linear,
 ease.out / in / in-out / back-out, spring.snappy / gentle / bouncy (CSS `linear()`).
 Triggers: hover, state (`.is-active`), loop (`.is-loading`), once, reveal. Every
 recipe respects `prefers-reduced-motion`.
+
+Amplitudes: rotate 8 / 15 / 25°, translate 0.5 / 1 / 2 units, scale 4 / 8 / 15 %
+(sm / md / lg). Motion characters bundle them: `precise` (md, ease.out, sm amplitude)
+and `playful` (lg, spring.bouncy, lg amplitude). A recipe that sets `character` must
+use that character's duration and easing on every track; the schema check enforces it.
+Bell (swing / shake), gear (turn / spin) and heart (beat / pop) ship one hover recipe
+of each character so the two can be compared.

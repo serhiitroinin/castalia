@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "icon": "gear",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "wheel": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 79.239
+    }
+  },
+  "recipes": [
+    {
+      "name": "turn",
+      "trigger": "hover",
+      "character": "precise",
+      "tracks": [
+        {
+          "part": "wheel",
+          "property": "rotate",
+          "duration": "md",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 60
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "spin",
+      "trigger": "hover",
+      "character": "playful",
+      "tracks": [
+        {
+          "part": "wheel",
+          "property": "rotate",
+          "duration": "lg",
+          "easing": "spring.bouncy",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 120
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "busy",
+      "trigger": "loop",
+      "tracks": [
+        {
+          "part": "wheel",
+          "property": "rotate",
+          "duration": "xl",
+          "easing": "linear",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 60
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -19,4 +19,24 @@ export default defineIcon({
       }),
     };
   },
+  motion: {
+    recipes: [
+      {
+        name: 'spin',
+        trigger: 'loop',
+        tracks: [
+          {
+            part: 'loop',
+            property: 'rotate',
+            duration: 'xl',
+            easing: 'linear',
+            keyframes: [
+              { at: 0, value: 0 },
+              { at: 1, value: 360 },
+            ],
+          },
+        ],
+      },
+    ],
+  },
 });

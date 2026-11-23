@@ -4,6 +4,14 @@ import type { KeyframeValue, MotionSpec, Recipe, Track, Trigger } from './types.
 export interface CssOptions {
   /** Class added to the root `<svg>`; scopes every rule. Default `castalia-<icon>`. */
   readonly className?: string;
+  /** Only emit these recipes (by name). Default: all. */
+  readonly recipes?: readonly string[];
+  /** Hover also fires when this ancestor is hovered (e.g. the button or row holding the icon). */
+  readonly hoverAncestor?: string;
+  /** An ancestor class that forces reduced motion, in addition to `prefers-reduced-motion`. */
+  readonly reducedMotionClass?: string;
+  /** CSS custom property that scales every duration and delay (e.g. `--motion-scale`; 4 = 0.25× speed). */
+  readonly timeScaleVar?: string;
 }
 
 const triggerSelector: Record<Trigger, (cls: string) => string> = {
@@ -47,13 +55,19 @@ function keyframesName(cls: string, recipe: Recipe, track: Track): string {
  */
 export function generateCss(svg: string, spec: MotionSpec, options: CssOptions = {}): string {
   const cls = options.className ?? `castalia-${spec.icon}`;
+  const ms = (n: number): string => (options.timeScaleVar ? `calc(${n}ms * var(${options.timeScaleVar}, 1))` : `${n}ms`);
+  const selector = (trigger: Trigger): string =>
+    trigger === 'hover' && options.hoverAncestor
+      ? `${triggerSelector.hover(cls)} PART, .${options.hoverAncestor}:hover .${cls} PART`
+      : `${triggerSelector[trigger](cls)} PART`;
+  const recipes = options.recipes ? spec.recipes.filter((r) => options.recipes!.includes(r.name)) : spec.recipes;
   const unitScale = spec.viewBox / 24;
   const rules: string[] = [];
   const reduced: string[] = [];
   const drawParts = new Set<string>();
   const usedParts = new Set<string>();
 
-  for (const recipe of spec.recipes) {
+  for (const recipe of recipes) {
     const byPart = new Map<string, string[]>();
     recipe.tracks.forEach((track, i) => {
       usedParts.add(track.part);
@@ -66,7 +80,7 @@ export function generateCss(svg: string, spec: MotionSpec, options: CssOptions =
       const delay = (track.delay ?? 0) + i * (recipe.stagger ?? 0);
       const iterations = recipe.iterations ?? (recipe.trigger === 'loop' ? 'infinite' : 1);
       const fill = recipe.trigger === 'hover' || recipe.trigger === 'loop' ? 'none' : 'both';
-      const anim = `${name} ${durationMs(track.duration)}ms ${cssEasing(track.easing)} ${delay}ms ${iterations} ${fill}`;
+      const anim = `${name} ${ms(durationMs(track.duration))} ${cssEasing(track.easing)} ${ms(delay)} ${iterations} ${fill}`;
       const list = byPart.get(track.part) ?? [];
       list.push(anim);
       byPart.set(track.part, list);
@@ -76,7 +90,7 @@ export function generateCss(svg: string, spec: MotionSpec, options: CssOptions =
       }
     });
     for (const [part, anims] of byPart) {
-      rules.push(`${triggerSelector[recipe.trigger](cls)} ${partSel(part)} { animation: ${anims.join(', ')}; }`);
+      rules.push(`${selector(recipe.trigger).replaceAll('PART', partSel(part))} { animation: ${anims.join(', ')}; }`);
     }
   }
 
@@ -89,10 +103,17 @@ export function generateCss(svg: string, spec: MotionSpec, options: CssOptions =
   }
   for (const part of drawParts) base.push(`.${cls} ${partSel(part)} { stroke-dasharray: 1; }`);
 
+  const reducedBody = `.${cls} [data-part] { animation: none !important; }${reduced.length ? ' ' + reduced.join(' ') : ''}`;
   const css = [
     ...base,
     ...rules,
-    `@media (prefers-reduced-motion: reduce) { .${cls} [data-part] { animation: none !important; }${reduced.length ? ' ' + reduced.join(' ') : ''} }`,
+    `@media (prefers-reduced-motion: reduce) { ${reducedBody} }`,
+    ...(options.reducedMotionClass
+      ? [
+          `.${options.reducedMotionClass} .${cls} [data-part] { animation: none !important; }`,
+          ...reduced.map((r) => `.${options.reducedMotionClass} ${r}`),
+        ]
+      : []),
   ].join('\n');
 
   let out = svg.replace(/<svg\b([^>]*)>/, (_m, attrs: string) => {

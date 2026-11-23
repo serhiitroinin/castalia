@@ -1,4 +1,6 @@
-import { circle, defineIcon, part, polygon } from '@castalia/dsl';
+import { circle, defineIcon, motionCharacters, part, polygon } from '@castalia/dsl';
+
+const { precise, playful } = motionCharacters;
 
 /**
  * Settings gear: six trapezoid teeth around a round hub. Six (not eight) so the
@@ -37,5 +39,61 @@ export default defineIcon({
         { origin: p(12, 12) },
       ),
     };
+  },
+  motion: {
+    recipes: [
+      {
+        // Precise: advance exactly one tooth, so the rest pose is unchanged.
+        name: 'turn',
+        trigger: 'hover',
+        character: 'precise',
+        tracks: [
+          {
+            part: 'wheel',
+            property: 'rotate',
+            duration: precise.duration,
+            easing: precise.easing,
+            keyframes: [
+              { at: 0, value: 0 },
+              { at: 1, value: 60 },
+            ],
+          },
+        ],
+      },
+      {
+        // Playful: two teeth with a spring overshoot.
+        name: 'spin',
+        trigger: 'hover',
+        character: 'playful',
+        tracks: [
+          {
+            part: 'wheel',
+            property: 'rotate',
+            duration: playful.duration,
+            easing: playful.easing,
+            keyframes: [
+              { at: 0, value: 0 },
+              { at: 1, value: 120 },
+            ],
+          },
+        ],
+      },
+      {
+        name: 'busy',
+        trigger: 'loop',
+        tracks: [
+          {
+            part: 'wheel',
+            property: 'rotate',
+            duration: 'xl',
+            easing: 'linear',
+            keyframes: [
+              { at: 0, value: 0 },
+              { at: 1, value: 60 },
+            ],
+          },
+        ],
+      },
+    ],
   },
 });

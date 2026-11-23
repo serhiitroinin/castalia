@@ -70,7 +70,37 @@ describe('generateCss', () => {
   });
 });
 
+describe('generateCss options', () => {
+  it('filters recipes by name', () => {
+    const only = generateCss(svg, spec, { recipes: ['spin'] });
+    expect(only).toContain('is-loading');
+    expect(only).not.toContain(':hover');
+    expect(only).not.toContain('is-active');
+  });
+
+  it('scales durations and delays with a custom property', () => {
+    const slow = generateCss(svg, spec, { timeScaleVar: '--t' });
+    expect(slow).toContain('calc(320ms * var(--t, 1))');
+    expect(slow).toContain('calc(0ms * var(--t, 1))');
+  });
+
+  it('hovers from an ancestor and honours a reduced-motion class', () => {
+    const out = generateCss(svg, spec, { className: 'k', hoverAncestor: 'row', reducedMotionClass: 'calm' });
+    expect(out).toMatch(/\.k:hover \[data-part="lid"\], \.row:hover \.k \[data-part="lid"\] \{ animation:/);
+    expect(out).toContain('.calm .k [data-part] { animation: none !important; }');
+    expect(out).toContain('.calm .k.is-active [data-part="check"] { stroke-dashoffset: 0; }');
+  });
+});
+
 describe('schema', () => {
+  it('holds character recipes to their duration and easing tokens', () => {
+    const track = { part: 'lid', property: 'rotate', keyframes: [{ at: 0, value: 0 }, { at: 1, value: 8 }] } as const;
+    const ok = { name: 'a', trigger: 'hover', character: 'precise', tracks: [{ ...track, duration: 'md', easing: 'ease.out' }] } as const;
+    const off = { name: 'b', trigger: 'hover', character: 'playful', tracks: [{ ...track, duration: 'md', easing: 'ease.out' }] } as const;
+    expect(validateMotion({ recipes: [ok] }, ['lid'])).toEqual([]);
+    expect(validateMotion({ recipes: [off] }, ['lid'])[0]?.message).toMatch(/playful recipes use duration "lg" and easing "spring.bouncy"/);
+  });
+
   it('validates parts and tokens', () => {
     expect(validateMotion(spec, ['lid', 'check'])).toEqual([]);
     const bad = validateMotion({ recipes: [{ name: 'x', trigger: 'hover', tracks: [{ part: 'nope', property: 'rotate', duration: 'huge' as never, easing: 'linear', keyframes: [{ at: 0, value: 0 }] }] }] }, ['lid']);

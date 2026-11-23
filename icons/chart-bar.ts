@@ -1,6 +1,11 @@
 import { container, defineIcon, line, part, polyline } from '@castalia/dsl';
 
-/** Bar chart: L axis (a container, so `corner` sharpens its origin) and three bars drawn bottom-up. */
+const bars = ['bar-low', 'bar-high', 'bar-mid'] as const;
+
+/**
+ * Bar chart: L axis (a container, so `corner` sharpens its origin) and three bars drawn bottom-up.
+ * Each bar is its own part so the `reveal` recipe can stagger them left to right.
+ */
 export default defineIcon({
   id: 'chart-bar',
   tier: 'standard',
@@ -8,10 +13,27 @@ export default defineIcon({
   category: 'data',
   parts: ({ p, r }) => ({
     axis: container(polyline([p(3.75, 3.75), [...p(3.75, 20.25), r.inner], p(20.25, 20.25)])),
-    bars: part([
-      line(p(8.25, 16.5), p(8.25, 12.75), { direction: 'as-authored' }),
-      line(p(12.75, 16.5), p(12.75, 6.75), { direction: 'as-authored' }),
-      line(p(17.25, 16.5), p(17.25, 9.75), { direction: 'as-authored' }),
-    ]),
+    'bar-low': part(line(p(8.25, 16.5), p(8.25, 12.75), { direction: 'as-authored' })),
+    'bar-high': part(line(p(12.75, 16.5), p(12.75, 6.75), { direction: 'as-authored' })),
+    'bar-mid': part(line(p(17.25, 16.5), p(17.25, 9.75), { direction: 'as-authored' })),
   }),
+  motion: {
+    recipes: [
+      {
+        name: 'reveal',
+        trigger: 'reveal',
+        stagger: 90,
+        tracks: bars.map((part) => ({
+          part,
+          property: 'draw' as const,
+          duration: 'lg' as const,
+          easing: 'ease.out' as const,
+          keyframes: [
+            { at: 0, value: 0 },
+            { at: 1, value: 1 },
+          ],
+        })),
+      },
+    ],
+  },
 });

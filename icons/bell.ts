@@ -1,6 +1,11 @@
-import { arc, defineIcon, line, part, path } from '@castalia/dsl';
+import { amplitudes, arc, defineIcon, line, motionCharacters, part, path } from '@castalia/dsl';
 
-/** Notification bell. Rings on hover: body swings from its crown, clapper swings from the rim. */
+const { precise, playful } = motionCharacters;
+
+/**
+ * Notification bell. Body swings from its crown, clapper from the rim.
+ * Two hover treatments: `swing` (precise) and `shake` (playful).
+ */
 export default defineIcon({
   id: 'bell',
   tier: 'standard',
@@ -28,33 +33,65 @@ export default defineIcon({
   motion: {
     recipes: [
       {
-        name: 'ring',
+        // Precise: one small swing, settles fast.
+        name: 'swing',
         trigger: 'hover',
-        stagger: 40,
+        character: 'precise',
         tracks: [
           {
             part: 'body',
             property: 'rotate',
-            duration: 'lg',
-            easing: 'ease.in-out',
+            duration: precise.duration,
+            easing: precise.easing,
             keyframes: [
               { at: 0, value: 0 },
-              { at: 0.2, value: 14 },
-              { at: 0.45, value: -10 },
-              { at: 0.7, value: 5 },
+              { at: 0.35, value: amplitudes.rotate[precise.amplitude] },
+              { at: 0.7, value: -amplitudes.rotate[precise.amplitude] / 2 },
               { at: 1, value: 0 },
             ],
           },
           {
             part: 'clapper',
             property: 'rotate',
-            duration: 'lg',
-            easing: 'ease.in-out',
+            duration: precise.duration,
+            easing: precise.easing,
             keyframes: [
               { at: 0, value: 0 },
-              { at: 0.25, value: -18 },
-              { at: 0.5, value: 14 },
-              { at: 0.75, value: -6 },
+              { at: 0.35, value: -amplitudes.rotate[precise.amplitude] },
+              { at: 1, value: 0 },
+            ],
+          },
+        ],
+      },
+      {
+        // Playful: a full ring, clapper lagging the body.
+        name: 'shake',
+        trigger: 'hover',
+        character: 'playful',
+        stagger: 40,
+        tracks: [
+          {
+            part: 'body',
+            property: 'rotate',
+            duration: playful.duration,
+            easing: playful.easing,
+            keyframes: [
+              { at: 0, value: 0 },
+              { at: 0.2, value: amplitudes.rotate[playful.amplitude] },
+              { at: 0.45, value: -amplitudes.rotate[playful.amplitude] * 0.7 },
+              { at: 0.7, value: amplitudes.rotate[playful.amplitude] * 0.3 },
+              { at: 1, value: 0 },
+            ],
+          },
+          {
+            part: 'clapper',
+            property: 'rotate',
+            duration: playful.duration,
+            easing: playful.easing,
+            keyframes: [
+              { at: 0, value: 0 },
+              { at: 0.25, value: -amplitudes.rotate[playful.amplitude] },
+              { at: 0.5, value: amplitudes.rotate[playful.amplitude] * 0.6 },
               { at: 1, value: 0 },
             ],
           },

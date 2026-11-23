@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "icon": "bookmark",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "ribbon": {
+      "origin": [
+        24,
+        23.305
+      ],
+      "pathLength": 116.028
+    }
+  },
+  "recipes": [
+    {
+      "name": "save",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "ribbon",
+          "property": "translate",
+          "duration": "md",
+          "easing": "spring.snappy",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": [
+                0,
+                -1
+              ]
+            },
+            {
+              "at": 1,
+              "value": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -21,15 +21,67 @@
   },
   "recipes": [
     {
-      "name": "ring",
+      "name": "swing",
       "trigger": "hover",
+      "character": "precise",
+      "tracks": [
+        {
+          "part": "body",
+          "property": "rotate",
+          "duration": "md",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 0.35,
+              "value": 8
+            },
+            {
+              "at": 0.7,
+              "value": -4
+            },
+            {
+              "at": 1,
+              "value": 0
+            }
+          ]
+        },
+        {
+          "part": "clapper",
+          "property": "rotate",
+          "duration": "md",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 0.35,
+              "value": -8
+            },
+            {
+              "at": 1,
+              "value": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "shake",
+      "trigger": "hover",
+      "character": "playful",
       "stagger": 40,
       "tracks": [
         {
           "part": "body",
           "property": "rotate",
           "duration": "lg",
-          "easing": "ease.in-out",
+          "easing": "spring.bouncy",
           "keyframes": [
             {
               "at": 0,
@@ -37,15 +89,15 @@
             },
             {
               "at": 0.2,
-              "value": 14
+              "value": 25
             },
             {
               "at": 0.45,
-              "value": -10
+              "value": -17.5
             },
             {
               "at": 0.7,
-              "value": 5
+              "value": 7.5
             },
             {
               "at": 1,
@@ -57,7 +109,7 @@
           "part": "clapper",
           "property": "rotate",
           "duration": "lg",
-          "easing": "ease.in-out",
+          "easing": "spring.bouncy",
           "keyframes": [
             {
               "at": 0,
@@ -65,15 +117,11 @@
             },
             {
               "at": 0.25,
-              "value": -18
+              "value": -25
             },
             {
               "at": 0.5,
-              "value": 14
-            },
-            {
-              "at": 0.75,
-              "value": -6
+              "value": 15
             },
             {
               "at": 1,

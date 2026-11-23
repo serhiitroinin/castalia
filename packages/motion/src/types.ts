@@ -1,4 +1,4 @@
-import type { DurationToken, EasingToken } from '@castalia/rulebook';
+import type { DurationToken, EasingToken, MotionCharacter } from '@castalia/rulebook';
 
 export type Vec2 = readonly [number, number];
 
@@ -51,6 +51,11 @@ export interface Recipe {
   readonly stagger?: number;
   /** Iterations; defaults to 1, or infinite for `loop`. */
   readonly iterations?: number | 'infinite';
+  /**
+   * Motion character (`precise` | `playful`). Tracks must then use the character's
+   * duration and easing tokens; alternatives for one gesture share a trigger.
+   */
+  readonly character?: MotionCharacter;
 }
 
 /** Explicit morph pair: parts of one icon map onto parts of another (state transitions). */

@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "icon": "heart",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "heart": {
+      "origin": [
+        24.001,
+        25
+      ],
+      "pathLength": 102.905
+    }
+  },
+  "recipes": [
+    {
+      "name": "beat",
+      "trigger": "hover",
+      "character": "precise",
+      "tracks": [
+        {
+          "part": "heart",
+          "property": "scale",
+          "duration": "md",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 1
+            },
+            {
+              "at": 0.3,
+              "value": 1.08
+            },
+            {
+              "at": 0.55,
+              "value": 1
+            },
+            {
+              "at": 0.8,
+              "value": 1.04
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "pop",
+      "trigger": "hover",
+      "character": "playful",
+      "tracks": [
+        {
+          "part": "heart",
+          "property": "scale",
+          "duration": "lg",
+          "easing": "spring.bouncy",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 1
+            },
+            {
+              "at": 0.4,
+              "value": 1.15
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "like",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "heart",
+          "property": "scale",
+          "duration": "md",
+          "easing": "spring.bouncy",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.85
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

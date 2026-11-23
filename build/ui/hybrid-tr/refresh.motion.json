@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "icon": "refresh",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "loop": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 46.819
+    }
+  },
+  "recipes": [
+    {
+      "name": "spin",
+      "trigger": "loop",
+      "tracks": [
+        {
+          "part": "loop",
+          "property": "rotate",
+          "duration": "xl",
+          "easing": "linear",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 360
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

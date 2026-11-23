@@ -1,4 +1,4 @@
-import { durations, easings, springs } from '@castalia/rulebook';
+import { durations, easings, motionCharacters, springs } from '@castalia/rulebook';
 import type { MotionInput, MotionSpec } from './types.js';
 
 const durationTokens = Object.keys(durations);
@@ -63,6 +63,7 @@ export const motionSpecJsonSchema = {
         trigger: { enum: triggers },
         stagger: { type: 'number', minimum: 0 },
         iterations: { oneOf: [{ type: 'integer', minimum: 1 }, { const: 'infinite' }] },
+        character: { enum: Object.keys(motionCharacters) },
         tracks: { type: 'array', minItems: 1, items: { $ref: '#/$defs/track' } },
       },
     },
@@ -112,8 +113,16 @@ export function validateMotion(motion: MotionInput | MotionSpec, partNames: read
     if (names.has(recipe.name)) issues.push({ path: rp, message: `duplicate recipe name "${recipe.name}"` });
     names.add(recipe.name);
     if (!triggers.includes(recipe.trigger)) issues.push({ path: rp, message: `unknown trigger "${recipe.trigger}"` });
+    const character = recipe.character ? motionCharacters[recipe.character] : undefined;
+    if (recipe.character && !character) issues.push({ path: rp, message: `unknown character "${recipe.character}"` });
     recipe.tracks.forEach((track, ti) => {
       const tp = `${rp}.tracks[${ti}]`;
+      if (character && (track.duration !== character.duration || track.easing !== character.easing)) {
+        issues.push({
+          path: tp,
+          message: `${recipe.character} recipes use duration "${character.duration}" and easing "${character.easing}"`,
+        });
+      }
       if (!parts.has(track.part)) issues.push({ path: tp, message: `unknown part "${track.part}"` });
       if (!(track.duration in durations)) issues.push({ path: tp, message: `unknown duration token "${track.duration}"` });
       if (!easingTokens.includes(track.easing)) issues.push({ path: tp, message: `unknown easing token "${track.easing}"` });

@@ -1,4 +1,4 @@
-import { container, defineIcon, polygon } from '@castalia/dsl';
+import { amplitudes, container, defineIcon, polygon } from '@castalia/dsl';
 
 /** Ribbon bookmark. The notched tail is a feature (kept), so `corner` leaves the bottom alone. */
 export default defineIcon({
@@ -22,4 +22,25 @@ export default defineIcon({
       { keep: [2, 3, 4] },
     ),
   }),
+  motion: {
+    recipes: [
+      {
+        // Saved: the ribbon drops in from slightly above while the solid ribbon fades in.
+        name: 'save',
+        trigger: 'state',
+        tracks: [
+          {
+            part: 'ribbon',
+            property: 'translate',
+            duration: 'md',
+            easing: 'spring.snappy',
+            keyframes: [
+              { at: 0, value: [0, -amplitudes.translate.md] },
+              { at: 1, value: [0, 0] },
+            ],
+          },
+        ],
+      },
+    ],
+  },
 });

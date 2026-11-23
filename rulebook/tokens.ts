@@ -224,6 +224,37 @@ export const amplitudes = {
   scale: { sm: 0.04, md: 0.08, lg: 0.15 },
 } as const;
 
+export type AmplitudeToken = keyof typeof amplitudes.rotate;
+
+export interface MotionCharacterTokens {
+  readonly duration: DurationToken;
+  readonly easing: EasingToken;
+  readonly amplitude: AmplitudeToken;
+  readonly description: string;
+}
+
+/**
+ * Motion characters: one icon gesture authored twice from the same tokens.
+ * A recipe tagged with a `character` must use that character's duration and easing,
+ * and size its keyframes from `amplitudes[...][character.amplitude]`.
+ */
+export const motionCharacters = {
+  precise: {
+    duration: 'md',
+    easing: 'ease.out',
+    amplitude: 'sm',
+    description: 'Short, small, decelerating. Confirms without drawing the eye.',
+  },
+  playful: {
+    duration: 'lg',
+    easing: 'spring.bouncy',
+    amplitude: 'lg',
+    description: 'Longer, bigger, overshooting spring. Rewards the interaction.',
+  },
+} as const satisfies Record<string, MotionCharacterTokens>;
+
+export type MotionCharacter = keyof typeof motionCharacters;
+
 // ---------------------------------------------------------------------------
 // Signature selection (placeholder until the Phase 2 bake-off picks a winner).
 // ---------------------------------------------------------------------------

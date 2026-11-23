@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "icon": "chart-bar",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "axis": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 63.94
+    },
+    "bar-low": {
+      "origin": [
+        16.5,
+        29.25
+      ],
+      "pathLength": 7.5
+    },
+    "bar-high": {
+      "origin": [
+        25.5,
+        23.25
+      ],
+      "pathLength": 19.5
+    },
+    "bar-mid": {
+      "origin": [
+        34.5,
+        26.25
+      ],
+      "pathLength": 13.5
+    }
+  },
+  "recipes": [
+    {
+      "name": "reveal",
+      "trigger": "reveal",
+      "stagger": 90,
+      "tracks": [
+        {
+          "part": "bar-low",
+          "property": "draw",
+          "duration": "lg",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        },
+        {
+          "part": "bar-high",
+          "property": "draw",
+          "duration": "lg",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        },
+        {
+          "part": "bar-mid",
+          "property": "draw",
+          "duration": "lg",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

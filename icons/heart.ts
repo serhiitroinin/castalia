@@ -1,8 +1,10 @@
-import { defineIcon, path } from '@castalia/dsl';
+import { amplitudes, defineIcon, motionCharacters, path } from '@castalia/dsl';
+
+const { precise, playful } = motionCharacters;
 
 /**
  * Heart: two overlapping lobes (r 4.5) joined to a point by their tangent lines.
- * Hover beats; the `active` state crossfades to the solid heart.
+ * Hover: `beat` (precise) or `pop` (playful). The `like` state pairs with the solid heart.
  */
 export default defineIcon({
   id: 'heart',
@@ -36,5 +38,66 @@ export default defineIcon({
         gap: { at: p(19.43, 6.07), mode: 'break' },
       }),
     };
+  },
+  motion: {
+    recipes: [
+      {
+        // Precise: a double heartbeat, small.
+        name: 'beat',
+        trigger: 'hover',
+        character: 'precise',
+        tracks: [
+          {
+            part: 'heart',
+            property: 'scale',
+            duration: precise.duration,
+            easing: precise.easing,
+            keyframes: [
+              { at: 0, value: 1 },
+              { at: 0.3, value: 1 + 2 * amplitudes.scale[precise.amplitude] },
+              { at: 0.55, value: 1 },
+              { at: 0.8, value: 1 + amplitudes.scale[precise.amplitude] },
+              { at: 1, value: 1 },
+            ],
+          },
+        ],
+      },
+      {
+        // Playful: one big springy pop.
+        name: 'pop',
+        trigger: 'hover',
+        character: 'playful',
+        tracks: [
+          {
+            part: 'heart',
+            property: 'scale',
+            duration: playful.duration,
+            easing: playful.easing,
+            keyframes: [
+              { at: 0, value: 1 },
+              { at: 0.4, value: 1 + amplitudes.scale[playful.amplitude] },
+              { at: 1, value: 1 },
+            ],
+          },
+        ],
+      },
+      {
+        // Liked: settles in from slightly small while the solid heart fades in.
+        name: 'like',
+        trigger: 'state',
+        tracks: [
+          {
+            part: 'heart',
+            property: 'scale',
+            duration: 'md',
+            easing: 'spring.bouncy',
+            keyframes: [
+              { at: 0, value: 1 - amplitudes.scale.lg },
+              { at: 1, value: 1 },
+            ],
+          },
+        ],
+      },
+    ],
   },
 });
