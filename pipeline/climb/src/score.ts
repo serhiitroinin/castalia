@@ -252,7 +252,9 @@ export function renderBrief(rs: RoundScore, i: RoundIcon, feedback: readonly Mer
     out.push('## Scores (median across judges)', '', `| ${categories.map((c) => categoryLabels[c]).join(' | ')} | median rank |`, `| ${categories.map(() => '---').join(' | ')} | --- |`);
     const bar = r.lean
       ? `Lean glyph: ${r.counted.join(', ')} ≥ ${r.bar}${rs.level === 'l3' && !r.noReference ? `, median rank ≤ ${leanRule.maxMedianRank}` : ''}; signature and distinctiveness do not count.`
-      : `Pass bar: every category ≥ ${r.bar}${rs.level === 'l3' && !r.noReference ? ', median rank 1, ≥2/3 judges rank it first' : ''}.`;
+      : `Pass bar: ${Object.entries(r.thresholds ?? {})
+          .map(([c, v]) => (r.bestReference?.[c as Category] !== undefined ? `${c} ≥ ${v} (best reference ${r.bestReference[c as Category]} + ${relativeRule.margin})` : `${c} ≥ ${v}`))
+          .join(', ')}${rs.level === 'l3' && !r.noReference ? ', median rank 1, ≥2/3 judges rank it first' : ''}.`;
     out.push(`| ${scoresRow(r.categories, r.counted)} | ${r.medianRank ?? '–'} |`, '', bar, '');
   }
   if (i.l1) {
