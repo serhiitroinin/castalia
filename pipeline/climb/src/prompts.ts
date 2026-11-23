@@ -39,8 +39,10 @@ Each row is one **candidate** icon (row label = the concept it must depict). The
 - \`signature\` — **signature adherence**. The library's signature rule ("corner-tr"):
   - Every *container* (the outer body: a rectangle, card, bubble, house body, document, bin…) has **exactly one sharp, mitred corner, at the top-right**. All its other corners are rounded (radius 3 on the 24-unit grid).
   - **A feature wins the corner**: when the top-right corner is needed for a meaningful feature (a document's dog-ear fold, a bookmark notch, a folder tab, a speech-bubble tail, a roof apex), the feature keeps its shape and *no other corner* is sharpened. An open container whose opening is at that corner (a tray, a bin) has nothing to sharpen.
-  - Icons with no container (a magnifier, a bell, a line arrow) carry no sharp corner; score them on whether they still sit in the family without forcing one.
-  - 10 = rule applied exactly (or correctly absent); penalise a missing corner, a sharp corner in the wrong place, extra sharp corners, or a corner forced where a feature should have won.
+  - Icons with **no container** (an arrow, a check, a bell, a magnifier) carry the sharp feature on a stroke instead: **the stroke end or joint furthest toward the top-right is squared** (a square end, or a mitred point where the stroke turns). Every other end and join stays round. Points that carry meaning may hold it instead of the strict top-right one: an arrowhead's tip, a heart's point, a pencil's tip.
+  - Icons made only of circles or of fully rounded shapes (dots, a globe, a rounded star or gear) have nothing to square; an inner stroke takes it if there is one (a clock hand, the stem of an "i"), otherwise the icon has none.
+  - Goal: each icon shows **exactly one** sharp feature, in the top-right where it has one.
+  - 10 = rule applied exactly (or correctly absent); penalise a missing sharp feature, one in the wrong place, more than one, or one forced where a feature should have won.
 - \`distinctiveness\` — recognisable as this library's own drawing rather than a generic or copied icon, while keeping the conventional metaphor users expect. Penalise near-copies of common icon sets as much as gratuitous novelty.
 
 ${anchors}
@@ -84,7 +86,7 @@ In each arena, every row (A, B, C…) is a different icon for **the same concept
    - \`legibility16\` — reads instantly as the concept at 16 px, light and dark; no merging strokes, no mush.
    - \`craft\` — geometric precision: consistent stroke, clean joins and terminals, sensible radii, balanced optical weight, optically centred.
    - \`consistency\` — internal coherence: one stroke weight, one radius logic, proportions and detail level that look like part of a disciplined system.
-   - \`signature\` — a recognisable, deliberate stylistic idea applied with discipline (not decoration, not generic).
+   - \`signature\` — a recognisable, deliberate stylistic idea applied with discipline (not decoration, not generic). An idea of this kind can be a single rule, for example one sharp feature in the same position on every icon: a sharp corner on enclosed shapes, a squared stroke end or a pointed join on open drawings, everything else round. Score whatever idea each entry has on whether it is present and applied consistently, not on whether it matches this example.
    - \`distinctiveness\` — has its own character while keeping the conventional metaphor; generic or derivative drawings score low.
 3. **Feedback** for every entry: 1–4 items \`{entry, part, issue, fix}\`. \`part\` is the piece of the drawing in plain words (e.g. "handle", "top-right corner", "inner lines") or \`"general"\`.
 
