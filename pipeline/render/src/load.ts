@@ -8,7 +8,8 @@ export interface LoadedIcon {
   readonly def: IconDefinition;
 }
 
-const SKIP = /(^index\.ts$|\.test\.ts$|\.d\.ts$)/;
+/** Skipped: the barrel, tests, declarations and `_`-prefixed helper modules (shared recipes). */
+const SKIP = /(^index\.ts$|^_|\.test\.ts$|\.d\.ts$)/;
 
 const isIcon = (x: unknown): x is IconDefinition =>
   typeof x === 'object' && x !== null && typeof (x as IconDefinition).id === 'string' && typeof (x as IconDefinition).parts === 'function';

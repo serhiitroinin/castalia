@@ -2,7 +2,7 @@
 import { watch } from 'node:fs';
 import { join } from 'node:path';
 import { parseArgs } from 'node:util';
-import { signatureVariants, type SignatureVariant } from '@castalia/rulebook';
+import { goldenIds, signatureVariants, type SignatureVariant } from '@castalia/rulebook';
 import type { Target } from '@castalia/compiler';
 import { formatIssues } from '@castalia/lint';
 import { bakeoff } from './bakeoff.js';
@@ -19,6 +19,8 @@ commands
   variants   samples × all signatures → .out/samples-variants.png
   dev        build + variants, then rebuild on every icon edit
   bakeoff    gallery HTML + PNG sheets per variant → .out/bakeoff/ (fetches reference icons once)
+  golden     bakeoff in golden mode: the golden set at the locked signature, references and
+             ink density per row, every motion recipe → .out/golden/
 
 options
   --icons <glob>        icon modules (default: icons/*.ts at the repo root)
@@ -130,6 +132,14 @@ async function runBakeoff(): Promise<void> {
   for (const p of r.pngs) console.log(`sheet:   ${p}`);
 }
 
+async function runGolden(): Promise<void> {
+  const icons = await loadIcons(iconsGlob);
+  const r = await bakeoff(icons, join(defaultOutDir(), 'golden'), { golden: goldenIds });
+  console.log(`gallery: ${r.html}`);
+  console.log(`refs:    ${r.refs}`);
+  for (const p of r.pngs) console.log(`sheet:   ${p}`);
+}
+
 async function dev(): Promise<void> {
   await build();
   await variants(false, true);
@@ -173,6 +183,8 @@ async function main(): Promise<void> {
       return dev();
     case 'bakeoff':
       return runBakeoff();
+    case 'golden':
+      return runGolden();
     default:
       console.error(USAGE);
       process.exitCode = 1;

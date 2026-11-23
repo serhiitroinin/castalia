@@ -2,7 +2,7 @@ import { mkdirSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { signatureVariants, type SignatureVariant } from '@castalia/rulebook';
 import { compileTarget, emitIcon, targetsFor, type Target } from '@castalia/compiler';
-import { lintIcon, type Issue } from '@castalia/lint';
+import { lintSet, type Issue } from '@castalia/lint';
 import type { LoadedIcon } from './load.js';
 import { pixelMetrics, type PixelMetrics } from './metrics.js';
 import { pixelSizes, renderPng, renderSheetPng, themes } from './raster.js';
@@ -17,14 +17,13 @@ const write = (file: string, data: string | Buffer): void => {
 export function buildIcons(icons: readonly LoadedIcon[], buildDir: string): { files: number; issues: Issue[] } {
   for (const t of ['ui', 'ui-solid', 'display', 'motion']) rmSync(join(buildDir, t), { recursive: true, force: true });
   let files = 0;
-  const issues: Issue[] = [];
   for (const { def } of icons) {
     for (const f of emitIcon(def)) {
       write(join(buildDir, f.path), f.contents);
       files++;
     }
-    issues.push(...lintIcon(def));
   }
+  const issues: Issue[] = lintSet(icons.map((i) => i.def));
   return { files, issues };
 }
 

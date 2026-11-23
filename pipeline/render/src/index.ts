@@ -4,4 +4,5 @@ export { rasterize, renderPng, renderSheetPng, withColor, themes, pixelSizes, ty
 export { pixelMetrics, elementSvgs, type PixelMetrics } from './metrics.js';
 export { sheetSvg, nestSvg, referenceColumn, anonymise, type SheetColumn, type SheetSpec } from './sheet.js';
 export { buildIcons, renderIcons, formatMetrics, type RenderOptions, type RenderResult } from './pipeline.js';
-export { bakeoff, bakeoffHtml, bakeoffSheets, fetchReferences, referenceLibraries, comparisonConcepts, toSymbol, type ReferenceLibrary, type ReferenceSvgs } from './bakeoff.js';
+export { bakeoff, bakeoffHtml, bakeoffSheets, densityRows, rasterDensity, fetchReferences, referenceLibraries, comparisonConcepts, toSymbol, type BakeoffOptions, type DensityRow, type ReferenceLibrary, type ReferenceSvgs } from './bakeoff.js';
+export { goldenIds, fetchGoldenReferences, referenceCandidates, type GoldenId } from './golden-refs.js';

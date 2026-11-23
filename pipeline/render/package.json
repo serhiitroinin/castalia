@@ -16,7 +16,8 @@
     "emit": "node dist/cli.js build",
     "variants": "node dist/cli.js variants",
     "dev": "node dist/cli.js dev",
-    "bakeoff": "node dist/cli.js bakeoff"
+    "bakeoff": "node dist/cli.js bakeoff",
+    "golden": "node dist/cli.js golden"
   },
   "dependencies": {
     "@castalia/compiler": "workspace:*",

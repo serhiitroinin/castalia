@@ -3,9 +3,10 @@ import { dirname, join } from 'node:path';
 import { compileTarget, targetsFor } from '@castalia/compiler';
 import type { IconDefinition } from '@castalia/dsl';
 import { generateCss, type MotionSpec } from '@castalia/motion';
-import { motionCharacters, signatureVariants, type SignatureVariant } from '@castalia/rulebook';
+import { motionCharacters, optical, signature as locked, signatureVariants, type SignatureVariant } from '@castalia/rulebook';
+import { fetchGoldenReferences } from './golden-refs.js';
 import type { LoadedIcon } from './load.js';
-import { renderSheetPng } from './raster.js';
+import { rasterize, renderSheetPng } from './raster.js';
 import { sheetSvg } from './sheet.js';
 
 /**
@@ -69,6 +70,15 @@ export const referenceLibraries: readonly ReferenceLibrary[] = [
 
 /** Reference SVG source text, keyed `<library id>/<concept>`. */
 export type ReferenceSvgs = Record<string, string>;
+
+export interface BakeoffOptions {
+  /**
+   * Golden mode: only these ids, in this order, at the locked signature. Each row gains a reference
+   * strip and an ink-density ratio, the library comparison becomes a density table, and the motion
+   * section plays every recipe the set declares.
+   */
+  readonly golden?: readonly string[];
+}
 
 /**
  * Fetch reference SVGs from jsDelivr at the pinned versions into `refsDir` (cached: files already
@@ -320,6 +330,120 @@ function motion(v: SignatureVariant, byId: Map<string, IconDefinition>): string 
 <h3>Reveal</h3><div class="demos">${reveal}</div>`;
 }
 
+/** Ink coverage (Σalpha / px²) of an SVG rasterised at 48 px: the same measure for ours and theirs. */
+export function rasterDensity(svg: string, px = 48): number {
+  const img = rasterize(svg, px);
+  let a = 0;
+  for (let i = 3; i < img.data.length; i += 4) a += img.data[i]!;
+  return a / 255 / (px * px);
+}
+
+const median = (xs: readonly number[]): number => {
+  const s = [...xs].sort((a, b) => a - b);
+  const m = s.length >> 1;
+  return s.length % 2 ? s[m]! : (s[m - 1]! + s[m]!) / 2;
+};
+
+export interface DensityRow {
+  readonly id: string;
+  readonly ours: number;
+  /** Per reference library (absent when the library has no such concept). */
+  readonly refs: Readonly<Record<string, number>>;
+  /** ours / median(refs); NaN without references. */
+  readonly ratio: number;
+}
+
+/** UI outline density of each icon against the reference median for the same concept. */
+export function densityRows(v: SignatureVariant, defs: readonly IconDefinition[], refs: ReferenceSvgs): DensityRow[] {
+  return defs.map((def) => {
+    const ours = rasterDensity(compileTarget(def, 'ui', v).svg);
+    const theirs: Record<string, number> = {};
+    for (const lib of referenceLibraries) {
+      const svg = refs[`${lib.id}/${def.id}`];
+      if (svg) theirs[lib.id] = rasterDensity(svg);
+    }
+    const vals = Object.values(theirs);
+    return { id: def.id, ours, refs: theirs, ratio: vals.length ? ours / median(vals) : Number.NaN };
+  });
+}
+
+const inBand = (r: number): boolean => r >= optical.density.reference[0] && r <= optical.density.reference[1];
+const fmt2 = (n: number): string => (Number.isFinite(n) ? n.toFixed(2) : '—');
+
+function refStrip(id: string, px: number): string {
+  return referenceLibraries
+    .map((lib) => `<svg class="ic" width="${px}" height="${px}" role="img" aria-label="${esc(lib.label)}"><use href="#ref--${lib.id}--${id}"/></svg>`)
+    .join('');
+}
+
+function goldenGrid(v: SignatureVariant, defs: readonly IconDefinition[], refs: ReferenceSvgs, dens: ReadonlyMap<string, DensityRow>): string {
+  const cell = (def: IconDefinition): string =>
+    `<div class="sizes">${UI_SIZES.map((px) => iconAt(v, def, px, 'ui')).join('')}<span class="sep"></span>${DISPLAY_SIZES.map((px) => iconAt(v, def, px, 'display')).join('')}</div>`;
+  const rows = defs
+    .map((def) => {
+      const d = dens.get(def.id);
+      const r = d?.ratio ?? Number.NaN;
+      const has = referenceLibraries.some((lib) => refs[`${lib.id}/${def.id}`]);
+      const tags = [def.solid ? 'solid' : '', def.motion?.recipes.length ? [...new Set(def.motion.recipes.map((x) => x.trigger))].join('/') : ''].filter(Boolean).join(' · ');
+      return `<tr><th scope="row">${esc(def.id)}<br><span class="muted small">${esc(tags)}</span></th><td class="light">${cell(def)}</td><td class="dark">${cell(def)}</td><td class="refs">${has ? `<div class="sizes">${refStrip(def.id, 24)}</div>` : '<span class="muted">—</span>'}</td><td class="num${Number.isFinite(r) && !inBand(r) ? ' off' : ''}">${fmt2(r)}</td></tr>`;
+    })
+    .join('\n');
+  const libs = referenceLibraries.map((l) => l.label.split(' ')[0]).join(' · ');
+  return `<div class="scroll"><table class="grid"><thead><tr><th></th><th>light · UI ${UI_SIZES.join(' / ')} · Display ${DISPLAY_SIZES.join(' / ')}</th><th>dark</th><th>${esc(libs)} · 24</th><th title="ink density ÷ reference median">ink ×</th></tr></thead><tbody>\n${rows}\n</tbody></table></div>`;
+}
+
+function densityTable(rows: readonly DensityRow[]): string {
+  const measured = rows.filter((r) => Number.isFinite(r.ratio));
+  const ratios = measured.map((r) => r.ratio);
+  const [lo, hi] = optical.density.reference;
+  const off = measured.filter((r) => !inBand(r.ratio));
+  const head = ['', 'Castalia', ...referenceLibraries.map((l) => l.label.split(' ')[0]!), 'ratio'].map((h) => `<th>${esc(h)}</th>`).join('');
+  const body = [...measured]
+    .sort((a, b) => a.ratio - b.ratio)
+    .map(
+      (r) =>
+        `<tr><th scope="row">${esc(r.id)}</th><td class="num">${(r.ours * 100).toFixed(1)}%</td>${referenceLibraries.map((l) => `<td class="num muted">${r.refs[l.id] === undefined ? '—' : (r.refs[l.id]! * 100).toFixed(1) + '%'}</td>`).join('')}<td class="num${inBand(r.ratio) ? '' : ' off'}">${fmt2(r.ratio)}</td></tr>`,
+    )
+    .join('\n');
+  return `<p class="muted">Ink coverage of the UI outline rasterised at 48 px, against the same concept in each library. Median ratio <b>${fmt2(median(ratios))}</b> over ${measured.length} icons; target band ${lo}–${hi} (two of the four references draw at a 2.0 stroke, ours is 1.75). ${off.length} outside: ${esc(off.map((r) => r.id).join(', ') || 'none')}.</p>
+<div class="scroll"><table class="compare"><thead><tr>${head}</tr></thead><tbody>\n${body}\n</tbody></table></div>`;
+}
+
+/** Every recipe of every icon, wired to its trigger: hover cards, click toggles, loops, replays. */
+function allMotion(v: SignatureVariant, defs: readonly IconDefinition[]): string {
+  const PX = 48;
+  const groups: Record<string, string[]> = { hover: [], state: [], loop: [], reveal: [] };
+  for (const def of defs) {
+    for (const r of def.motion?.recipes ?? []) {
+      const note = `${r.trigger}${r.character ? ` · ${r.character}` : ''}`;
+      const label = `<figcaption><b>${esc(def.id)} · ${esc(r.name)}</b><span class="muted">${esc(note)}</span></figcaption>`;
+      if (r.trigger === 'hover') groups.hover!.push(`<figure class="demo">${animated(v, def, r.name, PX)}${label}</figure>`);
+      else if (r.trigger === 'state') {
+        const layers = def.solid
+          ? `<span class="stack"><span class="outline">${animated(v, def, r.name, PX)}</span><span class="solid">${animated(v, def, r.name, PX, true)}</span></span>`
+          : `<span class="stack">${animated(v, def, r.name, PX)}</span>`;
+        groups.state!.push(`<figure class="demo"><button type="button" class="toggle" aria-pressed="false" aria-label="toggle ${esc(def.id)}">${layers}</button>${label}</figure>`);
+      } else if (r.trigger === 'loop') {
+        const svg = animated(v, def, r.name, PX).replace(/class="([^"]*)"/, 'class="$1 is-loading"');
+        groups.loop!.push(`<figure class="demo"><button type="button" class="looper" aria-pressed="true" aria-label="toggle ${esc(def.id)} loop">${svg}</button>${label}</figure>`);
+      } else groups.reveal!.push(`<figure class="demo"><button type="button" class="replay" aria-label="replay ${esc(def.id)}">${animated(v, def, r.name, PX)}</button>${label}</figure>`);
+    }
+  }
+  const intro: Record<string, string> = {
+    hover: 'Hover a card; the icon reacts to its container.',
+    state: 'Click to toggle. Icons with a solid form swap to it in the accent colour.',
+    loop: 'Running; click to stop.',
+    reveal: 'Click to replay.',
+  };
+  const chars = Object.entries(motionCharacters)
+    .map(([name, c]) => `<li><b>${name}</b> — ${c.duration}, ${c.easing}, ${c.amplitude} amplitude. ${esc(c.description)}</li>`)
+    .join('');
+  return `<ul class="chars">${chars}</ul>` + Object.entries(groups)
+    .filter(([, cards]) => cards.length)
+    .map(([k, cards]) => `<h3>${k[0]!.toUpperCase() + k.slice(1)} · ${cards.length}</h3><p class="muted">${intro[k]}</p><div class="demos">${cards.join('')}</div>`)
+    .join('\n');
+}
+
 const CSS = `
 :root{color-scheme:light;--bg:#fafafa;--fg:#161616;--muted:#6e6e6e;--line:#e2e2e2;--card:#fff;--accent:#2f5bd3;--tile-l:#fff;--tile-d:#141414;--ink-l:#141414;--ink-d:#f0f0f0}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#111;--fg:#ececec;--muted:#9a9a9a;--line:#2a2a2a;--card:#181818;--accent:#7f9cff}}
@@ -374,6 +498,7 @@ td.light{background:var(--tile-l);color:var(--ink-l)}td.dark{background:var(--ti
 .stack .solid{opacity:0;color:var(--accent);transition:opacity calc(160ms * var(--t,1)) ease-out}
 .toggle.on .stack .solid{opacity:1}.toggle.on .stack .outline{opacity:0;transition:opacity calc(160ms * var(--t,1)) ease-out}
 .chars{margin:0 0 12px;padding-left:18px;color:var(--muted)}.chars b{color:var(--fg)}
+td.num{text-align:right;font-variant-numeric:tabular-nums}td.off{color:#c2410c;font-weight:600}.small{font-size:11px;font-weight:400}td.refs{color:var(--fg)}
 footer{margin-top:40px;font-size:12px;color:var(--muted)}
 @media (max-width:640px){header{position:static}.demo{width:calc(50% - 6px)}.pair{flex-basis:100%}.pair .demo{flex:1}}
 `;
@@ -409,13 +534,44 @@ const JS = `
 `;
 
 /** The whole page as one string. Pure: no file or network access. */
-export function bakeoffHtml(icons: readonly LoadedIcon[], refs: ReferenceSvgs, variants: readonly SignatureVariant[] = signatureVariants): string {
-  const defs = ordered(icons);
-  const byId = new Map(defs.map((d) => [d.id, d]));
+export function bakeoffHtml(
+  icons: readonly LoadedIcon[],
+  refs: ReferenceSvgs,
+  variants: readonly SignatureVariant[] = signatureVariants,
+  options: BakeoffOptions = {},
+): string {
+  const golden = options.golden;
+  if (golden) variants = [locked.selected];
+  const all = ordered(icons);
+  const byId = new Map(all.map((d) => [d.id, d]));
+  const defs = golden
+    ? golden.map((id) => {
+        const def = byId.get(id);
+        if (!def) throw new Error(`golden: no icon "${id}"`);
+        return def;
+      })
+    : all;
   const refSymbols = Object.entries(refs)
     .map(([key, svg]) => toSymbol(svg, `ref--${key.replace('/', '--')}`))
     .join('\n');
-  const panels = variants
+  const goldenPanel = (v: SignatureVariant): string => {
+    const dens = densityRows(v, defs, refs);
+    return `<section class="panel" data-v="${v}">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">${symbols(v, defs)}</svg>
+<h2>Golden set · ${defs.length} icons · ${v}</h2>
+<p class="muted">UI outline at ${UI_SIZES.join(', ')} px and Display at ${DISPLAY_SIZES.join(', ')} px on light and dark tiles, then the four references at 24 px and the ink-density ratio against their median (orange: outside ${optical.density.reference.join('–')}). “Solid” swaps in the ${defs.filter((d) => d.solid).length} solid forms.</p>
+${goldenGrid(v, defs, refs, new Map(dens.map((d) => [d.id, d])))}
+<h2>In context</h2>
+${mockups(v, byId)}
+<h2>Ink density against references</h2>
+${densityTable(dens)}
+<h2>Motion · every recipe</h2>
+${allMotion(v, defs)}
+</section>`;
+  };
+  const panels = golden
+    ? goldenPanel(variants[0]!)
+    : variants
     .map(
       (v, i) => `<section class="panel" data-v="${v}"${i === 0 ? '' : ' hidden'}>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">${symbols(v, defs)}</svg>
@@ -439,14 +595,14 @@ ${motion(v, byId)}
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Castalia Bake-off</title>
+<title>${golden ? 'Castalia Golden Set' : 'Castalia Bake-off'}</title>
 <style>${CSS}</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">${refSymbols}</svg>
 <header>
-<h1>Castalia bake-off</h1>
-<div class="tabs" role="tablist" aria-label="Signature variant">${tabButtons}</div>
+<h1>${golden ? 'Castalia golden set' : 'Castalia bake-off'}</h1>
+${golden ? '' : `<div class="tabs" role="tablist" aria-label="Signature variant">${tabButtons}</div>`}
 <div class="switches">
 <button type="button" id="sw-solid" aria-pressed="false">Solid</button>
 <button type="button" id="sw-slow" aria-pressed="false">0.25× slow-mo</button>
@@ -456,7 +612,7 @@ ${motion(v, byId)}
 </header>
 <main>
 ${panels}
-<footer>${defs.length} icons × ${variants.length} signature variants. Reference icons fetched from jsDelivr at pinned versions: ${sources}. Generated by castalia-render bakeoff.</footer>
+<footer>${defs.length} icons × ${variants.length} signature variant${variants.length === 1 ? '' : 's'}. Reference icons fetched from jsDelivr at pinned versions: ${sources}. Generated by castalia-render ${golden ? 'golden' : 'bakeoff'}.</footer>
 </main>
 <script>${JS}</script>
 </body>
@@ -497,11 +653,16 @@ export function bakeoffSheets(icons: readonly LoadedIcon[], outDir: string, vari
 }
 
 /** Fetch references, write `index.html` and the PNG sheets into `outDir`. */
-export async function bakeoff(icons: readonly LoadedIcon[], outDir: string): Promise<{ html: string; pngs: string[]; refs: string }> {
+export async function bakeoff(
+  icons: readonly LoadedIcon[],
+  outDir: string,
+  options: BakeoffOptions = {},
+): Promise<{ html: string; pngs: string[]; refs: string }> {
   mkdirSync(outDir, { recursive: true });
   const refsDir = join(outDir, 'refs');
-  const refs = await fetchReferences(refsDir);
+  const refs = options.golden ? await fetchGoldenReferences(refsDir, options.golden) : await fetchReferences(refsDir);
   const html = join(outDir, 'index.html');
-  writeFileSync(html, bakeoffHtml(icons, refs));
-  return { html, pngs: bakeoffSheets(icons, outDir), refs: join(refsDir, 'manifest.json') };
+  writeFileSync(html, bakeoffHtml(icons, refs, signatureVariants, options));
+  const keep = options.golden ? icons.filter((i) => options.golden!.includes(i.def.id)) : icons;
+  return { html, pngs: bakeoffSheets(keep, outDir, options.golden ? [locked.selected] : signatureVariants), refs: join(refsDir, 'manifest.json') };
 }
