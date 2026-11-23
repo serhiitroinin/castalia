@@ -255,6 +255,9 @@ export const motionCharacters = {
 
 export type MotionCharacter = keyof typeof motionCharacters;
 
+/** Default motion character: `precise` ships; `playful` is opt-in per product. */
+export const defaultMotionCharacter: MotionCharacter = 'precise';
+
 // ---------------------------------------------------------------------------
 // Signature selection: rulebook v1 locks `corner-tr` (see docs/decisions.md).
 // The other variants stay compilable for the bake-off history page only.

@@ -1,11 +1,17 @@
+import { defaultMotionCharacter, type MotionCharacter } from '@castalia/rulebook';
 import { cssEasing, durationMs } from './easing.js';
 import type { KeyframeValue, MotionSpec, Recipe, Track, Trigger } from './types.js';
 
 export interface CssOptions {
   /** Class added to the root `<svg>`; scopes every rule. Default `castalia-<icon>`. */
   readonly className?: string;
-  /** Only emit these recipes (by name). Default: all. */
+  /** Only emit these recipes (by name), regardless of character. Default: every recipe of `character`. */
   readonly recipes?: readonly string[];
+  /**
+   * Motion character to ship. Recipes tagged with another character are dropped;
+   * untagged recipes are always kept. Default: the rulebook's `defaultMotionCharacter` (`precise`).
+   */
+  readonly character?: MotionCharacter;
   /** Hover also fires when this ancestor is hovered (e.g. the button or row holding the icon). */
   readonly hoverAncestor?: string;
   /** An ancestor class that forces reduced motion, in addition to `prefers-reduced-motion`. */
@@ -60,7 +66,10 @@ export function generateCss(svg: string, spec: MotionSpec, options: CssOptions =
     trigger === 'hover' && options.hoverAncestor
       ? `${triggerSelector.hover(cls)} PART, .${options.hoverAncestor}:hover .${cls} PART`
       : `${triggerSelector[trigger](cls)} PART`;
-  const recipes = options.recipes ? spec.recipes.filter((r) => options.recipes!.includes(r.name)) : spec.recipes;
+  const character = options.character ?? defaultMotionCharacter;
+  const recipes = options.recipes
+    ? spec.recipes.filter((r) => options.recipes!.includes(r.name))
+    : spec.recipes.filter((r) => !r.character || r.character === character);
   const unitScale = spec.viewBox / 24;
   const rules: string[] = [];
   const reduced: string[] = [];

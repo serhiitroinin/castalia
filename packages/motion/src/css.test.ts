@@ -78,6 +78,26 @@ describe('generateCss options', () => {
     expect(only).not.toContain('is-active');
   });
 
+  it('ships the precise character by default; playful is opt-in', () => {
+    const t = { part: 'lid', property: 'rotate', keyframes: [{ at: 0, value: 0 }, { at: 1, value: 8 }] } as const;
+    const two: MotionSpec = {
+      ...spec,
+      recipes: [
+        { name: 'calm', trigger: 'hover', character: 'precise', tracks: [{ ...t, duration: 'md', easing: 'ease.out' }] },
+        { name: 'bouncy', trigger: 'hover', character: 'playful', tracks: [{ ...t, duration: 'lg', easing: 'spring.bouncy' }] },
+        { name: 'any', trigger: 'loop', tracks: [{ ...t, duration: 'md', easing: 'linear' }] },
+      ],
+    };
+    const def = generateCss(svg, two);
+    expect(def).toContain('-calm-');
+    expect(def).toContain('-any-');
+    expect(def).not.toContain('-bouncy-');
+    const fun = generateCss(svg, two, { character: 'playful' });
+    expect(fun).toContain('-bouncy-');
+    expect(fun).not.toContain('-calm-');
+    expect(generateCss(svg, two, { recipes: ['bouncy', 'calm'] })).toContain('-calm-');
+  });
+
   it('scales durations and delays with a custom property', () => {
     const slow = generateCss(svg, spec, { timeScaleVar: '--t' });
     expect(slow).toContain('calc(320ms * var(--t, 1))');
