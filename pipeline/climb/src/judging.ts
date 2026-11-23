@@ -1,4 +1,4 @@
-import { categories, OURS, passRule, plateauRule, type Category, type Scores } from './config.js';
+import { categories, leanRule, OURS, passRule, plateauRule, type Category, type Scores } from './config.js';
 import { formatZodError, l2VerdictSchema, l3VerdictSchema, type L2Verdict, type L3Verdict } from './schema.js';
 
 export type Level = 'l2' | 'l3';
@@ -143,6 +143,10 @@ export interface IconScore {
   /** Mean of the category medians: the trajectory / plateau score. */
   readonly score: number;
   readonly noReference: boolean;
+  /** Lean-tier glyph: scored on `leanRule.counted` only, top-2 rank rule. */
+  readonly lean: boolean;
+  /** Categories that count toward the pass and the score (all of them unless lean). */
+  readonly counted: readonly Category[];
   readonly bar: number;
   readonly reasons: readonly string[];
   /** Judges disagree strongly (rank spread ≥ 3 or a category spread ≥ 3). */
@@ -155,6 +159,8 @@ export interface DecideOptions {
   /** References came from a closest-equivalent concept: rank rule plus the absolute bar. */
   readonly equivalent?: boolean;
   readonly expectedJudges?: number;
+  /** Lean-tier glyph (`tier: 'lean'` in the construction). */
+  readonly lean?: boolean;
 }
 
 const r2 = (x: number): number => Math.round(x * 100) / 100;
@@ -166,20 +172,25 @@ const r2 = (x: number): number => Math.round(x * 100) / 100;
  * median ≥ 8. No-reference concepts skip the rank part and need ≥ 8.5 everywhere; concepts judged
  * against a closest equivalent need both. Fewer judgements than expected → `pending`.
  * L2 (single fast judge): every category ≥ 8 → `l2-pass` (ready for the council), else `fail`.
+ * Lean glyphs: signature and distinctiveness do not count. L3 needs median rank ≤ 2 (no firsts
+ * requirement; no rank rule without references) and legibility, craft and consistency medians ≥ 8.5;
+ * L2 needs those three ≥ 8.5. The score is the mean of the counted medians.
  */
 export function decide(icon: string, js: readonly Judgement[], opts: DecideOptions): IconScore {
   const level = opts.level;
   const expected = level === 'l2' ? 1 : (opts.expectedJudges ?? passRule.judges);
   const noRef = opts.noReference ?? false;
-  const bar = noRef || opts.equivalent ? passRule.noReferenceBar : passRule.bar;
+  const lean = opts.lean ?? false;
+  const counted: readonly Category[] = lean ? leanRule.counted : categories;
+  const bar = lean ? leanRule.bar : noRef || opts.equivalent ? passRule.noReferenceBar : passRule.bar;
   const mine = js.filter((j) => j.icon === icon && j.level === level);
   const cats = Object.fromEntries(categories.map((c) => [c, r2(median(mine.map((j) => j.scores[c])))])) as Scores;
   const lowest = Object.fromEntries(categories.map((c) => [c, mine.length ? Math.min(...mine.map((j) => j.scores[c])) : NaN])) as Scores;
   const ranks = mine.map((j) => j.rank).filter((r): r is number => r !== null);
   const medianRank = ranks.length ? median(ranks) : null;
   const firsts = ranks.filter((r) => r === 1).length;
-  const minCategory = Math.min(...categories.map((c) => cats[c]));
-  const score = r2(categories.reduce((a, c) => a + cats[c], 0) / categories.length);
+  const minCategory = Math.min(...counted.map((c) => cats[c]));
+  const score = r2(counted.reduce((a, c) => a + cats[c], 0) / counted.length);
   const reasons: string[] = [];
 
   let status: Status;
@@ -187,10 +198,15 @@ export function decide(icon: string, js: readonly Judgement[], opts: DecideOptio
     status = 'pending';
     reasons.push(`${mine.length}/${expected} judges in`);
   } else {
-    const low = categories.filter((c) => cats[c] < bar);
+    const low = counted.filter((c) => cats[c] < bar);
     if (low.length) reasons.push(`below ${bar}: ${low.map((c) => `${c} ${cats[c]}`).join(', ')}`);
     let rankOk = true;
-    if (level === 'l3' && !noRef) {
+    if (level === 'l3' && !noRef && lean) {
+      if (medianRank === null || medianRank > leanRule.maxMedianRank) {
+        rankOk = false;
+        reasons.push(`median rank ${medianRank} (lean glyph needs ≤ ${leanRule.maxMedianRank})`);
+      }
+    } else if (level === 'l3' && !noRef) {
       if (medianRank !== 1) {
         rankOk = false;
         reasons.push(`median rank ${medianRank} (needs 1)`);
@@ -218,6 +234,8 @@ export function decide(icon: string, js: readonly Judgement[], opts: DecideOptio
     minCategory: r2(minCategory),
     score,
     noReference: noRef,
+    lean,
+    counted,
     bar,
     reasons,
     disagreement,

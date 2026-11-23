@@ -180,6 +180,53 @@ describe('pass rule', () => {
   });
 });
 
+describe('lean-glyph pass rule', () => {
+  const lean = { level: 'l3' as const, lean: true };
+  // Signature and distinctiveness are deliberately low: they must not count.
+  const spare = (v: number): Scores => ({ ...all(v), signature: 3, distinctiveness: 4 });
+
+  it('passes at median rank 2 with legibility, craft and consistency ≥ 8.5', () => {
+    const r = decide('home', [j('a', 2, spare(8.5)), j('b', 2, spare(9)), j('c', 3, spare(9))], lean);
+    expect(r.status).toBe('pass');
+    expect(r.lean).toBe(true);
+    expect(r.counted).toEqual(['legibility16', 'craft', 'consistency']);
+    expect(r.firsts).toBe(0);
+  });
+
+  it('fails at median rank 3', () => {
+    const r = decide('home', [j('a', 3, spare(9)), j('b', 3, spare(9)), j('c', 1, spare(9))], lean);
+    expect(r.status).toBe('fail');
+    expect(r.reasons.join()).toMatch(/median rank 3 \(lean glyph needs ≤ 2\)/);
+  });
+
+  it('needs 8.5, not 8, on the counted categories', () => {
+    const r = decide('home', [j('a', 1, { ...spare(9), craft: 8.4 }), j('b', 1, { ...spare(9), craft: 8.4 }), j('c', 1, spare(9))], lean);
+    expect(r.status).toBe('fail');
+    expect(r.bar).toBe(8.5);
+    expect(r.reasons.join()).toMatch(/craft 8.4/);
+  });
+
+  it('scores the mean of the counted categories only', () => {
+    const r = decide('home', [j('a', 1, { ...spare(9), craft: 8.7 }), j('b', 1, { ...spare(9), craft: 8.7 }), j('c', 1, spare(9))], lean);
+    expect(r.score).toBe(8.9);
+    expect(r.minCategory).toBe(8.7);
+  });
+
+  it('the same verdicts fail a standard icon', () => {
+    expect(decide('home', [j('a', 2, spare(9)), j('b', 2, spare(9)), j('c', 1, spare(9))], { level: 'l3' }).status).toBe('fail');
+  });
+
+  it('without references the rank rule is skipped', () => {
+    expect(decide('home', [j('a', null, spare(8.5)), j('b', null, spare(8.5)), j('c', null, spare(8.5))], { ...lean, noReference: true }).status).toBe('pass');
+  });
+
+  it('L2 gate for lean glyphs: the three counted categories at 8.5', () => {
+    const l2 = (s: Scores): Judgement => ({ ...j('opus', null, s), level: 'l2' });
+    expect(decide('home', [l2(spare(8.5))], { level: 'l2', lean: true }).status).toBe('l2-pass');
+    expect(decide('home', [l2({ ...spare(9), legibility16: 8.2 })], { level: 'l2', lean: true }).status).toBe('fail');
+  });
+});
+
 describe('feedback merge', () => {
   const parts = ['roof', 'body', 'door'];
   const fb = (part: string, issue: string, fix: string) => ({ part, issue, fix });

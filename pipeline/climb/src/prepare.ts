@@ -1,7 +1,7 @@
-import { existsSync, rmSync } from 'node:fs';
+import { existsSync, readFileSync, rmSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { renderPng, renderSheetPng, repoRoot, sheetSvg, themes, type SheetColumn } from '@castalia/render';
-import type { IconDefinition } from '@castalia/dsl';
+import type { IconDefinition, Tier } from '@castalia/dsl';
 import { L2_PER_SHEET, OURS, SIZES } from './config.js';
 import { compileUi, inkDensity, loadGolden, loadOne, partNames, pickNeighbours, resolveIconFiles, type Neighbour } from './icons.js';
 import type { ArenaKey, L2Manifest, L3Key, Level } from './judging.js';
@@ -27,6 +27,8 @@ export interface RoundMeta {
   readonly icons: readonly string[];
   readonly files: Readonly<Record<string, string>>;
   readonly parts: Readonly<Record<string, readonly string[]>>;
+  /** Each icon's detail tier from its construction (`lean` changes the pass rule). Older rounds lack it. */
+  readonly tiers?: Readonly<Record<string, Tier>>;
   readonly goldenSource: string;
   readonly references: Readonly<Record<string, { noReference: boolean; equivalent: string | null; sources: Record<string, string> }>>;
   readonly levels: readonly Level[];
@@ -49,6 +51,23 @@ export function defaultRound(batch: string, level: Level): number {
 }
 
 const rel = (f: string): string => relative(repoRoot(), f);
+
+/**
+ * An icon's tier as recorded at prepare time; for rounds prepared before tiers were recorded, read
+ * `tier: '…'` from the construction file. Unknown → `standard`.
+ */
+export function tierOf(meta: Pick<RoundMeta, 'tiers' | 'files'>, id: string): Tier {
+  const known = meta.tiers?.[id];
+  if (known) return known;
+  const file = meta.files[id];
+  if (!file) return 'standard';
+  try {
+    const m = /\btier:\s*['"](lean|standard|rich)['"]/.exec(readFileSync(join(repoRoot(), file), 'utf8'));
+    return (m?.[1] as Tier | undefined) ?? 'standard';
+  } catch {
+    return 'standard';
+  }
+}
 
 export interface Evaluation {
   readonly ids: string[];
@@ -148,6 +167,7 @@ export async function prepare(o: PrepareOptions): Promise<PrepareResult> {
     icons: ids,
     files: batch.files,
     parts,
+    tiers: Object.fromEntries(loaded.map((l) => [l.def.id, l.def.tier] as const)),
     goldenSource,
     references: Object.fromEntries(
       [...refs].map(([id, r]) => [id, { noReference: r.fetched.length === 0, equivalent: r.plan.equivalent, sources: Object.fromEntries(r.fetched.map((f) => [f.lib.id, `${f.lib.pkg}@${f.lib.version}/${f.lib.file(f.name)}`])) }]),

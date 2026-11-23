@@ -1,10 +1,10 @@
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { categories, categoryLabels, passRule, plateauRule, type Scores } from './config.js';
+import { categories, categoryLabels, leanRule, passRule, plateauRule, type Category, type Scores } from './config.js';
 import { loadJudgements } from './ingest.js';
 import { decide, detectPlateau, mergeFeedback, type IconScore, type Judgement, type L2Manifest, type L3Key, type Level, type MergedFeedback } from './judging.js';
 import type { L1Result } from './l1.js';
-import type { RoundMeta } from './prepare.js';
+import { tierOf, type RoundMeta } from './prepare.js';
 import { readJson, readJsonIf, roundDir, rounds, write, writeJson } from './runs.js';
 
 export interface RoundIcon {
@@ -86,7 +86,13 @@ export function score(o: ScoreOptions): { score: RoundScore; feedback: MergedFee
     const ref = meta.references[id];
     const arena = key?.arenas[id];
     const result = judged.includes(id)
-      ? decide(id, js, { level, expectedJudges: expected, noReference: arena?.noReference ?? false, equivalent: !!arena?.equivalent })
+      ? decide(id, js, {
+          level,
+          expectedJudges: expected,
+          noReference: arena?.noReference ?? false,
+          equivalent: !!arena?.equivalent,
+          lean: tierOf(meta, id) === 'lean',
+        })
       : null;
     const s = result && result.status !== 'pending' ? result.score : null;
     const prevScore = prev?.icons.find((i) => i.icon === id)?.score ?? null;
@@ -136,8 +142,9 @@ export function score(o: ScoreOptions): { score: RoundScore; feedback: MergedFee
   return { score: rs, feedback, report, reportFile: join(out, 'report.md'), briefs };
 }
 
-function scoresRow(s: Scores | undefined): string {
-  return categories.map((c) => fmt(s?.[c])).join(' | ');
+/** Category medians; categories that do not count for this icon (lean glyphs) show as "–". */
+function scoresRow(s: Scores | undefined, counted: readonly Category[] = categories): string {
+  return categories.map((c) => (counted.includes(c) ? fmt(s?.[c]) : '–')).join(' | ');
 }
 
 export function renderReport(rs: RoundScore, feedback: readonly MergedFeedback[], js: readonly Judgement[]): string {
@@ -151,6 +158,11 @@ export function renderReport(rs: RoundScore, feedback: readonly MergedFeedback[]
     rs.level === 'l3'
       ? `Pass rule: median rank 1 across ${passRule.judges} judges AND ≥2/3 rank ours first AND every category median ≥ ${passRule.bar} (no-reference or closest-equivalent concepts: ≥ ${passRule.noReferenceBar}).`
       : `L2 gate: every category ≥ ${passRule.bar} from the fast judge.`,
+    '',
+    rs.level === 'l3'
+      ? `Lean glyphs: signature and distinctiveness do not count; median rank ≤ ${leanRule.maxMedianRank} AND ${leanRule.counted.join(', ')} medians ≥ ${leanRule.bar}.`
+      : `Lean glyphs: ${leanRule.counted.join(', ')} ≥ ${leanRule.bar}; signature and distinctiveness do not count.`,
+    `Lean glyphs in this round: ${rs.icons.filter((i) => i.result?.lean).map((i) => i.icon).join(', ') || 'none'}.`,
     '',
     '## Flags for the user',
     '',
@@ -170,7 +182,7 @@ export function renderReport(rs: RoundScore, feedback: readonly MergedFeedback[]
       ...(i.equivalent ? [`refs via ${i.equivalent}`] : []),
     ].join('; ');
     out.push(
-      `| ${i.icon} | ${i.status} | ${r?.medianRank ?? '–'}${r && r.entrants > 1 ? `/${r.entrants}` : ''} | ${r && rs.level === 'l3' ? `${r.firsts}/${r.judges.length}` : '–'} | ${scoresRow(r?.categories)} | ${fmt(i.score, 2)} | ${sign(i.delta)} | ${notes} |`,
+      `| ${i.icon}${r?.lean ? ' (lean)' : ''} | ${i.status} | ${r?.medianRank ?? '–'}${r && r.entrants > 1 ? `/${r.entrants}` : ''} | ${r && rs.level === 'l3' ? `${r.firsts}/${r.judges.length}` : '–'} | ${scoresRow(r?.categories, r?.counted)} | ${fmt(i.score, 2)} | ${sign(i.delta)} | ${notes} |`,
     );
   }
 
@@ -218,6 +230,7 @@ export function renderReport(rs: RoundScore, feedback: readonly MergedFeedback[]
 }
 
 export const RULE_REMINDERS = `- Signature \`corner-tr\`: containers get exactly one sharp, mitred corner at the top-right; all other container corners use \`r.outer\`. A feature that needs that corner (dog-ear, bookmark notch, folder tab, chat tail, roof apex) wins: mark it with \`container(shape, { keep: [...] })\` and nothing else gets sharpened. Never add a second sharp corner.
+- Icons without a container: the compiler squares the stroke terminal, or mitres the joint, furthest toward the top-right (max x − y; ties within 0.5 go to the top-most). Do not draw it yourself. Steer it with the element option \`signature: p(x, y)\` (nearest terminal or joint on that element, e.g. an arrowhead tip), \`'here'\`, or \`'none'\` (a whole part: \`part(..., { signature: 'none' })\`). Squared ends and mitre tips count for the live area.
 - Only rulebook numbers through \`ctx\`: stroke via \`ctx.stroke\`/\`ctx.hw\`, radii only \`r.outer\` / \`r.inner\` / \`r.detail\`, coordinates via \`p(x, y)\` / \`s(n)\` (they scale to Display).
 - UI live area 2..22: ink must stay inside, so centrelines sit at least \`hw\` inside (2.875..21.125). Mitre tips count.
 - Min parallel ink gap 1.5 (UI). Two strokes closer than that merge at 16px.
@@ -237,7 +250,10 @@ export function renderBrief(rs: RoundScore, i: RoundIcon, feedback: readonly Mer
   ];
   if (r) {
     out.push('## Scores (median across judges)', '', `| ${categories.map((c) => categoryLabels[c]).join(' | ')} | median rank |`, `| ${categories.map(() => '---').join(' | ')} | --- |`);
-    out.push(`| ${scoresRow(r.categories)} | ${r.medianRank ?? '–'} |`, '', `Pass bar: every category ≥ ${r.bar}${rs.level === 'l3' && !r.noReference ? ', median rank 1, ≥2/3 judges rank it first' : ''}.`, '');
+    const bar = r.lean
+      ? `Lean glyph: ${r.counted.join(', ')} ≥ ${r.bar}${rs.level === 'l3' && !r.noReference ? `, median rank ≤ ${leanRule.maxMedianRank}` : ''}; signature and distinctiveness do not count.`
+      : `Pass bar: every category ≥ ${r.bar}${rs.level === 'l3' && !r.noReference ? ', median rank 1, ≥2/3 judges rank it first' : ''}.`;
+    out.push(`| ${scoresRow(r.categories, r.counted)} | ${r.medianRank ?? '–'} |`, '', bar, '');
   }
   if (i.l1) {
     out.push('## L1 issues', '');

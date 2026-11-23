@@ -72,10 +72,11 @@ For each icon, at L3 with 3 expected judges (`--judges N` to change):
 - **every category median across judges ≥ 8**. The categories are `legibility16`, `craft`, `consistency`, `signature` and `distinctiveness`.
 - **No reference** (no arena library maps the concept; `noReference` in key.json): rank is ignored and every category median must be ≥ 8.5.
 - **Closest equivalent** (references come from `concept-aliases.json` `equivalents`): the rank rule and ≥ 8.5 both apply. `renames` (e.g. `chat` → `message-square`) are the same concept and use the normal bar.
+- **Lean glyphs** (`tier: 'lean'` in the construction: x, plus, minus, check, chevron, arrows, menu, dots, play, pause and the like): `signature` and `distinctiveness` do not count. They pass with **median rank ≤ 2** (no firsts requirement) and **`legibility16`, `craft` and `consistency` medians ≥ 8.5**. Without references the rank part is skipped. The L2 gate for them is the same three categories at 8.5. `prepare` records each icon's tier in `meta.json`; rounds prepared earlier read `tier:` from the construction file. The report marks them `(lean)`, lists them, and shows `–` for the two uncounted categories.
 - **Fewer verdicts than expected:** the status is `pending`, never pass.
-- The batch passes when every icon passes. An icon that fails L1 counts as not passing.
+- The batch passes when every icon passes. An icon that fails L1 counts as not passing. The near-copy L1 rule is the same for every tier.
 
-`score` = the mean of the category medians. The report shows it with Δ against the same level in the previous round.
+`score` = the mean of the category medians (for lean glyphs, of the three counted ones). The report shows it with Δ against the same level in the previous round.
 
 ## Plateau
 

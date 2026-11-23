@@ -9,9 +9,10 @@ import { ingest } from './ingest.js';
 import type { L3Key } from './judging.js';
 import { assessL1, nearCopyBar } from './l1.js';
 import { diffPng } from './pixels.js';
-import type { RoundMeta } from './prepare.js';
+import { tierOf, type RoundMeta } from './prepare.js';
 import { roundDir, writeJson, write } from './runs.js';
-import { loadRoundScore, score } from './score.js';
+import { loadRoundScore, renderReport, score, type RoundScore } from './score.js';
+import { decide } from './judging.js';
 
 const all = (n: number): Scores => ({ legibility16: n, craft: n, consistency: n, signature: n, distinctiveness: n });
 const square = (x: number): string => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><rect x="${x}" y="4" width="10" height="16" fill="currentColor"/></svg>`;
@@ -170,5 +171,30 @@ describe('pixel diff', () => {
     const d = diffPng(square(4), square(8));
     expect(d.changed).toBeGreaterThan(0);
     expect(d.png.subarray(1, 4).toString()).toBe('PNG');
+  });
+});
+
+describe('lean glyphs in the round', () => {
+  it('tierOf: the recorded tier wins; older rounds read tier from the construction', () => {
+    expect(tierOf({ tiers: { x: 'rich' }, files: { x: 'icons/x.ts' } }, 'x')).toBe('rich');
+    expect(tierOf({ files: { x: 'icons/x.ts' } }, 'x')).toBe('lean');
+    expect(tierOf({ files: { home: 'icons/home.ts' } }, 'home')).toBe('standard');
+    expect(tierOf({ files: {} }, 'gone')).toBe('standard');
+  });
+
+  it('the report states the lean rule, lists lean icons and blanks their uncounted categories', () => {
+    const js = ['a', 'b', 'c'].map((judge) => ({
+      icon: 'x', level: 'l3' as const, judge, rank: 2, entrants: 4, scores: { ...all(9), signature: 3 }, feedback: [], competitors: [],
+    }));
+    const result = decide('x', js as never, { level: 'l3', lean: true });
+    expect(result.status).toBe('pass');
+    const rs: RoundScore = {
+      batch: B, round: 9, level: 'l3', judges: ['a', 'b', 'c'], batchPasses: true, flags: [],
+      icons: [{ icon: 'x', file: 'icons/x.ts', l1: null, result, status: result.status, score: result.score, prevScore: null, delta: null, plateau: false, equivalent: null }],
+    };
+    const md = renderReport(rs, [], js as never);
+    expect(md).toContain('Lean glyphs: signature and distinctiveness do not count; median rank ≤ 2');
+    expect(md).toContain('Lean glyphs in this round: x.');
+    expect(md).toMatch(/\| x \(lean\) \| pass \| 2\/4 \| 0\/3 \| 9\.0 \| 9\.0 \| 9\.0 \| – \| – \| 9\.00/);
   });
 });
