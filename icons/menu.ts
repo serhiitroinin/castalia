@@ -5,6 +5,7 @@ import { fadeOut } from './_motion.ts';
 export default defineIcon({
   id: 'menu',
   tier: 'lean',
+  glyph: true,
   tags: ['hamburger', 'navigation', 'list', 'sidebar', 'more'],
   category: 'navigation',
   parts: ({ p }) => ({

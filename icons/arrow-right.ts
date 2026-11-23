@@ -5,6 +5,7 @@ import { nudge } from './_motion.ts';
 export default defineIcon({
   id: 'arrow-right',
   tier: 'lean',
+  glyph: true,
   tags: ['next', 'forward', 'go', 'continue', 'direction'],
   category: 'navigation',
   parts: ({ p }) => ({

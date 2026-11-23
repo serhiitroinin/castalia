@@ -5,6 +5,7 @@ import { pop } from './_motion.ts';
 export default defineIcon({
   id: 'play',
   tier: 'lean',
+  glyph: true,
   tags: ['start', 'run', 'media', 'video', 'resume'],
   category: 'media',
   solid: true,

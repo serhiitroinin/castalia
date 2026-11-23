@@ -8,6 +8,7 @@ import { turn } from './_motion.ts';
 export default defineIcon({
   id: 'plus',
   tier: 'lean',
+  glyph: true,
   tags: ['add', 'new', 'create', 'more', 'increase'],
   category: 'actions',
   parts: ({ p }) => ({

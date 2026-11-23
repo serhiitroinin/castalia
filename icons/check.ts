@@ -5,6 +5,7 @@ import { drawOn } from './_motion.ts';
 export default defineIcon({
   id: 'check',
   tier: 'lean',
+  glyph: true,
   tags: ['done', 'ok', 'confirm', 'success', 'tick', 'complete'],
   category: 'actions',
   parts: ({ p }) => ({

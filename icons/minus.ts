@@ -5,6 +5,7 @@ import { pop } from './_motion.ts';
 export default defineIcon({
   id: 'minus',
   tier: 'lean',
+  glyph: true,
   tags: ['remove', 'subtract', 'decrease', 'less', 'collapse'],
   category: 'actions',
   parts: ({ p }) => ({

@@ -5,6 +5,7 @@ import { turn } from './_motion.ts';
 export default defineIcon({
   id: 'x',
   tier: 'lean',
+  glyph: true,
   tags: ['close', 'cancel', 'dismiss', 'remove', 'times'],
   category: 'actions',
   parts: ({ p }) => ({

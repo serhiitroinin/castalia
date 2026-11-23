@@ -5,6 +5,7 @@ import { pulse } from './_motion.ts';
 export default defineIcon({
   id: 'dots',
   tier: 'lean',
+  glyph: true,
   tags: ['more', 'ellipsis', 'options', 'overflow', 'menu'],
   category: 'actions',
   parts: ({ p, s }) => ({
