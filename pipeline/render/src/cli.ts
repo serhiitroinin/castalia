@@ -14,7 +14,7 @@ import { referenceColumn } from './sheet.js';
 const USAGE = `castalia-render <command> [options]
 
 commands
-  build      compile icons to build/<target>/<signature>/ and lint
+  build      compile icons to build/{ui,ui-solid,display,motion}/ and lint
   render     contact sheet + per-icon PNGs + 16px metrics
   variants   samples × all signatures → .out/samples-variants.png
   dev        build + variants, then rebuild on every icon edit

@@ -13,9 +13,9 @@ const write = (file: string, data: string | Buffer): void => {
   writeFileSync(file, data);
 };
 
-/** Compile every icon × target × signature into `buildDir`, and lint. */
+/** Compile every icon × target (locked signature) into `buildDir`, and lint. */
 export function buildIcons(icons: readonly LoadedIcon[], buildDir: string): { files: number; issues: Issue[] } {
-  for (const t of ['ui', 'ui-solid', 'display']) rmSync(join(buildDir, t), { recursive: true, force: true });
+  for (const t of ['ui', 'ui-solid', 'display', 'motion']) rmSync(join(buildDir, t), { recursive: true, force: true });
   let files = 0;
   const issues: Issue[] = [];
   for (const { def } of icons) {

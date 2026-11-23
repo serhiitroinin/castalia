@@ -1,4 +1,4 @@
-import { signatureVariants, type SignatureVariant } from '@castalia/rulebook';
+import { signature as selected, type SignatureVariant } from '@castalia/rulebook';
 import type { IconDefinition } from '@castalia/dsl';
 import { compileTarget, targetsFor, type CompiledIcon } from '@castalia/compiler';
 import { naming, rules, type Issue } from './rules.js';
@@ -12,10 +12,11 @@ export function lintCompiled(c: CompiledIcon): Issue[] {
 }
 
 /**
- * Lint an icon definition: naming once, then every target × signature.
+ * Lint an icon definition: naming once, then every target in the locked signature
+ * (pass more signatures to lint bake-off variants too).
  * Construction errors (thrown by the DSL/compiler) are reported as `parts` issues.
  */
-export function lintIcon(def: IconDefinition, signatures: readonly SignatureVariant[] = signatureVariants): Issue[] {
+export function lintIcon(def: IconDefinition, signatures: readonly SignatureVariant[] = [selected.selected]): Issue[] {
   const issues: Issue[] = [...naming(def.id)];
   for (const target of targetsFor(def)) {
     for (const sig of signatures) {

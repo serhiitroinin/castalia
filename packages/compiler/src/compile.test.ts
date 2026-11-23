@@ -140,14 +140,25 @@ describe('signature passes', () => {
   });
 });
 
+describe('defaults', () => {
+  it('compiles with the locked corner-tr signature unless told otherwise', () => {
+    expect(compileIcon(samples.mail).signature).toBe('corner-tr');
+    expect(compileTarget(samples.mail, 'ui').svg).toBe(compileTarget(samples.mail, 'ui', 'corner-tr').svg);
+  });
+});
+
 describe('emit', () => {
-  it('writes svg per target × signature plus motion json for animated outline targets', () => {
-    const files = emitIcon(samples.bell).map((f) => f.path);
-    expect(files).toContain('ui/corner/bell.svg');
-    expect(files).toContain('ui-solid/gaps/bell.svg');
-    expect(files).toContain('display/hybrid/bell.motion.json');
-    expect(files).not.toContain('ui-solid/gaps/bell.motion.json');
-    const motion = JSON.parse(emitIcon(samples.trash).find((f) => f.path === 'ui/control/trash.motion.json')!.contents);
+  it('writes canonical corner-tr svg per target plus motion json for animated icons', () => {
+    const files = emitIcon(samples.bell).map((f) => f.path).sort();
+    expect(files).toEqual([
+      'display/bell.svg',
+      'motion/bell.display.motion.json',
+      'motion/bell.motion.json',
+      'ui-solid/bell.svg',
+      'ui/bell.svg',
+    ]);
+    expect(emitIcon(samples.bell).find((f) => f.path === 'ui/bell.svg')!.compiled!.signature).toBe('corner-tr');
+    const motion = JSON.parse(emitIcon(samples.trash).find((f) => f.path === 'motion/trash.motion.json')!.contents);
     expect(motion.parts.lid.origin).toEqual([3.5, 6.5]);
     expect(motion.recipes[0].trigger).toBe('hover');
   });

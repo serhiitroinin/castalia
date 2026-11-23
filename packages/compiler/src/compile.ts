@@ -1,4 +1,4 @@
-import type { GridTokens, SignatureVariant } from '@castalia/rulebook';
+import { signature as selectedSignature, type GridTokens, type SignatureVariant } from '@castalia/rulebook';
 import {
   elementGeometry,
   geometry as G,
@@ -114,7 +114,7 @@ function partOrigin(els: readonly WorkElement[], explicit: Vec | undefined): Vec
 export function compileIcon(def: IconDefinition, options: CompileOptions = {}): CompiledIcon {
   const size = options.size ?? 'ui';
   const variant = options.variant ?? 'outline';
-  const signature: SignatureVariant = options.signature ?? 'control';
+  const signature: SignatureVariant = options.signature ?? selectedSignature.selected;
   const sigPass = signaturePasses[signature];
   if (!sigPass) throw new Error(`unknown signature "${signature}"`);
 

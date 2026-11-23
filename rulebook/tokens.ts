@@ -256,7 +256,8 @@ export const motionCharacters = {
 export type MotionCharacter = keyof typeof motionCharacters;
 
 // ---------------------------------------------------------------------------
-// Signature selection (placeholder until the Phase 2 bake-off picks a winner).
+// Signature selection: rulebook v1 locks `corner-tr` (see docs/decisions.md).
+// The other variants stay compilable for the bake-off history page only.
 // ---------------------------------------------------------------------------
 
 export const signatureVariants: readonly SignatureVariant[] = [
@@ -268,7 +269,6 @@ export const signatureVariants: readonly SignatureVariant[] = [
   'hybrid-tr',
 ];
 
-export const signature: { selected: SignatureVariant | null } = {
-  // TODO(phase-2): set to the bake-off winner.
-  selected: null,
+export const signature: { readonly selected: SignatureVariant } = {
+  selected: 'corner-tr',
 };
