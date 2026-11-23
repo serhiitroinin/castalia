@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.next/
+.turbo/
+.vercel/
+*.log
+.DS_Store
+# research downloads and render scratch (regenerable, large)
+.cache/
+pipeline/research/.downloads/
+pipeline/render/.out/
+pipeline/climb/.runs/

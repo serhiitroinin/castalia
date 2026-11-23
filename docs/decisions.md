@@ -1,0 +1,74 @@
+# Castalia — decisions log
+
+Captured during the planning interview on 2026-11-23. Each line is a settled decision unless marked OPEN.
+
+## Scope
+- Core: product UI + mobile apps, ~1,200 concepts.
+- Brands pack: faithful single-colour marks, normalised to the grid only (no restyling). Separate package.
+- Domain packs (in order): AI, Developer/infra, Health, Maps, E-commerce, Media, Coffee. ~600–800 icons.
+- Total ≈ 2,000 base concepts (+ brands).
+
+## Variants
+- UI outline: every icon. viewBox 24, padding 2, live area 20, keylines (circle Ø20, square 18, rects 16×20 / 20×16).
+- UI stroke 1.75, kept as editable stroke (not outlined). Used 16–36px.
+- UI solid: only where an active/selected state makes sense (~350). UI size only in v1.
+- Display: every icon gets a full master. viewBox 48, padding 4, live area 40, main stroke 2.5, hairline 1.25. Used from ~40px up. Radii scale ~1.6× (optical), not 2×.
+- No duotone in v1.
+
+## Style
+- Four layers: Precision (always) · Signature (always, rule-based) · Character (library-wide, uniform) · Detail (variable by tier: lean / standard / rich, explicit detail budget).
+- Hairline detail (former direction F) = Display/rich-tier tool. Dot accent (former D) = solid/active + status indicators.
+- Signature bake-off: run all 4 — C signature corner, B breathing gaps, C+B hybrid, A control. User picks from side-by-side gallery.
+
+## Authoring
+- Source of truth: TypeScript construction DSL (rulebook primitives → compiler → SVG). Rules enforced by compiler/linter.
+- Deliverable: plain standalone SVG, `currentColor`, editable `stroke-width`.
+
+## Hill-climbing
+- Model B: user calibrates (bake-off winner + ~50-icon golden set approval), machines scale.
+- Loop: generate → lint hard rules → render (16/24/48, light/dark, beside golden neighbours + Lucide/Phosphor/Tabler) → multi-provider council judges (16px legibility, golden-set consistency, signature, craft, distinctiveness) → keep best, mutate → stop on plateau/threshold → flag disagreements/low plateaus to user.
+
+## Batches, judging & pass criterion
+- Work in batches (~24 concepts, ~1 category). Loop until the batch passes:
+  - L1 lint + pixel metrics (16px collisions, min gaps, ink density vs golden neighbours, optical centre, perceptual similarity to references → too-close fails). Every candidate.
+  - L2 fast judge = Claude Opus 5.5 on the Secondary Claude instance, blind contact sheets (16 icons/sheet beside golden neighbours), council rubric. Every round. Watch for Opus-taste drift (≥2/3 rule guards it).
+- Compute: subscriptions only, $0 API through Phase 3; revisit capped AI Gateway fallback if Phase 4 throughput is too slow.
+  - L3 council: Claude Opus 5.5 · Codex (GPT) · Muse Wonder Full 1.0 (high effort). Blind arena per icon: ours vs same concept from Lucide, Phosphor, Tabler, Material Symbols, Iconoir (each at its own best default weight), shuffled A–F, 16/24/48px, light/dark.
+- Icon passes: median rank #1 across the 3 judges AND ≥2 of 3 rank it first AND no rubric category < 8/10 (16px legibility, craft, golden-set consistency, signature, distinctiveness). No-reference concepts: closest equivalent + absolute bar ≥ 8.5 all categories.
+- Batch passes when every icon passes.
+- Fast-iteration infra (Phase 1): watch-mode rebuild+render of a batch < ~2s; judge feedback as `{icon, part, issue, fix}` tied to DSL named parts; feedback merged/deduped and weighted by judge agreement; per-round render history + diffs on review site; plateau detection → flag to user.
+
+## Research & list
+- Harvest metadata from ~11 libraries (Lucide, Tabler, Phosphor, Heroicons, Material Symbols, Iconoir, Remix, Radix, Bootstrap, Fluent, Hugeicons free), merge into concepts.
+- Tiers: (1) user's actual usage — ~486 distinct Lucide icons across 32 projects in ~/src; (2) consensus ≥5/11 libs; (3) 3–4/11 reviewed individually; (4) domain sources for packs; (5) gaps no library covers (esp. AI/dev).
+- Each concept: name, tags, category, tier, solid y/n, motion kind, source, reference renders.
+
+## Naming
+- Own names from scratch, no Lucide compatibility/aliases (internal mapping kept for research only).
+- kebab-case, object-first; closed modifier vocabulary (-plus -minus -x -check -alert -off -lock -search -edit -share -sync -up/-down/-left/-right); no numbers; pack prefix only on clash; components `XxxIcon`; search tags per icon.
+
+## Animation
+- All four kinds: micro-interactions, state transitions (morph pairs), status loops, draw-on reveal. ~150–250 icons animate, only where meaningful.
+- SVG ships with semantic parts (`data-part`, `data-origin`); consistent path direction; explicit morph pairs.
+- Per-icon `*.motion.json` spec (environment-agnostic), using shared motion tokens from the rulebook.
+- `ANIMATING.md` + installable agent skill: read spec → detect environment → map → reduced-motion → verify.
+- Ready-made generators: CSS keyframes, Motion (React), Reanimated (RN/Expo). SwiftUI + Lottie via spec + mapping table, generators later.
+
+## Brands
+- Official press-kit mark, single colour, normalised to 24 grid + padding only. Metadata: official colour + guideline URL. L1 + light visual check only (no arena).
+- Model mark when an official one exists, otherwise the lab mark.
+- AI providers & tools (~25): Anthropic, Claude, OpenAI, Gemini, Mistral, Meta AI, xAI/Grok, DeepSeek, Perplexity, Hugging Face, Cursor, v0, Ollama, **Muse**, **Grok** …
+- Open-weight labs & models (~35): Meta Llama, Mistral/Mixtral, Qwen (Alibaba), DeepSeek, Gemma (Google), Phi (Microsoft), Nemotron (NVIDIA), gpt-oss (OpenAI), Grok open weights, Kimi (Moonshot), GLM (Zhipu/Z.ai), MiniMax, Yi (01.AI), Baichuan, StepFun, Hunyuan (Tencent), ERNIE (Baidu), Granite (IBM), Falcon (TII), OLMo (AI2), Command (Cohere), Hermes (Nous Research), Exaone (LG), Liquid AI, Arctic (Snowflake), DBRX (Databricks), Stability AI, Black Forest Labs / FLUX …
+- Social & communication (~25), Dev & infra (~35), Sign-in & platforms (~35) incl. **Garmin**, **Fellow**, Strava.
+
+## Distribution & visibility
+- GitHub repo (DSL, compiler, rulebook, pipeline, built SVGs), crafted website (search + copy SVG/JSX, doubles as review tool), npm package, shadcn-style `add` CLI.
+- Start private (D); MIT-ready structure so going public is a switch. Pipeline/rulebook may stay private even if icons go public.
+
+## Phases (assumed — confirm)
+0 Research → 1 Foundation (DSL, compiler, linter, render harness, named parts, review site) → 2 Bake-off (signature + ~10-icon motion bake-off) → 3 Rulebook v1 + golden set → 4a user's ~486 icons (+ `add` CLI) → 4b rest of core → 4c packs → 4d brands → 5 distribution polish.
+
+## OPEN
+- ~~Library name~~ → **Castalia** (Hesse, The Glass Bead Game). npm `castalia` free as of 2026-11-23.
+- ~~Tech stack~~ → pnpm + Turborepo TS monorepo (rulebook, packages/{dsl,compiler,lint,motion,castalia,cli}, icons/, pipeline/{research,render,climb}, build/ committed, apps/site Next.js on Vercel behind Deployment Protection). Rendering via resvg.
+- ~~Brands list scope~~ → ~155 brands, see Brands section.
