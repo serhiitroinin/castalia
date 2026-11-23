@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="face" data-origin="12 12">
+<circle cx="12" cy="12" r="9.125"/>
+</g>
+<g data-part="minute" data-origin="12 12">
+<path d="M12 6.5L12 12"/>
+</g>
+<g data-part="hour" data-origin="12 12">
+<path d="M12 12L15.25 13.875"/>
+</g>
+</svg>

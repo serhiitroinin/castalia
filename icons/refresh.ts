@@ -1,0 +1,22 @@
+import { arc, defineIcon, part, polyline } from '@castalia/dsl';
+
+/**
+ * Refresh: a 315° clockwise arc ending top-right in an L head. At 45° the head's
+ * arms are axis-aligned, so they stay crisp at 16px. Loops while loading.
+ */
+export default defineIcon({
+  id: 'refresh',
+  tier: 'lean',
+  tags: ['reload', 'sync', 'update', 'retry', 'rotate'],
+  category: 'actions',
+  parts: ({ p, s }) => {
+    const R = 5.25 * Math.SQRT2;
+    const ex = 12 + R * Math.SQRT1_2;
+    const ey = 12 - R * Math.SQRT1_2;
+    return {
+      loop: part([arc(p(12, 12), s(R), 0, 315), polyline([p(ex, ey - 3), p(ex, ey), p(ex - 3, ey)])], {
+        origin: p(12, 12),
+      }),
+    };
+  },
+});

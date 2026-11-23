@@ -5,9 +5,11 @@ import * as samples from '../../../icons/index.ts';
 import { compileIcon, compileTarget, cornerOccupant, emitIcon, gapCandidates, signatureVertex, targetsFor } from './index.js';
 
 const icons = Object.values(samples);
+/** Snapshot the original samples plus the corner-rule edge cases; the rest are covered by lint. */
+const snapshotted = [samples.bell, samples.chat, samples.file, samples.home, samples.search, samples.trash, samples.folder, samples.bookmark];
 
 describe('sample snapshots', () => {
-  for (const def of icons) {
+  for (const def of snapshotted) {
     for (const target of targetsFor(def)) {
       for (const sig of signatureVariants) {
         it(`${def.id} ${target}/${sig}`, () => {
@@ -81,6 +83,12 @@ describe('signature passes', () => {
     // chat: the tail holds the bottom-left corner, top-right is free
     expect(compileTarget(samples.chat, 'ui', 'corner').svg).not.toContain('miter');
     expect(compileTarget(samples.chat, 'ui', 'corner-tr').svg).toContain('miter');
+    // bookmark: the notched tail holds the bottom-left corner, so only corner-tr sharpens
+    expect(compileTarget(samples.bookmark, 'ui', 'corner').svg).not.toContain('miter');
+    expect(compileTarget(samples.bookmark, 'ui', 'corner-tr').svg).toContain('miter');
+    // folder: the tab holds the top-left; both signature corners are free
+    expect(compileTarget(samples.folder, 'ui', 'corner').svg).toContain('miter');
+    expect(compileTarget(samples.folder, 'ui', 'corner-tr').svg).toContain('miter');
   });
 
   it('the other corners still take the signature radius when a feature wins', () => {

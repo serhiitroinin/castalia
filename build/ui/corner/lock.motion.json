@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "icon": "lock",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "shackle": {
+      "origin": [
+        8.25,
+        11.25
+      ],
+      "pathLength": 19.281
+    },
+    "body": {
+      "origin": [
+        12,
+        15.75
+      ],
+      "pathLength": 43.137
+    }
+  },
+  "recipes": [
+    {
+      "name": "unlock",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "shackle",
+          "property": "translate",
+          "duration": "sm",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": [
+                0,
+                0
+              ]
+            },
+            {
+              "at": 1,
+              "value": [
+                0,
+                -1
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "morphs": [
+    {
+      "to": "lock-open",
+      "parts": [
+        {
+          "from": "shackle",
+          "to": "shackle"
+        },
+        {
+          "from": "body",
+          "to": "body"
+        }
+      ]
+    }
+  ]
+}
