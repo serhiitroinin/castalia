@@ -1,6 +1,6 @@
 import { signature, type SignatureVariant } from '@castalia/rulebook';
 
-/** The signature every climb round compiles with: the locked house style (chamfer + leaf, 2026-11-24). */
+/** The signature every climb round compiles with: the locked house style (the tuned chamfer, 2026-11-24). */
 export const SIGNATURE: SignatureVariant = signature.selected;
 
 /** Rubric categories, in report order. Keys are what judges write in verdict JSON. */
@@ -54,9 +54,10 @@ export const plateauRule = { rounds: 3, threshold: 0.25 } as const;
 /**
  * First round judged under the current house style, per batch. Earlier rounds were judged on a different
  * library-wide character, so they are left out of deltas and plateau detection (docs/decisions.md,
- * 2026-11-24: chamfer + leaf locked after golden round 5).
+ * 2026-11-24: chamfer + leaf locked after golden round 5, then the chamfer tuned after golden round 6;
+ * round 7 is the first round under the tuned style).
  */
-export const styleEpoch: Readonly<Record<string, number>> = { golden: 6 };
+export const styleEpoch: Readonly<Record<string, number>> = { golden: 7 };
 
 /** L1 thresholds. `fail` excludes the icon from judging; `warn` goes into the brief. */
 export const l1Rules = {
