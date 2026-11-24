@@ -6,17 +6,17 @@
   "parts": {
     "door": {
       "origin": [
-        13.5,
+        16.5,
         24
       ],
-      "pathLength": 54.253
+      "pathLength": 80.819
     },
     "arrow": {
       "origin": [
-        30,
+        28.5,
         22.5
       ],
-      "pathLength": 49.198
+      "pathLength": 45.213
     }
   },
   "recipes": [

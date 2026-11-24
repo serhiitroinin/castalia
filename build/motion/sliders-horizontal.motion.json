@@ -9,28 +9,28 @@
         12,
         11.25
       ],
-      "pathLength": 35.25
+      "pathLength": 48.75
     },
     "knob-top": {
       "origin": [
         8.25,
         5.25
       ],
-      "pathLength": 14.137
+      "pathLength": 18.85
     },
     "knob-middle": {
       "origin": [
         15.75,
         11.25
       ],
-      "pathLength": 14.137
+      "pathLength": 18.85
     },
     "knob-bottom": {
       "origin": [
         11.25,
         17.25
       ],
-      "pathLength": 14.137
+      "pathLength": 18.85
     }
   },
   "recipes": [

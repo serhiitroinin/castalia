@@ -14,21 +14,21 @@
     "bar-low": {
       "origin": [
         19.5,
-        27
+        25.5
       ],
       "pathLength": 15
     },
     "bar-high": {
       "origin": [
         28.5,
-        21
+        20.25
       ],
-      "pathLength": 27
+      "pathLength": 25.5
     },
     "bar-mid": {
       "origin": [
         37.5,
-        24
+        22.5
       ],
       "pathLength": 21
     }

@@ -7,16 +7,16 @@
     "house": {
       "origin": [
         24,
-        23.717
+        23.484
       ],
-      "pathLength": 97.627
+      "pathLength": 98.05
     },
     "door": {
       "origin": [
         24,
-        34.5
+        36
       ],
-      "pathLength": 37.627
+      "pathLength": 31.627
     }
   },
   "recipes": [

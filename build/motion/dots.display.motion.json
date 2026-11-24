@@ -6,7 +6,7 @@
   "parts": {
     "a": {
       "origin": [
-        12,
+        9,
         24
       ],
       "pathLength": 23.562
@@ -20,7 +20,7 @@
     },
     "c": {
       "origin": [
-        36,
+        39,
         24
       ],
       "pathLength": 23.562

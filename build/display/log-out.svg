@@ -1,10 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="door" data-origin="13.5 24">
-<path d="M19.5 7.5L10.7 7.5A3.2 3.2 0 0 0 7.5 10.7L7.5 37.3A3.2 3.2 0 0 0 10.7 40.5L19.5 40.5"/>
+<g data-part="door" data-origin="16.5 24">
+<path d="M25.5 15L25.5 7.5L12.3 7.5A4.8 4.8 0 0 0 7.5 12.3L7.5 35.7A4.8 4.8 0 0 0 12.3 40.5L20.7 40.5A4.8 4.8 0 0 0 25.5 35.7L25.5 30" stroke-linejoin="miter"/>
 </g>
-<g data-part="arrow" data-origin="30 22.5">
-<path d="M19.5 22.5L39 22.5"/>
-<path d="M30 12L40.5 22.5L30 33"/>
-<path d="M38.732 20.732L40.5 22.5L38.732 24.268" stroke-linecap="butt" stroke-linejoin="miter"/>
+<g data-part="arrow" data-origin="28.5 22.5">
+<path d="M16.5 22.5L40.5 22.5"/>
+<path d="M33 15L40.5 22.5L33 30"/>
 </g>
 </svg>

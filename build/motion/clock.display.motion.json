@@ -9,21 +9,21 @@
         24,
         24
       ],
-      "pathLength": 103.673
+      "pathLength": 114.668
     },
     "minute": {
       "origin": [
         24,
         24
       ],
-      "pathLength": 9
+      "pathLength": 10.25
     },
     "hour": {
       "origin": [
         24,
         24
       ],
-      "pathLength": 7.5
+      "pathLength": 9
     }
   },
   "recipes": [

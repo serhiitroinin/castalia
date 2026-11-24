@@ -6,14 +6,14 @@
   "parts": {
     "left": {
       "origin": [
-        12,
+        15,
         24
       ],
       "pathLength": 81.253
     },
     "right": {
       "origin": [
-        36,
+        33,
         24
       ],
       "pathLength": 81.253

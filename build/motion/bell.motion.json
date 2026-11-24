@@ -7,16 +7,16 @@
     "body": {
       "origin": [
         12,
-        4
+        3.75
       ],
-      "pathLength": 50.729
+      "pathLength": 49.229
     },
     "clapper": {
       "origin": [
         12,
-        17.25
+        15.75
       ],
-      "pathLength": 7.069
+      "pathLength": 9.425
     }
   },
   "recipes": [
