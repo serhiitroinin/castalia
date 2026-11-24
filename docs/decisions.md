@@ -130,3 +130,20 @@ Captured during the planning interview on 2026-11-23. Each line is a settled dec
   - If the far corner of the cut would leave the live area, the cut slides back along the stroke by at most hw (x, search); past that, and on curved ends (user), the end falls back to a square cap.
   - Motion origins and path lengths count the trimmed stretch, so the slant does not move them.
 - **Next:** the golden loop resumes on the new style, with plateau counters reset. The judge rubric (signature, consistency) now describes the chamfer, the leaf and the slant.
+
+## Chamfer tuned after golden round 6 (2026-11-24)
+
+- **Why:** round 6, the first round on chamfer + leaf, passed 2/50 (round 5 on `corner-tr`: 7/50). The mean score stayed flat at 7.58 and the mean median rank fell from 2.64 to 3.14. Judge feedback:
+  - At 16px the 3-unit chamfer reads as a one-pixel dent or a rendering artefact, not a feature. On small squares it turns the shape into an octagon; on short edges it takes a big bite.
+  - The leaf makes containers lopsided ("like a pot or bag").
+  - Slanted terminals render as stray pixels at 16px and thin spikes at 48px, worst on x, plus, minus and menu.
+  - Suggestion: tighter radii on the other corners, so the cut stands out as the one deliberate corner.
+- **Decision:** keep the chamfer as the house mark and tune it. `chamfer-tr` is redefined and becomes `signature.selected`; `chamfer-leaf-tr` (the round 6 style) stays in the compiler for comparison.
+- **What changed:**
+  - **Pixel-snapped legs.** The leg comes from a ladder, `radii.outer × character.chamferLegs` = 4.5 → 3 → 1.5 UI (3, 2, 1 px at 16px, since 1 px = 1.5 units), 7.2 → 4.8 → 2.4 Display. The compiler takes the first step that is at most `character.chamferFit` (0.4) of both edges at the corner and leaves no other stroke within a stroke width of the removed edge stretch (mail's flap, lock's shackle). Display compares against the same proportion, so it picks the same step. If no step fits, the corner stays a sharp mitred point; it is never a sub-pixel nick.
+  - **Tight container radii.** Every other container corner is `signature.cornerRadius × character.tight` (1.5 UI, 2.4 Display), and kept feature vertices on `r.outer` / `r.inner` halve too. This applies to container shapes only; other shapes keep their radii. `allowedRadii` gains the tight values and drops the leaf.
+  - **No leaf.** The bottom-left is an ordinary tight corner.
+  - **Open forms** square their top-right terminal (the `corner-tr` square cap) or mitre the joint. No slant, and the locked style emits no `clip-path`. The slant code stays for `chamfer-leaf-tr`.
+  - Round forms are unchanged.
+- **Legs on the golden containers (UI):** 4.5 on bookmark, chat, calendar, image, credit-card; 3 on folder, mail, copy, lock, lock-open, home (eave); 1.5 on log-out; none (sharp) on download, share, filter; file keeps its dog-ear. See rulebook/golden.md.
+- **Judging:** `styleEpoch.golden` moves to 7, so round 7 is the first round on the tuned style and plateau counters reset. The judge rubric and the implementer brief now describe the tuned chamfer, the tight radii and the squared open-form end.

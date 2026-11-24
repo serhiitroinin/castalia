@@ -51,7 +51,7 @@ The UI live area is 2..22, which puts centrelines between 2.875 and 21.125.
 | `line(a, b)` | straight stroke |
 | `polyline(points)` / `polygon(points)` | vertices may carry a radius: `[x, y, r]` |
 | `roundedRect(x, y, w, h, r)` | `r` is a number or per-corner `[tl, tr, br, bl]` |
-| `container(shape, { keep })` | marks the icon's outer body. The locked `chamfer-leaf-tr` signature cuts its top-right vertex with a 45° chamfer (legs `r.outer`) and rounds its bottom-left with the leaf radius (`r.outer` × 1.5); the `corner` / `corner-tr` variants sharpen the bottom-left / top-right vertex instead. `keep` indices (features: tail, dog-ear, tab, apex) are left alone: if a `keep` vertex holds the top-right, the feature wins and nothing is cut; a `keep` vertex or an opening at the bottom-left gets no leaf |
+| `container(shape, { keep })` | marks the icon's outer body. The locked `chamfer-tr` signature cuts its top-right vertex with a pixel-snapped 45° chamfer (the longest leg of 4.5 / 3 / 1.5 UI that is at most 0.4 of both edges and clears other strokes; none fits → a sharp mitred corner) and tightens every other corner to `r.outer` × 0.5 (kept `r.outer` / `r.inner` vertices halve too); the `corner` / `corner-tr` variants sharpen the bottom-left / top-right vertex instead. `keep` indices (features: tail, dog-ear, tab, apex) keep their shape: if a `keep` vertex holds the top-right, the feature wins and nothing is cut |
 | `arc(c, r, startDeg, endDeg)` | 0° = east, positive = clockwise on screen |
 | `circle(c, r)` | always starts at 12 o'clock and runs clockwise |
 | `path(d)` | escape hatch: `M L H V C S Q T A Z` (circular arcs only) |
@@ -71,7 +71,7 @@ Element options (last argument of every primitive):
   a cut that would remove half a stroke.
 - `overshoot`: optical overshoot (round shapes grow by the rulebook factor, clamped to the live area)
 - `signature`: open-form signature override for icons without a container
-  (rulebook/README.md, "Open forms"). `'here'` puts the slanted (45°) terminal or mitred
+  (rulebook/README.md, "Open forms"). `'here'` puts the squared terminal or mitred
   joint on this element; a point (`p(x, y)`) picks this element's terminal or joint
   nearest it, such as an arrowhead tip; `'none'` keeps it off this element.
   `part(elements, { signature: 'none' })` opts a whole part out.
