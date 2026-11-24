@@ -1,7 +1,8 @@
 # Golden set (rulebook v1)
 
 The 50 icons rulebook v1 is judged by (`goldenIds` in `tokens.ts`). Every one ships
-UI (24) and Display (48) outlines on the locked `corner-tr` signature; solids and
+UI (24) and Display (48) outlines on the locked `chamfer-leaf-tr` signature
+(chamfer + leaf, 2026-11-24; the notes below were first made on `corner-tr`); solids and
 motion are listed per icon. Gallery: `pnpm golden` →
 `pipeline/render/.out/golden/index.html` (self-contained: light/dark, 16–48px
 ramp, product mockups, reference strip, density table, motion demos, solid toggle).
@@ -67,8 +68,10 @@ strip at 16, 24 and 48px, in light and dark.
 ## Signature on open forms
 
 Icons without a container carry the open-form signature (README.md, "Open
-forms"): the top-right stroke terminal is squared or the top-right joint is
-mitred. Picks were checked at 16, 24 and 48px in UI, solid and Display.
+forms"): the top-right stroke terminal is cut at 45° (the slant) or the
+top-right joint is mitred. The chamfer + leaf character changed the drawing,
+not the picks: every pick below is the same as under `corner-tr`. Picks were
+checked at 16, 24 and 48px in UI, solid and Display.
 
 Overrides (each in the icon's construction):
 
@@ -88,6 +91,11 @@ Geometry moved so the mitre stays inside the live area (2..22):
   mitred right corner reached 22.05.
 - **map-pin**: point at y 20.75 (was 21.125). The mitred point reached 22.27.
 
+Slant slid back to stay in the live area: **x** and **search** (the far corner of
+the cut would pass 22; the cut moves in along the stroke by under hw). **user**
+keeps a square end: its pick is the end of a curve, and the slant needs a
+straight end.
+
 Kept as picked: bell (body flare), cloud and cloud-up (lobe cusp), phone (inner
 earpiece corner), sparkles (small sparkle's right tip), user (body's right end),
 search (handle end), clock (minute hand top), info and triangle-alert (stem top),
@@ -96,6 +104,30 @@ check, x, plus, minus, menu, sliders-horizontal, link, refresh (top-right ends).
 No signature: dots and globe (circles only), gear, star, play, pause and filter
 (every corner rounded on purpose), and the solids of clock, info and
 triangle-alert (a disc or rounded triangle with knockouts).
+
+## Chamfer + leaf on containers
+
+The chamfer cuts the top-right at 45°, legs 3 UI; the leaf rounds the
+bottom-left at 4.5 UI. Where they read and where they don't, at UI:
+
+- **folder, mail, calendar, credit-card, image, lock, copy**: chamfer 3 and leaf
+  4.5 as designed.
+- **file**: the dog-ear holds the top-right (no chamfer); leaf 4.5.
+- **bookmark**: chamfer at the top-right; no leaf, the bottom-left is the ribbon
+  notch (a feature).
+- **chat**: chamfer at the top-right; the leaf is clamped to 1.875 by the short
+  edge next to the tail, so it barely differs from the other corners.
+- **home**: the chamfer sits on the eave, which is not a right angle, so the cut
+  is not at 45° to the walls (it runs from the roof slope to the wall). The leaf
+  is clamped to 2.25 by the short edge to the door opening, so it is not visible.
+- **download, log-out**: open trays; the chamfer legs clamp to 1.125 and 1.875
+  on the short top edges; the leaf reads (3.75, 4.5).
+- **filter**: a funnel container now; the chamfer clamps to 1.5 on the short
+  top-right side and there is no square bottom-left to leaf.
+- **arrow-right, pencil**: open forms with a mitred joint (arrowhead tip,
+  pencil tip); unchanged by the character.
+- **check**: the top-right end is slanted; the stroke is diagonal, so the face
+  is vertical.
 
 ## Solids skipped on purpose
 

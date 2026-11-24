@@ -104,3 +104,29 @@ Captured during the planning interview on 2026-11-23. Each line is a settled dec
   - `tight`: container radii halved (outer 3 → 1.5, inner 2 → 1); the sharp top-right corner stays. Squarer, engineered proportions.
   - `leaf`: corner-tr plus a large bottom-left radius (outer × 1.5), the other two corners on outer. A diagonal axis that echoes the top-right signature.
 - Open questions from round-5 implementers, deferred until after the bake-off: circle ring size (20 keyline vs the 16px-crisp 18.25), near-copy threshold on simple shapes, in-container detail spacing (4.5 forced by grid + gap), lone-stem 11.25 offset in symmetric containers, thin 45° glyphs.
+
+## Character locked: chamfer + leaf (2026-11-24)
+
+- **Owner's pick:** from the character bake-off, **chamfer + leaf**, combined into one signature variant, `chamfer-leaf-tr`, now `signature.selected`. `corner-tr` and the single traits (`chamfer-tr`, `leaf-tr`, `gaps-tr`, `tight-tr`) stay in the compiler for comparison; `chamfer-leaf` joins `characterVariants`.
+- **Rule:**
+  - Containers: a 45° chamfer on the top-right, mitred where it meets the sides; a leaf on the bottom-left; outer radius on the other corners.
+  - Feature or opening: the feature-wins rule still holds at the top-right. A bottom-left that is a feature or an opening gets no leaf, and a mitred vertex is never rounded. The bottom-left occupant is found again after the chamfer inserts its vertex.
+  - Open forms: the top-right terminal is cut at 45°, and joints stay mitred.
+  - Round forms: unchanged. An inner element carries the slant.
+- **Tokens:**
+
+  | Token | Value | UI | Display |
+  | --- | --- | --- | --- |
+  | `character.chamfer` (chamfer legs) | 1 × `radii.outer` | 3 | 4.8 |
+  | `character.leaf` (leaf radius) | 1.5 × `radii.outer` | 4.5 | 7.2 |
+
+  The leaf radius joins `allowedRadii`. Chamfer legs and the leaf are clamped by their adjacent edges like every radius, so a short edge shrinks them (chat, home, download, log-out, filter; see rulebook/golden.md).
+- **The slant follows `stroke-width`:**
+  - The old cut was a filled polygon (`fill="currentColor"`). It froze the cut at the default width: a consumer's `stroke-width` changed the stroke but not the cut.
+  - The new cut is drawn with a stroke. The last L = min(stroke, length / 2) of the stroke is trimmed and redrawn as a stub with `stroke-linecap="square"`, clipped by `clip-path` to a half-plane whose edge is the 45° face through the square cap's face midpoint.
+  - At any width, the square cap reaches past the face, so the clip cuts a full 45° face through the same point. The trimmed stroke's round cap stays under the stub for widths up to 2·(L + hw).
+  - The clip sits in a one-line `<defs>` after the root, with a deterministic id `castalia-<icon>[-display][-solid]-cut`. Contact sheets and the character page scope ids per symbol.
+  - Checked with resvg at stroke-width 1.75 and 3.
+  - If the far corner of the cut would leave the live area, the cut slides back along the stroke by at most hw (x, search); past that, and on curved ends (user), the end falls back to a square cap.
+  - Motion origins and path lengths count the trimmed stretch, so the slant does not move them.
+- **Next:** the golden loop resumes on the new style, with plateau counters reset. The judge rubric (signature, consistency) now describes the chamfer, the leaf and the slant.

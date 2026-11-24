@@ -2,7 +2,7 @@
 
 `tokens.ts` holds every number the DSL, compiler, linter and motion generators may
 use. Change a token here, not in an icon. v1 is locked: the signature is
-`corner-tr` (`signature.selected`), and the 50 icons in `goldenIds` are the set the
+`chamfer-leaf-tr` (`signature.selected`, the chamfer + leaf character), and the 50 icons in `goldenIds` are the set the
 rules are judged by (notes in [golden.md](golden.md); gallery: `pnpm golden`).
 
 ## Grid
@@ -29,18 +29,39 @@ Display may add detail and hairlines (rich only). It never changes the metaphor.
 
 ## Signature
 
-**Locked: `corner-tr`.** Every container takes the outer radius on all corners
-except the top-right, which is sharp with a mitre join. Icons without a
-container square their top-right stroke terminal or mitre their top-right joint
-instead (see Open forms). The bake-off variants
-below stay in the compiler for comparison only.
+**Locked: `chamfer-leaf-tr` (character: chamfer + leaf, 2026-11-24).** It builds
+on the `corner-tr` position rule below and gives each corner a character:
+
+- **Chamfer, top-right.** The container's top-right corner is cut by a straight
+  45° chamfer instead of a sharp point. Its legs are `radii.outer ×
+  character.chamfer` (3 UI, 4.8 Display), clamped to half of each adjacent edge
+  so a short side never folds. The two new vertices are mitred joins.
+- **Leaf, bottom-left.** The container's bottom-left corner takes `radii.outer ×
+  character.leaf` (4.5 UI, 7.2 Display), a visibly softer round than the other
+  corners. It follows the same occupant rules as the chamfer: a bottom-left
+  that is a `keep` feature (the bookmark tail) or an opening gets no leaf, and a
+  mitred vertex is never rounded. The occupant is found again after the chamfer
+  inserts its vertex. Like every radius, the leaf is clamped by its adjacent
+  edges, so it reads only where the bottom-left has room.
+- **Other corners** keep the outer radius (3 UI).
+- **Open forms** (no container) cut their top-right stroke terminal at 45°
+  (the *slant*, see Open forms); a top-right *joint* stays a mitred point.
+- **Round forms** are unchanged: a circle or fully rounded body is not cut, and
+  the slant goes on an inner element (the clock hand, the stem of an `i`, the
+  magnifier handle) or the icon has none.
+
+The `feature wins` rule below holds as before: if a feature holds the top-right
+(dog-ear, bookmark notch, folder tab, chat tail, roof apex) there is no chamfer.
+The bake-off variants below, and the single traits (`chamfer-tr`, `leaf-tr`,
+`gaps-tr`, `tight-tr`), stay in the compiler for comparison only.
 
 ### Bake-off variants
 
 - **control**: no signature.
 - **corner**: every container gets the signature radius on all corners except the
   bottom-left, which is sharp with a mitre join.
-- **corner-tr**: the same rule at the top-right corner. Added because the
+- **corner-tr**: the same rule at the top-right corner (the pre-character
+  baseline: a sharp mitred corner and squared terminals). Added because the
   bottom-left is where the speech-bubble tail sits in Lucide, Feather, Phosphor and
   Material, so a sharp bottom-left can make any container read as a chat bubble at
   16px.
@@ -72,7 +93,7 @@ wins**:
 3. The remaining corners still take the signature radius, so the container stays
    in family.
 
-So `file` under `corner-tr` and `chat` under `corner` have no sharp corner; the
+So `file` under `corner-tr` (and `chamfer-leaf-tr`) and `chat` under `corner` have no sharp corner; the
 fold and the tail stand in for it, because they already are the odd corner in
 that position. If an open container (a bin, a tray) has its opening at the
 corner, the same applies: there is nothing to sharpen.
@@ -83,8 +104,10 @@ The compiler exposes this as `cornerOccupant(shape, corner)` →
 ### Open forms: icons without a container
 
 An icon with no container (an arrow, a check, a cross, a cloud outline) has no
-corner to sharpen, so the signature moves to its strokes: **the stroke terminal or
-joint furthest toward the top-right is squared; everything else stays round.**
+corner to sharpen, so the signature moves to its strokes: **the stroke terminal
+furthest toward the top-right is cut at 45° (the slant), or the joint there is
+mitred; everything else stays round.** (Under the plain `corner-tr` variant the
+terminal is squared instead.)
 Icons with a container use the container rule above and nothing else. The goal
 is that every icon shows exactly one sharp feature, in the top-right where it
 has one, unless it opts out.
@@ -124,11 +147,26 @@ a dot or the badge knockout) is skipped: a square cap buried in a junction
 cannot be seen. External-link's tip and the arrowhead tips are hidden this way,
 which is why they need an override.
 
-**What gets drawn.** The compiler leaves the element's round caps and joins
-alone and adds one short overlay path right after it, so the change stays local
-and follows any user `stroke-width`:
+**What gets drawn.** The compiler adds one short overlay path right after the
+element, so the change stays local and follows any user `stroke-width`:
 
-- terminal: the last L = min(stroke, length / 2) of the stroke, drawn with
+- slant (the locked character): SVG has no slanted cap, so the last
+  L = min(stroke, length / 2) of the stroke is trimmed off the element and
+  redrawn as its own stub with `stroke-linecap="square"`, clipped by
+  `clip-path` to a half-plane whose edge is the 45° end face. The face is the
+  square cap's face turned 45° toward the top-right, through its midpoint (hw
+  past the endpoint), so the stroke keeps its optical length. The stub ends at
+  that midpoint and its square cap reaches the face at any stroke width, so a
+  consumer's `stroke-width` gets the same 45° cut, never a stale fill. The
+  trimmed element's round cap sits under the stub, hidden for any width up to
+  2·(L + hw) (7 UI). The clip lives in one `<defs>` line after the root, with a
+  deterministic id `castalia-<icon>[-display][-solid]-cut`. Motion origins and
+  path lengths count the trimmed stretch, so a slant does not move them.
+  The far corner of the cut reaches hw further than a square cap; if it would
+  leave the live area, the whole cut slides back along the stroke (at most hw,
+  `x` and `search` do), and past that the end falls back to a square cap.
+  A curved end also falls back to a square cap.
+- terminal (`corner-tr`): the last L of the stroke, drawn with
   `stroke-linecap="square"`. A square cap is a butt cap extended by hw, the
   same reach as the round cap it covers, so the stroke keeps its optical length
   (the butt-cap compensation). At UI that is L = 1.75 and a reach of 0.875 past
@@ -138,10 +176,10 @@ and follows any user `stroke-width`:
   bisector (θ is the interior angle). Under the SVG mitre limit of 4 (θ above
   about 29°) the tip is real ink; sharper joints bevel.
 
-The square-cap corners and the mitre tip count as ink for the live-area lint
-(2..22 UI, 4..44 Display), so a squared end or a mitre can never poke out of
-the live area. If it would, move the geometry in (as `eye` and `map-pin` do) or
-opt out.
+The slant's corners, the square-cap corners and the mitre tip count as ink for
+the live-area lint (2..22 UI, 4..44 Display), so a cut end or a mitre can never
+poke out of the live area. If it would, move the geometry in (as `eye` and
+`map-pin` do) or opt out.
 
 **Overrides** (element option `signature`, see packages/dsl):
 
@@ -167,8 +205,9 @@ outer corner or terminal of the silhouette (`heart` and `map-pin` points, the
 `pencil` tip, the `eye` corner). Strokes cut as holes into a fill are not base
 strokes, so a solid disc with a knockout (`clock`, `info`) has none.
 
-**Display.** Same rule, same picks: scores are in UI units and the stub length
-and mitre follow the Display stroke.
+**Display.** Same rule, same picks: scores are in UI units and the stub length,
+slant and mitre follow the Display stroke; chamfer legs and the leaf scale with
+the Display radii.
 
 `CompiledIcon.mark` reports the result: `{ kind: corner | feature | opening |
 terminal | joint, part, at, source: auto | override }`, or `null`.
