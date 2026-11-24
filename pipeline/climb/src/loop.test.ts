@@ -3,6 +3,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import type { Scores } from './config.js';
+import { carriedIcons, constructionHash, constructionHashes } from './carry.js';
 import { judgeRoot, leakCheck, stageForJudges } from './dispatch.js';
 import { fakeL3Verdict } from './fake.js';
 import { reviewHtml, trajectories } from './history.js';
@@ -244,5 +245,103 @@ describe('judge-prep staging', () => {
     writeJson(join(q, 'key.json'), { level: 'l3' });
     expect(() => stageForJudges(q, root, ['opus'])).toThrow(/unblinding file key\.json/);
     expect(leakCheck(packet())).toEqual([]);
+  });
+});
+
+describe('carry forward unchanged passes (--only-changed)', () => {
+  const C = 'carry';
+  const arenaKeys: L3Key['arenas'] = {
+    home: { seed: 1, key: { A: 'lucide', B: 'castalia', C: 'tabler' }, names: {}, noReference: false, equivalent: null },
+    bell: { seed: 2, key: { A: 'castalia', B: 'lucide' }, names: {}, noReference: false, equivalent: null },
+  };
+
+  function seed(batch: string, n: number, judged: string[], opts: { hashes?: Record<string, string>; carried?: Record<string, number> } = {}): void {
+    const dir = roundDir(batch, n);
+    const meta: RoundMeta = {
+      batch, round: n, icons: ['home', 'bell'],
+      files: { home: 'icons/home.ts', bell: 'icons/bell.ts' },
+      parts: { home: ['roof', 'body'], bell: ['dome', 'clapper'] },
+      ...(opts.hashes ? { hashes: opts.hashes } : {}),
+      goldenSource: 'test',
+      references: { home: { noReference: false, equivalent: null, sources: {} }, bell: { noReference: false, equivalent: null, sources: {} } },
+      levels: ['l3'], prepared: 'now',
+    };
+    writeJson(join(dir, 'meta.json'), meta);
+    writeJson(join(dir, 'l1.json'), []);
+    const key: L3Key = { level: 'l3', arenas: Object.fromEntries(judged.map((id) => [id, arenaKeys[id]!])), ...(opts.carried ? { carried: opts.carried } : {}) };
+    writeJson(join(dir, 'l3', 'key.json'), key);
+  }
+
+  /** Each judge's verdict: `pass` icons get ours first at `score`, the rest ours last at 6. */
+  function judgeAll(batch: string, n: number, judged: string[], pass: string[], score = 8.5): void {
+    for (const judge of ['a', 'b', 'c']) {
+      const arenas = judged.map((id) => {
+        const k = arenaKeys[id]!.key;
+        const ours = Object.keys(k).find((l) => k[l] === 'castalia')!;
+        const others = Object.keys(k).filter((l) => l !== ours);
+        const ok = pass.includes(id);
+        return {
+          arena: id,
+          ranking: ok ? [ours, ...others] : [...others, ours],
+          scores: Object.fromEntries(Object.keys(k).map((l) => [l, l === ours ? all(ok ? score : 6) : all(7.5)])),
+          feedback: [{ entry: ours, part: 'general', issue: 'Too heavy at 16px', fix: 'Thin the outline' }],
+        };
+      });
+      const f = join(tmp, `${batch}-${n}-${judge}.json`);
+      writeFileSync(f, JSON.stringify({ level: 'l3', arenas }));
+      ingest({ batch, round: n, judge, file: f });
+    }
+  }
+
+  it('carries only a latest-L3 pass whose construction hash is unchanged', () => {
+    seed(C, 1, ['home', 'bell'], { hashes: { home: 'h1', bell: 'b1' } });
+    judgeAll(C, 1, ['home', 'bell'], ['home']);
+    expect(score({ batch: C, round: 1 }).score.icons.map((i) => i.status)).toEqual(['pass', 'fail']);
+    expect(carriedIcons(C, 2, { home: 'h1', bell: 'b1' })).toEqual({ home: 1 }); // bell failed: re-judged
+    expect(carriedIcons(C, 2, { home: 'h2', bell: 'b1' })).toEqual({}); // home edited: re-judged
+  });
+
+  it('score keeps the carried pass, does not count it as judged, and holds back the batch pass', () => {
+    seed(C, 2, ['bell'], { hashes: { home: 'h1', bell: 'b2' }, carried: { home: 1 } });
+    judgeAll(C, 2, ['bell'], ['bell']);
+    const r = score({ batch: C, round: 2 });
+    const home = r.score.icons.find((i) => i.icon === 'home')!;
+    expect(home).toMatchObject({ status: 'pass', carried: 1, score: null, delta: null, plateau: false });
+    expect(home.result!.medianRank).toBe(1); // round 1's result, shown for reference
+    expect(r.score.icons.find((i) => i.icon === 'bell')!.status).toBe('pass');
+    expect(r.score.batchPasses).toBe(false);
+    expect(r.score.confirmationPending).toBe(true);
+    expect(r.feedback.every((f) => f.icon === 'bell')).toBe(true);
+    expect(r.briefs).toEqual([]);
+    expect(r.report).toContain('carried: 1');
+    expect(r.report).toContain('Batch passes pending a full confirmation round');
+    expect(trajectories(C).find((t) => t.icon === 'home')!.rounds.map((x) => x.score)).toEqual([8.5, null]);
+  });
+
+  it('a carried pass chains back to the round that judged it; the confirmation round deltas skip carried rounds', () => {
+    expect(carriedIcons(C, 3, { home: 'h1', bell: 'b2' })).toEqual({ home: 1, bell: 2 });
+    seed(C, 3, ['home', 'bell'], { hashes: { home: 'h1', bell: 'b2' } });
+    judgeAll(C, 3, ['home', 'bell'], ['home', 'bell'], 9);
+    const r = score({ batch: C, round: 3 });
+    const home = r.score.icons.find((i) => i.icon === 'home')!;
+    expect(home.carried).toBeUndefined();
+    expect(home.prevScore).toBe(8.5); // round 1, not the carried round 2
+    expect(home.delta).toBe(0.5);
+    expect(r.score.batchPasses).toBe(true);
+    expect(r.score.confirmationPending).toBe(false);
+  });
+
+  it('a passing round without hashes counts as changed unless --assume-unchanged lists the icon', () => {
+    seed('legacy', 1, ['home', 'bell']);
+    judgeAll('legacy', 1, ['home', 'bell'], ['home', 'bell']);
+    score({ batch: 'legacy', round: 1 });
+    expect(carriedIcons('legacy', 2, { home: 'h', bell: 'b' })).toEqual({});
+    expect(carriedIcons('legacy', 2, { home: 'h', bell: 'b' }, ['home'])).toEqual({ home: 1 });
+  });
+
+  it('hashes construction files by content', () => {
+    const h = constructionHash('icons/home.ts');
+    expect(h).toMatch(/^[0-9a-f]{16}$/);
+    expect(constructionHashes({ home: 'icons/home.ts', gone: 'icons/nope-nope.ts' })).toEqual({ home: h });
   });
 });

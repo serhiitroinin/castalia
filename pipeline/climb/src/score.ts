@@ -20,6 +20,11 @@ export interface RoundIcon {
   readonly plateau: boolean;
   readonly plateauReason?: string;
   readonly equivalent: string | null;
+  /**
+   * Carried forward (`--only-changed`): the round where this icon last passed for real. Status is `pass`, `result`
+   * is that round's; `score`/`delta` are null so trajectories and plateau checks see no new data point.
+   */
+  readonly carried?: number;
 }
 
 export interface RoundScore {
@@ -28,7 +33,10 @@ export interface RoundScore {
   readonly level: Level;
   readonly judges: readonly string[];
   readonly icons: readonly RoundIcon[];
+  /** Every icon passes and none was carried: a full confirmation round. */
   readonly batchPasses: boolean;
+  /** Every icon passes, but some were carried forward: run a full round (without --only-changed) to confirm. */
+  readonly confirmationPending?: boolean;
   readonly flags: readonly string[];
 }
 
@@ -79,11 +87,37 @@ export function score(o: ScoreOptions): { score: RoundScore; feedback: MergedFee
     .filter((r) => r < o.round)
     .map((r) => loadRoundScore(o.batch, r, level))
     .filter((s): s is RoundScore => !!s);
-  const prev = earlier.at(-1) ?? null;
+  const carried = key?.carried ?? {};
+  /** Previous real score: skip rounds where the icon was carried (they are not data points). */
+  const prevScoreOf = (id: string): number | null => {
+    for (let k = earlier.length - 1; k >= 0; k--) {
+      const i = earlier[k]!.icons.find((x) => x.icon === id);
+      if (i?.carried === undefined) return i?.score ?? null;
+    }
+    return null;
+  };
 
   const icons: RoundIcon[] = meta.icons.map((id) => {
     const l1r = l1.find((r) => r.icon === id) ?? null;
     const ref = meta.references[id];
+    const from = carried[id];
+    if (from !== undefined) {
+      const origin = loadRoundScore(o.batch, from, 'l3')?.icons.find((i) => i.icon === id);
+      if (!origin?.result || origin.status !== 'pass') throw new Error(`${id} is carried from round ${from}, but it did not pass there`);
+      return {
+        icon: id,
+        file: meta.files[id] ?? '',
+        l1: l1r,
+        result: origin.result,
+        status: 'pass',
+        score: null,
+        prevScore: prevScoreOf(id),
+        delta: null,
+        plateau: false,
+        equivalent: ref?.equivalent ?? null,
+        carried: from,
+      };
+    }
     const arena = key?.arenas[id];
     const result = judged.includes(id)
       ? decide(id, js, {
@@ -95,7 +129,7 @@ export function score(o: ScoreOptions): { score: RoundScore; feedback: MergedFee
         })
       : null;
     const s = result && result.status !== 'pending' ? result.score : null;
-    const prevScore = prev?.icons.find((i) => i.icon === id)?.score ?? null;
+    const prevScore = prevScoreOf(id);
     const series = [...earlier.map((e) => e.icons.find((i) => i.icon === id)?.score ?? NaN), s ?? NaN];
     const p = detectPlateau(series);
     return {
@@ -117,6 +151,7 @@ export function score(o: ScoreOptions): { score: RoundScore; feedback: MergedFee
   const judges = [...new Set(js.map((j) => j.judge))].sort();
   const flags: string[] = [];
   for (const i of icons) {
+    if (i.carried !== undefined) continue;
     if (i.plateau) flags.push(`plateau: ${i.icon} — ${i.plateauReason}`);
     if (i.result?.disagreement) flags.push(`judges disagree on ${i.icon}: ranks ${i.result.ranks.join('/') || '–'}, lowest ${categories.map((c) => `${c} ${i.result!.lowest[c]}`).join(', ')}`);
     if (i.result?.noReference) flags.push(`${i.icon} has no reference in any arena library (absolute bar ${passRule.noReferenceBar})`);
@@ -124,8 +159,9 @@ export function score(o: ScoreOptions): { score: RoundScore; feedback: MergedFee
   }
   const unmapped = feedback.filter((f) => !f.partValid);
   if (unmapped.length) flags.push(`${unmapped.length} feedback item(s) name parts that do not exist (kept under "general"): ${unmapped.map((f) => `${f.icon}/"${f.rawPart}"`).join(', ')}`);
-  const batchPasses = level === 'l3' && icons.every((i) => i.status === 'pass');
-  const rs: RoundScore = { batch: o.batch, round: o.round, level, judges, icons, batchPasses, flags };
+  const allPass = level === 'l3' && icons.every((i) => i.status === 'pass');
+  const anyCarried = icons.some((i) => i.carried !== undefined);
+  const rs: RoundScore = { batch: o.batch, round: o.round, level, judges, icons, batchPasses: allPass && !anyCarried, confirmationPending: allPass && anyCarried, flags };
 
   const out = resultDir(o.batch, o.round, level);
   writeJson(join(out, 'score.json'), rs);
@@ -149,11 +185,19 @@ function scoresRow(s: Scores | undefined, counted: readonly Category[] = categor
 
 export function renderReport(rs: RoundScore, feedback: readonly MergedFeedback[], js: readonly Judgement[]): string {
   const passed = rs.icons.filter((i) => i.status === 'pass' || i.status === 'l2-pass').length;
+  const carried = rs.icons.filter((i) => i.carried !== undefined);
   const out: string[] = [
     `# ${rs.batch} — round ${rs.round} (${rs.level === 'l3' ? 'L3 council' : 'L2 fast judge'})`,
     '',
-    `Judges: ${rs.judges.join(', ') || 'none yet'}. ${passed}/${rs.icons.length} icons ${rs.level === 'l3' ? 'pass' : 'clear L2 (ready for the council)'}. ` +
-      (rs.level === 'l3' ? (rs.batchPasses ? '**Batch passes.**' : 'Batch does not pass yet.') : 'Batch pass is decided at L3.'),
+    `Judges: ${rs.judges.join(', ') || 'none yet'}. ${passed}/${rs.icons.length} icons ${rs.level === 'l3' ? 'pass' : 'clear L2 (ready for the council)'}` +
+      `${carried.length ? ` (${carried.length} carried forward unchanged, not re-judged: ${carried.map((i) => `${i.icon} from r${i.carried}`).join(', ')})` : ''}. ` +
+      (rs.level === 'l3'
+        ? rs.batchPasses
+          ? '**Batch passes.**'
+          : rs.confirmationPending
+            ? '**Batch passes pending a full confirmation round** (re-run without --only-changed so every icon is judged in one round).'
+            : 'Batch does not pass yet.'
+        : 'Batch pass is decided at L3.'),
     '',
     rs.level === 'l3'
       ? `Pass rule: median rank 1 across ${passRule.judges} judges AND ≥2/3 rank ours first AND legibility16, craft, consistency medians ≥ ${passRule.bar} AND ${relativeRule.categories.join(', ')} medians ≥ the best reference's median + ${relativeRule.margin} (no-reference concepts: every category ≥ ${passRule.noReferenceBar}; closest-equivalent: ≥ ${passRule.noReferenceBar} on the absolute three).`
@@ -176,7 +220,8 @@ export function renderReport(rs: RoundScore, feedback: readonly MergedFeedback[]
   for (const i of rs.icons) {
     const r = i.result;
     const notes = [
-      ...(r?.reasons ?? []),
+      ...(i.carried !== undefined ? [`carried: ${i.carried} (unchanged since that pass; medians from round ${i.carried}, not judged this round)`] : []),
+      ...(i.carried === undefined ? (r?.reasons ?? []) : []),
       ...(i.status === 'l1-fail' ? ['failed L1, not judged'] : []),
       ...(i.plateau ? ['PLATEAU'] : []),
       ...(i.equivalent ? [`refs via ${i.equivalent}`] : []),

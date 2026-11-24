@@ -114,6 +114,14 @@ describe('ingest validation + unblinding', () => {
   it('fake verdicts round-trip through validation', () => {
     for (const judge of ['a', 'b', 'c']) expect(unblindL3(parseVerdict(fakeL3Verdict(key, judge, 1), 'l3') as never, key, judge)).toHaveLength(2);
   });
+
+  it('carried icons are not arenas: judges never see them and verdicts need not cover them', () => {
+    const k: L3Key = { level: 'l3', arenas: { home: key.arenas.home! }, carried: { widget: 2 } };
+    const v = fakeL3Verdict(k, 'a', 1);
+    expect(v.arenas.map((x) => x.arena)).toEqual(['home']);
+    expect(unblindL3(parseVerdict(v, 'l3') as never, k, 'a').map((x) => x.icon)).toEqual(['home']);
+    expect(() => unblindL3(parseVerdict(fakeL3Verdict(key, 'a', 1), 'l3') as never, k, 'a')).toThrow(/unknown arena "widget"/);
+  });
 });
 
 describe('pass rule', () => {

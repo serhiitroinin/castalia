@@ -2,6 +2,7 @@ import { existsSync, readFileSync, rmSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { renderPng, renderSheetPng, repoRoot, sheetSvg, themes, type SheetColumn } from '@castalia/render';
 import type { IconDefinition, Tier } from '@castalia/dsl';
+import { carriedIcons, constructionHashes } from './carry.js';
 import { L2_PER_SHEET, OURS, SIZES } from './config.js';
 import { compileUi, inkDensity, loadGolden, loadOne, partNames, pickNeighbours, resolveIconFiles, type Neighbour } from './icons.js';
 import type { ArenaKey, L2Manifest, L3Key, Level } from './judging.js';
@@ -18,6 +19,10 @@ export interface PrepareOptions {
   readonly icons?: string;
   readonly round?: number;
   readonly level: Level;
+  /** L3 only: leave out icons whose last L3 result is a pass on an unchanged construction (carried forward). */
+  readonly onlyChanged?: boolean;
+  /** With `onlyChanged`: icons to treat as unchanged when their passing round recorded no hashes. */
+  readonly assumeUnchanged?: readonly string[];
   readonly log?: (msg: string) => void;
 }
 
@@ -31,6 +36,8 @@ export interface RoundMeta {
   readonly tiers?: Readonly<Record<string, Tier>>;
   /** Icons marked `glyph: true` (judged on the lean-glyph rule). Older rounds lack it. */
   readonly glyphs?: readonly string[];
+  /** Content hash of each icon's construction file at prepare time (carry-forward). Older rounds lack it. */
+  readonly hashes?: Readonly<Record<string, string>>;
   readonly goldenSource: string;
   readonly references: Readonly<Record<string, { noReference: boolean; equivalent: string | null; sources: Record<string, string> }>>;
   readonly levels: readonly Level[];
@@ -43,6 +50,8 @@ export interface PrepareResult {
   readonly l1: readonly L1Result[];
   readonly packet: string | null;
   readonly key: string | null;
+  /** L3 with `onlyChanged`: icons left out of the arenas → round of their last real pass. */
+  readonly carried: Readonly<Record<string, number>>;
 }
 
 /** Round number `prepare` uses when none is given: a new round for L2, the latest round for L3. */
@@ -186,6 +195,7 @@ export async function prepare(o: PrepareOptions): Promise<PrepareResult> {
     parts,
     tiers: Object.fromEntries(loaded.map((l) => [l.def.id, l.def.tier] as const)),
     glyphs: loaded.filter((l) => l.def.glyph).map((l) => l.def.id),
+    hashes: constructionHashes(batch.files),
     goldenSource,
     references: Object.fromEntries(
       [...refs].map(([id, r]) => [id, { noReference: r.fetched.length === 0, equivalent: r.plan.equivalent, sources: Object.fromEntries(r.fetched.map((f) => [f.lib.id, `${f.lib.pkg}@${f.lib.version}/${f.lib.file(f.name)}`])) }]),
@@ -197,12 +207,23 @@ export async function prepare(o: PrepareOptions): Promise<PrepareResult> {
 
   if (!passing.length) {
     log('no icon passed L1: nothing to judge');
-    return { round, dir, l1, packet: null, key: null };
+    return { round, dir, l1, packet: null, key: null, carried: {} };
   }
 
   const ldir = join(dir, o.level);
   const packet = join(ldir, 'packet');
   if (existsSync(packet)) rmSync(packet, { recursive: true });
+
+  const allCarried = o.level === 'l3' && o.onlyChanged ? carriedIcons(o.batch, round, meta.hashes ?? {}, o.assumeUnchanged) : {};
+  const carried: Record<string, number> = Object.fromEntries(passing.filter((id) => id in allCarried).map((id) => [id, allCarried[id]!] as const));
+  for (const [id, r] of Object.entries(carried)) log(`carried: ${id} passed in round ${r}, construction unchanged → not re-judged`);
+  const toJudge = passing.filter((id) => !(id in carried));
+  if (o.level === 'l3' && !toJudge.length) {
+    const keyFile = join(ldir, 'key.json');
+    writeJson(keyFile, { level: 'l3', arenas: {}, carried } satisfies L3Key);
+    log('every L1-passing icon is carried forward: nothing to judge');
+    return { round, dir, l1, packet: null, key: keyFile, carried };
+  }
   writeJson(join(packet, 'schema.json'), jsonSchema(o.level));
 
   if (o.level === 'l2') {
@@ -228,12 +249,12 @@ export async function prepare(o: PrepareOptions): Promise<PrepareResult> {
     const keyFile = join(ldir, 'manifest.json');
     writeJson(keyFile, { ...manifest, neighbours: Object.fromEntries(passing.map((id) => [id, neighboursOf.get(id)?.map((n) => n.id) ?? []])) });
     log(`L2 packet: ${sheets.length} sheet(s), ${passing.length} icons → ${rel(packet)}`);
-    return { round, dir, l1, packet, key: keyFile };
+    return { round, dir, l1, packet, key: keyFile, carried };
   }
 
   const arenas: { file: string; arena: string; letters: string[] }[] = [];
   const keyArenas: Record<string, ArenaKey> = {};
-  for (const id of passing) {
+  for (const id of toJudge) {
     const r = refs.get(id)!;
     const entries = [{ source: OURS, value: svgs.get(id)! }, ...r.fetched.map((f) => ({ source: f.lib.id, value: f.svg }))];
     const seed = arenaSeed(o.batch, round, id);
@@ -261,9 +282,9 @@ export async function prepare(o: PrepareOptions): Promise<PrepareResult> {
     };
   }
   write(join(packet, 'prompt.md'), l3Prompt({ arenas }));
-  const key: L3Key = { level: 'l3', arenas: keyArenas };
+  const key: L3Key = { level: 'l3', arenas: keyArenas, ...(Object.keys(carried).length ? { carried } : {}) };
   const keyFile = join(ldir, 'key.json');
   writeJson(keyFile, key);
   log(`L3 packet: ${arenas.length} arena(s) → ${rel(packet)} (key: ${rel(keyFile)}, never hand it to a judge)`);
-  return { round, dir, l1, packet, key: keyFile };
+  return { round, dir, l1, packet, key: keyFile, carried };
 }

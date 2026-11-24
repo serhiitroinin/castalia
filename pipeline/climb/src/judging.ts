@@ -45,6 +45,8 @@ export interface ArenaKey {
 export interface L3Key {
   readonly level: 'l3';
   readonly arenas: Readonly<Record<string, ArenaKey>>;
+  /** Icons left out with `--only-changed` → round of their last real pass. Scored as carried passes. */
+  readonly carried?: Readonly<Record<string, number>>;
 }
 
 export class VerdictError extends Error {}

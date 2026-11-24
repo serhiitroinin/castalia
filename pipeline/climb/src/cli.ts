@@ -14,9 +14,11 @@ import { score } from './score.js';
 
 const USAGE = `castalia-climb — hill-climbing loop (see pipeline/climb/ORCHESTRATION.md)
 
-  prepare --batch <name> [--icons <ids|glob>] [--round N] [--level l2|l3]
+  prepare --batch <name> [--icons <ids|glob>] [--round N] [--level l2|l3] [--only-changed [--assume-unchanged <ids>]]
       L1 checks + blind judge packet. L2 starts a new round; L3 reuses the latest round.
-  judge-prep --batch <name> [--round N] [--icons <ids|glob>] [--judges opus,codex,muse] [--json]
+      --only-changed (L3): leave out icons whose last L3 result is a pass on an unchanged construction; score
+      carries their pass forward. --assume-unchanged: treat these ids as unchanged when the passing round has no hashes.
+  judge-prep --batch <name> [--round N] [--icons <ids|glob>] [--judges opus,codex,muse] [--only-changed [--assume-unchanged <ids>]] [--json]
       L3 prepare, then one blind, leak-checked copy of the packet per judge in $TMPDIR/castalia-judge-rNN/
       and the dispatch task for each (verdicts go to $TMPDIR/castalia-judge-rNN/out/l3-<judge>.json).
   ingest  --batch <name> --round N --judge <id> --file <verdict.json>
@@ -70,31 +72,45 @@ async function main(argv: string[]): Promise<number> {
       file: { type: 'string' },
       out: { type: 'string' },
       json: { type: 'boolean' },
+      'only-changed': { type: 'boolean' },
+      'assume-unchanged': { type: 'string' },
     },
     strict: true,
   });
   // pnpm runs scripts from the package dir; resolve user paths against the caller's cwd.
   const cwd = process.env.INIT_CWD ?? process.cwd();
   const userPath = (p: string): string => resolve(cwd, p);
+  const carryOpts = (): { onlyChanged?: boolean; assumeUnchanged?: string[] } => {
+    if (a['assume-unchanged'] && !a['only-changed']) throw new VerdictError('--assume-unchanged needs --only-changed');
+    if (!a['only-changed']) return {};
+    return { onlyChanged: true, assumeUnchanged: (a['assume-unchanged'] ?? '').split(',').map((s) => s.trim()).filter(Boolean) };
+  };
+  const printCarried = (carried: Readonly<Record<string, number>>, print: (m: string) => void): void => {
+    const ids = Object.keys(carried);
+    if (ids.length) print(`carried forward (unchanged passes, not re-judged): ${ids.map((id) => `${id} (r${carried[id]})`).join(', ')}`);
+  };
 
   switch (cmd) {
     case 'prepare': {
       const batch = need(a.batch, 'batch');
       const lv = level(a.level, 'l2');
-      const r = await prepare({ batch, ...(a.icons ? { icons: a.icons } : {}), ...(a.round ? { round: roundOf(batch, a.round) } : {}), level: lv, log });
+      if (a['only-changed'] && lv !== 'l3') throw new VerdictError('--only-changed applies to --level l3');
+      const r = await prepare({ batch, ...(a.icons ? { icons: a.icons } : {}), ...(a.round ? { round: roundOf(batch, a.round) } : {}), level: lv, ...carryOpts(), log });
       const ok = r.l1.filter((x) => x.ok).length;
       console.log(`round ${r.round}: L1 ${ok}/${r.l1.length} pass`);
       for (const x of r.l1) console.log(`  ${x.ok ? 'ok  ' : 'FAIL'} ${x.icon}${x.failures.length ? ` — ${x.failures.join(' | ')}` : ''}${x.warnings.length ? `  (warn: ${x.warnings.join(' | ')})` : ''}`);
+      printCarried(r.carried, console.log);
       if (r.packet) console.log(`packet (give ONLY this folder to judges): ${rel(r.packet)}\n${lv === 'l3' ? 'key' : 'manifest'} (never give to judges): ${rel(r.key!)}`);
       return 0;
     }
     case 'judge-prep': {
       const batch = need(a.batch, 'batch');
       const judges = (a.judges ?? DEFAULT_JUDGES.join(',')).split(',').map((s) => s.trim()).filter(Boolean);
-      const r = await prepare({ batch, ...(a.icons ? { icons: a.icons } : {}), ...(a.round ? { round: roundOf(batch, a.round) } : {}), level: 'l3', log });
+      const r = await prepare({ batch, ...(a.icons ? { icons: a.icons } : {}), ...(a.round ? { round: roundOf(batch, a.round) } : {}), level: 'l3', ...carryOpts(), log });
       const failed = r.l1.filter((x) => !x.ok);
       log(`round ${r.round}: L1 ${r.l1.length - failed.length}/${r.l1.length} pass`);
       for (const x of failed) log(`  FAIL ${x.icon} — ${x.failures.join(' | ')}`);
+      printCarried(r.carried, log);
       const slots = r.packet ? stageForJudges(r.packet, judgeRoot(r.round), judges) : [];
       if (a.json) {
         console.log(JSON.stringify({ round: r.round, judges: slots }, null, 2));
@@ -125,10 +141,10 @@ async function main(argv: string[]): Promise<number> {
       }
       console.log(`round ${round} (${r.score.level}), judges: ${r.score.judges.join(', ') || 'none'}`);
       for (const i of r.score.icons)
-        console.log(`  ${i.status.padEnd(8)} ${i.icon.padEnd(14)} ${i.score !== null ? i.score.toFixed(2) : '  – '}${i.delta !== null ? ` (${i.delta > 0 ? '+' : ''}${i.delta.toFixed(2)})` : ''}${i.result?.medianRank != null ? `  median rank ${i.result.medianRank}` : ''}${i.plateau ? '  PLATEAU' : ''}`);
+        console.log(`  ${i.status.padEnd(8)} ${i.icon.padEnd(14)} ${i.carried !== undefined ? `carried from r${i.carried}` : i.score !== null ? i.score.toFixed(2) : '  – '}${i.delta !== null ? ` (${i.delta > 0 ? '+' : ''}${i.delta.toFixed(2)})` : ''}${i.result?.medianRank != null ? `  median rank ${i.result.medianRank}` : ''}${i.plateau ? '  PLATEAU' : ''}`);
       for (const f of r.score.flags) console.log(`  flag: ${f}`);
       console.log(`report: ${rel(r.reportFile)}\nbriefs: ${r.briefs.length ? r.briefs.map(rel).join(', ') : 'none (all passed)'}`);
-      console.log(r.score.batchPasses ? 'BATCH PASSES' : 'batch not passing yet');
+      console.log(r.score.batchPasses ? 'BATCH PASSES' : r.score.confirmationPending ? 'batch passes pending a full confirmation round' : 'batch not passing yet');
       return 0;
     }
     case 'history': {
