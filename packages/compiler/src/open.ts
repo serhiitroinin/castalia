@@ -158,15 +158,23 @@ export function pickSignature(cands: readonly SignatureCandidate[], margin: numb
 }
 
 /** The stub that squares a terminal: the last `L` of the stroke, drawn with a square cap. */
-function terminalMark(sp: Subpath, atStart: boolean, hw: number, stroke: number): ElementMark {
+/**
+ * Squared terminal: the last L of the stroke is trimmed off the base (`rest`) and redrawn as the
+ * stub, running from the junction to hw past the endpoint with butt caps — the square end drawn as
+ * geometry. Overlaying a stub on the untrimmed base drew both anti-aliased edges twice along L,
+ * which read as a step in the stroke at 16px.
+ */
+function terminalMark(sp: Subpath, atStart: boolean, hw: number, stroke: number): { mark: ElementMark; rest: Subpath } {
   const total = G.subpathLength(sp);
   const L = Math.min(stroke, total / 2);
-  const stub = atStart ? G.sliceSubpath(sp, 0, L) : G.sliceSubpath(sp, total - L, total);
   const at = atStart ? G.subpathStart(sp) : G.subpathEnd(sp);
   const t = atStart ? G.mul(startTangent(sp), -1) : endTangent(sp);
   const n: Vec = [-t[1], t[0]];
   const tip = G.add(at, G.mul(t, hw));
-  return { kind: 'terminal', at, stub, tips: [G.add(tip, G.mul(n, hw)), G.add(tip, G.mul(n, -hw))] };
+  const end = atStart ? G.reverseSubpath(G.sliceSubpath(sp, 0, L)) : G.sliceSubpath(sp, total - L, total);
+  const stub: Subpath = { closed: false, segments: [...end.segments, { type: 'line', p0: at, p1: tip }] };
+  const rest = atStart ? G.sliceSubpath(sp, L, total) : G.sliceSubpath(sp, 0, total - L);
+  return { mark: { kind: 'terminal', at, stub, tips: [G.add(tip, G.mul(n, hw)), G.add(tip, G.mul(n, -hw))] }, rest };
 }
 
 /** The stub that mitres a joint: `L` either side of it, drawn with a mitre join and butt caps. */
@@ -286,7 +294,9 @@ export function applyMark(els: WorkElement[], c: SignatureCandidate, ctx: PassCo
       el.mark = slant.mark;
       return;
     }
-    el.mark = terminalMark(sp, c.d < G.EPS, hw, ctx.grid.stroke);
+    const sq = terminalMark(sp, c.d < G.EPS, hw, ctx.grid.stroke);
+    el.geometry = el.geometry.map((g, i) => (i === c.subpath ? sq.rest : g));
+    el.mark = sq.mark;
     return;
   }
   const jt = joints(sp).find((j) => Math.abs(j.d - c.d) < 1e-6);

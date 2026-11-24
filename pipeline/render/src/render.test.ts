@@ -21,7 +21,7 @@ describe('metrics', () => {
     expect(elementSvgs(bar.svg)).toHaveLength(1);
     // With the signature, the squared-end stub joins its element instead of counting as a second one.
     const marked = compileIcon(defineIcon({ id: 'marked', tier: 'lean', parts: () => ({ body: line([4, 12], [20, 12]) }) }));
-    expect(marked.svg).toMatch(/stroke-linecap="square"/);
+    expect(marked.svg).toMatch(/stroke-linecap="butt"/);
     expect(elementSvgs(marked.svg)).toHaveLength(1);
     const m = pixelMetrics(bar, 24);
     expect(m.collisions).toBe(0);

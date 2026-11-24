@@ -205,9 +205,18 @@ describe('open-form signature', () => {
     const tick = open('tick', () => ({ mark: polyline([[4, 12], [10, 18], [20, 6]]) }));
     const c = compileIcon(tick, { signature: 'corner-tr' });
     expect(c.mark).toMatchObject({ kind: 'terminal', part: 'mark', at: [20, 6], source: 'auto' });
-    const stub = c.svg.split('\n').find((l) => l.includes('stroke-linecap="square"'));
-    expect(stub).toBeDefined();
-    expect(c.svg.match(/stroke-linecap="square"/g)).toHaveLength(1);
+    // The base stops one stroke short of the end; the stub redraws that stretch plus hw past the
+    // endpoint with butt caps, so no stretch of the stroke is drawn twice.
+    const el = c.parts[0]!.elements[0]!;
+    const base = el.subpaths[0]!;
+    const near = [G.subpathStart(base), G.subpathEnd(base)].sort((p, q) => G.dist(p, [20, 6]) - G.dist(q, [20, 6]))[0]!;
+    expect(G.dist(near, [20, 6])).toBeCloseTo(grids.ui.stroke);
+    const stub = el.signature!.stub;
+    expect(G.dist(G.subpathStart(stub), near)).toBeCloseTo(0);
+    const tip = G.subpathEnd(stub);
+    expect(G.dist(tip, [20, 6])).toBeCloseTo(grids.ui.stroke / 2);
+    expect(c.svg.match(/stroke-linecap="butt"/g)).toHaveLength(1);
+    expect(c.svg).not.toContain('stroke-linecap="square"');
   });
 
   it('mitres a joint when it is the top-right feature', () => {

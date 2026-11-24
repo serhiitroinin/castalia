@@ -18,14 +18,17 @@ function asCircle(sps: readonly Subpath[]): { cx: number; cy: number; r: number 
 export const ID_PREFIX = 'castalia';
 
 /**
- * The signature stub drawn over an element: square cap for a terminal, mitre join for a joint, and
+ * The signature stub drawn over an element: butt caps for a terminal (its stub carries the square
+ * end as geometry), mitre join for a joint, and
  * for a slanted terminal a square cap clipped by `clipId` (so it still follows `stroke-width`).
  */
 function stubSvg(el: CompiledElement, grid: GridTokens, clipId?: string): string {
   const m = el.signature!;
   const attrs = [`d="${G.subpathToD(m.stub)}"`];
   if (el.strokeWidth !== grid.stroke) attrs.push(`stroke-width="${f(el.strokeWidth)}"`);
-  attrs.push(m.kind === 'joint' ? 'stroke-linecap="butt" stroke-linejoin="miter"' : 'stroke-linecap="square"');
+  // A squared terminal's stub already runs hw past the endpoint, so it is butt-capped: a square
+  // cap at its start would reach back over the base and double the edge there.
+  attrs.push(m.kind === 'joint' ? 'stroke-linecap="butt" stroke-linejoin="miter"' : m.kind === 'terminal' ? 'stroke-linecap="butt"' : 'stroke-linecap="square"');
   if (clipId) attrs.push(`clip-path="url(#${clipId})"`);
   return `<path ${attrs.join(' ')}/>`;
 }

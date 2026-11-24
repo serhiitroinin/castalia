@@ -105,13 +105,13 @@ function applySolid(els: WorkElement[]): WorkElement[] {
 }
 
 /**
- * The centreline an element draws, for motion: its geometry plus, for a slanted terminal, the
- * stretch the slant trimmed off and redrew as its stub (stub start to the terminal point), so a
- * slant moves neither the part origin nor its path length.
+ * The centreline an element draws, for motion: its geometry plus, for a squared or slanted
+ * terminal, the stretch trimmed off and redrawn as its stub (stub start to the terminal point), so
+ * the mark moves neither the part origin nor its path length.
  */
 function drawnCentreline(e: WorkElement): Subpath[] {
   const m = e.mark;
-  if (m?.kind !== 'slant') return e.geometry;
+  if (m?.kind !== 'slant' && m?.kind !== 'terminal') return e.geometry;
   return [...e.geometry, { closed: false, segments: [{ type: 'line', p0: G.subpathStart(m.stub), p1: m.at }] }];
 }
 
