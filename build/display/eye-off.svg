@@ -1,10 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="eye" data-origin="23.25 22.5">
-<path d="M18.282 11.352C26.062 8.652 34.484 12.368 40.5 22.5C39.031 24.975 37.418 27.067 35.706 28.776"/>
-<path d="M39.152 20.394C39.614 21.062 40.063 21.764 40.5 22.5C40.063 23.236 39.614 23.937 39.153 24.605" stroke-linecap="butt" stroke-linejoin="miter"/>
-<path d="M10.059 16.989C8.619 18.546 7.257 20.383 6 22.5C11.721 32.135 19.617 35.968 27.069 33.999"/>
+<g data-part="eye" data-origin="24 24">
+<path d="M20.728 13.798C28.224 12.42 36.41 15.82 40.5 24C39.41 26.179 38.03 28.019 36.45 29.52M11.55 18.48C9.97 19.981 8.59 21.821 7.5 24C11.59 32.18 19.776 35.58 27.272 34.202"/>
+<path d="M39.252 21.835C39.701 22.515 40.118 23.237 40.5 24C40.118 24.763 39.701 25.485 39.252 26.165" stroke-linecap="butt" stroke-linejoin="miter"/>
+</g>
+<g data-part="pupil" data-origin="24 24">
+<circle cx="24" cy="24" r="3" fill="currentColor" stroke="none"/>
 </g>
 <g data-part="slash" data-origin="24 24">
-<path d="M7.5 7.5L40.5 40.5"/>
+<path d="M7.5 7.5L19.298 19.298"/>
+<path d="M28.702 28.702L40.5 40.5"/>
 </g>
 </svg>

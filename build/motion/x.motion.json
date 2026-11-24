@@ -6,10 +6,10 @@
   "parts": {
     "cross": {
       "origin": [
-        11.25,
-        11.25
+        12,
+        12
       ],
-      "pathLength": 42.426
+      "pathLength": 38.184
     }
   },
   "recipes": [

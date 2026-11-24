@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="ribbon" data-origin="12 11.293">
-<path d="M6.75 3.75L14.25 3.75L18.75 8.25L18.75 17.836A1 1 0 0 1 17.043 18.543L12.707 14.207A1 1 0 0 0 11.293 14.207L6.957 18.543A1 1 0 0 1 5.25 17.836L5.25 5.25A1.5 1.5 0 0 1 6.75 3.75Z" stroke-linejoin="miter" fill="currentColor"/>
+<g data-part="ribbon" data-origin="12 10.914">
+<path d="M8.25 3.75L14.25 3.75L17.25 6.75L17.25 17.078A1 1 0 0 1 15.431 17.651L12.819 13.92A1 1 0 0 0 11.181 13.92L8.569 17.651A1 1 0 0 1 6.75 17.078L6.75 5.25A1.5 1.5 0 0 1 8.25 3.75Z" stroke-linejoin="miter" fill="currentColor"/>
 </g>
 </svg>

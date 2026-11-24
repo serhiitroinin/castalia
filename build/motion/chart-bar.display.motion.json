@@ -9,28 +9,28 @@
         24,
         24
       ],
-      "pathLength": 63.94
+      "pathLength": 65.313
     },
     "bar-low": {
       "origin": [
         19.5,
-        25.5
+        27
       ],
-      "pathLength": 15
+      "pathLength": 9
     },
     "bar-high": {
       "origin": [
         28.5,
-        20.25
+        19.5
       ],
-      "pathLength": 25.5
+      "pathLength": 24
     },
     "bar-mid": {
       "origin": [
         37.5,
-        22.5
+        24
       ],
-      "pathLength": 21
+      "pathLength": 15
     }
   },
   "recipes": [

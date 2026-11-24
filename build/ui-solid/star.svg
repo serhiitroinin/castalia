@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="star" data-origin="12 11.951">
-<path d="M12.948 4.066L14.418 8.436A1 1 0 0 0 15.356 9.117L19.966 9.165A1 1 0 0 1 20.552 10.968L16.85 13.717A1 1 0 0 0 16.492 14.819L17.871 19.218A1 1 0 0 1 16.337 20.332L12.579 17.662A1 1 0 0 0 11.421 17.662L7.663 20.332A1 1 0 0 1 6.129 19.218L7.508 14.819A1 1 0 0 0 7.15 13.717L3.448 10.968A1 1 0 0 1 4.034 9.165L8.644 9.117A1 1 0 0 0 9.582 8.436L11.052 4.066A1 1 0 0 1 12.948 4.066Z" fill="currentColor"/>
+<g data-part="star" data-origin="12 11.838">
+<path d="M12 3.2L14.204 9.716L21.083 9.799L15.566 13.909L17.613 20.476L12 16.5L6.387 20.476L8.434 13.909L2.917 9.799L9.796 9.716L12 3.2Z" fill="currentColor"/>
 </g>
 </svg>

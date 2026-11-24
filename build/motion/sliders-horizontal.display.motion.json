@@ -16,21 +16,21 @@
         16.5,
         10.5
       ],
-      "pathLength": 37.699
+      "pathLength": 28.274
     },
     "knob-middle": {
       "origin": [
         31.5,
         22.5
       ],
-      "pathLength": 37.699
+      "pathLength": 28.274
     },
     "knob-bottom": {
       "origin": [
         22.5,
         34.5
       ],
-      "pathLength": 37.699
+      "pathLength": 28.274
     }
   },
   "recipes": [

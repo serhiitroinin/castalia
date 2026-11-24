@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="cloud" data-origin="12 11.661">
-<path d="M7.5 17.25A3.75 3.75 0 0 1 6.98 9.786A5.25 5.25 0 0 1 17.02 9.786A3.75 3.75 0 0 1 16.5 17.25L15 17.25"/>
+<g data-part="cloud" data-origin="12 12.226">
+<path d="M7.5 18.687A4.5 4.5 0 0 1 6.842 9.976A5.25 5.25 0 0 1 17.158 9.976A4.5 4.5 0 0 1 15.75 18.75L15 18.75"/>
 </g>
-<g data-part="arrow" data-origin="11.25 15">
-<path d="M11.25 18.75L11.25 11.25"/>
+<g data-part="arrow" data-origin="11.25 15.75">
+<path d="M11.25 20.25L11.25 11.25"/>
 <path d="M9 13.5L11.25 11.25L13.5 13.5"/>
 <path d="M10.125 12.375L11.25 11.25L12.375 12.375" stroke-linecap="butt" stroke-linejoin="miter"/>
 </g>

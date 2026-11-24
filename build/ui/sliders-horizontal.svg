@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="tracks" data-origin="12 11.25">
-<path d="M3.875 5.25L20.125 5.25M3.875 11.25L20.125 11.25M3.875 17.25L20.125 17.25"/>
-<path d="M18.375 5.25L20.125 5.25" stroke-linecap="square"/>
+<path d="M3.875 5.25L18.375 5.25M3.875 11.25L20.125 11.25M3.875 17.25L20.125 17.25"/>
+<path d="M18.375 5.25L20.125 5.25L21 5.25" stroke-linecap="butt"/>
 </g>
 <g data-part="knob-top" data-origin="8.25 5.25">
-<circle cx="8.25" cy="5.25" r="3" fill="currentColor" stroke="none"/>
+<circle cx="8.25" cy="5.25" r="2.25" fill="currentColor" stroke="none"/>
 </g>
 <g data-part="knob-middle" data-origin="15.75 11.25">
-<circle cx="15.75" cy="11.25" r="3" fill="currentColor" stroke="none"/>
+<circle cx="15.75" cy="11.25" r="2.25" fill="currentColor" stroke="none"/>
 </g>
 <g data-part="knob-bottom" data-origin="11.25 17.25">
-<circle cx="11.25" cy="17.25" r="3" fill="currentColor" stroke="none"/>
+<circle cx="11.25" cy="17.25" r="2.25" fill="currentColor" stroke="none"/>
 </g>
 </svg>

@@ -9,21 +9,21 @@
         12,
         12
       ],
-      "pathLength": 51.836
+      "pathLength": 47.124
     },
     "meridian": {
       "origin": [
         12,
         12
       ],
-      "pathLength": 38.251
+      "pathLength": 35.725
     },
     "equator": {
       "origin": [
         12,
         11.25
       ],
-      "pathLength": 16.432
+      "pathLength": 14.925
     }
   },
   "recipes": [

@@ -6,10 +6,10 @@
   "parts": {
     "triangle": {
       "origin": [
-        25.57,
+        26.261,
         24
       ],
-      "pathLength": 103.168
+      "pathLength": 101.706
     }
   },
   "recipes": [

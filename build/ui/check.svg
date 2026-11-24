@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="mark" data-origin="11.625 11.25">
-<path d="M3 12L8.25 17.25L20.25 5.25"/>
-<path d="M19.013 6.487L20.25 5.25" stroke-linecap="square"/>
+<path d="M3 12L8.25 17.25L19.013 6.487"/>
+<path d="M19.013 6.487L20.25 5.25L20.869 4.631" stroke-linecap="butt"/>
 </g>
 </svg>

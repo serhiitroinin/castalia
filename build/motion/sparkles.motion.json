@@ -9,14 +9,14 @@
         11.25,
         12.75
       ],
-      "pathLength": 44.849
+      "pathLength": 46.593
     },
     "small": {
       "origin": [
         18.75,
         5.25
       ],
-      "pathLength": 9
+      "pathLength": 7.5
     }
   },
   "recipes": [

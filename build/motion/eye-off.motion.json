@@ -6,17 +6,24 @@
   "parts": {
     "eye": {
       "origin": [
-        11.625,
-        11.25
+        12,
+        12
       ],
-      "pathLength": 30.36
+      "pathLength": 27.164
+    },
+    "pupil": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 9.425
     },
     "slash": {
       "origin": [
         12,
         12
       ],
-      "pathLength": 23.335
+      "pathLength": 15.585
     }
   },
   "recipes": [

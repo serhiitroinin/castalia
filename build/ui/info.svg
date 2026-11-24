@@ -3,8 +3,8 @@
 <circle cx="12" cy="12" r="9.125"/>
 </g>
 <g data-part="mark" data-origin="11.25 11.438">
-<path d="M11.25 11L11.25 17"/>
-<path d="M11.25 11L11.25 12.75" stroke-linecap="square"/>
-<circle cx="11.25" cy="7.25" r="1.375" fill="currentColor" stroke="none"/>
+<path d="M9.75 11.375L11.25 11.375L11.25 16.875"/>
+<path d="M10.5 11.375L11.25 11.375L11.25 12.125" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="11.25" cy="7.5" r="1.5" fill="currentColor" stroke="none"/>
 </g>
 </svg>

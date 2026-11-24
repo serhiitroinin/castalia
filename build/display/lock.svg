@@ -3,7 +3,7 @@
 <path d="M16.5 19.5L16.5 13.5A7.5 7.5 0 0 1 31.5 13.5L31.5 19.5"/>
 </g>
 <g data-part="body" data-origin="24 30">
-<path d="M12.9 19.5L32.7 19.5L37.5 24.3L37.5 38.1A2.4 2.4 0 0 1 35.1 40.5L12.9 40.5A2.4 2.4 0 0 1 10.5 38.1L10.5 21.9A2.4 2.4 0 0 1 12.9 19.5Z" stroke-linejoin="miter"/>
+<path d="M9.9 19.5L35.7 19.5L40.5 24.3L40.5 38.1A2.4 2.4 0 0 1 38.1 40.5L9.9 40.5A2.4 2.4 0 0 1 7.5 38.1L7.5 21.9A2.4 2.4 0 0 1 9.9 19.5Z" stroke-linejoin="miter"/>
 <circle cx="24" cy="30" r="3" fill="currentColor" stroke="none"/>
 </g>
 </svg>

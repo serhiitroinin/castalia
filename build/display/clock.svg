@@ -3,10 +3,10 @@
 <circle cx="24" cy="24" r="18.25"/>
 </g>
 <g data-part="minute" data-origin="24 24">
-<path d="M24 13.75L24 24"/>
-<path d="M24 13.75L24 16.25" stroke-linecap="square"/>
+<path d="M24 16.25L24 24"/>
+<path d="M24 16.25L24 13.75L24 12.5" stroke-linecap="butt"/>
 </g>
 <g data-part="hour" data-origin="24 24">
-<path d="M24 24L33 24"/>
+<path d="M24 24L32 24"/>
 </g>
 </svg>

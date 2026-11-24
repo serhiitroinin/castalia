@@ -6,10 +6,10 @@
   "parts": {
     "eye": {
       "origin": [
-        11.25,
-        11.25
+        12,
+        12
       ],
-      "pathLength": 58.28
+      "pathLength": 60.087
     }
   },
   "recipes": [

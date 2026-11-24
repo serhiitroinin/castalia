@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="arrow" data-origin="11.25 9.375">
 <path d="M11.25 15L11.25 3.75"/>
-<path d="M7.5 7.5L11.25 3.75L15 7.5"/>
+<path d="M6.75 8.25L11.25 3.75L15.75 8.25"/>
 </g>
-<g data-part="tray" data-origin="11.25 16.5">
-<path d="M6 12.75L4.875 12.75A1.125 1.125 0 0 0 3.75 13.875L3.75 18.75A1.5 1.5 0 0 0 5.25 20.25L17.25 20.25A1.5 1.5 0 0 0 18.75 18.75L18.75 12.75L16.5 12.75" stroke-linejoin="miter"/>
+<g data-part="tray" data-origin="12 16.5">
+<path d="M5.25 12.75L4.5 12.75A0.75 0.75 0 0 0 3.75 13.5L3.75 18.75A1.5 1.5 0 0 0 5.25 20.25L18.75 20.25A1.5 1.5 0 0 0 20.25 18.75L20.25 12.75L18.75 12.75" stroke-linejoin="miter"/>
 </g>
 </svg>
