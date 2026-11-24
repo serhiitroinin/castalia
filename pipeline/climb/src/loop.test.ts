@@ -93,7 +93,7 @@ describe('ingest → score → history on disk', () => {
     const brief = readFileSync(join(roundDir(B, 1), 'briefs', 'home.md'), 'utf8');
     expect(brief).toContain('icons/home.ts');
     expect(brief).toContain('Roof apex too sharp');
-    expect(brief).toContain('corner-tr');
+    expect(brief).toContain('chamfer-leaf-tr');
     // raw verdict kept, unblinded judgement stored
     expect(existsSync(join(roundDir(B, 1), 'verdicts', 'l3', 'b.raw.json'))).toBe(true);
   });

@@ -1,7 +1,7 @@
-import type { SignatureVariant } from '@castalia/rulebook';
+import { signature, type SignatureVariant } from '@castalia/rulebook';
 
-/** The signature every climb round compiles with (2026-11-23 bake-off winner). */
-export const SIGNATURE: SignatureVariant = 'corner-tr';
+/** The signature every climb round compiles with: the locked house style (chamfer + leaf, 2026-11-24). */
+export const SIGNATURE: SignatureVariant = signature.selected;
 
 /** Rubric categories, in report order. Keys are what judges write in verdict JSON. */
 export const categories = ['legibility16', 'craft', 'consistency', 'signature', 'distinctiveness'] as const;
