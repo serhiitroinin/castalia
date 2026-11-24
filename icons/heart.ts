@@ -3,12 +3,13 @@ import { amplitudes, defineIcon, motionCharacters, path } from '@castalia/dsl';
 const { precise, playful } = motionCharacters;
 
 /**
- * Heart: two lobes (r 4.5) whose centres sit exactly a diameter apart, so they meet at a single
- * point and the notch dips to the lobes' centre line: a deep, distinctive cleft. Tangent lines
- * join them to a short, wide point (19.75) that keeps its weight at 16px.
+ * Heart: two lobes (r 4.5) whose centres sit 7.5 apart, so they cross in a clean V notch instead of
+ * kissing at one point, where the two strokes fused into a blot at 16px. The outer edges land on
+ * the 3.75/20.25 pixel lines. Tangent lines join them to the house point: one sharp, mitred tip
+ * (19.75) that keeps its weight at 16px.
  * Hover: `beat` (precise) or `pop` (playful). The `like` state pairs with the solid heart.
  */
-const V = { r: 4.5, half: 4.5, cy: 9, tip: 19.75 } as const;
+const V = { r: 4.5, half: 3.75, cy: 8.75, tip: 19.75 } as const;
 
 export default defineIcon({
   id: 'heart',
@@ -40,7 +41,6 @@ export default defineIcon({
         fill: true,
         // Signature on the point, not the notch between the lobes.
         signature: p(...tip),
-        gap: { at: p(19.43, 6.07), mode: 'break' },
       }),
     };
   },

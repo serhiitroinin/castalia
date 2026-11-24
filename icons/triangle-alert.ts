@@ -24,8 +24,8 @@ export default defineIcon({
     ),
     mark: part(
       solid
-        ? [roundedRect(s(ax - 0.875), s(8.75), s(1.75), s(5.5), r.detail, { hole: true }), circle(p(ax, 17.25), s(1.125), { hole: true })]
-        : [line(p(ax, 9.75), p(ax, 13.5)), dot(p(ax, 17.25))],
+        ? [roundedRect(s(ax - 0.875), s(8.125), s(1.75), s(5.5), r.detail, { hole: true }), circle(p(ax, 16.5), s(1.25), { hole: true })]
+        : [line(p(ax, 9), p(ax, 12.75)), dot(p(ax, 16.5), s(1.125))],
     ),
     };
   },

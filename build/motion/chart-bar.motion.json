@@ -9,28 +9,28 @@
         12,
         12
       ],
-      "pathLength": 32.142
+      "pathLength": 31.712
     },
     "bar-low": {
       "origin": [
         9.75,
-        15
+        13.5
       ],
-      "pathLength": 4.5
-    },
-    "bar-mid": {
-      "origin": [
-        14.25,
-        12.75
-      ],
-      "pathLength": 9
+      "pathLength": 7.5
     },
     "bar-high": {
       "origin": [
-        18.75,
+        14.25,
         10.5
       ],
       "pathLength": 13.5
+    },
+    "bar-mid": {
+      "origin": [
+        18.75,
+        12
+      ],
+      "pathLength": 10.5
     }
   },
   "recipes": [
@@ -56,7 +56,7 @@
           ]
         },
         {
-          "part": "bar-mid",
+          "part": "bar-high",
           "property": "draw",
           "duration": "lg",
           "easing": "ease.out",
@@ -72,7 +72,7 @@
           ]
         },
         {
-          "part": "bar-high",
+          "part": "bar-mid",
           "property": "draw",
           "duration": "lg",
           "easing": "ease.out",

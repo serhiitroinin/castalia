@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="heart" data-origin="12 12.125">
-<path d="M12 19.75L4.342 12.206A4.5 4.5 0 0 1 5.762 4.849A4.5 4.5 0 0 1 12 9A4.5 4.5 0 0 1 18.238 4.849A4.5 4.5 0 0 1 19.658 12.206L12 19.75Z" fill="currentColor"/>
-<path d="M13.247 18.522L12 19.75L10.753 18.522" stroke-linecap="butt" stroke-linejoin="miter"/>
+<g data-part="heart" data-origin="12 12.001">
+<path d="M12 19.75L4.885 11.738A4.5 4.5 0 0 1 5.505 5.184A4.5 4.5 0 0 1 12 6.263A4.5 4.5 0 0 1 18.495 5.184A4.5 4.5 0 0 1 19.115 11.738L12 19.75Z" fill="currentColor"/>
+<path d="M13.162 18.441L12 19.75L10.838 18.441" stroke-linecap="butt" stroke-linejoin="miter"/>
 </g>
 </svg>

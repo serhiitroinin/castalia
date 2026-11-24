@@ -1,13 +1,13 @@
-import { defineIcon, dot, line, part, path } from '@castalia/dsl';
-import { almond } from './eye.ts';
+import { defineIcon, line, part, path } from '@castalia/dsl';
+import { almond, wingPath } from './eye.ts';
 import { pop } from './_motion.ts';
 
 /**
- * Hidden: the `eye` almond and pupil with a diagonal slash. The slash cuts the lids with the rulebook
- * badge gap, so each half keeps one pointed corner; it runs straight through the solid pupil, which
- * stays whole (a gapped pupil breaks into slivers that tangle with the lids at 16px). Two lid pieces,
- * one pupil, one slash. Cuts are built here, not with `badge('off')`, so the pupil is not knocked out.
- * Outline only.
+ * Hidden: the `eye` almond and its wing, crossed by a diagonal slash. The slash cuts the lids with
+ * the rulebook badge gap, so each half keeps one pointed corner. No pupil: a dot on the slash's path
+ * knotted into one blot at 16px, and the almond plus the wing already read as the eye. Two lid
+ * pieces, the wing (the house corner, as on `eye`), one slash. Cuts are built here, not with
+ * `badge('off')`. Outline only.
  */
 export default defineIcon({
   id: 'eye-off',
@@ -81,8 +81,12 @@ export default defineIcon({
     const left = split(up, 0, u0);
     return {
       eye: part(
-        [path(`M${pt(right[0])}${C(right)}${C(rightLow)}`), path(`M${pt(leftLow[0])}${C(leftLow)}${C(left)}`), dot(p(12, 12), s(almond.pupil))],
-        { origin: p(12, 12) },
+        [
+          path(`M${pt(right[0])}${C(right)}${C(rightLow)}`),
+          path(`M${pt(leftLow[0])}${C(leftLow)}${C(left)}`),
+          path(wingPath(s)),
+        ],
+        { origin: p(almond.px, 12) },
       ),
       slash: line(p(a, a), p(b, b)),
     };

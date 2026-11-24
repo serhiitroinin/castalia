@@ -14,7 +14,7 @@ export default defineIcon({
   category: 'navigation',
   solid: true,
   parts: ({ p, r, solid }) => {
-    const [wl, wr, eave, apex, floor] = [3.75, 20.25, 10.5, 3, 20.25];
+    const [wl, wr, eave, apex, floor] = [3.75, 20.25, 9.75, 3, 20.25];
     const [dl, dr, dt] = [8.25, 15.75, 14.25];
     const roof: [number, number, number][] = [
       [...p(wl, eave), r.inner],

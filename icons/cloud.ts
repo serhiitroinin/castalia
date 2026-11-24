@@ -22,7 +22,7 @@ export function valley(a: Lobe, b: Lobe): [number, number] {
   return p1[1] < p2[1] ? p1 : p2;
 }
 
-const V = { lx: 8.25, lr: 4.5, tx: 12.75, ty: 9.75, tr: 5.25, rx: 15.75, rr: 4.5, base: 18.75 } as const;
+const V = { lx: 8.25, lr: 4.5, tx: 12, ty: 9.75, tr: 5.25, rx: 15.75, rr: 4.5, base: 18.75 } as const;
 export const lobes = {
   left: { cx: V.lx, cy: V.base - V.lr, r: V.lr },
   top: { cx: V.tx, cy: V.ty, r: V.tr },
@@ -48,7 +48,12 @@ export function cloudPath(s: (n: number) => number, from: number = lobes.left.cx
   );
 }
 
-/** Cloud: three lobes on a flat, pixel-aligned base (18.75) that fill the live area (top 4.5, sides 3.75/20.25, all on pixel centres). A dome set right of centre between equal side lobes keeps it wide and unmistakably a cloud, not a bell. */
+/**
+ * Cloud: three round lobes on a flat, pixel-aligned base (18.75) that fill the live area (top 4.5,
+ * sides 3.75/20.25, all on pixel centres). The dome sits on the centre between equal side lobes, so
+ * it stays wide and unmistakably a cloud, not a bell. A closed curve has no terminal or joint, so
+ * the cloud carries no signature (rulebook, circles and fully rounded forms).
+ */
 export default defineIcon({
   id: 'cloud',
   tier: 'lean',
@@ -58,6 +63,7 @@ export default defineIcon({
   parts: ({ p, s }) => ({
     cloud: path(cloudPath(s), {
       fill: true,
+      signature: 'none',
       gap: { at: p(18.64, 10.80), mode: 'break' },
     }),
   }),

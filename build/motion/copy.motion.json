@@ -6,17 +6,17 @@
   "parts": {
     "back": {
       "origin": [
-        10.5,
-        10.5
+        9,
+        9
       ],
-      "pathLength": 25.712
+      "pathLength": 24.032
     },
     "front": {
       "origin": [
-        14.25,
-        14.25
+        15,
+        15
       ],
-      "pathLength": 44.137
+      "pathLength": 38.137
     }
   },
   "recipes": [

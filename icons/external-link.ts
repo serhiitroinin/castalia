@@ -13,13 +13,13 @@ export default defineIcon({
   category: 'navigation',
   parts: ({ p, r }) => ({
     box: polyline([
-      p(8.25, 6.75),
+      p(9.75, 6.75),
       [...p(3.75, 6.75), r.outer],
       [...p(3.75, 20.25), r.outer],
       [...p(17.25, 20.25), r.outer],
-      p(17.25, 15.75),
+      p(17.25, 14.25),
     ]),
-    arrow: part([polyline([p(14.25, 3.75), p(20.25, 3.75), p(20.25, 9.75)], { signature: p(20.25, 3.75) }), line(p(20.25, 3.75), p(9.75, 14.25))]),
+    arrow: part([polyline([p(14.25, 3.75), p(20.25, 3.75), p(20.25, 9.75)], { signature: p(20.25, 3.75) }), line(p(20.25, 3.75), p(9, 15))]),
   }),
   motion: { recipes: [nudge('arrow', [0.7, -0.7])] },
 });

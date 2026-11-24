@@ -30,7 +30,11 @@ export default defineIcon({
         [
           arc(p(12, 12.25), s(R), V.start, 315),
           line(p(ex, ey), p(ex + t * k, ey + t * k)),
-          polyline([p(corner[0], corner[1] - arm), p(corner[0], corner[1]), p(corner[0] - arm, corner[1])]),
+          // The head's corner carries the house corner: sharp and mitred, the one vertex of the icon
+          // that points top-right.
+          polyline([p(corner[0], corner[1] - arm), p(corner[0], corner[1]), p(corner[0] - arm, corner[1])], {
+            signature: p(corner[0], corner[1]),
+          }),
         ],
         { origin: p(12, 12.25) },
       ),

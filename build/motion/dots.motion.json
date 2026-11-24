@@ -6,24 +6,24 @@
   "parts": {
     "a": {
       "origin": [
-        4.5,
+        6,
         12
       ],
-      "pathLength": 10.996
+      "pathLength": 11.781
     },
     "b": {
       "origin": [
         12,
         12
       ],
-      "pathLength": 10.996
+      "pathLength": 11.781
     },
     "c": {
       "origin": [
-        19.5,
+        18,
         12
       ],
-      "pathLength": 10.996
+      "pathLength": 11.781
     }
   },
   "recipes": [

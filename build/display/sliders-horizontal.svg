@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="tracks" data-origin="24 22.5">
-<path d="M7.75 10.5L27 10.5M36 10.5L40.25 10.5M7.75 22.5L15 22.5M24 22.5L40.25 22.5M7.75 34.5L24 34.5M33 34.5L40.25 34.5"/>
-<path d="M38.125 10.5L40.25 10.5" stroke-linecap="square"/>
+<path d="M7.75 10.5L12 10.5M21 10.5L40.25 10.5M7.75 22.5L27 22.5M36 22.5L40.25 22.5M7.75 34.5L18 34.5M27 34.5L40.25 34.5"/>
+<path d="M37.75 10.5L40.25 10.5" stroke-linecap="square"/>
 </g>
-<g data-part="knob-top" data-origin="31.5 10.5">
-<circle cx="31.5" cy="10.5" r="4.5"/>
+<g data-part="knob-top" data-origin="16.5 10.5">
+<circle cx="16.5" cy="10.5" r="4.5"/>
 </g>
-<g data-part="knob-middle" data-origin="19.5 22.5">
-<circle cx="19.5" cy="22.5" r="4.5"/>
+<g data-part="knob-middle" data-origin="31.5 22.5">
+<circle cx="31.5" cy="22.5" r="4.5"/>
 </g>
-<g data-part="knob-bottom" data-origin="28.5 34.5">
-<circle cx="28.5" cy="34.5" r="4.5"/>
+<g data-part="knob-bottom" data-origin="22.5 34.5">
+<circle cx="22.5" cy="34.5" r="4.5"/>
 </g>
 </svg>

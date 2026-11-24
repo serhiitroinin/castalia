@@ -11,12 +11,19 @@
       ],
       "pathLength": 152.819
     },
+    "today": {
+      "origin": [
+        30,
+        30
+      ],
+      "pathLength": 9.425
+    },
     "rings": {
       "origin": [
         24,
-        9.75
+        9.625
       ],
-      "pathLength": 15
+      "pathLength": 15.5
     }
   },
   "recipes": [

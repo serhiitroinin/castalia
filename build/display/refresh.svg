@@ -3,6 +3,6 @@
 <path d="M36.25 12.25A17.324 17.324 0 0 0 7.155 28.544A17.324 17.324 0 0 0 40.476 29.853"/>
 <path d="M36.25 12.25L40.5 16.5"/>
 <path d="M40.5 6L40.5 16.5L30 16.5"/>
-<path d="M40.5 6L40.5 8.5" stroke-linecap="square"/>
+<path d="M40.5 14L40.5 16.5L38 16.5" stroke-linecap="butt" stroke-linejoin="miter"/>
 </g>
 </svg>

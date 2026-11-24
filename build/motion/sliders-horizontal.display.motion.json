@@ -13,21 +13,21 @@
     },
     "knob-top": {
       "origin": [
-        31.5,
+        16.5,
         10.5
       ],
       "pathLength": 28.274
     },
     "knob-middle": {
       "origin": [
-        19.5,
+        31.5,
         22.5
       ],
       "pathLength": 28.274
     },
     "knob-bottom": {
       "origin": [
-        28.5,
+        22.5,
         34.5
       ],
       "pathLength": 28.274

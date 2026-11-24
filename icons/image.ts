@@ -16,12 +16,12 @@ export default defineIcon({
           // Solid: filled frame; sun and hill cut out, the hill kept clear of the frame edge.
           frame: part([
             container(roundedRect(s(3.75), s(3.75), s(16.5), s(16.5), r.outer, { fill: true })),
-            circle(p(9, 9), s(2), { hole: true }),
+            circle(p(9.375, 9.375), s(2.25), { hole: true }),
             polygon(
               [
                 [...p(6.5, 18.25), r.detail],
                 [...p(14.25, 10.75), r.inner],
-                [...p(18.25, 13.75), r.detail],
+                [...p(18.25, 13), r.detail],
                 [...p(18.25, 18.25), r.detail],
               ],
               { hole: true },
@@ -31,9 +31,9 @@ export default defineIcon({
       : {
           frame: container(roundedRect(s(3.75), s(3.75), s(16.5), s(16.5), r.outer)),
           // UI: a filled sun stays a crisp disc at 16px, where a 2-unit ring fills in to grey. Display keeps the ring.
-          sun: display ? circle(p(9, 9), s(2)) : dot(p(9, 9), s(2)),
-          hill: polyline([p(7.5, 20.25), [...p(14.25, 12.75), r.inner], p(20.25, 16.5)], {
-            gap: { at: p(20.25, 16.5), mode: 'meet', priority: 1 },
+          sun: display ? circle(p(9.375, 9.375), s(2.25)) : dot(p(9.375, 9.375), s(2.25)),
+          hill: polyline([p(7.5, 20.25), [...p(14.25, 12.75), r.inner], p(20.25, 15.75)], {
+            gap: { at: p(20.25, 15.75), mode: 'meet', priority: 1 },
           }),
         },
 });

@@ -14,8 +14,8 @@ export default defineIcon({
   solid: true,
   parts: ({ p, s, r, solid }) => {
     const n = (v: number): number => s(v);
-    // The free end stops 25° above horizontal: about two pixels of air above the body at 16px.
-    const a = (-25 * Math.PI) / 180;
+    // The free end stops 35° above horizontal: well over two pixels of air above the body at 16px.
+    const a = (-35 * Math.PI) / 180;
     const ex = 12 + 3.75 * Math.cos(a);
     const ey = 6.75 + 3.75 * Math.sin(a);
     return {
@@ -23,8 +23,8 @@ export default defineIcon({
         origin: p(8.25, 9.75),
       }),
       body: part([
-        container(roundedRect(s(5.25), s(9.75), s(13.5), s(10.5), r.inner, { fill: true })),
-        solid ? circle(p(12, 15), s(1.875), { hole: true }) : dot(p(12, 15), s(1.875)),
+        container(roundedRect(s(5.25), s(9.75), s(13.5), s(10.5), r.outer, { fill: true })),
+        solid ? circle(p(12, 15), s(1.875), { hole: true }) : dot(p(12, 15), s(1.5)),
       ]),
     };
   },

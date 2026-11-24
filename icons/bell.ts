@@ -3,12 +3,14 @@ import { amplitudes, defineIcon, dot, line, motionCharacters, part, path } from 
 const { precise, playful } = motionCharacters;
 
 /**
- * Notification bell: a hand bell with straight sides that kink into a flared rim, filling the
- * live area (crown 3.75, rim 17.25, sides on pixel columns 6.75/17.25), and a round clapper knob
- * hanging from the rim. Body swings from its crown, clapper from the rim.
+ * Notification bell: a hand bell with straight sides (pixel columns 6.75/17.25) that kink into a
+ * flared rim on the 17.25 row, and a small round clapper hanging free below it, so rim and
+ * clapper never fuse at 16px. The house corner sits on the right lip: the rim ends square where
+ * the flare lands on it, so that lip is one sharp, mitred corner and the left lip stays round.
+ * Body swings from its crown, clapper from the rim.
  * Two hover treatments: `swing` (precise) and `shake` (playful).
  */
-const V = { cy: 9, ar: 5.25, sh: 14.25, rim: 17.25, fl: 3, dy: 2, dr: 1.75 } as const;
+const V = { cy: 9.75, ar: 5.25, sh: 14.25, rim: 17.25, fl: 3, clapper: 20.25 } as const;
 
 export default defineIcon({
   id: 'bell',
@@ -21,22 +23,21 @@ export default defineIcon({
     const { cy, ar, sh, rim, fl } = V;
     const L = 12 - ar;
     const Rx = 12 + ar;
+    const lip = Rx + fl;
     const dome =
       `M${n(L - fl)} ${n(rim)}L${n(L)} ${n(sh)}L${n(L)} ${n(cy)}` +
       `A${n(ar)} ${n(ar)} 0 0 1 ${n(Rx)} ${n(cy)}` +
-      `L${n(Rx)} ${n(sh)}L${n(Rx + fl)} ${n(rim)}` +
+      `L${n(Rx)} ${n(sh)}L${n(lip)} ${n(rim)}` +
       (solid ? 'Z' : '');
     return {
       body: part(
         [
-          path(dome, { fill: true, gap: { at: p(Rx + fl, rim), mode: 'meet' } }),
-          line(p(L - fl - 0.25, rim), p(Rx + fl + 0.25, rim)),
+          path(dome, { fill: true, gap: { at: p(lip, rim), mode: 'meet' } }),
+          line(p(L - fl - 0.25, rim), p(lip, rim), { signature: p(lip, rim) }),
         ],
-        { origin: p(12, cy - ar) },
+        { origin: p(12, 4) },
       ),
-      // Clapper: a round knob that overlaps the rim, so it reads as a 2 px clapper at 16 px
-      // and never floats as a stray dot.
-      clapper: part(dot(p(12, rim + V.dy), s(V.dr)), { origin: p(12, rim) }),
+      clapper: part(dot(p(12, V.clapper)), { origin: p(12, rim) }),
     };
   },
   motion: {

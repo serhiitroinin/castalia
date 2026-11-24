@@ -6,10 +6,10 @@
   "parts": {
     "eye": {
       "origin": [
-        24,
+        22.5,
         24
       ],
-      "pathLength": 102.495
+      "pathLength": 62.577
     },
     "slash": {
       "origin": [

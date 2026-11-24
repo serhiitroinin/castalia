@@ -1,7 +1,7 @@
 import { container, defineIcon, line, part, roundedRect } from '@castalia/dsl';
 import { nudge } from './_motion.ts';
 
-/** Calendar: square page, header rule, two binder rings. Solid: filled page with "today" cut out. */
+/** Calendar: square page, header rule, two binder rings and a "today" cell. Solid: filled page with "today" cut out. */
 export default defineIcon({
   id: 'calendar',
   tier: 'standard',
@@ -19,7 +19,10 @@ export default defineIcon({
             gap: { at: p(20.25, 9.75), mode: 'meet', priority: 1 },
           }),
     ]),
-    rings: [line(p(8.25, 3), p(8.25, 6.75)), line(p(15.75, 3), p(15.75, 6.75))],
+    // Outline: one "today" cell, a 2x2-pixel block at 16px on the same spot as the solid's cut-out.
+    ...(solid ? {} : { today: roundedRect(s(14.25), s(14.25), s(1.5), s(1.5), r.detail) }),
+    // The rings stand as high as the live area allows, so they clear the header band.
+    rings: [line(p(8.25, 2.875), p(8.25, 6.75)), line(p(15.75, 2.875), p(15.75, 6.75))],
   }),
   motion: { recipes: [nudge('rings', [0, -1], 'hover', 'flip')] },
 });

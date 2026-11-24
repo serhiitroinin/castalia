@@ -7,16 +7,16 @@
     "arrow": {
       "origin": [
         11.25,
-        9.75
+        9.375
       ],
-      "pathLength": 22.607
+      "pathLength": 21.857
     },
     "tray": {
       "origin": [
         11.25,
-        15.75
+        16.5
       ],
-      "pathLength": 35.781
+      "pathLength": 31.442
     }
   },
   "recipes": [

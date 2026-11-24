@@ -17,7 +17,7 @@ export default defineIcon({
     const hw = 2.25 * Math.SQRT2;
     const at = (t: number, side: number): readonly [number, number] =>
       p(tip[0] + k * t + k * hw * side, tip[1] - k * t + k * hw * side);
-    const pointLen = 5;
+    const pointLen = 5.75;
     const len = 19.5;
     return {
       pencil: part(

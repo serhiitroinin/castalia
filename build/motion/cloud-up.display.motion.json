@@ -7,16 +7,16 @@
     "cloud": {
       "origin": [
         24,
-        23.898
+        23.76
       ],
-      "pathLength": 97.095
+      "pathLength": 85.424
     },
     "arrow": {
       "origin": [
         24,
-        30
+        31.5
       ],
-      "pathLength": 37.971
+      "pathLength": 30.728
     }
   },
   "recipes": [

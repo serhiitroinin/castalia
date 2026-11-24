@@ -2,9 +2,9 @@
 <g data-part="triangle" data-origin="24 24.241">
 <path d="M26.776 9.591L41.752 35.708A3.2 3.2 0 0 1 38.976 40.5L9.024 40.5A3.2 3.2 0 0 1 6.248 35.708L21.224 9.591A3.2 3.2 0 0 1 26.776 9.591Z"/>
 </g>
-<g data-part="mark" data-origin="24 27.875">
-<path d="M24 19.5L24 27"/>
-<path d="M24 19.5L24 22" stroke-linecap="square"/>
-<circle cx="24" cy="34.5" r="1.75" fill="currentColor" stroke="none"/>
+<g data-part="mark" data-origin="24 26.625">
+<path d="M24 18L24 25.5"/>
+<path d="M24 18L24 20.5" stroke-linecap="square"/>
+<circle cx="24" cy="33" r="2.25" fill="currentColor" stroke="none"/>
 </g>
 </svg>

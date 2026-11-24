@@ -2,9 +2,10 @@ import { container, defineIcon, polygon } from '@castalia/dsl';
 import { pop } from './_motion.ts';
 
 /**
- * Folder: a large body filling the live area with a deep tab at the top-left. The tab drops 4.5 units
- * on a slant so the notch stays open at 16px; every edge sits on the pixel grid. The tab vertices are a
- * feature (kept).
+ * Folder: a landscape body 16.5 × 13.5 (a folder, not a pocket or a page) with a short tab at the
+ * top-left that drops 3 units on a slant into a long straight top edge, so the sharp top-right corner
+ * has a full run on both sides. Every straight edge sits on the 16px pixel grid. The tab vertices
+ * are a feature (kept).
  */
 export default defineIcon({
   id: 'folder',
@@ -16,12 +17,12 @@ export default defineIcon({
     folder: container(
       polygon(
         [
-          [...p(3.75, 3.75), r.inner],
-          [...p(9.75, 3.75), r.detail],
-          [...p(12.75, 8.25), r.detail],
+          [...p(3.75, 5.25), r.inner],
+          [...p(9.75, 5.25), r.detail],
+          [...p(12, 8.25), r.detail],
           [...p(20.25, 8.25), r.outer],
-          [...p(20.25, 20.25), r.outer],
-          [...p(3.75, 20.25), r.outer],
+          [...p(20.25, 18.75), r.outer],
+          [...p(3.75, 18.75), r.outer],
         ],
         {
           fill: true,

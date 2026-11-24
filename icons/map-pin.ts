@@ -1,7 +1,7 @@
 import { circle, defineIcon, part, path } from '@castalia/dsl';
 import { nudge } from './_motion.ts';
 
-/** Map pin: round head (sides on the 5.25/18.75 pixel columns) tapering to a long point; a smaller hole (r 2.5) leaves clear air to the walls at 16px and sits 0.5 below the head centre so it sits optically centred in the drop. Solid: filled pin, hole cut out. Hover: a hop. */
+/** Map pin: round head (sides on the 5.25/18.75 pixel columns) tapering to a long point; a smaller hole (r 2.5) leaves clear air to the walls at 16px and sits 0.5 below the head centre so it sits optically centred in the drop. The point is the one sharp feature (signature); the round head has none. Solid: filled pin, hole cut out. Hover: a hop. */
 const V = { R: 6.75, cy: 9.75, tip: 20.75, hy: 10.25, hr: 2.5 } as const;
 
 export default defineIcon({
@@ -22,7 +22,7 @@ export default defineIcon({
       `C${n(rt)} ${n(k)} ${n(14.5)} ${n(tip - 1.75)} ${n(12)} ${n(tip)}` +
       `C${n(9.5)} ${n(tip - 1.75)} ${n(l)} ${n(k)} ${n(l)} ${n(cy)}Z`;
     return {
-      pin: part([path(pin, { fill: true }), circle(p(12, V.hy), s(V.hr), { hole: true })]),
+      pin: part([path(pin, { fill: true, signature: p(12, tip) }), circle(p(12, V.hy), s(V.hr), { hole: true })]),
     };
   },
   motion: { recipes: [nudge('pin', [0, -1])] },

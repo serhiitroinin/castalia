@@ -3,8 +3,11 @@
 <path d="M12.3 10.5L40.5 10.5L40.5 35.7A4.8 4.8 0 0 1 35.7 40.5L12.3 40.5A4.8 4.8 0 0 1 7.5 35.7L7.5 15.3A4.8 4.8 0 0 1 12.3 10.5Z" stroke-linejoin="miter"/>
 <path d="M7.5 19.5L40.5 19.5"/>
 </g>
-<g data-part="rings" data-origin="24 9.75">
-<path d="M16.5 6L16.5 13.5"/>
-<path d="M31.5 6L31.5 13.5"/>
+<g data-part="today" data-origin="30 30">
+<path d="M30 28.5A1.5 1.5 0 0 1 31.5 30A1.5 1.5 0 0 1 30 31.5A1.5 1.5 0 0 1 28.5 30A1.5 1.5 0 0 1 30 28.5Z"/>
+</g>
+<g data-part="rings" data-origin="24 9.625">
+<path d="M16.5 5.75L16.5 13.5"/>
+<path d="M31.5 5.75L31.5 13.5"/>
 </g>
 </svg>

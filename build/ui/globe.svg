@@ -3,9 +3,9 @@
 <circle cx="12" cy="12" r="8.25"/>
 </g>
 <g data-part="meridian" data-origin="12 12">
-<path d="M12 3.75A10.508 10.508 0 0 1 12 20.25A10.508 10.508 0 0 1 12 3.75Z"/>
+<path d="M12 3.75A10.95 10.95 0 0 1 12 20.25A10.95 10.95 0 0 1 12 3.75Z"/>
 </g>
 <g data-part="equator" data-origin="12 12">
-<path d="M3.75 12L20.25 12"/>
+<path d="M8.25 12L15.75 12"/>
 </g>
 </svg>

@@ -5,7 +5,8 @@ const knobs = ['knob-top', 'knob-middle', 'knob-bottom'] as const;
 /**
  * Three tracks on pixel rows (5.25 / 11.25 / 17.25), each running into a ring knob. A ring reads as a
  * handle at 16px where a short tick across the track turned the rows into hatching. Knobs sit on
- * pixel columns and alternate right / left / right so no two rings stack. Tracks are one path; knobs are
+ * pixel columns and step left / right / centre so no two rings stack. The top knob sits left so the
+ * top track's long right run carries the squared signature end. Tracks are one path; knobs are
  * parts so hover can slide them along their track.
  */
 export default defineIcon({
@@ -17,9 +18,9 @@ export default defineIcon({
     const n = (v: number): number => s(v);
     const kr = 2.25;
     const rows: [number, number][] = [
-      [5.25, 15.75],
-      [11.25, 9.75],
-      [17.25, 14.25],
+      [5.25, 8.25],
+      [11.25, 15.75],
+      [17.25, 11.25],
     ];
     const tracks = rows.map(([y, k]) => `M${n(3.875)} ${n(y)}H${n(k - kr)}M${n(k + kr)} ${n(y)}H${n(20.125)}`).join('');
     const knob = (y: number, k: number) => part(circle(p(k, y), s(kr)));

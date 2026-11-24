@@ -1,7 +1,12 @@
 import { circle, defineIcon, line, part, polygon } from '@castalia/dsl';
 
-/** Clock: a full face (R 8.875) with hands trimmed back from the rim (minute tip 6.75, hour 3.25 long at 4 o'clock), so the rim never crowds the minute tip at 16px and the two hands read apart. Hands pivot on the centre. Loops while loading. */
-const V = { R: 8.875, top: 6.75, hour: 3.25 } as const;
+/**
+ * Clock: a round face (rim on the 3.75/20.25 pixel lines) and two hands at three o'clock. The minute hand stands on the 11.25
+ * pixel column (rule 3) and the hour hand lies on the 12.75 row, so both render as crisp single
+ * pixel strokes at 16px and meet in a clean L instead of a blob. The face has no terminal, so the
+ * signature is the minute hand's top. Loops while loading.
+ */
+const V = { R: 8.25, top: 7.5, hour: 3.75 } as const;
 
 export default defineIcon({
   id: 'clock',
@@ -9,29 +14,24 @@ export default defineIcon({
   tags: ['time', 'hour', 'history', 'pending', 'wait'],
   category: 'time',
   solid: true,
-  parts: ({ p, s, r, solid }) => {
-    const { R } = V;
-    // Minute hand points at 12; the hour hand at 4 (30° below horizontal), clearly shorter.
-    const minuteTop = V.top;
-    const hourLen = V.hour;
-    const ux = Math.cos(Math.PI / 6);
-    const uy = Math.sin(Math.PI / 6);
-    const hour: [number, number] = [12 + hourLen * ux, 12 + hourLen * uy];
+  parts: ({ p, s, r, solid, display }) => {
+    const ax = display ? 12 : 11.25;
+    const ay = display ? 12 : 12.75;
+    const hx = ax + V.hour;
     if (solid) {
-      // Solid: filled face; both hands cut as one L so their overlap stays a hole under even-odd.
+      // Solid: filled body; both hands cut as one L so their overlap stays a single hole.
       const w = 0.875;
-      const edge = (side: 1 | -1, x: number): [number, number] => [x, 12 - side * w / ux + (x - 12) * (uy / ux)];
       return {
         face: part([
-          circle(p(12, 12), s(R), { fill: true }),
+          circle(p(12, 12), s(V.R), { fill: true }),
           polygon(
             [
-              [...p(12 - w, minuteTop), r.detail],
-              [...p(12 + w, minuteTop), r.detail],
-              p(...edge(1, 12 + w)),
-              [...p(hour[0] + w * uy, hour[1] - w * ux), r.detail],
-              [...p(hour[0] - w * uy, hour[1] + w * ux), r.detail],
-              p(...edge(-1, 12 - w)),
+              [...p(ax - w, V.top), r.detail],
+              [...p(ax + w, V.top), r.detail],
+              p(ax + w, ay - w),
+              [...p(hx, ay - w), r.detail],
+              [...p(hx, ay + w), r.detail],
+              [...p(ax - w, ay + w), r.detail],
             ],
             { hole: true },
           ),
@@ -39,11 +39,9 @@ export default defineIcon({
       };
     }
     return {
-      face: circle(p(12, 12), s(R), {
-        gap: { at: p(12 + R * Math.SQRT1_2, 12 - R * Math.SQRT1_2), mode: 'break' },
-      }),
-      minute: part(line(p(12, minuteTop), p(12, 12)), { origin: p(12, 12) }),
-      hour: part(line(p(12, 12), p(...hour)), { origin: p(12, 12) }),
+      face: circle(p(12, 12), s(V.R)),
+      minute: part(line(p(ax, V.top), p(ax, ay), { signature: p(ax, V.top) }), { origin: p(ax, ay) }),
+      hour: part(line(p(ax, ay), p(hx, ay)), { origin: p(ax, ay) }),
     };
   },
   motion: {

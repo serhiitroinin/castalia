@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="a" data-origin="9 24">
-<circle cx="9" cy="24" r="3.5" fill="currentColor" stroke="none"/>
+<g data-part="a" data-origin="12 24">
+<circle cx="12" cy="24" r="3.75" fill="currentColor" stroke="none"/>
 </g>
 <g data-part="b" data-origin="24 24">
-<circle cx="24" cy="24" r="3.5" fill="currentColor" stroke="none"/>
+<circle cx="24" cy="24" r="3.75" fill="currentColor" stroke="none"/>
 </g>
-<g data-part="c" data-origin="39 24">
-<circle cx="39" cy="24" r="3.5" fill="currentColor" stroke="none"/>
+<g data-part="c" data-origin="36 24">
+<circle cx="36" cy="24" r="3.75" fill="currentColor" stroke="none"/>
 </g>
 </svg>

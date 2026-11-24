@@ -5,12 +5,13 @@ const { precise, playful } = motionCharacters;
 /**
  * Settings gear: six wide trapezoid teeth around a small hub. At 16px one tooth is about
  * two pixels wide and each gap opens to a clear pixel; eight teeth fill in, and five read
- * as a flower. Tooth roots (±16°) leave valleys that stay open on dark. The 3.25 hub (35% of
- * the diameter) reads as a hole, not a dot, at 16px and still leaves a 1.5 ring to the roots. Teeth sit
+ * as a flower. Tooth roots (±17°) leave valleys that stay open on dark. The 2.5 hub keeps the
+ * ring between hub and roots wide enough to stay open at 16px. Every corner is softened on
+ * purpose, so the gear carries no signature (rulebook, fully rounded forms). Teeth sit
  * at 0° and ±60°, so the side teeth fall on whole pixel columns and the top and bottom are flats.
  * Solid: filled wheel with the hub cut out.
  */
-const V = { tip: 14, root: 16, hub: 3.25 } as const;
+const V = { tip: 14, root: 17, hub: 2.5 } as const;
 
 export default defineIcon({
   id: 'gear',
@@ -38,6 +39,7 @@ export default defineIcon({
         [
           polygon(pts, {
             fill: true,
+            signature: 'none',
             gap: { at: at(root, (-30 * Math.PI) / 180), mode: 'break' },
           }),
           circle(p(12, 12), s(V.hub), { hole: true }),

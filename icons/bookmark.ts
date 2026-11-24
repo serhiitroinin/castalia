@@ -1,6 +1,10 @@
 import { amplitudes, container, defineIcon, polygon } from '@castalia/dsl';
 
-/** Ribbon bookmark. The notched tail is a feature (kept), so `corner` leaves the bottom alone. */
+/**
+ * Ribbon bookmark on the full 13.5-wide column, centred on the grid. The top-left takes the outer
+ * radius so the sharp top-right reads as the deliberate contrast; the notched tail is a feature
+ * (kept), its apex deep enough that the two feet read as a ribbon cut at 16px.
+ */
 export default defineIcon({
   id: 'bookmark',
   tier: 'lean',
@@ -11,13 +15,13 @@ export default defineIcon({
     ribbon: container(
       polygon(
         [
-          [...p(6.75, 3.75), r.inner],
-          [...p(17.25, 3.75), r.inner],
-          [...p(17.25, 20.25), r.detail],
-          [...p(12, 15.75), r.detail],
-          [...p(6.75, 20.25), r.detail],
+          [...p(5.25, 3.75), r.outer],
+          [...p(18.75, 3.75), r.outer],
+          [...p(18.75, 20.25), r.detail],
+          [...p(12, 15), r.detail],
+          [...p(5.25, 20.25), r.detail],
         ],
-        { fill: true, gap: { at: p(17.25, 9), mode: 'break', priority: 1 } },
+        { fill: true, gap: { at: p(18.75, 9), mode: 'break', priority: 1 } },
       ),
       { keep: [2, 3, 4] },
     ),

@@ -23,6 +23,8 @@ export default defineIcon({
     return {
       star: polygon(pts, {
         fill: true,
+        // Every point is rounded on purpose: no signature (rulebook, fully rounded forms).
+        signature: 'none',
         gap: { at: p(16.4, 9.2), mode: 'break' },
       }),
     };
