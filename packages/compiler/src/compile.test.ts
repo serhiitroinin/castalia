@@ -96,8 +96,9 @@ describe('signature passes', () => {
     // file: the dog-ear holds the top-right corner
     const file = compileTarget(samples.file, 'ui', 'corner-tr');
     expect(file.svg).not.toContain('miter');
-    // chat: the tail drops from the bottom edge, so both signature corners are free
-    expect(compileTarget(samples.chat, 'ui', 'corner').svg).toContain('miter');
+    // chat: the tail drops from the bottom edge near the left and holds the bottom-left corner,
+    // so only corner-tr sharpens
+    expect(compileTarget(samples.chat, 'ui', 'corner').svg).not.toContain('miter');
     expect(compileTarget(samples.chat, 'ui', 'corner-tr').svg).toContain('miter');
     // bookmark: the notched tail holds the bottom-left corner, so only corner-tr sharpens
     expect(compileTarget(samples.bookmark, 'ui', 'corner').svg).not.toContain('miter');
