@@ -2,7 +2,7 @@ import { defineIcon, line, path } from '@castalia/dsl';
 import { pop } from './_motion.ts';
 
 /** Link: two wide hooks (r 4.5) on a 45° axis with long legs, joined by a bar that runs well inside both. The slots beside the bar are 2.75 wide (was 2.25), so they stay open at 16px, and the leg ends still clear each other by 2.5. */
-const V = { r: 4.5, leg: 4.25, bar: 3.25, c: 4.5 } as const;
+const V = { r: 4.5, leg: 4, bar: 2.75, c: 4.5 } as const;
 
 export default defineIcon({
   id: 'link',

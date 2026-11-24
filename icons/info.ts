@@ -1,15 +1,17 @@
-import { circle, defineIcon, dot, line, part, roundedRect } from '@castalia/dsl';
+import { circle, defineIcon, dot, part, polygon, polyline } from '@castalia/dsl';
 import { drawOn } from './_motion.ts';
 
 /**
- * Info: a round body on the 20 circle keyline (ink 2..22, like clock and globe), a stem
- * (11–17) and a dot (r 1.375) on the 11.25 column. The dot sits exactly the 1.5 ink gap above
- * the stem's squared top, so the two never fuse at 16px, and the mark is centred in the body
- * with a hair more air below than above. The circle has no terminal, so the signature is the
- * stem's top: a square end under a round dot. Solid: filled disc, mark cut out (no signature).
- * Reveal draws the body.
+ * Info: a round body on the 20 circle keyline (ink 2..22, like clock), and a lowercase i on the
+ * 11.25 column: a dot (r 1.5) over a stem with a short flag to the left at its top. The flag makes
+ * the mark an i, not an l or an exclamation mark, at 16px, and turns the stem's top into a
+ * right-angle joint: the compiler mitres it, so the i carries the house's one sharp top-right
+ * corner. The dot is centred on the 7.5 pixel edge, so at 16px it fills two whole rows; the flag
+ * sits exactly the 1.5 ink gap below it (centreline 11.375, top ink edge on the 10.5 pixel edge),
+ * so the two never fuse, and the stem stays short (to 16.875) so the dot reads large. Solid:
+ * filled disc with the same i cut out (no signature). Reveal draws the body.
  */
-const V = { R: 9.125, dy: 7.25, dr: 1.375, top: 11, bottom: 17 } as const;
+const V = { R: 9.125, dy: 7.5, dr: 1.5, top: 11.375, bottom: 16.875, flag: 1.5 } as const;
 
 export default defineIcon({
   id: 'info',
@@ -20,15 +22,27 @@ export default defineIcon({
   parts: ({ p, s, r, solid, display }) => {
     // Rule 3: the mark's stem sits on the 11.25 pixel column at UI sizes; Display keeps the true axis.
     const ax = display ? 12 : 11.25;
+    const fx = ax - V.flag;
+    const w = 0.875;
     return {
       ring: part(circle(p(12, 12), s(V.R), { fill: true })),
       mark: part(
         solid
           ? [
-              roundedRect(s(ax - 0.875), s(V.top - 0.875), s(1.75), s(V.bottom - V.top + 1.75), r.detail, { hole: true }),
+              polygon(
+                [
+                  [...p(fx - w, V.top - w), r.detail],
+                  p(ax + w, V.top - w),
+                  [...p(ax + w, V.bottom + w), r.detail],
+                  [...p(ax - w, V.bottom + w), r.detail],
+                  p(ax - w, V.top + w),
+                  [...p(fx - w, V.top + w), r.detail],
+                ],
+                { hole: true },
+              ),
               circle(p(ax, V.dy), s(V.dr), { hole: true }),
             ]
-          : [line(p(ax, V.top), p(ax, V.bottom), { signature: p(ax, V.top) }), dot(p(ax, V.dy), s(V.dr))],
+          : [polyline([p(fx, V.top), p(ax, V.top), p(ax, V.bottom)]), dot(p(ax, V.dy), s(V.dr))],
       ),
     };
   },

@@ -1,16 +1,15 @@
-import { circle, defineIcon, part, path } from '@castalia/dsl';
+import { circle, defineIcon, dot, part, path } from '@castalia/dsl';
 import { nudge } from './_motion.ts';
 
 /**
  * Map pin: round head on the portrait keyline (sides on the 5.25/18.75 pixel columns, crown on the
- * 3.75 row) that swells into a full drop and closes on a short point at 20.5: the flanks hold
- * their width longer and turn in late, so the point reads as a pin, not a needle. The hole
- * (r 2.75) is centred on the 11.25 pixel row, so its counter is a clean white pixel pair at 16px
- * with clear air to the walls; 0.75 below the head centre it sits optically centred in the drop.
- * The point is the one sharp feature (signature); the round head has none. Solid: filled pin,
- * hole cut out. Hover: a hop.
+ * 3.75 row) that swells into a full drop and closes on a point at 21, half a pixel longer so the
+ * compact 16px pin never reads as a circle. Outline: a solid dot (r 2) at the head centre instead
+ * of a ring, so the mark can't turn into a target or donut at 16px and keeps wide clear air to the
+ * walls. The point is the one sharp feature (signature); the round head has none. Solid: filled
+ * pin with the hole (r 2.75) cut on the 11.25 pixel row. Hover: a hop.
  */
-const V = { R: 6.75, cy: 10.5, tip: 20.5, hy: 11.25, hr: 2.75 } as const;
+const V = { R: 6.75, cy: 10.5, tip: 21, hy: 11.25, hr: 2.75, dy: 10.5, dr: 2 } as const;
 
 export default defineIcon({
   id: 'map-pin',
@@ -18,7 +17,7 @@ export default defineIcon({
   tags: ['location', 'place', 'marker', 'address', 'map'],
   category: 'navigation',
   solid: true,
-  parts: ({ p, s }) => {
+  parts: ({ p, s, solid }) => {
     const n = (v: number): number => s(v);
     const { R, cy, tip } = V;
     const l = 12 - R;
@@ -30,7 +29,10 @@ export default defineIcon({
       `C${n(rt)} ${n(k)} ${n(15)} ${n(tip - 1.5)} ${n(12)} ${n(tip)}` +
       `C${n(9)} ${n(tip - 1.5)} ${n(l)} ${n(k)} ${n(l)} ${n(cy)}Z`;
     return {
-      pin: part([path(pin, { fill: true, signature: p(12, tip) }), circle(p(12, V.hy), s(V.hr), { hole: true })]),
+      pin: part([
+        path(pin, { fill: true, signature: p(12, tip) }),
+        solid ? circle(p(12, V.hy), s(V.hr), { hole: true }) : dot(p(12, V.dy), s(V.dr)),
+      ]),
     };
   },
   motion: { recipes: [nudge('pin', [0, -1])] },

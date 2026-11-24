@@ -2,13 +2,13 @@ import { defineIcon, polygon } from '@castalia/dsl';
 import { pop } from './_motion.ts';
 
 /**
- * Five-point star, points softened with the detail radius, sized to the live-area width (side
- * tips at the 2/22 keylines, Display included). A 0.39 inner/outer ratio gives slim arms whose
- * side tips stand clear of the shoulders at 16px; the outer radius grows to match, so the star
- * keeps its full footprint. The centre sits 0.75 low so the bottom tips end near the 21.5 edge and
- * the star balances optically.
+ * Five-point star with pointed tips: the vertices are plain round-joined corners (no fillet), so
+ * at 16px the tips read as points and the star never reads as a five-petal flower. The tips still
+ * end round (the stroke's own round join), never mitred, so the star carries no signature. Outer
+ * 9.55 puts the side tips' ink on the 2/22 keylines; the 0.39 inner/outer ratio keeps the arms
+ * slim and the valleys deep. The centre sits 0.75 low so the star balances optically.
  */
-const V = { cy: 12.75, outer: 11.5, inner: 4.5 } as const;
+const V = { cy: 12.75, outer: 9.55, inner: 3.75 } as const;
 
 export default defineIcon({
   id: 'star',
@@ -16,22 +16,21 @@ export default defineIcon({
   tags: ['favourite', 'rating', 'bookmark', 'featured'],
   category: 'social',
   solid: true,
-  parts: ({ p, r }) => {
+  parts: ({ p }) => {
     const c: [number, number] = [12, V.cy];
-    // Rounding the 36° tips with r.detail pulls each apex in by ~2.2, so the outer radius overshoots the keyline.
     const { outer, inner } = V;
-    const pts: [number, number, number][] = [];
+    const pts: (readonly [number, number])[] = [];
     for (let i = 0; i < 10; i++) {
       const a = ((-90 + i * 36) * Math.PI) / 180;
       const rad = i % 2 === 0 ? outer : inner;
-      pts.push([...p(c[0] + rad * Math.cos(a), c[1] + rad * Math.sin(a)), r.detail]);
+      pts.push(p(c[0] + rad * Math.cos(a), c[1] + rad * Math.sin(a)));
     }
     return {
       star: polygon(pts, {
         fill: true,
-        // Every point is rounded on purpose: no signature (rulebook, fully rounded forms).
+        // Round-joined points, never mitred: no signature (rulebook, fully rounded forms).
         signature: 'none',
-        gap: { at: p(16.4, 9.2), mode: 'break' },
+        gap: { at: p(16.4, 9.75), mode: 'break' },
       }),
     };
   },

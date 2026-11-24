@@ -2,7 +2,8 @@ import { circle, container, defineIcon, dot, part, path, roundedRect } from '@ca
 import { nudge } from './_motion.ts';
 
 /**
- * Open padlock: the `lock` body and keyhole dot; the shackle keeps its left leg on the body and
+ * Open padlock: the `lock` body (full width, so the chamfer sits clear of the free end) and keyhole
+ * dot; the shackle keeps its left leg on the body and
  * its free end comes round the arc to 20° above horizontal, well clear of the body top, so the opening reads at 16px.
  * Morph target of `lock`.
  */
@@ -24,7 +25,7 @@ export default defineIcon({
         origin: p(8.25, 9.75),
       }),
       body: part([
-        container(roundedRect(s(5.25), s(9.75), s(13.5), s(10.5), r.outer, { fill: true })),
+        container(roundedRect(s(3.75), s(9.75), s(16.5), s(10.5), r.outer, { fill: true })),
         solid ? circle(p(12, 15), s(1.875), { hole: true }) : dot(p(12, 15), s(1.5)),
       ]),
     };

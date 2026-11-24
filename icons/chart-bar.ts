@@ -5,8 +5,10 @@ const bars = ['bar-low', 'bar-high', 'bar-mid'] as const;
 /**
  * Bar chart: open L axis and three bars drawn bottom-up, tallest in the middle so the silhouette reads
  * as data rather than a signal meter. The signature is the squared top of that tallest bar, the
- * highest end in the drawing. The bars stand on a shared baseline 3.75 above the axis (2 clear
- * pixels at 16px), so the shortest bar never merges into it. Each bar is its own part so `reveal` can stagger them left to right.
+ * highest end in the drawing. The bars stand on a shared baseline 4.5 above the axis (2 clear
+ * pixels at 16px), so the shortest bar never merges into it. Bar ends
+ * and the axis corner (r.detail, as tight as the bar caps) land on pixel lines, so nothing smears into
+ * a grey row; heights 4.5 / 12 / 7.5 differ enough to read as data, not a fence. Each bar is its own part so `reveal` can stagger them left to right.
  */
 export default defineIcon({
   id: 'chart-bar',
@@ -14,10 +16,10 @@ export default defineIcon({
   tags: ['analytics', 'statistics', 'graph', 'report', 'metrics'],
   category: 'data',
   parts: ({ p, r }) => ({
-    axis: part(polyline([p(3.75, 3.75), [...p(3.75, 20.25), r.outer], p(20.25, 20.25)])),
-    'bar-low': part(line(p(9.75, 16.5), p(9.75, 9), { direction: 'as-authored' })),
-    'bar-high': part(line(p(14.25, 16.5), p(14.25, 3.75), { direction: 'as-authored', signature: p(14.25, 3.75) })),
-    'bar-mid': part(line(p(18.75, 16.5), p(18.75, 6), { direction: 'as-authored' })),
+    axis: part(polyline([p(3.75, 3.75), [...p(3.75, 20.25), r.detail], p(20.25, 20.25)])),
+    'bar-low': part(line(p(9.75, 15.75), p(9.75, 11.25), { direction: 'as-authored' })),
+    'bar-high': part(line(p(14.25, 15.75), p(14.25, 3.75), { direction: 'as-authored', signature: p(14.25, 3.75) })),
+    'bar-mid': part(line(p(18.75, 15.75), p(18.75, 8.25), { direction: 'as-authored' })),
   }),
   motion: {
     recipes: [

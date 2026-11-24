@@ -1,10 +1,10 @@
 import { amplitudes, container, defineIcon, polygon } from '@castalia/dsl';
 
 /**
- * Ribbon bookmark on the full 13.5-wide column, centred on the grid. The top-left takes the outer
- * radius so the sharp top-right reads as the deliberate contrast; the notched tail is a feature
- * (kept): a 45° V whose apex rises 6.75, half the height, so the two feet read as a ribbon cut at 16px
- * and the tail is as deliberate as the sharp corner above it.
+ * Ribbon bookmark, 10.5 wide (a slim ribbon, not a tag), centred on the grid. At this width the
+ * signature chamfer takes the 3 leg (two pixels at 16px), so the cut stays a small accent and does
+ * not compete with the tail. The notched tail is a feature (kept): a V whose apex rises 7.5, almost
+ * half the height, so the two feet read as a ribbon cut at 16px and the tail carries the icon.
  */
 export default defineIcon({
   id: 'bookmark',
@@ -16,13 +16,13 @@ export default defineIcon({
     ribbon: container(
       polygon(
         [
-          [...p(5.25, 3.75), r.outer],
-          [...p(18.75, 3.75), r.outer],
-          [...p(18.75, 20.25), r.detail],
-          [...p(12, 13.5), r.detail],
-          [...p(5.25, 20.25), r.detail],
+          [...p(6.75, 3.75), r.outer],
+          [...p(17.25, 3.75), r.outer],
+          [...p(17.25, 20.25), r.detail],
+          [...p(12, 12.75), r.detail],
+          [...p(6.75, 20.25), r.detail],
         ],
-        { fill: true, gap: { at: p(18.75, 9), mode: 'break', priority: 1 } },
+        { fill: true, gap: { at: p(17.25, 9), mode: 'break', priority: 1 } },
       ),
       { keep: [2, 3, 4] },
     ),

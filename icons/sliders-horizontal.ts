@@ -5,7 +5,8 @@ const knobs = ['knob-top', 'knob-middle', 'knob-bottom'] as const;
 /**
  * Three tracks on pixel rows (5.25 / 11.25 / 17.25), each carrying a solid knob. A filled knob reads as a
  * handle at 16px where a ring's counter closed into a grey speck (and a short tick turned the rows into
- * hatching). Knobs sit on pixel columns and step left / right / centre so no two stack. The top knob
+ * hatching). Knobs sit on pixel columns and step left / right / centre so no two stack;
+ * radius 2.25 makes each a crisp 3×3 px block at 16px that clears the neighbouring tracks by 2 units. The top knob
  * sits left so the top track's long right run carries the squared signature end. Tracks run unbroken
  * under the knobs (one path), so a knob sliding on hover never uncovers a gap.
  */
@@ -16,7 +17,7 @@ export default defineIcon({
   category: 'system',
   parts: ({ p, s }) => {
     const n = (v: number): number => s(v);
-    const kr = 3;
+    const kr = 2.25;
     const rows: [number, number][] = [
       [5.25, 8.25],
       [11.25, 15.75],

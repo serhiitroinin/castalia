@@ -4,14 +4,14 @@ const { precise, playful } = motionCharacters;
 
 /**
  * Notification bell: a hand bell with straight sides (pixel columns 6.75/17.25) that kink into a
- * flared rim on the 15.75 row, and a round clapper (r 1.5, the lock keyhole's size: a crisp
- * 2-pixel dot at 16px) hanging free below it on a pixel boundary, with a clear pixel of air
- * under the rim so rim and clapper never fuse. The house corner sits on the right lip: the rim ends square where
+ * short flare (2.25 a side, so the rim stays close to the dome width) on the 15.75 row, and a round
+ * clapper (r 1.6875) whose top sits on the 18 pixel boundary: a solid 2-pixel dot at 16px with a
+ * clear pixel row between it and the rim, so rim and clapper never fuse. The house corner sits on the right lip: the rim ends square where
  * the flare lands on it, so that lip is one sharp, mitred corner and the left lip stays round.
  * Body swings from its crown, clapper from the rim.
  * Two hover treatments: `swing` (precise) and `shake` (playful).
  */
-const V = { cy: 9, ar: 5.25, sh: 12.75, rim: 15.75, fl: 3, clapper: 19.5, cr: 1.5 } as const;
+const V = { cy: 9, ar: 5.25, sh: 12.75, rim: 15.75, fl: 2.25, clapper: 19.6875, cr: 1.6875 } as const;
 
 export default defineIcon({
   id: 'bell',
@@ -34,7 +34,7 @@ export default defineIcon({
       body: part(
         [
           path(dome, { fill: true, gap: { at: p(lip, rim), mode: 'meet' } }),
-          line(p(L - fl - 0.25, rim), p(lip, rim), { signature: p(lip, rim) }),
+          line(p(L - fl, rim), p(lip, rim), { signature: p(lip, rim) }),
         ],
         { origin: p(12, 3.75) },
       ),

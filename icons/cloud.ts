@@ -22,7 +22,7 @@ export function valley(a: Lobe, b: Lobe): [number, number] {
   return p1[1] < p2[1] ? p1 : p2;
 }
 
-const V = { lx: 7.5, lr: 3.75, tx: 12, ty: 8.25, tr: 5.25, rx: 16.5, rr: 3.75, base: 17.25 } as const;
+const V = { lx: 8.25, lr: 4.5, tx: 12, ty: 9, tr: 5.25, rx: 15.75, rr: 4.5, base: 18.75 } as const;
 export const lobes = {
   left: { cx: V.lx, cy: V.base - V.lr, r: V.lr },
   top: { cx: V.tx, cy: V.ty, r: V.tr },
@@ -38,22 +38,28 @@ export function cloudPath(s: (n: number) => number, from: number = lobes.left.cx
   const L = lobes.left;
   const T = lobes.top;
   const R = lobes.right;
+  // An end inside a lobe's footprint starts (or stops) on that lobe's lower arc, so the opening
+  // can be wider than the flat base without a stub doubling back along the arc.
+  const onArc = (lobe: Lobe, x: number): number => lobe.cy + Math.sqrt(Math.max(0, lobe.r * lobe.r - (x - lobe.cx) ** 2));
+  const start = from < L.cx ? `M${n(from)} ${n(onArc(L, from))}` : `M${n(from)} ${n(base)}` + (from !== L.cx ? `H${n(L.cx)}` : '');
+  const end =
+    to > R.cx
+      ? `A${n(R.r)} ${n(R.r)} 0 0 1 ${n(to)} ${n(onArc(R, to))}`
+      : `A${n(R.r)} ${n(R.r)} 0 0 1 ${n(R.cx)} ${n(base)}` + (to !== R.cx ? `H${n(to)}` : 'Z');
   return (
-    `M${n(from)} ${n(base)}` +
-    (from !== L.cx ? `H${n(L.cx)}` : '') +
+    start +
     `A${n(L.r)} ${n(L.r)} 0 0 1 ${n(v1[0])} ${n(v1[1])}` +
     `A${n(T.r)} ${n(T.r)} 0 0 1 ${n(v2[0])} ${n(v2[1])}` +
-    `A${n(R.r)} ${n(R.r)} 0 0 1 ${n(R.cx)} ${n(base)}` +
-    (to !== R.cx ? `H${n(to)}` : 'Z')
+    end
   );
 }
 
 /**
- * Cloud: three round lobes on a flat, pixel-aligned base (17.25) that fill the live area (top 3,
- * sides 3.75/20.25, all on pixel centres). The dome (r 5.25) sits on the centre between two equal,
- * smaller side lobes (r 3.75) pushed out to the edges, so each shoulder turns into the dome with a
- * clear notch at 16px: a cloud, not a dome, a bump or a bell. The base sits on 17.25, not 18.75,
- * because the long flat base carries most of the ink; lower, the cloud sat a pixel low at 16px.
+ * Cloud: three round lobes on a flat, pixel-aligned base (18.75) that fill the live area (top 3.75,
+ * sides 3.75/20.25, all on pixel centres). The dome (r 5.25) sits on the centre between two equal
+ * side lobes (r 4.5) pushed out to the edges, so each shoulder turns into the dome with a notch at
+ * 16px. The full side lobes round off the bottom corners and shorten the flat base, which keeps
+ * the ink centred even though the base sits on 18.75.
  * A closed curve has no terminal or joint, so the cloud carries no signature (rulebook, circles
  * and fully rounded forms).
  */

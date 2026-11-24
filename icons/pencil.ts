@@ -4,7 +4,7 @@ import { wiggle } from './_motion.ts';
 /**
  * Pencil on the 45° diagonal, cut square at the back, with the sharpened cone marked off by a line
  * across the wood. The point is the icon's one sharp feature (rulebook: the pencil's tip). The long
- * edges sit on 16px pixel diagonals; the seam sits 6 up the axis so the cone keeps an open pocket at
+ * edges sit on 16px pixel diagonals; the seam sits 7 up the axis so the cone keeps an open pocket at
  * 16px. Hover: a scribble about the tip.
  */
 export default defineIcon({
@@ -19,7 +19,7 @@ export default defineIcon({
     const hw = 2.25 * Math.SQRT2;
     const at = (t: number, side: number): readonly [number, number] =>
       p(tip[0] + k * t + k * hw * side, tip[1] - k * t + k * hw * side);
-    const pointLen = 6;
+    const pointLen = 7;
     const len = 19.5;
     return {
       pencil: part(

@@ -7,10 +7,11 @@ import { pop } from './_motion.ts';
  * of tapering out of an arc, and the squared right terminal sits on a crisp vertical. A longer foot
  * turns into lucide's user (a v-2 plus a quarter arc). The sides sit on
  * pixel columns 5.25 / 18.75 and the base on row 20.25, so the bust is no wider than the head can
- * carry. Head r 3.75 on row 7.5 has both edges on pixel rows and leaves an exact 1.5 neck gap to
- * the crown (14.5). Solid: both filled.
+ * carry. Head r 4.125 (centre 7.875: top on the 3.75 row) is big enough to read as a head, not a
+ * pin, with an open counter at 16px. The crown sits on the 15.75 row, 1.25 lower than before, so
+ * the neck gap is a clear 2.0 of ink and never closes at 16px. Solid: both filled.
  */
-const V = { x0: 5.25, base: 20.25, stub: 0.75, crown: 14.5, rs: 3, hy: 7.5, hr: 3.75 } as const;
+const V = { x0: 5.25, base: 20.25, stub: 0.75, crown: 15.75, rs: 3, hy: 7.875, hr: 4.125 } as const;
 
 export default defineIcon({
   id: 'user',

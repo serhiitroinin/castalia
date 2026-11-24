@@ -2,17 +2,16 @@ import { circle, defineIcon, line, path } from '@castalia/dsl';
 import { nudge } from './_motion.ts';
 
 /**
- * Globe: a full circle (rim on the 3.75/20.25 pixel lines), one lens meridian widened to a 4.125
- * bulge so it reads as a sphere seen from the side rather than an egg, and an equator from rim to
- * rim that anchors the globe reading (the old short bar inside the lens read as a theta at 16px).
- * The lens sides sit off the pixel columns on purpose: they render softer than the rim and the
- * equator, so the crossing reads as a sphere, not a hash. The equator sits on the 11.25 pixel row
- * at UI sizes so it renders as one crisp row; Display keeps the true axis. The rim stays at 8.25
- * (not the 20 circle keyline that clock and info use) because lens plus equator already carry the
- * most ink of the round icons. No signature: a circle has no terminal or joint and nothing inside
- * reaches the top-right (rulebook, circles).
+ * Globe: a full circle (r 7.5), one lens meridian (bulge 4.125, the same 0.55 of the radius that
+ * reads as a sphere seen from the side, not an egg or a single bar at 16px; wider and the lens
+ * hugs the rim and fuses with it), and an equator from rim to rim that anchors the globe reading
+ * (a short bar inside the lens read as a theta at 16px). The rim is 0.75 smaller than before
+ * because rim plus lens plus equator carry the most ink of the round icons: at 8.25 the globe was
+ * 1.9x its golden neighbours' density. The equator sits on the 11.25 pixel row at UI sizes so it
+ * renders as one crisp row; Display keeps the true axis. No signature: a circle has no terminal or
+ * joint and nothing inside reaches the top-right (rulebook, circles).
  */
-const V = { R: 8.25, bulge: 4.125 } as const;
+const V = { R: 7.5, bulge: 4.125 } as const;
 
 export default defineIcon({
   id: 'globe',
