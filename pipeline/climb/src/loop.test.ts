@@ -221,7 +221,9 @@ describe('judge-prep staging', () => {
 
   it('copies the packet once per judge, wipes old copies, and fills the task text', () => {
     const root = judgeRoot(7, join(tmp, 'stage'));
-    expect(root).toBe(join(tmp, 'stage', 'castalia-judge-r07'));
+    expect(root).toMatch(/[/\\]arena-[0-9a-f]{10}$/);
+    expect(root).not.toMatch(/castalia|r07|07/i);
+    expect(judgeRoot(7, join(tmp, 'stage'))).toBe(root);
     write(join(root, 'l3-opus', 'stale.txt'), 'old');
     const slots = stageForJudges(packet(), root, ['opus', 'codex', 'muse']);
     expect(slots.map((s) => s.judge)).toEqual(['opus', 'codex', 'muse']);

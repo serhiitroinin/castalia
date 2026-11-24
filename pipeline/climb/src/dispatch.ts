@@ -1,4 +1,5 @@
 import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { tmpdir } from 'node:os';
 import { basename, join } from 'node:path';
 import { categories } from './config.js';
@@ -16,8 +17,12 @@ export const LEAK_WORDS = ['lucide', 'phosphor', 'tabler', 'material', 'iconoir'
 /** Files that unblind a round; they must never sit in a judge's folder. */
 const KEY_FILES = new Set(['key.json', 'manifest.json', 'meta.json', 'l1.json']);
 
-/** `$TMPDIR/castalia-judge-rNN`: where a round's judge copies and verdicts live. */
-export const judgeRoot = (round: number, base: string = tmpdir()): string => join(base, `castalia-judge-r${String(round).padStart(2, '0')}`);
+/**
+ * `$TMPDIR/arena-<hash>`: where a round's judge copies and verdicts live. The path is part of every
+ * judge's task text, so it must not name the project or the round: an opaque hash of the round.
+ */
+export const judgeRoot = (round: number, base: string = tmpdir()): string =>
+  join(base, `arena-${createHash('sha256').update(`judge-root:${round}`).digest('hex').slice(0, 10)}`);
 export const judgeDir = (root: string, judge: string): string => join(root, `l3-${judge}`);
 export const judgeOut = (root: string, judge: string): string => join(root, 'out', `l3-${judge}.json`);
 

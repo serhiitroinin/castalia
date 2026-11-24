@@ -20,9 +20,9 @@ Use the same judge ids every round (`opus`, `codex`, `muse` for L3; `opus-fast` 
 1. pnpm climb judge-prep --batch B --icons home,chat,…     # first round only; later rounds omit --icons
    pnpm climb judge-prep --batch B --round R --only-changed # later rounds: new round R from the current icons/*.ts,
                                                            # unchanged passes carried forward, not re-judged
-   → L1 + L3 packet, one leak-checked copy per judge in $TMPDIR/castalia-judge-rRR/l3-<judge>/, and a task per judge
+   → L1 + L3 packet, one leak-checked copy per judge in $TMPDIR/arena-<hash>/l3-<judge>/, and a task per judge
 2. dispatch the 3 judges in parallel, each with its own task text exactly as printed (verdicts land in
-   $TMPDIR/castalia-judge-rRR/out/l3-<judge>.json)
+   $TMPDIR/arena-<hash>/out/l3-<judge>.json)
 3. pnpm climb collect --batch B --round R                  # ingest + score → table, l3/report.md, briefs/*.md
 4. read the flags in the table and the "Flags for the user" section of the report; surface plateaus and disagreements
 5. for every briefs/<icon>.md: dispatch one implementer agent with the brief (one icon per agent)

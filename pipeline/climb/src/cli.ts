@@ -19,10 +19,10 @@ const USAGE = `castalia-climb — hill-climbing loop (see pipeline/climb/ORCHEST
       --only-changed (L3): leave out icons whose last L3 result is a pass on an unchanged construction; score
       carries their pass forward. --assume-unchanged: treat these ids as unchanged when the passing round has no hashes.
   judge-prep --batch <name> [--round N] [--icons <ids|glob>] [--judges opus,codex,muse] [--only-changed [--assume-unchanged <ids>]] [--json]
-      L3 prepare, then one blind, leak-checked copy of the packet per judge in $TMPDIR/castalia-judge-rNN/
-      and the dispatch task for each (verdicts go to $TMPDIR/castalia-judge-rNN/out/l3-<judge>.json).
+      L3 prepare, then one blind, leak-checked copy of the packet per judge in $TMPDIR/arena-<hash>/
+      and the dispatch task for each (verdicts go to $TMPDIR/arena-<hash>/out/l3-<judge>.json).
   collect --batch <name> --round N [--judges opus,codex,muse]
-      Ingest every $TMPDIR/castalia-judge-rNN/out/l3-<judge>.json (needs at least 3), score at L3, print a compact table.
+      Ingest every $TMPDIR/arena-<hash>/out/l3-<judge>.json (needs at least 3), score at L3, print a compact table.
   ingest  --batch <name> --round N --judge <id> --file <verdict.json>
       Validate a judge's JSON verdict and unblind it with the round's key.
   score   --batch <name> [--round N] [--judges 3]
