@@ -1,10 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+<defs><clipPath id="castalia-info-cut"><path d="M16.2 15.075L6.3 5.175L-3.599 15.075L6.3 24.974L16.2 15.075Z"/></clipPath></defs>
 <g data-part="ring" data-origin="12 12">
 <circle cx="12" cy="12" r="9.125"/>
 </g>
 <g data-part="mark" data-origin="11.25 11.438">
-<path d="M11.25 11L11.25 17"/>
-<path d="M11.25 11L11.25 12.75" stroke-linecap="square"/>
+<path d="M11.25 12.75L11.25 17"/>
+<path d="M11.25 12.75L11.25 10.125" stroke-linecap="square" clip-path="url(#castalia-info-cut)"/>
 <circle cx="11.25" cy="7.25" r="1.375" fill="currentColor" stroke="none"/>
 </g>
 </svg>

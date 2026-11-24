@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+<defs><clipPath id="castalia-chart-bar-cut"><path d="M19.2 7.825L9.3 -2.075L-0.599 7.825L9.3 17.724L19.2 7.825Z"/></clipPath></defs>
 <g data-part="axis" data-origin="12 12">
 <path d="M3.75 3.75L3.75 17.25A3 3 0 0 0 6.75 20.25L20.25 20.25"/>
 </g>
@@ -6,8 +7,8 @@
 <path d="M9.75 16.5L9.75 9"/>
 </g>
 <g data-part="bar-high" data-origin="14.25 10.125">
-<path d="M14.25 16.5L14.25 3.75"/>
-<path d="M14.25 5.5L14.25 3.75" stroke-linecap="square"/>
+<path d="M14.25 16.5L14.25 5.5"/>
+<path d="M14.25 5.5L14.25 2.875" stroke-linecap="square" clip-path="url(#castalia-chart-bar-cut)"/>
 </g>
 <g data-part="bar-mid" data-origin="18.75 11.25">
 <path d="M18.75 16.5L18.75 6"/>

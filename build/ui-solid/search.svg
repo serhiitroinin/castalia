@@ -1,7 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="lens" data-origin="12.125 12.125">
+<defs><clipPath id="castalia-search-solid-cut"><path d="M20.763 27.763L20.763 13.763L6.763 13.763L6.763 27.763L20.763 27.763Z"/></clipPath></defs>
+<g data-part="lens" data-origin="11.947 11.947">
 <circle cx="10.5" cy="10.5" r="6.75" fill="currentColor"/>
-<path d="M15.892 15.892L20.5 20.5"/>
-<path d="M19.263 19.263L20.5 20.5" stroke-linecap="square"/>
+<path d="M15.892 15.892L18.906 18.906"/>
+<path d="M18.906 18.906L20.763 20.763" stroke-linecap="square" clip-path="url(#castalia-search-solid-cut)"/>
 </g>
 </svg>

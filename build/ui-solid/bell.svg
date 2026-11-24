@@ -1,8 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+<defs><clipPath id="castalia-bell-solid-cut"><path d="M26.075 20.7L16.175 10.8L6.276 20.7L16.175 30.599L26.075 20.7Z"/></clipPath></defs>
 <g data-part="body" data-origin="12 3.75">
 <path d="M3.75 15.75L6.75 12.75L6.75 9A5.25 5.25 0 0 1 17.25 9L17.25 12.75L20.25 15.75L3.75 15.75Z" fill="currentColor"/>
-<path d="M3.5 15.75L20.25 15.75"/>
-<path d="M18.5 15.75L20.25 15.75" stroke-linecap="square"/>
+<path d="M3.5 15.75L18.5 15.75"/>
+<path d="M18.5 15.75L21.125 15.75" stroke-linecap="square" clip-path="url(#castalia-bell-solid-cut)"/>
 </g>
 <g data-part="clapper" data-origin="12 15.75">
 <circle cx="12" cy="19.5" r="1.5" fill="currentColor" stroke="none"/>

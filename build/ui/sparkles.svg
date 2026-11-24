@@ -1,10 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+<defs><clipPath id="castalia-sparkles-cut"><path d="M23.7 7.825L13.8 -2.075L3.901 7.825L13.8 17.724L23.7 7.825Z"/></clipPath></defs>
 <g data-part="big" data-origin="11.25 12.75">
 <path d="M11.25 5.25C12.25 9.25 14.75 11.75 18.75 12.75C14.75 13.75 12.25 16.25 11.25 20.25C10.25 16.25 7.75 13.75 3.75 12.75C7.75 11.75 10.25 9.25 11.25 5.25Z"/>
 </g>
-<g data-part="small" data-origin="18.75 5.25">
-<path d="M18.75 3L18.75 7.5"/>
-<path d="M18.75 3L18.75 4.75" stroke-linecap="square"/>
+<g data-part="small" data-origin="18.75 5.625">
+<path d="M18.75 5.5L18.75 7.5"/>
+<path d="M18.75 5.5L18.75 2.875" stroke-linecap="square" clip-path="url(#castalia-sparkles-cut)"/>
 <path d="M16.5 5.25L21 5.25"/>
 </g>
 </svg>

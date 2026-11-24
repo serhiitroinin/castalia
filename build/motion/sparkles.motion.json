@@ -14,9 +14,9 @@
     "small": {
       "origin": [
         18.75,
-        5.25
+        5.625
       ],
-      "pathLength": 9
+      "pathLength": 8.25
     }
   },
   "recipes": [

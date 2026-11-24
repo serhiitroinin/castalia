@@ -1,8 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<defs><clipPath id="castalia-eye-display-cut"><path d="M43.983 27.115L39.043 7.735L19.663 12.675L24.603 32.055L43.983 27.115Z"/></clipPath></defs>
 <g data-part="eye" data-origin="22.5 22.5">
 <path d="M6.5 22.5C16 6.5 29 6.5 38.5 22.5C29 38.5 16 38.5 6.5 22.5Z"/>
-<path d="M40.875 18.5L38.5 22.5"/>
-<path d="M40.875 18.5L39.688 20.5" stroke-linecap="square"/>
+<path d="M39.688 20.5L38.5 22.5"/>
+<path d="M39.688 20.5L41.513 17.425" stroke-linecap="square" clip-path="url(#castalia-eye-display-cut)"/>
 <circle cx="22.5" cy="22.5" r="4.5" fill="currentColor" stroke="none"/>
 </g>
 </svg>
