@@ -21,7 +21,9 @@ export type SignatureVariant =
   | 'gaps-tr'
   | 'chamfer-tr'
   | 'tight-tr'
-  | 'leaf-tr';
+  | 'leaf-tr'
+  // Locked house character (2026-11-24): chamfer + leaf.
+  | 'chamfer-leaf-tr';
 
 /** Which container corner the corner signature sharpens: bottom-left or top-right. */
 export type SignatureCorner = 'bl' | 'tr';
@@ -120,10 +122,10 @@ export const display: GridTokens = {
 
 export const grids: Readonly<Record<Size, GridTokens>> = { ui, display };
 
-/** Every radius a construction may use at a given size (0 = sharp). */
+/** Every radius a construction may use at a given size (0 = sharp), plus the leaf corner the character puts on containers. */
 export function allowedRadii(size: Size): readonly number[] {
   const g = grids[size];
-  return [0, g.radii.detail, g.radii.inner, g.radii.outer, g.signature.cornerRadius];
+  return [0, g.radii.detail, g.radii.inner, g.radii.outer, g.signature.cornerRadius, g.radii.outer * character.leaf];
 }
 
 /** Every stroke width a compiled SVG may contain at a given size. */
@@ -290,8 +292,9 @@ export type MotionCharacter = keyof typeof motionCharacters;
 export const defaultMotionCharacter: MotionCharacter = 'precise';
 
 // ---------------------------------------------------------------------------
-// Signature selection: rulebook v1 locks `corner-tr` (see docs/decisions.md).
-// The other variants stay compilable for the bake-off history page only.
+// Signature selection: rulebook v1 locked `corner-tr`; the character bake-off then locked
+// `chamfer-leaf-tr` on top of it (2026-11-24, see docs/decisions.md). The other variants stay
+// compilable as comparison targets for the bake-off pages only.
 // ---------------------------------------------------------------------------
 
 export const signatureVariants: readonly SignatureVariant[] = [
@@ -301,21 +304,23 @@ export const signatureVariants: readonly SignatureVariant[] = [
   'gaps',
   'hybrid',
   'hybrid-tr',
+  'chamfer-leaf-tr',
 ];
 
 export const signature: { readonly selected: SignatureVariant } = {
-  selected: 'corner-tr',
+  selected: 'chamfer-leaf-tr',
 };
 
 // ---------------------------------------------------------------------------
-// Character bake-off (2026-11-24, docs/decisions.md): library-wide traits layered on top of the
-// locked `corner-tr`, applied by the compiler with no per-icon edits. Comparison targets only;
-// they are not in `signatureVariants`, so the signature bake-off and snapshots stay as they were.
+// Character bake-off (2026-11-24, docs/decisions.md): library-wide traits layered on top of
+// `corner-tr`, applied by the compiler with no per-icon edits. The owner locked chamfer + leaf
+// (`chamfer-leaf-tr`, now `signature.selected`); the single traits stay as comparison targets and
+// are not in `signatureVariants`.
 // ---------------------------------------------------------------------------
 
-export type CharacterVariant = 'control' | 'gaps' | 'chamfer' | 'tight' | 'leaf';
+export type CharacterVariant = 'control' | 'gaps' | 'chamfer' | 'tight' | 'leaf' | 'chamfer-leaf';
 
-export const characterVariants: readonly CharacterVariant[] = ['control', 'gaps', 'chamfer', 'tight', 'leaf'];
+export const characterVariants: readonly CharacterVariant[] = ['control', 'gaps', 'chamfer', 'tight', 'leaf', 'chamfer-leaf'];
 
 /** The signature pass that compiles each character candidate. */
 export const characterSignatures: Readonly<Record<CharacterVariant, SignatureVariant>> = {
@@ -324,6 +329,7 @@ export const characterSignatures: Readonly<Record<CharacterVariant, SignatureVar
   chamfer: 'chamfer-tr',
   tight: 'tight-tr',
   leaf: 'leaf-tr',
+  'chamfer-leaf': 'chamfer-leaf-tr',
 };
 
 /** Character trait sizes, as factors of the active grid's radii (so Display scales with them). */

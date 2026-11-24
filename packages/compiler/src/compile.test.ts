@@ -4,6 +4,7 @@ import { circle, container, defineIcon, geometry as G, line, part, polygon, poly
 import * as samples from '../../../icons/index.ts';
 import {
   chamferContainer,
+  chamferLeafContainer,
   compileIcon,
   compileTarget,
   cornerOccupant,
@@ -154,14 +155,14 @@ describe('signature passes', () => {
 });
 
 describe('defaults', () => {
-  it('compiles with the locked corner-tr signature unless told otherwise', () => {
-    expect(compileIcon(samples.mail).signature).toBe('corner-tr');
-    expect(compileTarget(samples.mail, 'ui').svg).toBe(compileTarget(samples.mail, 'ui', 'corner-tr').svg);
+  it('compiles with the locked chamfer-leaf-tr signature unless told otherwise', () => {
+    expect(compileIcon(samples.mail).signature).toBe('chamfer-leaf-tr');
+    expect(compileTarget(samples.mail, 'ui').svg).toBe(compileTarget(samples.mail, 'ui', 'chamfer-leaf-tr').svg);
   });
 });
 
 describe('emit', () => {
-  it('writes canonical corner-tr svg per target plus motion json for animated icons', () => {
+  it('writes canonical chamfer-leaf-tr svg per target plus motion json for animated icons', () => {
     const files = emitIcon(samples.bell).map((f) => f.path).sort();
     expect(files).toEqual([
       'display/bell.svg',
@@ -170,7 +171,7 @@ describe('emit', () => {
       'ui-solid/bell.svg',
       'ui/bell.svg',
     ]);
-    expect(emitIcon(samples.bell).find((f) => f.path === 'ui/bell.svg')!.compiled!.signature).toBe('corner-tr');
+    expect(emitIcon(samples.bell).find((f) => f.path === 'ui/bell.svg')!.compiled!.signature).toBe('chamfer-leaf-tr');
     const motion = JSON.parse(emitIcon(samples.trash).find((f) => f.path === 'motion/trash.motion.json')!.contents);
     const [ox, oy] = motion.parts.lid.origin as [number, number];
     expect(ox).toBeGreaterThanOrEqual(2);
@@ -296,13 +297,53 @@ describe('character bake-off targets', () => {
     return el;
   };
 
-  it('the locked default is untouched: corner-tr, and control = corner-tr', () => {
+  it('the locked default is chamfer + leaf; control stays corner-tr', () => {
     expect(characterSignatures.control).toBe('corner-tr');
+    expect(characterSignatures['chamfer-leaf']).toBe('chamfer-leaf-tr');
+    expect(signatureVariants).toContain('chamfer-leaf-tr');
     expect(signatureVariants).not.toContain('chamfer-tr');
     for (const def of icons) {
       for (const target of targetsFor(def)) {
-        expect(compileTarget(def, target).svg).toBe(compileTarget(def, target, characterSignatures.control).svg);
+        expect(compileTarget(def, target).svg).toBe(compileTarget(def, target, 'chamfer-leaf-tr').svg);
       }
+    }
+  });
+
+  it('chamfer + leaf: chamfered top-right, leaf bottom-left picked after the chamfer insert', () => {
+    const square = container(polygon([[4, 4], [20, 4], [20, 20], [4, 20]]));
+    const out = chamferLeafContainer(square, 3, 3, 4.5);
+    // tr (index 1) split into two sharp vertices; bl moved from index 3 to 4.
+    expect(out.vertices.map((v) => [v.x, v.y, v.r])).toEqual([
+      [4, 4, 3],
+      [17, 4, 0],
+      [20, 7, 0],
+      [20, 20, 3],
+      [4, 20, 4.5],
+    ]);
+    expect(out.miter).toEqual([1, 2]);
+    // A kept bottom-left vertex is left alone; the chamfer still happens.
+    const kept = chamferLeafContainer(container(polygon([[4, 4], [20, 4], [20, 20], [4, 20]]), { keep: [3] }), 3, 3, 4.5);
+    expect(kept.vertices.map((v) => v.r)).toEqual([3, 0, 0, 3, 0]);
+    expect(kept.keep).toEqual([4]);
+    // A feature at the top-right (file's dog-ear) wins over the chamfer; the leaf still applies.
+    const c = compileTarget(samples.file, 'ui', 'chamfer-leaf-tr');
+    expect(c.svg).toBe(compileTarget(samples.file, 'ui', 'leaf-tr').svg);
+    // Open forms: the same slanted terminal as chamfer-tr.
+    expect(compileTarget(samples.check, 'ui', 'chamfer-leaf-tr').svg).toBe(compileTarget(samples.check, 'ui', 'chamfer-tr').svg);
+  });
+
+  it('the slanted terminal follows stroke-width: a clipped square-cap stroke, no filled stub', () => {
+    for (const target of ['ui', 'display'] as const) {
+      const c = compileTarget(samples.check, target);
+      expect(c.mark?.kind).toBe('terminal');
+      const id = `castalia-check${target === 'display' ? '-display' : ''}-cut`;
+      expect(c.svg).not.toContain('fill="currentColor"');
+      expect(c.svg).toMatch(new RegExp(`^<svg [^\\n]*>\\n<defs><clipPath id="${id}"><path d="[^"]+"/></clipPath></defs>\\n`));
+      expect(c.svg).toContain(`stroke-linecap="square" clip-path="url(#${id})"/>`);
+      // The stub inherits the root stroke-width (no per-element override), so an edit on <svg> reaches it.
+      const stub = c.svg.split('\n').find((l) => l.includes('clip-path='))!;
+      expect(stub).not.toContain('stroke-width');
+      expect(c.svg.match(/clip-path=/g)).toHaveLength(1);
     }
   });
 
@@ -357,18 +398,29 @@ describe('character bake-off targets', () => {
     expect(el.signature!.kind).toBe('slant');
     // The base stroke now stops one stroke width short of the end.
     expect(G.subpathEnd(el.subpaths[0]!)[0]).toBeCloseTo(20 - ui.stroke);
-    const pts = el.signature!.stub.segments.map((s) => (s.type === 'line' ? s.p0 : ([NaN, NaN] as const)));
-    expect(pts).toHaveLength(4);
-    // Face: from the top edge at the endpoint to the bottom edge 2·hw further on; the top-right is cut away.
-    const ends = (pts as Vec[]).filter((p) => p[0] >= 20 - 1e-9);
-    expect(ends).toHaveLength(2);
-    const [top, bottom] = [...ends].sort((p, q) => p[1] - q[1]) as [Vec, Vec];
+    // The stub is the trimmed end, redrawn as a stroke from L back to hw past the endpoint.
+    const seg = el.signature!.stub.segments;
+    expect(el.signature!.stub.closed).toBe(false);
+    expect(seg).toHaveLength(1);
+    expect(G.subpathStart(el.signature!.stub)).toEqual([20 - ui.stroke, 12]);
+    expect(G.subpathEnd(el.signature!.stub)[0]).toBeCloseTo(20 + ui.stroke / 2);
+    // Face (tips): from the top edge at the endpoint to the bottom edge 2·hw further on; the top-right is cut away.
+    const [top, bottom] = [...el.signature!.tips].sort((p, q) => p[1] - q[1]) as [Vec, Vec];
     expect(top[0]).toBeCloseTo(20);
     expect(top[1]).toBeCloseTo(12 - ui.stroke / 2);
     expect(bottom[0]).toBeCloseTo(20 + ui.stroke);
     expect(bottom[1]).toBeCloseTo(12 + ui.stroke / 2);
-    expect(c.svg).toContain('fill="currentColor" stroke="none"');
-    expect(c.svg).not.toContain('stroke-linecap="square"');
+    // The clip's edge is the face line: both face ends sit on it, the stub's back end is inside.
+    const clip = el.signature!.clip!;
+    expect(clip.closed).toBe(true);
+    const edge = clip.segments[0]!;
+    if (edge.type !== 'line') throw new Error('clip edge is not a line');
+    const onEdge = (p: Vec) => G.cross(G.sub(edge.p1, edge.p0), G.sub(p, edge.p0));
+    expect(onEdge(top)).toBeCloseTo(0, 9);
+    expect(onEdge(bottom)).toBeCloseTo(0, 9);
+    expect(c.svg).toContain('<clipPath id="castalia-bar-cut">');
+    expect(c.svg).toContain('stroke-linecap="square" clip-path="url(#castalia-bar-cut)"');
+    expect(c.svg).not.toContain('fill="currentColor"');
     // Joints stay mitred.
     const chev = defineIcon({ id: 'chev', tier: 'lean', parts: () => ({ mark: polyline([[6, 4], [18, 12], [6, 20]]) }) });
     expect(compileIcon(chev, { signature: 'chamfer-tr' }).svg).toBe(compileIcon(chev, { signature: 'corner-tr' }).svg);

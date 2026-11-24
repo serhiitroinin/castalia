@@ -10,6 +10,7 @@ export {
   gapCandidates,
   chamferContainer,
   leafContainer,
+  chamferLeafContainer,
   tightGrid,
   type CornerOccupant,
 } from './signature.js';

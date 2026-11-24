@@ -107,7 +107,7 @@ describe('character bake-off', () => {
     const html = characterHtml(icons, { 'lucide/home': ref, 'tabler/gear': ref });
     expect(html).not.toMatch(/https?:\/\//);
     expect(html).not.toMatch(/<(script|link|img)\b[^>]*\b(src|href)=/);
-    for (const ch of ['control', 'gaps', 'chamfer', 'tight', 'leaf']) {
+    for (const ch of ['control', 'gaps', 'chamfer', 'tight', 'leaf', 'chamfer-leaf']) {
       for (const id of characterIds) {
         expect(html).toContain(`id="ch-${ch}--${id}--ui"`);
         expect(html).toContain(`id="ch-${ch}--${id}--display"`);

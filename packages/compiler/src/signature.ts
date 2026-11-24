@@ -124,10 +124,26 @@ export function chamferContainer(shape: ShapeElement, radius: number, cut: numbe
  * bottom-left, max (y − x)) on `outer × character.leaf`. A feature or opening there is left alone.
  */
 export function leafContainer(shape: ShapeElement, radius: number, leafRadius: number): ShapeElement {
-  const base = sharpenContainer(shape, radius, 'tr');
-  const bl = cornerOccupant(base, 'bl');
-  if (!bl || bl.kind !== 'vertex' || base.miter.includes(bl.index)) return base;
-  return { ...base, vertices: base.vertices.map((v, i) => (i === bl.index ? { ...v, r: leafRadius } : v)) };
+  return leafCorner(sharpenContainer(shape, radius, 'tr'), leafRadius);
+}
+
+/**
+ * Put the bottom-left-most vertex of an already-signed container on `leafRadius`. The occupant is
+ * found on `shape` as given, so it follows any vertex an earlier rewrite inserted (the chamfer); a
+ * feature, an opening or a mitred vertex there is left alone.
+ */
+function leafCorner(shape: ShapeElement, leafRadius: number): ShapeElement {
+  const bl = cornerOccupant(shape, 'bl');
+  if (!bl || bl.kind !== 'vertex' || shape.miter.includes(bl.index)) return shape;
+  return { ...shape, vertices: shape.vertices.map((v, i) => (i === bl.index ? { ...v, r: leafRadius } : v)) };
+}
+
+/**
+ * chamfer + leaf (the locked house character): the top-right signature corner chamfered at 45°,
+ * then the bottom-left corner on the leaf radius, picked after the chamfer's vertex insert.
+ */
+export function chamferLeafContainer(shape: ShapeElement, radius: number, cut: number, leafRadius: number): ShapeElement {
+  return leafCorner(chamferContainer(shape, radius, cut), leafRadius);
 }
 
 const containerSpec =
@@ -275,6 +291,22 @@ export const signaturePasses: Record<SignatureVariant, SignaturePass> = {
       'Character "chamfer": the container signature corner is a 45° chamfer (legs = radii.outer) instead of a point. ' +
       'Open forms: the top-right terminal is cut at 45°; joints stay mitred.',
     spec: containerSpec((el, ctx) => chamferContainer(el, ctx.grid.signature.cornerRadius, ctx.grid.radii.outer * character.chamfer)),
+    mark: (els, ctx) => markTopRight(els, ctx, { slant: true }),
+  },
+  'chamfer-leaf-tr': {
+    name: 'chamfer-leaf-tr',
+    description:
+      'Locked character "chamfer + leaf": the container top-right signature corner is a 45° chamfer (legs = radii.outer) ' +
+      'and the bottom-left corner sits on radii.outer × 1.5 (a feature, opening or mitred vertex there is left alone). ' +
+      'Open forms: the top-right terminal is cut at 45°; joints stay mitred.',
+    spec: containerSpec((el, ctx) =>
+      chamferLeafContainer(
+        el,
+        ctx.grid.signature.cornerRadius,
+        ctx.grid.radii.outer * character.chamfer,
+        ctx.grid.radii.outer * character.leaf,
+      ),
+    ),
     mark: (els, ctx) => markTopRight(els, ctx, { slant: true }),
   },
   'tight-tr': {

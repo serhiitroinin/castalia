@@ -13,7 +13,7 @@ import {
 import type { MotionSpec } from '@castalia/motion';
 import { opticalPasses } from './optical.js';
 import { signaturePasses } from './signature.js';
-import { renderSvg } from './svg.js';
+import { ID_PREFIX, renderSvg } from './svg.js';
 import type {
   CompileOptions,
   CompiledElement,
@@ -104,9 +104,20 @@ function applySolid(els: WorkElement[]): WorkElement[] {
   return out;
 }
 
+/**
+ * The centreline an element draws, for motion: its geometry plus, for a slanted terminal, the
+ * stretch the slant trimmed off and redrew as its stub (stub start to the terminal point), so a
+ * slant moves neither the part origin nor its path length.
+ */
+function drawnCentreline(e: WorkElement): Subpath[] {
+  const m = e.mark;
+  if (m?.kind !== 'slant') return e.geometry;
+  return [...e.geometry, { closed: false, segments: [{ type: 'line', p0: G.subpathStart(m.stub), p1: m.at }] }];
+}
+
 function partOrigin(els: readonly WorkElement[], explicit: Vec | undefined): Vec {
   if (explicit) return explicit;
-  const b = G.subpathBounds(els.flatMap((e) => e.geometry));
+  const b = G.subpathBounds(els.flatMap(drawnCentreline));
   return [(b.minX + b.maxX) / 2, (b.minY + b.maxY) / 2];
 }
 
@@ -171,12 +182,12 @@ export function compileIcon(def: IconDefinition, options: CompileOptions = {}): 
         source: e.source,
         ...(e.mark ? { signature: e.mark } : {}),
       }));
-      const pathLength = pe.reduce((acc, e) => acc + e.geometry.reduce((a, sp) => a + G.subpathLength(sp), 0), 0);
+      const pathLength = pe.reduce((acc, e) => acc + drawnCentreline(e).reduce((a, sp) => a + G.subpathLength(sp), 0), 0);
       return { name: p.name, origin: partOrigin(pe, p.origin), pathLength, elements };
     })
     .filter((p) => p.elements.length > 0);
 
-  const svg = renderSvg(icon.grid, parts);
+  const svg = renderSvg(icon.grid, parts, `${ID_PREFIX}-${def.id}${size === 'display' ? '-display' : ''}${variant === 'solid' ? '-solid' : ''}`);
   const motion = icon.motion ? motionSkeleton(def.id, icon, parts) : null;
   return { id: def.id, tier: def.tier, size, variant, signature, grid: icon.grid, svg, parts, resolved: icon, gap, mark, motion };
 }

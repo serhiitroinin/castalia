@@ -198,40 +198,73 @@ const TOP_RIGHT: Vec = [Math.SQRT1_2, -Math.SQRT1_2];
 
 /**
  * Chamfer character: the terminal is cut at 45° instead of squared. SVG has no slanted cap, so the
- * last `L` of the stroke is trimmed off the element and redrawn as one filled quadrilateral whose
- * end face is turned 45° from square, toward the top-right (it cuts the square end's top-right-most
- * corner off, like the container chamfer). The face's midpoint sits where the square cap's would
- * (hw past the endpoint), so the stroke keeps its optical length: one edge reaches 2·hw past the
- * endpoint, the other stops at it.
+ * last `L` of the stroke is trimmed off the element and redrawn as its own stroked stub with a
+ * square cap, clipped by a half-plane whose edge is the 45° end face. The face is turned 45° from
+ * square toward the top-right (it cuts the square end's top-right-most corner off, like the
+ * container chamfer) and passes through the point hw past the endpoint, where the square cap's face
+ * would be, so the stroke keeps its optical length: one edge reaches 2·hw past the endpoint, the
+ * other stops at it.
  *
- * Needs a straight end (at least `L` of line); returns null for a curved end, and the caller falls
- * back to the square cap.
+ * The stub runs from `L` back to hw past the endpoint, so its square cap always reaches the far end
+ * of the face, whatever `stroke-width` the consumer sets: at any width the end is a full 45° cut
+ * through the same face midpoint (a wider stroke's lean-side edge simply stops a little earlier).
+ *
+ * The far corner reaches hw further than a square cap would. Where that would leave the live area
+ * (`box`, the grid's padding), the whole cut slides back along the stroke until it fits, so the stroke
+ * gets at most hw shorter; past that the caller falls back to the square cap.
+ *
+ * Needs a straight end (at least `L` plus any slide of line); returns null for a curved end, and the
+ * caller falls back to the square cap.
  */
-export function slantMark(sp: Subpath, atStart: boolean, hw: number, stroke: number): { mark: ElementMark; rest: Subpath } | null {
+export function slantMark(
+  sp: Subpath,
+  atStart: boolean,
+  hw: number,
+  stroke: number,
+  box: { readonly lo: number; readonly hi: number } = { lo: -Infinity, hi: Infinity },
+): { mark: ElementMark; rest: Subpath } | null {
   const total = G.subpathLength(sp);
-  const L = Math.min(stroke, total / 2);
   const endSeg = atStart ? sp.segments[0]! : sp.segments[sp.segments.length - 1]!;
-  if (endSeg.type !== 'line' || G.segLength(endSeg) < L - G.EPS) return null;
-  const at = atStart ? G.subpathStart(sp) : G.subpathEnd(sp);
+  if (endSeg.type !== 'line') return null;
+  const end = atStart ? G.subpathStart(sp) : G.subpathEnd(sp);
   const t = atStart ? G.mul(startTangent(sp), -1) : endTangent(sp);
   const m: Vec = [-t[1], t[0]];
   // End-face normal: the stroke direction turned ±45°, whichever faces the top-right more.
   const a = turn(t, 45);
   const b = turn(t, -45);
   const face = G.dot(b, TOP_RIGHT) > G.dot(a, TOP_RIGHT) + 1e-9 ? b : a;
-  // How far past the endpoint each side edge reaches: 0 on the side the face leans toward, 2·hw on the other.
-  const reach = (side: Vec): number => (G.dot(side, face) > 0 ? 0 : 2 * hw);
+  // Face end points (the ink beyond the half-stroke envelope): 0 past the end on the side the face
+  // leans toward, 2·hw past it on the other.
+  const tips = (at: Vec): Vec[] =>
+    ([1, -1] as const).map((s) => {
+      const side = G.mul(m, s * hw);
+      return G.add(G.add(at, side), G.mul(t, G.dot(side, face) > 0 ? 0 : 2 * hw));
+    });
+  // Slide back along the stroke until both face ends are inside the live area.
+  let slide = 0;
+  for (const p of tips(end)) {
+    for (const k of [0, 1] as const) {
+      if (Math.abs(t[k]) < 1e-9) continue;
+      const over = t[k] > 0 ? p[k] - box.hi : box.lo - p[k];
+      if (over > 0) slide = Math.max(slide, over / Math.abs(t[k]));
+    }
+  }
+  if (slide > hw + G.EPS) return null;
+  const L = Math.min(stroke, (total - slide) / 2);
+  if (G.segLength(endSeg) < L + slide - G.EPS) return null;
+  const at = G.sub(end, G.mul(t, slide));
+  const mid = G.add(at, G.mul(t, hw));
   const back = G.sub(at, G.mul(t, L));
-  const side = (s: 1 | -1): Vec => G.mul(m, s * hw);
-  const pts: Vec[] = [
-    G.add(back, side(1)),
-    G.add(G.add(at, side(1)), G.mul(t, reach(side(1)))),
-    G.add(G.add(at, side(-1)), G.mul(t, reach(side(-1)))),
-    G.add(back, side(-1)),
-  ];
-  const stub: Subpath = { closed: true, segments: pts.map((p0, i) => ({ type: 'line', p0, p1: pts[(i + 1) % pts.length]! })) };
-  const rest = atStart ? G.sliceSubpath(sp, L, total) : G.sliceSubpath(sp, 0, total - L);
-  return { mark: { kind: 'slant', at, stub, tips: [pts[1]!, pts[2]!] }, rest };
+  const stub: Subpath = { closed: false, segments: [{ type: 'line', p0: back, p1: mid }] };
+  // Keep dot(p − mid, face) ≤ 0: a square 2·reach wide with one edge on the face line.
+  const reach = Math.max(4 * stroke, 1);
+  const u: Vec = [-face[1], face[0]];
+  const q = [G.add(mid, G.mul(u, reach)), G.sub(mid, G.mul(u, reach))] as const;
+  const pts: Vec[] = [q[0], q[1], G.sub(q[1], G.mul(face, 2 * reach)), G.sub(q[0], G.mul(face, 2 * reach))];
+  const clip: Subpath = { closed: true, segments: pts.map((p0, i) => ({ type: 'line', p0, p1: pts[(i + 1) % pts.length]! })) };
+  const cut = L + slide;
+  const rest = atStart ? G.sliceSubpath(sp, cut, total) : G.sliceSubpath(sp, 0, total - cut);
+  return { mark: { kind: 'slant', at, stub, clip, tips: tips(at) }, rest };
 }
 
 export interface MarkOptions {
@@ -247,7 +280,7 @@ export function applyMark(els: WorkElement[], c: SignatureCandidate, ctx: PassCo
   const sp = live(el.geometry[c.subpath]!);
   const hw = el.strokeWidth / 2;
   if (c.kind === 'terminal') {
-    const slant = opts.slant ? slantMark(sp, c.d < G.EPS, hw, ctx.grid.stroke) : null;
+    const slant = opts.slant ? slantMark(sp, c.d < G.EPS, hw, ctx.grid.stroke, { lo: ctx.grid.padding, hi: ctx.grid.viewBox - ctx.grid.padding }) : null;
     if (slant) {
       el.geometry = el.geometry.map((g, i) => (i === c.subpath ? slant.rest : g));
       el.mark = slant.mark;

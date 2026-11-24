@@ -14,19 +14,25 @@ function asCircle(sps: readonly Subpath[]): { cx: number; cy: number; r: number 
   return { cx: seg.c[0], cy: seg.c[1], r: seg.r };
 }
 
-/** The signature stub drawn over an element: square cap for a terminal, mitre join for a joint. */
-function stubSvg(el: CompiledElement, grid: GridTokens): string {
+/** Prefix of every id the compiler emits (`<prefix>-<icon>[-display][-solid]-cut`). */
+export const ID_PREFIX = 'castalia';
+
+/**
+ * The signature stub drawn over an element: square cap for a terminal, mitre join for a joint, and
+ * for a slanted terminal a square cap clipped by `clipId` (so it still follows `stroke-width`).
+ */
+function stubSvg(el: CompiledElement, grid: GridTokens, clipId?: string): string {
   const m = el.signature!;
-  if (m.kind === 'slant') return `<path d="${G.subpathToD(m.stub)}" fill="currentColor" stroke="none"/>`;
   const attrs = [`d="${G.subpathToD(m.stub)}"`];
   if (el.strokeWidth !== grid.stroke) attrs.push(`stroke-width="${f(el.strokeWidth)}"`);
-  attrs.push(m.kind === 'terminal' ? 'stroke-linecap="square"' : 'stroke-linecap="butt" stroke-linejoin="miter"');
+  attrs.push(m.kind === 'joint' ? 'stroke-linecap="butt" stroke-linejoin="miter"' : 'stroke-linecap="square"');
+  if (clipId) attrs.push(`clip-path="url(#${clipId})"`);
   return `<path ${attrs.join(' ')}/>`;
 }
 
-function elementSvg(el: CompiledElement, grid: GridTokens): string {
+function elementSvg(el: CompiledElement, grid: GridTokens, clipId?: string): string {
   const body = elementBody(el, grid);
-  return el.signature ? `${body}\n${stubSvg(el, grid)}` : body;
+  return el.signature ? `${body}\n${stubSvg(el, grid, clipId)}` : body;
 }
 
 function elementBody(el: CompiledElement, grid: GridTokens): string {
@@ -53,17 +59,33 @@ function elementBody(el: CompiledElement, grid: GridTokens): string {
   return `<path d="${d}"${extra}/>`;
 }
 
-/** Plain standalone SVG: currentColor, editable stroke-width, parts as `<g data-part data-origin>`. */
-export function renderSvg(grid: GridTokens, parts: readonly CompiledPart[]): string {
+/**
+ * Plain standalone SVG: currentColor, editable stroke-width, parts as `<g data-part data-origin>`.
+ * `idBase` (e.g. `castalia-check`) names the clip paths a slanted terminal needs; they sit in one
+ * `<defs>` line right after the root, in user space, so they move with any part transform.
+ */
+export function renderSvg(grid: GridTokens, parts: readonly CompiledPart[], idBase = ID_PREFIX): string {
   const vb = grid.viewBox;
   const lines = [
     `<svg xmlns="http://www.w3.org/2000/svg" width="${vb}" height="${vb}" viewBox="0 0 ${vb} ${vb}" fill="none" stroke="currentColor" stroke-width="${f(grid.stroke)}" stroke-linecap="round" stroke-linejoin="round">`,
   ];
+  const clips: string[] = [];
+  const body: string[] = [];
   for (const p of parts) {
-    lines.push(`<g data-part="${p.name}" data-origin="${f(p.origin[0])} ${f(p.origin[1])}">`);
-    for (const el of p.elements) lines.push(elementSvg(el, grid));
-    lines.push('</g>');
+    body.push(`<g data-part="${p.name}" data-origin="${f(p.origin[0])} ${f(p.origin[1])}">`);
+    for (const el of p.elements) {
+      const clip = el.signature?.clip;
+      let clipId: string | undefined;
+      if (clip) {
+        clipId = `${idBase}-cut${clips.length ? `-${clips.length + 1}` : ''}`;
+        clips.push(`<clipPath id="${clipId}"><path d="${G.subpathToD(clip)}"/></clipPath>`);
+      }
+      body.push(elementSvg(el, grid, clipId));
+    }
+    body.push('</g>');
   }
+  if (clips.length) lines.push(`<defs>${clips.join('')}</defs>`);
+  lines.push(...body);
   lines.push('</svg>');
   return lines.join('\n') + '\n';
 }

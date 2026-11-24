@@ -27,13 +27,15 @@ export interface WorkElement {
  */
 export interface ElementMark {
   /**
-   * `slant` (chamfer character): the element's last stroke length is trimmed off and `stub` is a
-   * closed, filled outline of that end with a 45° cut face.
+   * `slant` (chamfer character): the element's last stroke length is trimmed off and `stub` redraws
+   * it as a square-capped stroke, clipped by `clip` (a half-plane whose edge is the 45° end face).
    */
   readonly kind: 'terminal' | 'joint' | 'slant';
   /** Centreline point of the terminal or joint. */
   readonly at: Vec;
   readonly stub: Subpath;
+  /** `slant` only: closed clip region (user space) that cuts the stub's square cap at 45°. */
+  readonly clip?: Subpath;
   /** Ink points beyond the half-stroke envelope (square-cap corners, mitre tip) for the live-area lint. */
   readonly tips: readonly Vec[];
 }
