@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="earth" data-origin="12 12">
-<circle cx="12" cy="12" r="7.5"/>
+<circle cx="12" cy="12" r="8.25"/>
 </g>
 <g data-part="meridian" data-origin="12 12">
-<path d="M12 4.5A8.881 8.881 0 0 1 12 19.5A8.881 8.881 0 0 1 12 4.5Z"/>
+<path d="M12 3.75A9.418 9.418 0 0 1 12 20.25A9.418 9.418 0 0 1 12 3.75Z"/>
 </g>
 <g data-part="equator" data-origin="12 11.25">
-<path d="M4.538 11.25L19.462 11.25"/>
+<path d="M3.784 11.25L20.216 11.25"/>
 </g>
 </svg>

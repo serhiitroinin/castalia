@@ -2,7 +2,7 @@
 <g data-part="loop" data-origin="25.127 25.873">
 <path d="M36 15A15.377 15.377 0 0 0 10.632 31.006A15.377 15.377 0 0 0 40.42 27.48"/>
 <path d="M36 15L40.5 19.5"/>
-<path d="M40.5 6L40.5 19.5L27 19.5"/>
+<path d="M40.5 7.5L40.5 19.5L28.5 19.5"/>
 <path d="M40.5 17L40.5 19.5L38 19.5" stroke-linecap="butt" stroke-linejoin="miter"/>
 </g>
 </svg>

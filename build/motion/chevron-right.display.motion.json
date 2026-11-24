@@ -6,10 +6,10 @@
   "parts": {
     "chevron": {
       "origin": [
-        22.5,
-        22.5
+        23.25,
+        24
       ],
-      "pathLength": 33.941
+      "pathLength": 38.184
     }
   },
   "recipes": [

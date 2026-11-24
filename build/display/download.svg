@@ -3,7 +3,7 @@
 <path d="M24 7.5L24 25.5"/>
 <path d="M15 16.5L24 25.5L33 16.5"/>
 </g>
-<g data-part="tray" data-origin="24 33">
-<path d="M10.5 28.5L9 28.5A1.5 1.5 0 0 0 7.5 30L7.5 35.1A2.4 2.4 0 0 0 9.9 37.5L38.1 37.5A2.4 2.4 0 0 0 40.5 35.1L40.5 28.5L37.5 28.5" stroke-linejoin="miter"/>
+<g data-part="tray" data-origin="24 36">
+<path d="M10.5 31.5L9 31.5A1.5 1.5 0 0 0 7.5 33L7.5 38.1A2.4 2.4 0 0 0 9.9 40.5L38.1 40.5A2.4 2.4 0 0 0 40.5 38.1L40.5 31.5L37.5 31.5" stroke-linejoin="miter"/>
 </g>
 </svg>

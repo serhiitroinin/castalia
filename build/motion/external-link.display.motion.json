@@ -13,10 +13,10 @@
     },
     "arrow": {
       "origin": [
-        29.25,
-        18.75
+        30,
+        18
       ],
-      "pathLength": 52.82
+      "pathLength": 50.698
     }
   },
   "recipes": [

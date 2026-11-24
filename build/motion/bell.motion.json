@@ -9,14 +9,14 @@
         12,
         3.75
       ],
-      "pathLength": 46.493
+      "pathLength": 49.493
     },
     "clapper": {
       "origin": [
         12,
-        15.75
+        17.25
       ],
-      "pathLength": 10.603
+      "pathLength": 15.315
     }
   },
   "recipes": [

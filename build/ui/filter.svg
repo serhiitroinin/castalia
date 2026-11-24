@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="funnel" data-origin="12 12">
-<path d="M5.25 3.75L20.25 3.75L20.25 6.336A1 1 0 0 1 19.957 7.043L16.043 10.957A1 1 0 0 0 15.75 11.664L15.75 19.25A1 1 0 0 1 14.75 20.25L9.25 20.25A1 1 0 0 1 8.25 19.25L8.25 11.664A1 1 0 0 0 7.957 10.957L4.043 7.043A1 1 0 0 1 3.75 6.336L3.75 5.25A1.5 1.5 0 0 1 5.25 3.75Z" stroke-linejoin="miter"/>
+<g data-part="funnel" data-origin="12 12.75">
+<path d="M5.25 5.25L20.25 5.25L20.25 7.836A1 1 0 0 1 19.957 8.543L14.543 13.957A1 1 0 0 0 14.25 14.664L14.25 19.25A1 1 0 0 1 13.25 20.25L10.75 20.25A1 1 0 0 1 9.75 19.25L9.75 14.664A1 1 0 0 0 9.457 13.957L4.043 8.543A1 1 0 0 1 3.75 7.836L3.75 6.75A1.5 1.5 0 0 1 5.25 5.25Z" stroke-linejoin="miter"/>
 </g>
 </svg>

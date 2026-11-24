@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="eye" data-origin="12 12">
-<path d="M11.368 6.772C14.822 6.53 18.387 8.273 20.25 12C19.837 12.826 19.341 13.554 18.781 14.185M5.219 9.815C4.659 10.446 4.163 11.174 3.75 12C5.613 15.727 9.178 17.47 12.632 17.228"/>
-<path d="M19.587 10.859C19.827 11.216 20.048 11.596 20.25 12C20.048 12.403 19.827 12.784 19.587 13.141" stroke-linecap="butt" stroke-linejoin="miter"/>
+<path d="M11.365 6.769C15.133 6.548 19.013 8.292 21 12C20.482 12.967 19.836 13.8 19.096 14.5M4.904 9.5C4.164 10.2 3.518 11.033 3 12C4.987 15.708 8.867 17.452 12.635 17.231"/>
+<path d="M20.149 10.673C20.461 11.083 20.746 11.526 21 12C20.746 12.474 20.461 12.917 20.149 13.327" stroke-linecap="butt" stroke-linejoin="miter"/>
 </g>
 <g data-part="pupil" data-origin="12 12">
 <circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none"/>

@@ -3,13 +3,13 @@
 <path d="M7.75 10.5L37.75 10.5M7.75 22.5L40.25 22.5M7.75 34.5L40.25 34.5"/>
 <path d="M37.75 10.5L40.25 10.5L41.5 10.5" stroke-linecap="butt"/>
 </g>
-<g data-part="knob-top" data-origin="16.5 10.5">
-<circle cx="16.5" cy="10.5" r="4.5" fill="currentColor" stroke="none"/>
+<g data-part="knob-top" data-origin="13.5 10.5">
+<circle cx="13.5" cy="10.5" r="5.25" fill="currentColor" stroke="none"/>
 </g>
-<g data-part="knob-middle" data-origin="31.5 22.5">
-<circle cx="31.5" cy="22.5" r="4.5" fill="currentColor" stroke="none"/>
+<g data-part="knob-middle" data-origin="28.5 22.5">
+<circle cx="28.5" cy="22.5" r="5.25" fill="currentColor" stroke="none"/>
 </g>
 <g data-part="knob-bottom" data-origin="22.5 34.5">
-<circle cx="22.5" cy="34.5" r="4.5" fill="currentColor" stroke="none"/>
+<circle cx="22.5" cy="34.5" r="5.25" fill="currentColor" stroke="none"/>
 </g>
 </svg>

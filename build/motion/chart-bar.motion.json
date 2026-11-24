@@ -7,28 +7,28 @@
     "axis": {
       "origin": [
         12,
-        12
+        11.25
       ],
-      "pathLength": 32.571
+      "pathLength": 31.071
     },
     "bar-low": {
       "origin": [
         9.75,
-        13.5
+        12
       ],
       "pathLength": 4.5
     },
     "bar-high": {
       "origin": [
         14.25,
-        9.75
+        9
       ],
-      "pathLength": 12
+      "pathLength": 10.5
     },
     "bar-mid": {
       "origin": [
         18.75,
-        12
+        10.5
       ],
       "pathLength": 7.5
     }

@@ -2,9 +2,9 @@
 <g data-part="ring" data-origin="24 24">
 <circle cx="24" cy="24" r="18.25"/>
 </g>
-<g data-part="mark" data-origin="24 22.875">
-<path d="M21 22.75L24 22.75L24 33.75"/>
-<path d="M22.5 22.75L24 22.75L24 24.25" stroke-linecap="butt" stroke-linejoin="miter"/>
-<circle cx="24" cy="15" r="3" fill="currentColor" stroke="none"/>
+<g data-part="mark" data-origin="24 25.125">
+<path d="M21 25.75L24 25.75L24 35.25"/>
+<path d="M22.5 25.75L24 25.75L24 27.25" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="24" cy="18" r="3" fill="currentColor" stroke="none"/>
 </g>
 </svg>

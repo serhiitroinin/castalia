@@ -7,6 +7,6 @@
 <path d="M11.25 8.625L11.25 6.875L11.25 6" stroke-linecap="butt"/>
 </g>
 <g data-part="hour" data-origin="11.25 12.75">
-<path d="M11.25 12.75L15.25 12.75"/>
+<path d="M11.25 12.75L14.25 12.75"/>
 </g>
 </svg>

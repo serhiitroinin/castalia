@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="ring" data-origin="12 12">
-<path d="M12 2.875A9.125 9.125 0 0 1 12 21.125A9.125 9.125 0 0 1 12 2.875ZM9.75 10.5L12.125 10.5L12.125 16.875A0.875 0.875 0 0 1 11.25 17.75A0.875 0.875 0 0 1 10.375 16.875L10.375 12.25L9.625 12.25A0.75 0.75 0 0 1 8.875 11.5L8.875 11.375A0.875 0.875 0 0 1 9.75 10.5ZM11.25 6A1.5 1.5 0 0 1 11.25 9A1.5 1.5 0 0 1 11.25 6Z" fill="currentColor" fill-rule="evenodd" stroke="none"/>
+<path d="M12 2.875A9.125 9.125 0 0 1 12 21.125A9.125 9.125 0 0 1 12 2.875ZM9.75 12L12.125 12L12.125 17.625A0.875 0.875 0 0 1 11.25 18.5A0.875 0.875 0 0 1 10.375 17.625L10.375 13.75L9.625 13.75A0.75 0.75 0 0 1 8.875 13L8.875 12.875A0.875 0.875 0 0 1 9.75 12ZM11.25 7.5A1.5 1.5 0 0 1 11.25 10.5A1.5 1.5 0 0 1 11.25 7.5Z" fill="currentColor" fill-rule="evenodd" stroke="none"/>
 <path d="M12 2.875A9.125 9.125 0 0 1 12 21.125A9.125 9.125 0 0 1 12 2.875Z"/>
 </g>
 </svg>

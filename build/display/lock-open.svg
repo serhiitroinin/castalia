@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="shackle" data-origin="16.5 19.5">
-<path d="M31.048 10.935A7.5 7.5 0 0 0 16.5 13.5L16.5 19.5"/>
+<path d="M30.144 9.198A7.5 7.5 0 0 0 16.5 13.5L16.5 19.5"/>
 </g>
 <g data-part="body" data-origin="24 30">
 <path d="M9.9 19.5L35.7 19.5L40.5 24.3L40.5 38.1A2.4 2.4 0 0 1 38.1 40.5L9.9 40.5A2.4 2.4 0 0 1 7.5 38.1L7.5 21.9A2.4 2.4 0 0 1 9.9 19.5Z" stroke-linejoin="miter"/>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="chevron" data-origin="11.25 11.25">
-<path d="M8.25 5.25L14.25 11.25L8.25 17.25"/>
-<path d="M13.013 10.013L14.25 11.25L13.013 12.487" stroke-linecap="butt" stroke-linejoin="miter"/>
+<g data-part="chevron" data-origin="11.625 12">
+<path d="M8.25 5.25L15 12L8.25 18.75"/>
+<path d="M13.763 10.763L15 12L13.763 13.237" stroke-linecap="butt" stroke-linejoin="miter"/>
 </g>
 </svg>

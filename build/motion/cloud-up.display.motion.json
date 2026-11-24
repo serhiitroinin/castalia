@@ -6,10 +6,10 @@
   "parts": {
     "cloud": {
       "origin": [
-        24,
-        24.452
+        24.053,
+        22.502
       ],
-      "pathLength": 94.878
+      "pathLength": 77.562
     },
     "arrow": {
       "origin": [
