@@ -1,4 +1,4 @@
-import { signature as selectedSignature, type GridTokens, type SignatureVariant } from '@castalia/rulebook';
+import { grids, signature as selectedSignature, type GridTokens, type SignatureVariant } from '@castalia/rulebook';
 import {
   elementGeometry,
   geometry as G,
@@ -118,7 +118,7 @@ export function compileIcon(def: IconDefinition, options: CompileOptions = {}): 
   const sigPass = signaturePasses[signature];
   if (!sigPass) throw new Error(`unknown signature "${signature}"`);
 
-  let icon = resolveIcon(def, size, variant);
+  let icon = sigPass.grid ? resolveIcon(def, size, variant, sigPass.grid(grids[size])) : resolveIcon(def, size, variant);
   const ctx = (): PassContext => ({ icon, grid: icon.grid, signature });
 
   // (a) signature — spec level

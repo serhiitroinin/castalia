@@ -187,12 +187,72 @@ function jointMark(sp: Subpath, jt: Joint, hw: number, stroke: number): ElementM
   return { kind: 'joint', at: jt.at, stub, tips };
 }
 
+/** Unit vector `v` turned by `deg` degrees (clockwise on screen). */
+const turn = (v: Vec, deg: number): Vec => {
+  const a = deg * DEG;
+  return [v[0] * Math.cos(a) - v[1] * Math.sin(a), v[0] * Math.sin(a) + v[1] * Math.cos(a)];
+};
+
+/** Toward the top-right of the grid (screen y runs down). */
+const TOP_RIGHT: Vec = [Math.SQRT1_2, -Math.SQRT1_2];
+
+/**
+ * Chamfer character: the terminal is cut at 45° instead of squared. SVG has no slanted cap, so the
+ * last `L` of the stroke is trimmed off the element and redrawn as one filled quadrilateral whose
+ * end face is turned 45° from square, toward the top-right (it cuts the square end's top-right-most
+ * corner off, like the container chamfer). The face's midpoint sits where the square cap's would
+ * (hw past the endpoint), so the stroke keeps its optical length: one edge reaches 2·hw past the
+ * endpoint, the other stops at it.
+ *
+ * Needs a straight end (at least `L` of line); returns null for a curved end, and the caller falls
+ * back to the square cap.
+ */
+export function slantMark(sp: Subpath, atStart: boolean, hw: number, stroke: number): { mark: ElementMark; rest: Subpath } | null {
+  const total = G.subpathLength(sp);
+  const L = Math.min(stroke, total / 2);
+  const endSeg = atStart ? sp.segments[0]! : sp.segments[sp.segments.length - 1]!;
+  if (endSeg.type !== 'line' || G.segLength(endSeg) < L - G.EPS) return null;
+  const at = atStart ? G.subpathStart(sp) : G.subpathEnd(sp);
+  const t = atStart ? G.mul(startTangent(sp), -1) : endTangent(sp);
+  const m: Vec = [-t[1], t[0]];
+  // End-face normal: the stroke direction turned ±45°, whichever faces the top-right more.
+  const a = turn(t, 45);
+  const b = turn(t, -45);
+  const face = G.dot(b, TOP_RIGHT) > G.dot(a, TOP_RIGHT) + 1e-9 ? b : a;
+  // How far past the endpoint each side edge reaches: 0 on the side the face leans toward, 2·hw on the other.
+  const reach = (side: Vec): number => (G.dot(side, face) > 0 ? 0 : 2 * hw);
+  const back = G.sub(at, G.mul(t, L));
+  const side = (s: 1 | -1): Vec => G.mul(m, s * hw);
+  const pts: Vec[] = [
+    G.add(back, side(1)),
+    G.add(G.add(at, side(1)), G.mul(t, reach(side(1)))),
+    G.add(G.add(at, side(-1)), G.mul(t, reach(side(-1)))),
+    G.add(back, side(-1)),
+  ];
+  const stub: Subpath = { closed: true, segments: pts.map((p0, i) => ({ type: 'line', p0, p1: pts[(i + 1) % pts.length]! })) };
+  const rest = atStart ? G.sliceSubpath(sp, L, total) : G.sliceSubpath(sp, 0, total - L);
+  return { mark: { kind: 'slant', at, stub, tips: [pts[1]!, pts[2]!] }, rest };
+}
+
+export interface MarkOptions {
+  /** Chamfer character: cut a picked terminal at 45° instead of squaring it (joints stay mitred). */
+  readonly slant?: boolean;
+  /** Drop candidates before picking (e.g. ends a breathing gap created). */
+  readonly exclude?: (c: SignatureCandidate) => boolean;
+}
+
 /** Build the stub for a picked candidate and attach it to its element. */
-export function applyMark(els: WorkElement[], c: SignatureCandidate, ctx: PassContext): void {
+export function applyMark(els: WorkElement[], c: SignatureCandidate, ctx: PassContext, opts: MarkOptions = {}): void {
   const el = els[c.element]!;
   const sp = live(el.geometry[c.subpath]!);
   const hw = el.strokeWidth / 2;
   if (c.kind === 'terminal') {
+    const slant = opts.slant ? slantMark(sp, c.d < G.EPS, hw, ctx.grid.stroke) : null;
+    if (slant) {
+      el.geometry = el.geometry.map((g, i) => (i === c.subpath ? slant.rest : g));
+      el.mark = slant.mark;
+      return;
+    }
     el.mark = terminalMark(sp, c.d < G.EPS, hw, ctx.grid.stroke);
     return;
   }
@@ -203,10 +263,11 @@ export function applyMark(els: WorkElement[], c: SignatureCandidate, ctx: PassCo
 export const hasContainer = (icon: ResolvedIcon): boolean => icon.parts.some((p) => p.elements.some((e) => e.kind === 'shape' && e.container));
 
 /** Open-form signature: pick, attach the stub, report the mark. Icons with a container are left alone. */
-export function markOpenForm(els: WorkElement[], ctx: PassContext): SignatureMark | null {
+export function markOpenForm(els: WorkElement[], ctx: PassContext, opts: MarkOptions = {}): SignatureMark | null {
   if (hasContainer(ctx.icon)) return null;
-  const pick = pickSignature(signatureCandidates(els, ctx));
+  const cands = signatureCandidates(els, ctx);
+  const pick = pickSignature(opts.exclude ? cands.filter((c) => !opts.exclude!(c)) : cands);
   if (!pick) return null;
-  applyMark(els, pick, ctx);
+  applyMark(els, pick, ctx, opts);
   return { kind: pick.kind, part: pick.part, at: pick.at, source: pick.override ? 'override' : 'auto' };
 }

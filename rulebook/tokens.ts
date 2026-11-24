@@ -10,7 +10,18 @@
 
 export type Size = 'ui' | 'display';
 export type Tier = 'lean' | 'standard' | 'rich';
-export type SignatureVariant = 'control' | 'corner' | 'corner-tr' | 'gaps' | 'hybrid' | 'hybrid-tr';
+export type SignatureVariant =
+  | 'control'
+  | 'corner'
+  | 'corner-tr'
+  | 'gaps'
+  | 'hybrid'
+  | 'hybrid-tr'
+  // Character bake-off: corner-tr plus one library-wide trait (see `characterVariants`).
+  | 'gaps-tr'
+  | 'chamfer-tr'
+  | 'tight-tr'
+  | 'leaf-tr';
 
 /** Which container corner the corner signature sharpens: bottom-left or top-right. */
 export type SignatureCorner = 'bl' | 'tr';
@@ -295,6 +306,35 @@ export const signatureVariants: readonly SignatureVariant[] = [
 export const signature: { readonly selected: SignatureVariant } = {
   selected: 'corner-tr',
 };
+
+// ---------------------------------------------------------------------------
+// Character bake-off (2026-11-24, docs/decisions.md): library-wide traits layered on top of the
+// locked `corner-tr`, applied by the compiler with no per-icon edits. Comparison targets only;
+// they are not in `signatureVariants`, so the signature bake-off and snapshots stay as they were.
+// ---------------------------------------------------------------------------
+
+export type CharacterVariant = 'control' | 'gaps' | 'chamfer' | 'tight' | 'leaf';
+
+export const characterVariants: readonly CharacterVariant[] = ['control', 'gaps', 'chamfer', 'tight', 'leaf'];
+
+/** The signature pass that compiles each character candidate. */
+export const characterSignatures: Readonly<Record<CharacterVariant, SignatureVariant>> = {
+  control: 'corner-tr',
+  gaps: 'gaps-tr',
+  chamfer: 'chamfer-tr',
+  tight: 'tight-tr',
+  leaf: 'leaf-tr',
+};
+
+/** Character trait sizes, as factors of the active grid's radii (so Display scales with them). */
+export const character = {
+  /** `chamfer`: leg length of the 45° cut at the signature corner, × radii.outer (3 UI, 4.8 Display). */
+  chamfer: 1,
+  /** `tight`: container radii (outer, inner and the signature corner radius) × this. */
+  tight: 0.5,
+  /** `leaf`: the container's bottom-left corner radius, × radii.outer. */
+  leaf: 1.5,
+} as const;
 
 /**
  * Open-form extension of `corner-tr` (2026-11-23): icons without a container square the stroke

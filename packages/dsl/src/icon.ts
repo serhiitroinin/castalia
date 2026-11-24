@@ -89,8 +89,7 @@ export function part(
   };
 }
 
-export function createCtx(size: Size, variant: Variant, tier: Tier): Ctx {
-  const grid = grids[size];
+export function createCtx(size: Size, variant: Variant, tier: Tier, grid: GridTokens = grids[size]): Ctx {
   const k = grid.scale;
   return {
     size,
@@ -130,9 +129,15 @@ const isPartInput = (x: ElementInput | PartInput): x is PartInput =>
   !Array.isArray(x) && typeof x === 'object' && x !== null && 'elements' in x && !('kind' in x);
 
 /** Run a construction for one size/variant and validate structural rules. */
-export function resolveIcon(icon: IconDefinition, size: Size, variant: Variant = 'outline'): ResolvedIcon {
+export function resolveIcon(
+  icon: IconDefinition,
+  size: Size,
+  variant: Variant = 'outline',
+  /** Token override (comparison targets such as the `tight` character); defaults to the rulebook grid. */
+  grid: GridTokens = grids[size],
+): ResolvedIcon {
   if (variant === 'solid' && !icon.solid) throw new Error(`${icon.id}: no solid variant defined`);
-  const ctx = createCtx(size, variant, icon.tier);
+  const ctx = createCtx(size, variant, icon.tier, grid);
   const input = icon.parts(ctx);
   const parts: ResolvedPart[] = [];
   let badges = 0;
@@ -151,5 +156,5 @@ export function resolveIcon(icon: IconDefinition, size: Size, variant: Variant =
   }
   if (parts.length === 0) throw new Error(`${icon.id}: construction returned no parts`);
   if (badges > 1) throw new Error(`${icon.id}: at most one modifier badge per icon`);
-  return { id: icon.id, tier: icon.tier, size, variant, grid: grids[size], parts, motion: icon.motion };
+  return { id: icon.id, tier: icon.tier, size, variant, grid, parts, motion: icon.motion };
 }

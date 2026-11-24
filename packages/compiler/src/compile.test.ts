@@ -1,8 +1,20 @@
 import { describe, expect, it } from 'vitest';
-import { signatureVariants } from '@castalia/rulebook';
-import { circle, container, defineIcon, line, part, polygon, polyline, roundedRect } from '@castalia/dsl';
+import { characterSignatures, characterVariants, signatureVariants, grids } from '@castalia/rulebook';
+import { circle, container, defineIcon, geometry as G, line, part, polygon, polyline, roundedRect, type Vec } from '@castalia/dsl';
 import * as samples from '../../../icons/index.ts';
-import { compileIcon, compileTarget, cornerOccupant, emitIcon, gapCandidates, pickSignature, signatureVertex, targetsFor } from './index.js';
+import {
+  chamferContainer,
+  compileIcon,
+  compileTarget,
+  cornerOccupant,
+  emitIcon,
+  gapCandidates,
+  leafContainer,
+  pickSignature,
+  signatureVertex,
+  targetsFor,
+  tightGrid,
+} from './index.js';
 
 const icons = Object.values(samples);
 /** Snapshot the original samples plus the corner-rule edge cases; the rest are covered by lint. */
@@ -269,4 +281,162 @@ describe('open-form signature', () => {
     const far = Math.max(...el!.signature!.tips.map((p) => p[0]));
     expect(far).toBeGreaterThan(20);
   });
+});
+
+describe('character bake-off targets', () => {
+  const ui = grids.ui;
+  const box = defineIcon({
+    id: 'box',
+    tier: 'lean',
+    parts: (ctx) => ({ body: container(roundedRect(ctx.s(3), ctx.s(3), ctx.s(18), ctx.s(18), ctx.r.outer)) }),
+  });
+  const shapeOf = (c: ReturnType<typeof compileIcon>) => {
+    const el = c.resolved.parts[0]!.elements[0]!;
+    if (el.kind !== 'shape') throw new Error('not a shape');
+    return el;
+  };
+
+  it('the locked default is untouched: corner-tr, and control = corner-tr', () => {
+    expect(characterSignatures.control).toBe('corner-tr');
+    expect(signatureVariants).not.toContain('chamfer-tr');
+    for (const def of icons) {
+      for (const target of targetsFor(def)) {
+        expect(compileTarget(def, target).svg).toBe(compileTarget(def, target, characterSignatures.control).svg);
+      }
+    }
+  });
+
+  it('chamfer replaces exactly the signature vertex with two sharp vertices on a 45° cut', () => {
+    const shape = container(roundedRect(3, 3, 18, 18, 3));
+    const tr = signatureVertex(shape, 'tr')!;
+    const v = shape.vertices[tr]!;
+    const out = chamferContainer(shape, 3, 3);
+    expect(out.vertices).toHaveLength(shape.vertices.length + 1);
+    const a = out.vertices[tr]!;
+    const b = out.vertices[tr + 1]!;
+    expect([a.x, a.y, a.r]).toEqual([v.x - 3, v.y, 0]);
+    expect([b.x, b.y, b.r]).toEqual([v.x, v.y + 3, 0]);
+    expect((Math.atan2(b.y - a.y, b.x - a.x) * 180) / Math.PI).toBeCloseTo(45, 9);
+    expect(out.miter).toEqual([tr, tr + 1]);
+    // Every other vertex is unchanged in position and takes the signature radius.
+    const others = out.vertices.filter((_, i) => i !== tr && i !== tr + 1);
+    expect(others.map((o) => [o.x, o.y])).toEqual(shape.vertices.filter((_, i) => i !== tr).map((o) => [o.x, o.y]));
+    expect(others.every((o) => o.r === 3)).toBe(true);
+  });
+
+  it('chamfer: a feature at the corner still wins, and kept indices follow the insert', () => {
+    const roof = container(polygon([[4, 20], [12, 4], [20, 20]]), { keep: [1] });
+    expect(cornerOccupant(roof, 'tr')!.kind).toBe('feature');
+    expect(chamferContainer(roof, 3, 3).vertices).toHaveLength(3);
+    // file: the dog-ear holds the top-right; chamfer output = corner-tr output
+    expect(compileTarget(samples.file, 'ui', 'chamfer-tr').svg).toBe(compileTarget(samples.file, 'ui', 'corner-tr').svg);
+    const flag = container(polygon([[4, 4], [20, 4], [20, 20], [4, 20]]), { keep: [3] });
+    const out = chamferContainer(flag, 3, 3);
+    expect(out.keep).toEqual([4]);
+    expect(out.vertices[4]).toMatchObject({ x: 4, y: 20 });
+  });
+
+  it('chamfer scales its cut with Display radii and draws in the svg', () => {
+    const uiShape = shapeOf(compileIcon(box, { signature: 'chamfer-tr' }));
+    const dShape = shapeOf(compileIcon(box, { size: 'display', signature: 'chamfer-tr' }));
+    expect(uiShape.vertices.filter((v) => v.r === 0)).toHaveLength(2);
+    const leg = (s: typeof uiShape) => {
+      const [a, b] = s.vertices.filter((v) => v.r === 0);
+      return Math.abs(b!.y - a!.y);
+    };
+    expect(leg(uiShape)).toBeCloseTo(ui.radii.outer);
+    expect(leg(dShape)).toBeCloseTo(grids.display.radii.outer);
+    expect(compileIcon(box, { signature: 'chamfer-tr' }).svg).toContain('stroke-linejoin="miter"');
+  });
+
+  it('chamfer cuts an open-form terminal at 45° and trims the stroke under it', () => {
+    const bar = defineIcon({ id: 'bar', tier: 'lean', parts: () => ({ bar: line([4, 12], [20, 12]) }) });
+    const c = compileIcon(bar, { signature: 'chamfer-tr' });
+    expect(c.mark).toMatchObject({ kind: 'terminal', at: [20, 12] });
+    const el = c.parts[0]!.elements[0]!;
+    expect(el.signature!.kind).toBe('slant');
+    // The base stroke now stops one stroke width short of the end.
+    expect(G.subpathEnd(el.subpaths[0]!)[0]).toBeCloseTo(20 - ui.stroke);
+    const pts = el.signature!.stub.segments.map((s) => (s.type === 'line' ? s.p0 : ([NaN, NaN] as const)));
+    expect(pts).toHaveLength(4);
+    // Face: from the top edge at the endpoint to the bottom edge 2·hw further on; the top-right is cut away.
+    const ends = (pts as Vec[]).filter((p) => p[0] >= 20 - 1e-9);
+    expect(ends).toHaveLength(2);
+    const [top, bottom] = [...ends].sort((p, q) => p[1] - q[1]) as [Vec, Vec];
+    expect(top[0]).toBeCloseTo(20);
+    expect(top[1]).toBeCloseTo(12 - ui.stroke / 2);
+    expect(bottom[0]).toBeCloseTo(20 + ui.stroke);
+    expect(bottom[1]).toBeCloseTo(12 + ui.stroke / 2);
+    expect(c.svg).toContain('fill="currentColor" stroke="none"');
+    expect(c.svg).not.toContain('stroke-linecap="square"');
+    // Joints stay mitred.
+    const chev = defineIcon({ id: 'chev', tier: 'lean', parts: () => ({ mark: polyline([[6, 4], [18, 12], [6, 20]]) }) });
+    expect(compileIcon(chev, { signature: 'chamfer-tr' }).svg).toBe(compileIcon(chev, { signature: 'corner-tr' }).svg);
+  });
+
+  it('tight halves outer, inner and the signature corner radius; the top-right stays sharp', () => {
+    const t = tightGrid(ui);
+    expect([t.radii.outer, t.radii.inner, t.radii.detail, t.signature.cornerRadius]).toEqual([1.5, 1, ui.radii.detail, 1.5]);
+    const d = tightGrid(grids.display);
+    expect(d.radii.outer).toBeCloseTo(grids.display.radii.outer / 2);
+    expect(d.radii.inner).toBeCloseTo(grids.display.radii.inner / 2);
+    const c = compileIcon(box, { signature: 'tight-tr' });
+    expect(shapeOf(c).vertices.map((v) => v.r)).toEqual([1.5, 0, 1.5, 1.5]);
+    expect(c.svg).toContain('A1.5 1.5');
+    expect(c.grid.radii.outer).toBe(1.5);
+    // The rulebook grid itself is not touched.
+    expect(ui.radii.outer).toBe(3);
+  });
+
+  it('leaf rounds the bottom-left-most vertex (max y − x) at outer × 1.5', () => {
+    const shape = container(polygon([[4, 4], [20, 4], [20, 20], [4, 20]]));
+    const out = leafContainer(shape, 3, 4.5);
+    expect(cornerOccupant(shape, 'bl')!.index).toBe(3);
+    expect(out.vertices.map((v) => v.r)).toEqual([3, 0, 3, 4.5]);
+    expect(out.miter).toEqual([1]);
+    expect(shapeOf(compileIcon(box, { signature: 'leaf-tr' })).vertices.map((v) => v.r)).toEqual([3, 0, 3, 4.5]);
+    expect(shapeOf(compileIcon(box, { size: 'display', signature: 'leaf-tr' })).vertices[3]!.r).toBeCloseTo(grids.display.radii.outer * 1.5);
+  });
+
+  it('leaf skips a kept bottom-left vertex', () => {
+    const shape = container(polygon([[4, 4], [20, 4], [20, 20], [4, 20]]), { keep: [3] });
+    expect(leafContainer(shape, 3, 4.5).vertices.map((v) => v.r)).toEqual([3, 0, 3, 0]);
+  });
+
+  it('gaps = hybrid-tr geometry plus the corner-tr open-form mark, never on a gap-cut end', () => {
+    for (const def of icons) {
+      const gaps = compileTarget(def, 'ui', 'gaps-tr');
+      expect(gaps.gap).toEqual(compileTarget(def, 'ui', 'hybrid-tr').gap);
+      if (gaps.gap) continue;
+      expect(gaps.svg).toBe(compileTarget(def, 'ui', 'corner-tr').svg);
+    }
+    // A stroke whose top-right end is cut back by a gap: the mark stays on an original end.
+    const meet = defineIcon({
+      id: 'meet',
+      tier: 'lean',
+      parts: () => ({
+        post: line([16, 4], [16, 20]),
+        arm: line([4, 12], [16, 12], { gap: { at: [16, 12], mode: 'meet' } }),
+      }),
+    });
+    const c = compileIcon(meet, { signature: 'gaps-tr' });
+    expect(c.gap?.part).toBe('arm');
+    expect(c.mark).toMatchObject({ part: 'post', at: [16, 4] });
+  });
+
+  it('every character target compiles every icon at every size', () => {
+    for (const ch of characterVariants) {
+      for (const def of icons) for (const target of targetsFor(def)) expect(compileTarget(def, target, characterSignatures[ch]).svg).toMatch(/^<svg /);
+    }
+  });
+});
+
+describe('character snapshots', () => {
+  for (const def of [samples.home, samples.folder, samples.check, samples.search]) {
+    for (const ch of characterVariants.filter((c) => c !== 'control')) {
+      it(`${def.id} ui/${ch}`, () => {
+        expect(compileTarget(def, 'ui', characterSignatures[ch]).svg).toMatchSnapshot();
+      });
+    }
+  }
 });

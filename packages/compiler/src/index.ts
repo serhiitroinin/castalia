@@ -8,9 +8,12 @@ export {
   containerMark,
   gapIntervals,
   gapCandidates,
+  chamferContainer,
+  leafContainer,
+  tightGrid,
   type CornerOccupant,
 } from './signature.js';
-export { signatureCandidates, pickSignature, markOpenForm, joints, type SignatureCandidate } from './open.js';
+export { signatureCandidates, pickSignature, markOpenForm, joints, slantMark, type SignatureCandidate, type MarkOptions } from './open.js';
 export { opticalPasses, overshootPass, visualCentrePass, densityPass } from './optical.js';
 export { emitIcon, compileTarget, targetsFor, type Target, type EmittedFile } from './emit.js';
 export type * from './types.js';

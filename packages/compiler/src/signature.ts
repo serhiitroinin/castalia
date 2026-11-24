@@ -1,6 +1,6 @@
-import type { SignatureCorner, SignatureVariant } from '@castalia/rulebook';
-import { geometry as G, type Element, type GapSite, type ResolvedIcon, type ShapeElement } from '@castalia/dsl';
-import { hasContainer, markOpenForm } from './open.js';
+import { character, type GridTokens, type SignatureCorner, type SignatureVariant } from '@castalia/rulebook';
+import { geometry as G, type Element, type GapSite, type ResolvedIcon, type ShapeElement, type Vec } from '@castalia/dsl';
+import { hasContainer, markOpenForm, type MarkOptions } from './open.js';
 import type { ChosenGap, PassContext, SignatureMark, SignaturePass, WorkElement } from './types.js';
 
 // ---------------------------------------------------------------------------
@@ -83,8 +83,74 @@ export function containerMark(icon: ResolvedIcon, corner: SignatureCorner): Sign
 }
 
 /** corner-tr: the container's corner, or on open forms the squared top-right terminal / mitred joint. */
-const markTopRight = (els: WorkElement[], ctx: PassContext): SignatureMark | null =>
-  hasContainer(ctx.icon) ? containerMark(ctx.icon, 'tr') : markOpenForm(els, ctx);
+const markTopRight = (els: WorkElement[], ctx: PassContext, opts: MarkOptions = {}): SignatureMark | null =>
+  hasContainer(ctx.icon) ? containerMark(ctx.icon, 'tr') : markOpenForm(els, ctx, opts);
+
+// ---------------------------------------------------------------------------
+// Character bake-off: corner-tr plus one library-wide trait (rulebook `characterVariants`).
+// ---------------------------------------------------------------------------
+
+/**
+ * chamfer: the signature vertex becomes two sharp vertices `cut` back along its two edges, so the
+ * corner reads as a 45° cut (on a right angle) instead of a point. The cut is clamped to half of
+ * either edge. A feature or opening at the corner still wins: nothing is cut.
+ */
+export function chamferContainer(shape: ShapeElement, radius: number, cut: number): ShapeElement {
+  const target = signatureVertex(shape, 'tr');
+  const base = sharpenContainer(shape, radius, 'tr');
+  if (target === null) return base;
+  const vs = base.vertices;
+  const n = vs.length;
+  const v = vs[target]!;
+  const P = (i: number): Vec => [vs[i]!.x, vs[i]!.y];
+  const at: Vec = [v.x, v.y];
+  const prev = P((target - 1 + n) % n);
+  const next = P((target + 1) % n);
+  const c = Math.min(cut, G.dist(prev, at) / 2, G.dist(next, at) / 2);
+  const toward = (q: Vec): Vec => G.add(at, G.mul(G.norm(G.sub(q, at)), c));
+  const [ax, ay] = toward(prev);
+  const [bx, by] = toward(next);
+  const vertices = [...vs.slice(0, target), { x: ax, y: ay, r: 0 }, { x: bx, y: by, r: 0 }, ...vs.slice(target + 1)];
+  return {
+    ...base,
+    vertices,
+    keep: base.keep.map((k) => (k > target ? k + 1 : k)),
+    miter: [target, target + 1],
+  };
+}
+
+/**
+ * leaf: corner-tr plus the container's bottom-left corner (the vertex furthest toward the
+ * bottom-left, max (y − x)) on `outer × character.leaf`. A feature or opening there is left alone.
+ */
+export function leafContainer(shape: ShapeElement, radius: number, leafRadius: number): ShapeElement {
+  const base = sharpenContainer(shape, radius, 'tr');
+  const bl = cornerOccupant(base, 'bl');
+  if (!bl || bl.kind !== 'vertex' || base.miter.includes(bl.index)) return base;
+  return { ...base, vertices: base.vertices.map((v, i) => (i === bl.index ? { ...v, r: leafRadius } : v)) };
+}
+
+const containerSpec =
+  (rewrite: (shape: ShapeElement, ctx: PassContext) => ShapeElement) =>
+  (icon: ResolvedIcon, ctx: PassContext): ResolvedIcon =>
+    mapElements(icon, (el) => (el.kind === 'shape' && el.container ? rewrite(el, ctx) : el));
+
+/** tight: container radii (outer, inner, and the signature corner radius) × character.tight. */
+export function tightGrid(grid: GridTokens): GridTokens {
+  const k = character.tight;
+  return {
+    ...grid,
+    radii: { ...grid.radii, outer: grid.radii.outer * k, inner: grid.radii.inner * k },
+    signature: { ...grid.signature, cornerRadius: grid.signature.cornerRadius * k },
+  };
+}
+
+/** Terminal points of each element before a gap pass cut it (so a gap's cut end is never marked). */
+const ends = new WeakMap<WorkElement, Vec[]>();
+
+const recordEnds = (els: readonly WorkElement[]): void => {
+  for (const el of els) ends.set(el, el.geometry.flatMap((sp) => (sp.closed || !sp.segments.length ? [] : [G.subpathStart(sp), G.subpathEnd(sp)])));
+};
 
 // ---------------------------------------------------------------------------
 // gaps — exactly one rule-picked breathing gap per icon at a construction-marked site.
@@ -187,6 +253,44 @@ export const signaturePasses: Record<SignatureVariant, SignaturePass> = {
     description: 'Top-right corner on containers + a gap only where strokes meet or cross (never on containers).',
     spec: cornerSpec('tr'),
     geometry: (els, ctx) => applyGap(els, ctx, hybridGap),
+  },
+  'gaps-tr': {
+    name: 'gaps-tr',
+    description:
+      'Character "gaps": corner-tr (containers and open forms) + a breathing gap only where strokes meet or cross. ' +
+      'Same geometry as hybrid-tr, plus the open-form mark; a gap-cut end is never squared.',
+    spec: cornerSpec('tr'),
+    geometry: (els, ctx) => {
+      recordEnds(els);
+      return applyGap(els, ctx, hybridGap);
+    },
+    mark: (els, ctx) =>
+      markTopRight(els, ctx, {
+        exclude: (c) => c.kind === 'terminal' && !(ends.get(els[c.element]!) ?? []).some((e) => G.dist(e, c.at) < 1e-6),
+      }),
+  },
+  'chamfer-tr': {
+    name: 'chamfer-tr',
+    description:
+      'Character "chamfer": the container signature corner is a 45° chamfer (legs = radii.outer) instead of a point. ' +
+      'Open forms: the top-right terminal is cut at 45°; joints stay mitred.',
+    spec: containerSpec((el, ctx) => chamferContainer(el, ctx.grid.signature.cornerRadius, ctx.grid.radii.outer * character.chamfer)),
+    mark: (els, ctx) => markTopRight(els, ctx, { slant: true }),
+  },
+  'tight-tr': {
+    name: 'tight-tr',
+    description: 'Character "tight": corner-tr with container radii halved (outer 3 → 1.5, inner 2 → 1 at UI).',
+    grid: tightGrid,
+    spec: cornerSpec('tr'),
+    mark: markTopRight,
+  },
+  'leaf-tr': {
+    name: 'leaf-tr',
+    description: 'Character "leaf": corner-tr plus the container bottom-left corner on radii.outer × 1.5.',
+    spec: containerSpec((el, ctx) =>
+      leafContainer(el, ctx.grid.signature.cornerRadius, ctx.grid.radii.outer * character.leaf),
+    ),
+    mark: markTopRight,
   },
 };
 

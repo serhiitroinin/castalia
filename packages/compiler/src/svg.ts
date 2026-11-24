@@ -17,6 +17,7 @@ function asCircle(sps: readonly Subpath[]): { cx: number; cy: number; r: number 
 /** The signature stub drawn over an element: square cap for a terminal, mitre join for a joint. */
 function stubSvg(el: CompiledElement, grid: GridTokens): string {
   const m = el.signature!;
+  if (m.kind === 'slant') return `<path d="${G.subpathToD(m.stub)}" fill="currentColor" stroke="none"/>`;
   const attrs = [`d="${G.subpathToD(m.stub)}"`];
   if (el.strokeWidth !== grid.stroke) attrs.push(`stroke-width="${f(el.strokeWidth)}"`);
   attrs.push(m.kind === 'terminal' ? 'stroke-linecap="square"' : 'stroke-linecap="butt" stroke-linejoin="miter"');

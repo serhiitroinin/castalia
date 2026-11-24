@@ -26,7 +26,11 @@ export interface WorkElement {
  * overlays the round cap/join, so the element's own geometry, length and caps stay unchanged.
  */
 export interface ElementMark {
-  readonly kind: 'terminal' | 'joint';
+  /**
+   * `slant` (chamfer character): the element's last stroke length is trimmed off and `stub` is a
+   * closed, filled outline of that end with a 45° cut face.
+   */
+  readonly kind: 'terminal' | 'joint' | 'slant';
   /** Centreline point of the terminal or joint. */
   readonly at: Vec;
   readonly stub: Subpath;
@@ -57,6 +61,8 @@ export interface PassContext {
 export interface SignaturePass {
   readonly name: SignatureVariant;
   readonly description: string;
+  /** Token override for this pass (comparison targets such as the `tight` character). */
+  grid?(grid: GridTokens): GridTokens;
   /** Spec-level rewrite (radii, joins) before geometry is built. */
   spec?(icon: ResolvedIcon, ctx: PassContext): ResolvedIcon;
   /** Geometry-level rewrite (cuts) after direction normalisation. */
