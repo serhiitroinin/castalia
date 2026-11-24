@@ -2,8 +2,10 @@ import { defineIcon, line, part, polygon } from '@castalia/dsl';
 import { wiggle } from './_motion.ts';
 
 /**
- * Pencil on the 45° diagonal, cut square at the back (two sharp corners: the top-right end is the
- * signature), with the sharpened cone marked off by a line across the wood. Hover: a scribble about the tip.
+ * Pencil on the 45° diagonal, cut square at the back, with the sharpened cone marked off by a line
+ * across the wood. The point is the icon's one sharp feature (rulebook: the pencil's tip). The long
+ * edges sit on 16px pixel diagonals; the seam sits 6 up the axis so the cone keeps an open pocket at
+ * 16px. Hover: a scribble about the tip.
  */
 export default defineIcon({
   id: 'pencil',
@@ -17,7 +19,7 @@ export default defineIcon({
     const hw = 2.25 * Math.SQRT2;
     const at = (t: number, side: number): readonly [number, number] =>
       p(tip[0] + k * t + k * hw * side, tip[1] - k * t + k * hw * side);
-    const pointLen = 5.75;
+    const pointLen = 6;
     const len = 19.5;
     return {
       pencil: part(

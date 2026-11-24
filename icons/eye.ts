@@ -1,18 +1,22 @@
 import { circle, defineIcon, dot, part, path } from '@castalia/dsl';
 
 /**
- * Shared with `eye-off`. Lids are two mirrored cubics (crests on the 16px grid) whose corners meet
- * at about 110°, so the eye reads as a pointed almond, not an oval. The house corner is a wing: the
- * lower lid runs on past the outer corner, up and to the right along its own tangent, and ends
- * square, like a flick of eyeliner. The almond sits left of centre so the wing fits in the live
- * area; the pupil (a solid dot: a ring crowds the lids at 16px) sits at the almond's centre.
+ * Shared with `eye-off`. Lids are two mirrored cubics (k 8) whose crests land on the 16px rows 5.25
+ * and 17.25 (crest = cy ∓ 0.75k, cy 11.25), so the eye is open, not a squint, and its corners stay
+ * pointed: an almond, not an oval. The house corner is a short wing: the lower lid runs on past the
+ * outer corner, up and to the right along its own tangent, and ends square, like a flick of
+ * eyeliner kept just long enough to show its squared end (the signature is pinned to it: the wing
+ * is too short to clear the corner by the hidden-end test). The almond sits on the pixel column
+ * 11.25 (corners 3.25 / 19.25) so the wing fits in the live area. The pupil is a solid dot (a ring
+ * crowds the lids at 16px) at the centre, r 2.25: exactly three pixels square at 16px. Solid: the
+ * same dot inside a one-pixel ring cut on the 16px grid (hole r 3.75).
  */
-export const almond = { l: 3.375, rgt: 19.25, k: 6.75, dx: 4.75, pupil: 2.5, px: 11.25, wing: 0.3 } as const;
+export const almond = { l: 3.25, rgt: 19.25, cy: 11.25, k: 8, dx: 4.75, pupil: 2.25, px: 11.25, wing: 0.25 } as const;
 
 /** The wing: from the outer corner along the lower lid's tangent, `wing` of its control vector. */
 export function wingPath(s: (n: number) => number): string {
-  const { rgt, k, dx, wing } = almond;
-  return `M${s(rgt)} ${s(12)}L${s(rgt + dx * wing)} ${s(12 - k * wing)}`;
+  const { rgt, cy, k, dx, wing } = almond;
+  return `M${s(rgt)} ${s(cy)}L${s(rgt + dx * wing)} ${s(cy - k * wing)}`;
 }
 
 /** Eye: pointed almond from two mirrored cubics with a wing, solid pupil. State: the lid blinks (pairs with `eye-off`). */
@@ -24,17 +28,17 @@ export default defineIcon({
   solid: true,
   parts: ({ p, s, solid }) => {
     const n = (v: number): number => s(v);
-    const { l, rgt, k, dx, pupil, px } = almond;
+    const { l, rgt, cy, k, dx, pupil, px } = almond;
     const lids =
-      `M${n(l)} ${n(12)}C${n(l + dx)} ${n(12 - k)} ${n(rgt - dx)} ${n(12 - k)} ${n(rgt)} ${n(12)}` +
-      `C${n(rgt - dx)} ${n(12 + k)} ${n(l + dx)} ${n(12 + k)} ${n(l)} ${n(12)}Z`;
-    const wing = path(wingPath(s));
+      `M${n(l)} ${n(cy)}C${n(l + dx)} ${n(cy - k)} ${n(rgt - dx)} ${n(cy - k)} ${n(rgt)} ${n(cy)}` +
+      `C${n(rgt - dx)} ${n(cy + k)} ${n(l + dx)} ${n(cy + k)} ${n(l)} ${n(cy)}Z`;
+    const wing = path(wingPath(s), { signature: 'here' });
     return {
       eye: part(
         solid
-          ? [path(lids, { fill: true }), wing, circle(p(px, 12), s(pupil + 1.25), { hole: true }), dot(p(px, 12), s(pupil - 0.5))]
-          : [path(lids, { fill: true }), wing, dot(p(px, 12), s(pupil))],
-        { origin: p(px, 12) },
+          ? [path(lids, { fill: true }), wing, circle(p(px, cy), s(pupil + 1.5), { hole: true }), dot(p(px, cy), s(pupil))]
+          : [path(lids, { fill: true }), wing, dot(p(px, cy), s(pupil))],
+        { origin: p(px, cy) },
       ),
     };
   },

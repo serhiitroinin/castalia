@@ -3,14 +3,13 @@ import { wiggle } from './_motion.ts';
 
 /**
  * Handset, symmetric about the diagonal through the top-right corner C. The back is a quarter
- * circle about C (r 16.5). Each pad is a 6-wide, 4.5-deep block on the square keyline; where it
- * meets the grip a square shoulder steps in to a grip edge concentric with the back (band 3.75),
- * so ear and mouth pads flare clearly from the spine at 16 px: a handset, not a banana or a C.
- * Pad edges sit on pixel rows/columns 3.75, 8.25, 9.75 (and mirrors); the slimmer pads and grip
- * open the inner curve so the handset no longer reads as a heavy block at 16px. The earpiece's top-right
- * corner carries the signature. State: it rings (pairs with `phone-off`).
+ * circle about C (r 16.5). Each pad is a 7.5-wide, 6-deep block on the square keyline (a full
+ * pixel larger each way than a thin hook would need), so ear and mouth pieces read as pads at
+ * 16px; where a pad meets the grip one flat shoulder steps in to a grip edge concentric with the
+ * back (band 3.75): a handset, not a banana, a hook or a C. Pad edges sit on pixel rows/columns
+ * 3.75, 9.75, 11.25 (and mirrors). The earpiece's top-right corner carries the signature. State: it rings (pairs with `phone-off`).
  */
-const V = { lo: 3.75, hi: 20.25, W: 6, D: 4.5, T: 3.75 } as const;
+const V = { lo: 3.75, hi: 20.25, W: 7.5, D: 6, T: 3.75 } as const;
 
 export default defineIcon({
   id: 'phone',

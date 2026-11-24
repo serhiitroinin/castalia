@@ -1,12 +1,15 @@
 import { circle, defineIcon, line, part, polygon } from '@castalia/dsl';
 
 /**
- * Clock: a round face (rim on the 3.75/20.25 pixel lines) and two hands at three o'clock. The minute hand stands on the 11.25
- * pixel column (rule 3) and the hour hand lies on the 12.75 row, so both render as crisp single
- * pixel strokes at 16px and meet in a clean L instead of a blob. The face has no terminal, so the
- * signature is the minute hand's top. Loops while loading.
+ * Clock: a round face on the 20 circle keyline (ink 2..22; a circle reads smaller than a square of
+ * the same extent, so it takes the circle keyline, not the square one) and two hands at three
+ * o'clock. The minute hand stands on the 11.25 pixel column (rule 3) and reaches long toward the
+ * rim, its squared top ending on the 6.0 pixel edge with clear air to the rim; that long, square-
+ * topped hand is the icon's signature (the face has no terminal). The hour hand lies on the 12.75
+ * row, so both hands render as crisp single pixel strokes at 16px and meet in a clean L.
+ * Loops while loading.
  */
-const V = { R: 8.25, top: 7.5, hour: 3.75 } as const;
+const V = { R: 9.125, top: 6.875, hour: 4.5 } as const;
 
 export default defineIcon({
   id: 'clock',

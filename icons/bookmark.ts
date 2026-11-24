@@ -3,7 +3,8 @@ import { amplitudes, container, defineIcon, polygon } from '@castalia/dsl';
 /**
  * Ribbon bookmark on the full 13.5-wide column, centred on the grid. The top-left takes the outer
  * radius so the sharp top-right reads as the deliberate contrast; the notched tail is a feature
- * (kept), its apex deep enough that the two feet read as a ribbon cut at 16px.
+ * (kept): a 45° V whose apex rises 6.75, half the height, so the two feet read as a ribbon cut at 16px
+ * and the tail is as deliberate as the sharp corner above it.
  */
 export default defineIcon({
   id: 'bookmark',
@@ -18,7 +19,7 @@ export default defineIcon({
           [...p(5.25, 3.75), r.outer],
           [...p(18.75, 3.75), r.outer],
           [...p(18.75, 20.25), r.detail],
-          [...p(12, 15), r.detail],
+          [...p(12, 13.5), r.detail],
           [...p(5.25, 20.25), r.detail],
         ],
         { fill: true, gap: { at: p(18.75, 9), mode: 'break', priority: 1 } },

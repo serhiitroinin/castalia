@@ -1,11 +1,14 @@
 import { defineIcon, line, part, polygon, polyline } from '@castalia/dsl';
 
 /**
- * Bin: a lid bar (overhanging the body by 1.5 a side) with a flat handle over a body that tapers
- * 12 to 9 wide, scored by two ribs. The taper and the ribs are what separate a bin from a pot. The bin
- * is an open form (its opening is under the lid), so the open-form signature squares the lid's
- * right end, the icon's top-right terminal. Ribs and walls sit on the 16px pixel grid.
- * Hover lifts the lid around its left end.
+ * Bin: a lid bar (overhanging the body by 1.5 a side) with a flat handle, floating a stroke plus
+ * the gap token above a straight-walled body (walls on the 5.25 / 18.75 pixel columns, so they
+ * stay crisp at 16px and the bin stands upright instead of tapering into a pot). Outline and solid
+ * share that floating lid, which is also what the hover lift opens. One short rib, held well
+ * below the lid so it cannot read as a stem hanging from it, sits on the 11.25 pixel column
+ * (rule 3). The bin is an open form (its opening is under the lid), so the open-form signature
+ * squares the lid's right end. The lid line forces it (`'here'`: its best candidate, the right
+ * end, hidden or not), so the bin never loses its mark to the touch slack at the lid ends. Hover lifts the lid around its left end.
  */
 export default defineIcon({
   id: 'trash',
@@ -16,18 +19,18 @@ export default defineIcon({
   parts: ({ p, r, solid, display }) => {
     const ax = display ? 12 : 11.25;
     const rim = 6.75;
-    // Solid: the body starts a stroke plus the gap token below the lid so the fill stays apart.
-    const top = solid ? rim + 3.25 : rim;
+    // The body starts a stroke plus the gap token below the lid, so the lid floats free of it.
+    const top = rim + 3.25;
     const body: [number, number, number][] = [
       [...p(5.25, top), solid ? r.detail : 0],
-      [...p(6.75, 20.25), r.inner],
-      [...p(17.25, 20.25), r.inner],
+      [...p(5.25, 20.25), r.inner],
+      [...p(18.75, 20.25), r.inner],
       [...p(18.75, top), solid ? r.detail : 0],
     ];
     return {
       lid: part(
         [
-          line(p(3.75, rim), p(20.25, rim)),
+          line(p(3.75, rim), p(20.25, rim), { signature: 'here' }),
           polyline([p(9.75, rim), [...p(9.75, 3), r.detail], [...p(14.25, 3), r.detail], p(14.25, rim)], { signature: 'none' }),
         ],
         { origin: p(3.75, rim) },
@@ -38,7 +41,7 @@ export default defineIcon({
             [
               polyline(body, { signature: 'none' }),
               // Rule 3: a lone rib is a stem, so it sits on the 11.25 pixel column at UI sizes.
-              line(p(ax, 10.5), p(ax, 16.5)),
+              line(p(ax, 12.75), p(ax, 17.25)),
             ],
             { signature: 'none' },
           ),

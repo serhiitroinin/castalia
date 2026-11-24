@@ -22,7 +22,7 @@ export function valley(a: Lobe, b: Lobe): [number, number] {
   return p1[1] < p2[1] ? p1 : p2;
 }
 
-const V = { lx: 8.25, lr: 4.5, tx: 12, ty: 9.75, tr: 5.25, rx: 15.75, rr: 4.5, base: 18.75 } as const;
+const V = { lx: 7.5, lr: 3.75, tx: 12, ty: 8.25, tr: 5.25, rx: 16.5, rr: 3.75, base: 17.25 } as const;
 export const lobes = {
   left: { cx: V.lx, cy: V.base - V.lr, r: V.lr },
   top: { cx: V.tx, cy: V.ty, r: V.tr },
@@ -49,10 +49,13 @@ export function cloudPath(s: (n: number) => number, from: number = lobes.left.cx
 }
 
 /**
- * Cloud: three round lobes on a flat, pixel-aligned base (18.75) that fill the live area (top 4.5,
- * sides 3.75/20.25, all on pixel centres). The dome sits on the centre between equal side lobes, so
- * it stays wide and unmistakably a cloud, not a bell. A closed curve has no terminal or joint, so
- * the cloud carries no signature (rulebook, circles and fully rounded forms).
+ * Cloud: three round lobes on a flat, pixel-aligned base (17.25) that fill the live area (top 3,
+ * sides 3.75/20.25, all on pixel centres). The dome (r 5.25) sits on the centre between two equal,
+ * smaller side lobes (r 3.75) pushed out to the edges, so each shoulder turns into the dome with a
+ * clear notch at 16px: a cloud, not a dome, a bump or a bell. The base sits on 17.25, not 18.75,
+ * because the long flat base carries most of the ink; lower, the cloud sat a pixel low at 16px.
+ * A closed curve has no terminal or joint, so the cloud carries no signature (rulebook, circles
+ * and fully rounded forms).
  */
 export default defineIcon({
   id: 'cloud',
@@ -64,7 +67,7 @@ export default defineIcon({
     cloud: path(cloudPath(s), {
       fill: true,
       signature: 'none',
-      gap: { at: p(18.64, 10.80), mode: 'break' },
+      gap: { at: p(18.91, 10.63), mode: 'break' },
     }),
   }),
   motion: { recipes: [pop(['cloud'], 'state', 'sync')] },

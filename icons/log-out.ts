@@ -1,17 +1,29 @@
-import { defineIcon, line, part, polyline } from '@castalia/dsl';
+import { container, defineIcon, line, part, polyline } from '@castalia/dsl';
 import { nudge } from './_motion.ts';
 
-/** Log out: a door frame open to the right, an arrow leaving it on the 11.25 row; the shaft starts
- * level with the frame's arm ends so it never crowds the rail. The shaft stops 0.75
- * short of the head's tip, so the mitre stays one clean point at 16px instead of a knot. Hover pushes the arrow out. */
+/**
+ * Log out: a door frame with a doorway cut in its right side and an arrow leaving through it on
+ * the 11.25 row. The frame is a container, so it takes the house corner: sharp at the top-right,
+ * r.outer elsewhere. The doorway edges stop 3.75 either side of the shaft and the head's wings sit
+ * 3.75 clear of the frame, so nothing merges at 16px. Hover pushes the arrow out.
+ */
 export default defineIcon({
   id: 'log-out',
   tier: 'lean',
   tags: ['sign out', 'exit', 'leave', 'logout'],
   category: 'account',
   parts: ({ p, r }) => ({
-    door: polyline([p(9.75, 3.75), [...p(3.75, 3.75), r.inner], [...p(3.75, 20.25), r.inner], p(9.75, 20.25)]),
-    arrow: part([line(p(9.75, 11.25), p(19.5, 11.25)), polyline([p(15, 6), p(20.25, 11.25), p(15, 16.5)], { signature: p(20.25, 11.25) })]),
+    door: container(
+      polyline([
+        p(12.75, 7.5),
+        [...p(12.75, 3.75), r.outer],
+        [...p(3.75, 3.75), r.outer],
+        [...p(3.75, 20.25), r.outer],
+        [...p(12.75, 20.25), r.outer],
+        p(12.75, 15),
+      ]),
+    ),
+    arrow: part([line(p(8.25, 11.25), p(20.25, 11.25)), polyline([p(16.5, 7.5), p(20.25, 11.25), p(16.5, 15)])]),
   }),
   motion: { recipes: [nudge('arrow', [1, 0])] },
 });

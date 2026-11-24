@@ -2,11 +2,15 @@ import { circle, defineIcon, dot, line, part, roundedRect } from '@castalia/dsl'
 import { drawOn } from './_motion.ts';
 
 /**
- * Info: a round body (rim on the 3.75/20.25 pixel lines), a stem (11.25–16.25) and a dot (r 1.25)
- * on the 11.25 column. The dot sits 1.6 above the stem so the two never fuse into one upright at
- * 16px, and the mark is centred in the body. The circle has no terminal, so the signature is the
- * stem's top. Solid: filled disc, mark cut out (no signature). Reveal draws the body.
+ * Info: a round body on the 20 circle keyline (ink 2..22, like clock and globe), a stem
+ * (11–17) and a dot (r 1.375) on the 11.25 column. The dot sits exactly the 1.5 ink gap above
+ * the stem's squared top, so the two never fuse at 16px, and the mark is centred in the body
+ * with a hair more air below than above. The circle has no terminal, so the signature is the
+ * stem's top: a square end under a round dot. Solid: filled disc, mark cut out (no signature).
+ * Reveal draws the body.
  */
+const V = { R: 9.125, dy: 7.25, dr: 1.375, top: 11, bottom: 17 } as const;
+
 export default defineIcon({
   id: 'info',
   tier: 'lean',
@@ -17,11 +21,14 @@ export default defineIcon({
     // Rule 3: the mark's stem sits on the 11.25 pixel column at UI sizes; Display keeps the true axis.
     const ax = display ? 12 : 11.25;
     return {
-      ring: part(circle(p(12, 12), s(8.25), { fill: true })),
+      ring: part(circle(p(12, 12), s(V.R), { fill: true })),
       mark: part(
         solid
-          ? [roundedRect(s(ax - 0.875), s(10.375), s(1.75), s(6.75), r.detail, { hole: true }), circle(p(ax, 7.5), s(1.375), { hole: true })]
-          : [line(p(ax, 11.25), p(ax, 16.25), { signature: p(ax, 11.25) }), dot(p(ax, 7.5), s(1.25))],
+          ? [
+              roundedRect(s(ax - 0.875), s(V.top - 0.875), s(1.75), s(V.bottom - V.top + 1.75), r.detail, { hole: true }),
+              circle(p(ax, V.dy), s(V.dr), { hole: true }),
+            ]
+          : [line(p(ax, V.top), p(ax, V.bottom), { signature: p(ax, V.top) }), dot(p(ax, V.dy), s(V.dr))],
       ),
     };
   },

@@ -5,7 +5,8 @@ const bars = ['bar-low', 'bar-high', 'bar-mid'] as const;
 /**
  * Bar chart: open L axis and three bars drawn bottom-up, tallest in the middle so the silhouette reads
  * as data rather than a signal meter. The signature is the squared top of that tallest bar, the
- * highest end in the drawing. Each bar is its own part so `reveal` can stagger them left to right.
+ * highest end in the drawing. The bars stand on a shared baseline 3.75 above the axis (2 clear
+ * pixels at 16px), so the shortest bar never merges into it. Each bar is its own part so `reveal` can stagger them left to right.
  */
 export default defineIcon({
   id: 'chart-bar',
@@ -14,9 +15,9 @@ export default defineIcon({
   category: 'data',
   parts: ({ p, r }) => ({
     axis: part(polyline([p(3.75, 3.75), [...p(3.75, 20.25), r.outer], p(20.25, 20.25)])),
-    'bar-low': part(line(p(9.75, 17.25), p(9.75, 9.75), { direction: 'as-authored' })),
-    'bar-high': part(line(p(14.25, 17.25), p(14.25, 3.75), { direction: 'as-authored', signature: p(14.25, 3.75) })),
-    'bar-mid': part(line(p(18.75, 17.25), p(18.75, 6.75), { direction: 'as-authored' })),
+    'bar-low': part(line(p(9.75, 16.5), p(9.75, 9), { direction: 'as-authored' })),
+    'bar-high': part(line(p(14.25, 16.5), p(14.25, 3.75), { direction: 'as-authored', signature: p(14.25, 3.75) })),
+    'bar-mid': part(line(p(18.75, 16.5), p(18.75, 6), { direction: 'as-authored' })),
   }),
   motion: {
     recipes: [

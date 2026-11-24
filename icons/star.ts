@@ -1,8 +1,14 @@
 import { defineIcon, polygon } from '@castalia/dsl';
 import { pop } from './_motion.ts';
 
-/** Five-point star, points softened with the detail radius, sized to the live-area width (side tips at the 2/22 keylines, Display included). A 0.42 inner/outer ratio gives slimmer, sharper arms; the centre sits 0.75 low so the bottom tips end on the 21 pixel edge and the star balances optically. */
-const V = { cy: 12.75, outer: 11.2, inner: 4.75 } as const;
+/**
+ * Five-point star, points softened with the detail radius, sized to the live-area width (side
+ * tips at the 2/22 keylines, Display included). A 0.39 inner/outer ratio gives slim arms whose
+ * side tips stand clear of the shoulders at 16px; the outer radius grows to match, so the star
+ * keeps its full footprint. The centre sits 0.75 low so the bottom tips end near the 21.5 edge and
+ * the star balances optically.
+ */
+const V = { cy: 12.75, outer: 11.5, inner: 4.5 } as const;
 
 export default defineIcon({
   id: 'star',

@@ -3,13 +3,14 @@ import { amplitudes, defineIcon, motionCharacters, path } from '@castalia/dsl';
 const { precise, playful } = motionCharacters;
 
 /**
- * Heart: two lobes (r 4.5) whose centres sit 7.5 apart, so they cross in a clean V notch instead of
- * kissing at one point, where the two strokes fused into a blot at 16px. The outer edges land on
- * the 3.75/20.25 pixel lines. Tangent lines join them to the house point: one sharp, mitred tip
- * (19.75) that keeps its weight at 16px.
+ * Heart: two full lobes (r 4.75) whose centres sit 7 apart, so they cross in a V notch about 1.6
+ * deep. That still reads at 16px, where r 5 flattened the top. The outer edges stay on the
+ * 3.75/20.25 pixel lines. The lobe centres drop to y 9 and the tip rises to 19.5, so the taper is
+ * shorter, the lobes look rounder, and the mark sits on the optical centre. Tangent lines join the
+ * lobes to the house point: one sharp, mitred tip that keeps its weight at 16px.
  * Hover: `beat` (precise) or `pop` (playful). The `like` state pairs with the solid heart.
  */
-const V = { r: 4.5, half: 3.75, cy: 8.75, tip: 19.75 } as const;
+const V = { r: 4.75, half: 3.5, cy: 9, tip: 19.5 } as const;
 
 export default defineIcon({
   id: 'heart',

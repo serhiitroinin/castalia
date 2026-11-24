@@ -1,14 +1,19 @@
 import { defineIcon, line, part, path } from '@castalia/dsl';
-import { almond, wingPath } from './eye.ts';
+import { almond } from './eye.ts';
 import { pop } from './_motion.ts';
 
 /**
- * Hidden: the `eye` almond and its wing, crossed by a diagonal slash. The slash cuts the lids with
- * the rulebook badge gap, so each half keeps one pointed corner. No pupil: a dot on the slash's path
- * knotted into one blot at 16px, and the almond plus the wing already read as the eye. Two lid
- * pieces, the wing (the house corner, as on `eye`), one slash. Cuts are built here, not with
- * `badge('off')`. Outline only.
+ * Hidden: the `eye` almond (same lids, k and crest rows 5.25 / 17.25) crossed by a diagonal slash
+ * through its middle. The slash cuts the lids with the rulebook badge gap, so the eye splits into
+ * two long arcs, each keeping one pointed corner. The almond is 17.25 wide, not 16: the eye's wing
+ * would turn into a hook next to the cut lower lid, so eye-off drops it and spends that room on
+ * longer lid arcs (the footprint matches `eye`'s almond plus wing). Without the wing the
+ * outer corner itself is the house corner: the compiler mitres it, the same sharp point the solid
+ * eye shows. No pupil: any dot on the slash's path knots into one blot at 16px. Cuts are built
+ * here, not with `badge('off')`. Outline only.
  */
+const off = { l: 3, rgt: 20.25, a: 3.75, b: 20.25 } as const;
+
 export default defineIcon({
   id: 'eye-off',
   tier: 'lean',
@@ -16,23 +21,26 @@ export default defineIcon({
   category: 'actions',
   parts: ({ p, s, grid, hw }) => {
     const n = (v: number): number => s(v);
-    const { l, rgt, k, dx } = almond;
+    const { dx, k, cy } = almond;
+    const { l, rgt } = off;
     type V = [number, number];
     type Cubic = [V, V, V, V];
     // The almond as two cubics running clockwise: upper lid left → right, lower lid right → left.
     const lids: Cubic[] = [
-      [[l, 12], [l + dx, 12 - k], [rgt - dx, 12 - k], [rgt, 12]],
-      [[rgt, 12], [rgt - dx, 12 + k], [l + dx, 12 + k], [l, 12]],
+      [[l, cy], [l + dx, cy - k], [rgt - dx, cy - k], [rgt, cy]],
+      [[rgt, cy], [rgt - dx, cy + k], [l + dx, cy + k], [l, cy]],
     ];
-    const a = 3.75;
-    const b = 20.25;
+    // The slash: y = x, corner to corner on the 16px pixel diagonal (3.75 → 20.25). It passes
+    // within half a unit of the almond centre (11.625, 11.25).
+    const cx = (l + rgt) / 2;
+    const { a, b } = off;
     const reach = grid.badge.gap / s(1) + hw / s(1) * 2; // gap + both half-widths, UI units
     const at = (c: Cubic, t: number): V => {
       const u = 1 - t;
       const w = [u * u * u, 3 * u * u * t, 3 * u * t * t, t * t * t];
       return [0, 1].map((i) => c.reduce((acc, q, j) => acc + q[i]! * w[j]!, 0)) as V;
     };
-    // Distance to the slash centreline y = x (clamped to the segment).
+    // Distance to the slash centreline (clamped to the segment).
     const dist = ([x, y]: V): number => {
       const t = Math.min(b, Math.max(a, (x + y) / 2));
       return Math.hypot(x - t, y - t);
@@ -84,9 +92,8 @@ export default defineIcon({
         [
           path(`M${pt(right[0])}${C(right)}${C(rightLow)}`),
           path(`M${pt(leftLow[0])}${C(leftLow)}${C(left)}`),
-          path(wingPath(s)),
         ],
-        { origin: p(almond.px, 12) },
+        { origin: p(cx, cy) },
       ),
       slash: line(p(a, a), p(b, b)),
     };

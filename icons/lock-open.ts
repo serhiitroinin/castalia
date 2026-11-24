@@ -3,7 +3,7 @@ import { nudge } from './_motion.ts';
 
 /**
  * Open padlock: the `lock` body and keyhole dot; the shackle keeps its left leg on the body and
- * its free end stops high on the arc, well clear of the body top, so the opening reads at 16px.
+ * its free end comes round the arc to 20° above horizontal, well clear of the body top, so the opening reads at 16px.
  * Morph target of `lock`.
  */
 export default defineIcon({
@@ -14,8 +14,9 @@ export default defineIcon({
   solid: true,
   parts: ({ p, s, r, solid }) => {
     const n = (v: number): number => s(v);
-    // The free end stops 35° above horizontal: well over two pixels of air above the body at 16px.
-    const a = (-35 * Math.PI) / 180;
+    // The free end comes round to 20° above horizontal, so the hook reads as a hook (not a speck)
+    // and still stops well over a pixel and a half above the body top at 16px.
+    const a = (-20 * Math.PI) / 180;
     const ex = 12 + 3.75 * Math.cos(a);
     const ey = 6.75 + 3.75 * Math.sin(a);
     return {

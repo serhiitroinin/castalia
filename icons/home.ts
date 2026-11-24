@@ -2,10 +2,13 @@ import { container, defineIcon, polygon, polyline } from '@castalia/dsl';
 import { nudge } from './_motion.ts';
 
 /**
- * House: a plain pentagon, no chimney, so the right eave is the signature corner (the roof apex
- * stays round). The door is a wide notch in the floor line: the outline turns up into the door and
- * back down, so there is no T-junction at the floor and the door keeps a clear 3-pixel counter at
- * 16px. Walls, floor and door jambs sit on the 16px pixel grid. Solid: one silhouette, door notched.
+ * House: a plain pentagon, no chimney, so the right eave is the signature corner. The roof apex is
+ * the house's own feature, so it takes the tight detail radius and reads as a crisp peak, while the
+ * other corners keep the inner radius. The door is a notch in the floor line: the outline turns up
+ * into the door and back down, so there is no T-junction at the floor. The door is low (top on row
+ * 15.75), so it reads as a door under a solid wall, not as a tunnel through the house. A narrower
+ * door (jambs 9.75 / 14.25) turns into a near-copy of phosphor's house.
+ * Walls, floor and jambs all sit on the 16px pixel grid. Solid: one silhouette, door notched.
  */
 export default defineIcon({
   id: 'home',
@@ -15,10 +18,10 @@ export default defineIcon({
   solid: true,
   parts: ({ p, r, solid }) => {
     const [wl, wr, eave, apex, floor] = [3.75, 20.25, 9.75, 3, 20.25];
-    const [dl, dr, dt] = [8.25, 15.75, 14.25];
+    const [dl, dr, dt] = [8.25, 15.75, 15.75];
     const roof: [number, number, number][] = [
       [...p(wl, eave), r.inner],
-      [...p(12, apex), r.inner],
+      [...p(12, apex), r.detail],
       [...p(wr, eave), r.inner],
     ];
     if (solid) {

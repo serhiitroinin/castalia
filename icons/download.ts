@@ -1,9 +1,11 @@
-import { amplitudes, defineIcon, line, part, polyline } from '@castalia/dsl';
+import { amplitudes, container, defineIcon, line, part, polyline } from '@castalia/dsl';
 
 /**
- * Download: arrow dropping into an open tray. The stem sits on the 11.25 pixel column
- * (rulebook rule 3) so it is one crisp pixel at 16px; the tray stays centred. The signature is the
- * mitred arrow tip (as on `arrow-right`), clear of the deeper tray floor. Hover nudges the arrow down.
+ * Download: an arrow dropping into the mouth of a tray: `share` run the other way. The tray is a
+ * container with share's inward lips, depth and house corner (sharp top-right, the signature), kept
+ * on the full 3.75..20.25 width so the icon stays optically centred. The arrow's tip stops level
+ * with the lips, at least 5.25 clear of them, so head and tray never merge at 16px. The stem sits on the
+ * 11.25 pixel column (rule 3). Hover nudges the arrow down.
  */
 export default defineIcon({
   id: 'download',
@@ -14,12 +16,23 @@ export default defineIcon({
     const ax = display ? 12 : 11.25;
     return {
       arrow: part([
-        line(p(ax, 3.75), p(ax, 14.25), {
-          gap: { at: p(ax, 14.25), mode: 'meet', priority: 1 },
+        line(p(ax, 3.75), p(ax, 12.75), {
+          gap: { at: p(ax, 12.75), mode: 'meet', priority: 1 },
         }),
-        polyline([p(ax - 4.5, 9.75), p(ax, 14.25), p(ax + 4.5, 9.75)], { signature: p(ax, 14.25) }),
+        polyline([p(ax - 4.5, 8.25), p(ax, 12.75), p(ax + 4.5, 8.25)]),
       ]),
-      tray: part(polyline([p(3.75, 14.25), [...p(3.75, 20.25), r.inner], [...p(20.25, 20.25), r.inner], p(20.25, 14.25)])),
+      tray: part(
+        container(
+          polyline([
+            p(6, 12.75),
+            [...p(3.75, 12.75), r.inner],
+            [...p(3.75, 20.25), r.inner],
+            [...p(20.25, 20.25), r.inner],
+            [...p(20.25, 12.75), r.inner],
+            p(18, 12.75),
+          ]),
+        ),
+      ),
     };
   },
   motion: {

@@ -2,12 +2,14 @@ import { arc, defineIcon, line, part, polyline } from '@castalia/dsl';
 
 /**
  * Refresh: a clockwise arc that leaves the circle at 45° and runs on along its tangent into the
- * corner of a large L head (arms 5.25, the vertical one on the 20.25 pixel column). The arc's
- * tail stops at 18° so the head/tail break stays visible. The head sits just outside the circle, so the inward arm projects
- * clear of the arc and the head/tail gap stays open at 16px. At 45° the arms are axis-aligned.
- * The loop sits 0.25 low to balance the top-heavy head. Loops while loading.
+ * corner of a large L head (arms 6 = 4px at 16px; the vertical arm on the 20.25 pixel column, the
+ * horizontal one on the 9.75 row, both ends on pixel lines). The loop is compact and sits low-left
+ * (its left and bottom extremes at 4.875 / 20.625), so the tangent run reads as a flick out of the
+ * circle rather than a ring with a hook on it, and the head has room to be big. The tail runs on to
+ * 12° so it carries its own weight at 16px; it still stops 4.5 below the head's corner. At 45° the
+ * arms are axis-aligned. Loops while loading.
  */
-const V = { cx: 20.25, cy: 8.25, arm: 5.25, start: 18 } as const;
+const V = { cx: 20.25, cy: 9.75, arm: 6, start: 12, left: 4.875, bottom: 20.625 } as const;
 
 export default defineIcon({
   id: 'refresh',
@@ -17,18 +19,19 @@ export default defineIcon({
   parts: ({ p, s }) => {
     const k = Math.SQRT1_2;
     const corner: [number, number] = [V.cx, V.cy];
-    // corner = arc end at 315° + t·(k, k): solve for the radius R and tangent run t.
-    const sum = (corner[0] - 12) / k; // R + t
-    const diff = (12.25 - corner[1]) / k; // R − t
-    const R = (sum + diff) / 2;
-    const t = (sum - diff) / 2;
-    const ex = 12 + R * k;
-    const ey = 12.25 - R * k;
+    // Ring centre (ox, oy) and radius R from its left and bottom extremes:
+    // ox = left + R, oy = bottom − R, and corner = arc end at 315° + t·(k, k).
+    const R = (corner[0] - V.left + V.bottom - corner[1]) / (2 * (1 + k));
+    const t = (corner[0] - V.left - R * (1 + k)) / k;
+    const ox = V.left + R;
+    const oy = V.bottom - R;
+    const ex = ox + R * k;
+    const ey = oy - R * k;
     const arm = V.arm;
     return {
       loop: part(
         [
-          arc(p(12, 12.25), s(R), V.start, 315),
+          arc(p(ox, oy), s(R), V.start, 315),
           line(p(ex, ey), p(ex + t * k, ey + t * k)),
           // The head's corner carries the house corner: sharp and mitred, the one vertex of the icon
           // that points top-right.
@@ -36,7 +39,7 @@ export default defineIcon({
             signature: p(corner[0], corner[1]),
           }),
         ],
-        { origin: p(12, 12.25) },
+        { origin: p(ox, oy) },
       ),
     };
   },
