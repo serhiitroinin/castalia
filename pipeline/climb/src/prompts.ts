@@ -62,11 +62,15 @@ Include every candidate listed above exactly once.
 }
 
 export interface L3PromptInput {
-  readonly arenas: readonly { file: string; arena: string; letters: readonly string[] }[];
+  readonly arenas: readonly { file: string; arena: string; letters: readonly string[]; unmarked?: boolean }[];
 }
 
 export function l3Prompt(x: L3PromptInput): string {
-  const list = x.arenas.map((a) => `- \`${a.file}\` — arena \`${a.arena}\`, entries ${a.letters.join(', ')}`).join('\n');
+  const list = x.arenas.map((a) => `- \`${a.file}\` — arena \`${a.arena}\`, entries ${a.letters.join(', ')}${a.unmarked ? ' — round form: score `signature` as family discipline (see below)' : ''}`).join('\n');
+  const anyUnmarked = x.arenas.some((a) => a.unmarked);
+  const unmarkedNote = anyUnmarked
+    ? `\n\n**Round-form arenas** (marked "round form" above). For these concepts a disciplined set may deliberately put no sharp or squared feature at all, because one mitred tip on a fully round shape reads as a defect. In these arenas score \`signature\` for every entry as how well it carries a deliberate, recognisable treatment without a mark: consistent terminals, radii, stroke and proportions that clearly belong to one system. Do not reward or penalise the presence or absence of a sharp feature here.`
+    : '';
   return `# Icon arena — council judge
 
 You are one judge on a panel comparing icons. Be a demanding senior icon designer. Judge only what you see.
@@ -86,7 +90,7 @@ In each arena, every row (A, B, C…) is a different icon for **the same concept
    - \`legibility16\` — reads instantly as the concept at 16 px, light and dark; no merging strokes, no mush.
    - \`craft\` — geometric precision: consistent stroke, clean joins and terminals, sensible radii, balanced optical weight, optically centred.
    - \`consistency\` — internal coherence: one stroke weight, one radius logic, proportions and detail level that look like part of a disciplined system.
-   - \`signature\` — a recognisable, deliberate stylistic idea applied with discipline (not decoration, not generic). An idea of this kind can be a single rule, for example one sharp feature in the same position on every icon: a sharp corner on enclosed shapes, a squared stroke end or a pointed join on open drawings, everything else round. Score whatever idea each entry has on whether it is present and applied consistently, not on whether it matches this example.
+   - \`signature\` — a recognisable, deliberate stylistic idea applied with discipline (not decoration, not generic). An idea of this kind can be a single rule, for example one sharp feature in the same position on every icon: a sharp corner on enclosed shapes, a squared stroke end or a pointed join on open drawings, everything else round. Score whatever idea each entry has on whether it is present and applied consistently, not on whether it matches this example.${unmarkedNote}
    - \`distinctiveness\` — has its own character while keeping the conventional metaphor; generic or derivative drawings score low.
 3. **Feedback** for every entry: 1–4 items \`{entry, part, issue, fix}\`. \`part\` is the piece of the drawing in plain words (e.g. "handle", "top-right corner", "inner lines") or \`"general"\`.
 

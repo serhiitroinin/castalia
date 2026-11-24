@@ -86,3 +86,9 @@ Captured during the planning interview on 2026-11-23. Each line is a settled dec
 - **Unchanged passing icons are carried forward, not re-judged.** With `--only-changed`, an icon whose latest L3 result is a pass and whose construction file is byte-identical (content hash recorded in the round's meta) to the round it passed in skips the council; the report marks it `carried: <round>`. A carried result is not a new data point for deltas or plateaus.
 - **A full confirmation round is required.** A batch counts as passing only after one round in which every icon is judged and passes, with nothing carried. All-pass with carried icons is "passes pending a full confirmation round".
 - **L2 is not run alongside L3.** L3 rounds go judge-prep → dispatch the council → collect. The L2 fast judge is only for L2-only screening rounds.
+
+## Signature for unmarked round forms (2026-11-24, after golden round 3)
+
+- Icons the rulebook draws with no signature mark (round or fully rounded forms: globe, gear, star, cloud, …; detected as "the compiled UI outline has no mark") are still judged on `signature`, but the judges are told to score it as family discipline without a mark: consistent terminals, radii, stroke and proportions. The presence or absence of a sharp feature is neither rewarded nor penalised in those arenas.
+- The relative bar (best reference + 0.5) still applies to them.
+- Round forms must never be given a squared corner to chase the score (round 4 tried this and was reverted).

@@ -36,6 +36,8 @@ export interface RoundMeta {
   readonly tiers?: Readonly<Record<string, Tier>>;
   /** Icons marked `glyph: true` (judged on the lean-glyph rule). Older rounds lack it. */
   readonly glyphs?: readonly string[];
+  /** Icons the rulebook draws with no signature mark (round or fully rounded forms). */
+  readonly unmarked?: readonly string[];
   /** Content hash of each icon's construction file at prepare time (carry-forward). Older rounds lack it. */
   readonly hashes?: Readonly<Record<string, string>>;
   readonly goldenSource: string;
@@ -84,6 +86,15 @@ export function tierOf(meta: Pick<RoundMeta, 'tiers' | 'files'>, id: string): Ti
  * Whether an icon is a glyph (lean-glyph pass rule), as recorded at prepare time; for rounds prepared before
  * glyphs were recorded, read `glyph: true` from the construction file.
  */
+/** True when the compiled UI outline carries no signature mark (the rulebook's round and fully rounded forms). */
+export function isUnmarked(def: IconDefinition): boolean {
+  try {
+    return compileUi(def).mark === null;
+  } catch {
+    return false;
+  }
+}
+
 export function isGlyph(meta: Pick<RoundMeta, 'glyphs' | 'files'>, id: string): boolean {
   if (meta.glyphs) return meta.glyphs.includes(id);
   const file = meta.files[id];
@@ -195,6 +206,7 @@ export async function prepare(o: PrepareOptions): Promise<PrepareResult> {
     parts,
     tiers: Object.fromEntries(loaded.map((l) => [l.def.id, l.def.tier] as const)),
     glyphs: loaded.filter((l) => l.def.glyph).map((l) => l.def.id),
+    unmarked: loaded.filter((l) => isUnmarked(l.def)).map((l) => l.def.id),
     hashes: constructionHashes(batch.files),
     goldenSource,
     references: Object.fromEntries(
@@ -252,7 +264,8 @@ export async function prepare(o: PrepareOptions): Promise<PrepareResult> {
     return { round, dir, l1, packet, key: keyFile, carried };
   }
 
-  const arenas: { file: string; arena: string; letters: string[] }[] = [];
+  const unmarked = new Set(meta.unmarked ?? []);
+  const arenas: { file: string; arena: string; letters: string[]; unmarked: boolean }[] = [];
   const keyArenas: Record<string, ArenaKey> = {};
   for (const id of toJudge) {
     const r = refs.get(id)!;
@@ -272,7 +285,7 @@ export async function prepare(o: PrepareOptions): Promise<PrepareResult> {
         }),
       ),
     );
-    arenas.push({ file, arena: id, letters: letters.map((l) => l.letter) });
+    arenas.push({ file, arena: id, letters: letters.map((l) => l.letter), unmarked: unmarked.has(id) });
     keyArenas[id] = {
       seed,
       key,

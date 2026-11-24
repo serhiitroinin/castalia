@@ -371,3 +371,14 @@ describe('carry forward unchanged passes (--only-changed)', () => {
     expect(constructionHashes({ home: 'icons/home.ts', gone: 'icons/nope-nope.ts' })).toEqual({ home: h });
   });
 });
+
+describe('round-form arenas', () => {
+  it('asks judges to score signature as family discipline only where the icon carries no mark', async () => {
+    const { l3Prompt } = await import('./prompts.js');
+    const plain = l3Prompt({ arenas: [{ file: 'arena-a.png', arena: 'a', letters: ['A', 'B'] }] });
+    expect(plain).not.toContain('Round-form arenas');
+    const round = l3Prompt({ arenas: [{ file: 'arena-g.png', arena: 'g', letters: ['A', 'B'], unmarked: true }] });
+    expect(round).toContain('Round-form arenas');
+    expect(round).toContain('arena `g`, entries A, B — round form');
+  });
+});
