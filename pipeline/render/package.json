@@ -17,6 +17,7 @@
     "variants": "node dist/cli.js variants",
     "dev": "node dist/cli.js dev",
     "bakeoff": "node dist/cli.js bakeoff",
+    "bakeoff:character": "node dist/cli.js character",
     "golden": "node dist/cli.js golden"
   },
   "dependencies": {

@@ -6,3 +6,4 @@ export { sheetSvg, nestSvg, referenceColumn, anonymise, type SheetColumn, type S
 export { buildIcons, renderIcons, formatMetrics, type RenderOptions, type RenderResult } from './pipeline.js';
 export { bakeoff, bakeoffHtml, bakeoffSheets, densityRows, rasterDensity, fetchReferences, referenceLibraries, comparisonConcepts, toSymbol, type BakeoffOptions, type DensityRow, type ReferenceLibrary, type ReferenceSvgs } from './bakeoff.js';
 export { goldenIds, fetchGoldenReferences, referenceCandidates, type GoldenId } from './golden-refs.js';
+export { characterBakeoff, characterHtml, characterSheets, characterIds, characterNotes } from './character.js';

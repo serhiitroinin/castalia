@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { compileIcon, compileTarget } from '@castalia/compiler';
 import { defineIcon, line } from '@castalia/dsl';
 import * as samples from '../../../icons/index.ts';
-import { anonymise, bakeoffHtml, elementSvgs, nestSvg, pixelMetrics, rasterize, renderSheetPng, sheetSvg, toSymbol } from './index.js';
+import { anonymise, bakeoffHtml, characterHtml, characterIds, elementSvgs, nestSvg, pixelMetrics, rasterize, renderSheetPng, sheetSvg, toSymbol } from './index.js';
 
 describe('raster', () => {
   it('renders currentColor ink at the requested pixel size', () => {
@@ -94,6 +94,29 @@ describe('bakeoff', () => {
       for (const { def } of icons) expect(html).toContain(`id="${v}--${def.id}--ui"`);
     }
     expect(html).toContain('href="#ref--lucide--home"');
+    const ids = [...html.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]);
+    expect(new Set(ids).size).toBe(ids.length);
+  });
+});
+
+describe('character bake-off', () => {
+  const icons = Object.values(samples).map((def) => ({ file: `${def.id}.ts`, def }));
+  const ref = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M4 4h16"/></svg>';
+
+  it('writes a self-contained page with every target, icon, size and reference', () => {
+    const html = characterHtml(icons, { 'lucide/home': ref, 'tabler/gear': ref });
+    expect(html).not.toMatch(/https?:\/\//);
+    expect(html).not.toMatch(/<(script|link|img)\b[^>]*\b(src|href)=/);
+    for (const ch of ['control', 'gaps', 'chamfer', 'tight', 'leaf']) {
+      for (const id of characterIds) {
+        expect(html).toContain(`id="ch-${ch}--${id}--ui"`);
+        expect(html).toContain(`id="ch-${ch}--${id}--display"`);
+      }
+    }
+    expect(html).toContain('href="#ref--lucide--home"');
+    expect(html).toContain('href="#ref--tabler--gear"');
+    for (const px of [16, 24, 48]) expect(html).toContain(`width="${px}"`);
+    expect(html).toContain('class="dark"');
     const ids = [...html.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]);
     expect(new Set(ids).size).toBe(ids.length);
   });

@@ -13,6 +13,7 @@
     "typecheck": "turbo run typecheck",
     "dev": "pnpm --filter @castalia/render dev",
     "bakeoff": "pnpm --filter @castalia/render... build && pnpm --filter @castalia/render bakeoff",
+    "bakeoff:character": "pnpm --filter @castalia/render... build && pnpm --filter @castalia/render bakeoff:character",
     "golden": "pnpm --filter @castalia/render... build && pnpm --filter @castalia/render golden",
     "climb": "pnpm -s --filter @castalia/climb... build && node pipeline/climb/dist/cli.js"
   }
