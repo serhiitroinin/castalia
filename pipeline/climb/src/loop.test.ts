@@ -4,7 +4,7 @@ import { join } from 'node:path';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import type { Scores } from './config.js';
 import { carriedIcons, constructionHash, constructionHashes } from './carry.js';
-import { judgeRoot, leakCheck, stageForJudges } from './dispatch.js';
+import { collect, formatCollect, judgeRoot, leakCheck, stageForJudges } from './dispatch.js';
 import { fakeL3Verdict } from './fake.js';
 import { reviewHtml, trajectories } from './history.js';
 import { ingest } from './ingest.js';
@@ -337,6 +337,30 @@ describe('carry forward unchanged passes (--only-changed)', () => {
     score({ batch: 'legacy', round: 1 });
     expect(carriedIcons('legacy', 2, { home: 'h', bell: 'b' })).toEqual({});
     expect(carriedIcons('legacy', 2, { home: 'h', bell: 'b' }, ['home'])).toEqual({ home: 1 });
+  });
+
+  it('collect: needs three verdict files, rejects invalid ones, then scores and prints a compact table', () => {
+    seed(C, 4, ['bell'], { hashes: { home: 'h1', bell: 'b3' }, carried: { home: 3 } });
+    const key = JSON.parse(readFileSync(join(roundDir(C, 4), 'l3', 'key.json'), 'utf8')) as L3Key;
+    const root = judgeRoot(4, join(tmp, 'collect'));
+    const put = (judge: string, body: unknown): void => write(join(root, 'out', `l3-${judge}.json`), JSON.stringify(body));
+    put('opus', fakeL3Verdict(key, 'opus', 4));
+    put('codex', fakeL3Verdict(key, 'codex', 4));
+    expect(() => collect({ batch: C, round: 4, root })).toThrow(/only 2\/3 verdicts in[\s\S]*missing muse: .*l3-muse\.json/);
+    put('muse', { level: 'l3', arenas: [] });
+    expect(() => collect({ batch: C, round: 4, root })).toThrow(/invalid verdicts[\s\S]*muse/);
+    put('muse', fakeL3Verdict(key, 'muse', 4));
+    const r = collect({ batch: C, round: 4, root });
+    expect(r.ingested).toEqual(['opus', 'codex', 'muse']);
+    expect(r.missing).toEqual([]);
+    expect(r.briefsDir).toBe(join(roundDir(C, 4), 'briefs'));
+    const table = formatCollect(r.score);
+    expect(table).toMatch(/^icon\s+status\s+rank\s+legibility16\s+craft\s+consistency\s+signature\s+distinctiveness$/m);
+    expect(table).toMatch(/^home\s+carried r3\s+1\s+9\/8\s+9\/8\s+9\/8\s+9\/8\s+9\/8$/m);
+    expect(table).toMatch(/^bell\s+(pass|fail)\s+\d/m);
+    expect(table).toMatch(/\d+(\.\d)?\/\d+(\.\d)?/);
+    expect(table).toMatch(/pass \d\/2 \(1 carried, not re-judged\)/);
+    expect(table).not.toMatch(/briefs/);
   });
 
   it('hashes construction files by content', () => {

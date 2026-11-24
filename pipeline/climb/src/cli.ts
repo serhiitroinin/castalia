@@ -2,7 +2,7 @@
 import { existsSync } from 'node:fs';
 import { join, relative, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
-import { DEFAULT_JUDGES, judgeRoot, stageForJudges } from './dispatch.js';
+import { collect, DEFAULT_JUDGES, formatCollect, judgeRoot, stageForJudges } from './dispatch.js';
 import { fakeL2Verdict, fakeL3Verdict } from './fake.js';
 import { formatTrajectories, trajectories, writeReview } from './history.js';
 import { resolveIconFiles } from './icons.js';
@@ -21,6 +21,8 @@ const USAGE = `castalia-climb — hill-climbing loop (see pipeline/climb/ORCHEST
   judge-prep --batch <name> [--round N] [--icons <ids|glob>] [--judges opus,codex,muse] [--only-changed [--assume-unchanged <ids>]] [--json]
       L3 prepare, then one blind, leak-checked copy of the packet per judge in $TMPDIR/castalia-judge-rNN/
       and the dispatch task for each (verdicts go to $TMPDIR/castalia-judge-rNN/out/l3-<judge>.json).
+  collect --batch <name> --round N [--judges opus,codex,muse]
+      Ingest every $TMPDIR/castalia-judge-rNN/out/l3-<judge>.json (needs at least 3), score at L3, print a compact table.
   ingest  --batch <name> --round N --judge <id> --file <verdict.json>
       Validate a judge's JSON verdict and unblind it with the round's key.
   score   --batch <name> [--round N] [--judges 3]
@@ -122,6 +124,15 @@ async function main(argv: string[]): Promise<number> {
       }
       console.log(`round ${r.round}: dispatch ${slots.length} judges in parallel, each with only its own task below`);
       for (const s of slots) console.log(`\n## ${s.judge}\noutput: ${s.out}\ntask:\n${s.task}`);
+      return 0;
+    }
+    case 'collect': {
+      const batch = need(a.batch, 'batch');
+      const judges = (a.judges ?? DEFAULT_JUDGES.join(',')).split(',').map((s) => s.trim()).filter(Boolean);
+      const r = collect({ batch, round: roundOf(batch, need(a.round, 'round')), judges });
+      for (const m of r.missing) log(`missing ${m.judge}: ${m.file}`);
+      console.log(formatCollect(r.score));
+      console.log(`report: ${rel(r.reportFile)}\nbriefs: ${rel(r.briefsDir)}`);
       return 0;
     }
     case 'ingest': {

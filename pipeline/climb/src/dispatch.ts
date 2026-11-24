@@ -1,7 +1,11 @@
 import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { basename, join } from 'node:path';
+import { categories } from './config.js';
+import { ingest } from './ingest.js';
 import { VerdictError } from './judging.js';
+import { roundDir } from './runs.js';
+import { score, type RoundScore } from './score.js';
 
 /** Judge ids of the L3 council (ORCHESTRATION.md: the same ids every round). */
 export const DEFAULT_JUDGES = ['opus', 'codex', 'muse'] as const;
@@ -78,4 +82,82 @@ export function stageForJudges(packet: string, root: string, judges: readonly st
     throw new VerdictError(`blindness leak, judge copies removed:\n${leaks.map((l) => `  ${l.file}: ${l.problem}`).join('\n')}`);
   }
   return slots;
+}
+
+export interface CollectOptions {
+  readonly batch: string;
+  readonly round: number;
+  readonly judges?: readonly string[];
+  /** Defaults to `judgeRoot(round)`. */
+  readonly root?: string;
+  /** Verdicts needed before scoring (the council size). */
+  readonly minJudges?: number;
+}
+
+export interface CollectResult {
+  readonly ingested: readonly string[];
+  readonly missing: readonly { judge: string; file: string }[];
+  readonly score: RoundScore;
+  readonly reportFile: string;
+  readonly briefsDir: string;
+}
+
+/**
+ * Ingest every `<root>/out/l3-<judge>.json` that exists and score the round at L3. Fewer than `minJudges` verdict
+ * files, or any verdict that fails validation, stops before scoring with a VerdictError naming each problem.
+ */
+export function collect(o: CollectOptions): CollectResult {
+  const root = o.root ?? judgeRoot(o.round);
+  const judges = o.judges ?? DEFAULT_JUDGES;
+  const min = o.minJudges ?? 3;
+  const files = judges.map((judge) => ({ judge, file: judgeOut(root, judge) }));
+  const present = files.filter((f) => existsSync(f.file));
+  const missing = files.filter((f) => !existsSync(f.file));
+  const missingText = missing.map((m) => `  missing ${m.judge}: ${m.file}`).join('\n');
+  if (present.length < min) throw new VerdictError(`only ${present.length}/${min} verdicts in, not scoring:\n${missingText}`);
+  const problems: string[] = [];
+  const ingested: string[] = [];
+  for (const f of present) {
+    try {
+      ingest({ batch: o.batch, round: o.round, judge: f.judge, file: f.file, level: 'l3' });
+      ingested.push(f.judge);
+    } catch (err) {
+      if (!(err instanceof VerdictError)) throw err;
+      problems.push(`${f.judge} (${f.file}) — send these back to the judge:\n${err.message.replace(/^/gm, '    ')}`);
+    }
+  }
+  if (problems.length) throw new VerdictError(`invalid verdicts, not scoring:\n${problems.join('\n')}${missing.length ? `\n${missingText}` : ''}`);
+  const r = score({ batch: o.batch, round: o.round, level: 'l3' });
+  return { ingested, missing, score: r.score, reportFile: r.reportFile, briefsDir: join(roundDir(o.batch, o.round), 'briefs') };
+}
+
+const num = (x: number | null | undefined): string => (x === null || x === undefined || Number.isNaN(x) ? '–' : String(Math.round(x * 10) / 10));
+
+/** Compact round table: status, median rank, category medians (with the threshold applied, as `median/threshold`). */
+export function formatCollect(rs: RoundScore): string {
+  const head = ['icon', 'status', 'rank', ...categories];
+  const rows = rs.icons.map((i) => {
+    const r = i.result;
+    const cells = categories.map((c) => {
+      if (!r || !r.counted.includes(c)) return '–';
+      const t = r.thresholds[c];
+      return t === undefined ? num(r.categories[c]) : `${num(r.categories[c])}/${num(t)}`;
+    });
+    const status = i.carried !== undefined ? `carried r${i.carried}` : i.status;
+    return [`${i.icon}${r?.lean ? ' (lean)' : ''}`, status, num(r?.medianRank), ...cells];
+  });
+  const widths = head.map((h, k) => Math.max(h.length, ...rows.map((row) => row[k]!.length)));
+  const line = (cells: readonly string[]): string => cells.map((c, k) => c.padEnd(widths[k]!)).join('  ').trimEnd();
+  const passed = rs.icons.filter((i) => i.status === 'pass').length;
+  const carried = rs.icons.filter((i) => i.carried !== undefined).length;
+  const flags = rs.flags.filter((f) => f.startsWith('judges disagree') || f.startsWith('plateau'));
+  return [
+    `round ${rs.round} (L3), judges: ${rs.judges.join(', ') || 'none'}`,
+    line(head),
+    ...rows.map(line),
+    '',
+    `pass ${passed}/${rs.icons.length}${carried ? ` (${carried} carried, not re-judged)` : ''}`,
+    ...(flags.length ? flags.map((f) => `flag: ${f}`) : ['flags: none']),
+    rs.batchPasses ? 'BATCH PASSES' : rs.confirmationPending ? 'batch passes pending a full confirmation round' : 'batch not passing yet',
+  ].join('\n');
 }
