@@ -1,0 +1,81 @@
+import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { basename, join } from 'node:path';
+import { VerdictError } from './judging.js';
+
+/** Judge ids of the L3 council (ORCHESTRATION.md: the same ids every round). */
+export const DEFAULT_JUDGES = ['opus', 'codex', 'muse'] as const;
+
+/** Names a judge must never see: arena libraries and our own. Matched case-insensitively. */
+export const LEAK_WORDS = ['lucide', 'phosphor', 'tabler', 'material', 'iconoir', 'castalia'] as const;
+
+/** Files that unblind a round; they must never sit in a judge's folder. */
+const KEY_FILES = new Set(['key.json', 'manifest.json', 'meta.json', 'l1.json']);
+
+/** `$TMPDIR/castalia-judge-rNN`: where a round's judge copies and verdicts live. */
+export const judgeRoot = (round: number, base: string = tmpdir()): string => join(base, `castalia-judge-r${String(round).padStart(2, '0')}`);
+export const judgeDir = (root: string, judge: string): string => join(root, `l3-${judge}`);
+export const judgeOut = (root: string, judge: string): string => join(root, 'out', `l3-${judge}.json`);
+
+/** The dispatch message for one judge (ORCHESTRATION.md, "Judge instructions"). */
+export const judgeTask = (dir: string, out: string): string =>
+  `You are a judge. Everything you need is in the folder \`${dir}\`. Read \`prompt.md\` there and follow it exactly. Look at every PNG it lists, at real size as well as zoomed. Write your verdict as a single JSON object to \`${out}\`, validating against \`schema.json\` in the same folder. Do not read any other files or folders, and do not search the web. Reply with only the output path when done.`;
+
+export interface JudgeSlot {
+  readonly judge: string;
+  readonly dir: string;
+  readonly out: string;
+  readonly task: string;
+}
+
+export interface Leak {
+  readonly file: string;
+  readonly problem: string;
+}
+
+function walk(dir: string): string[] {
+  return readdirSync(dir).flatMap((n) => {
+    const f = join(dir, n);
+    return statSync(f).isDirectory() ? walk(f) : [f];
+  });
+}
+
+/** Library/project names in any .md/.json file, unblinding files, or names in file names. */
+export function leakCheck(dir: string): Leak[] {
+  const re = new RegExp(LEAK_WORDS.join('|'), 'gi');
+  const leaks: Leak[] = [];
+  for (const f of walk(dir)) {
+    const name = basename(f);
+    if (KEY_FILES.has(name)) leaks.push({ file: f, problem: `unblinding file ${name}` });
+    const inName = name.match(re);
+    if (inName) leaks.push({ file: f, problem: `file name contains ${[...new Set(inName.map((m) => m.toLowerCase()))].join(', ')}` });
+    if (!/\.(md|json)$/i.test(name)) continue;
+    const hits = readFileSync(f, 'utf8').match(re);
+    if (hits) leaks.push({ file: f, problem: `mentions ${[...new Set(hits.map((m) => m.toLowerCase()))].join(', ')}` });
+  }
+  return leaks;
+}
+
+/**
+ * Copy an L3 packet once per judge into `<root>/l3-<judge>/` (wiping old copies), create `<root>/out/`, and
+ * leak-check every copy. On any leak the copies are removed and a VerdictError lists the hits.
+ */
+export function stageForJudges(packet: string, root: string, judges: readonly string[]): JudgeSlot[] {
+  if (!existsSync(packet)) throw new VerdictError(`no packet at ${packet}`);
+  for (const j of judges) if (!/^[a-z0-9][a-z0-9._-]*$/i.test(j)) throw new VerdictError(`judge id "${j}": use letters, digits, . _ -`);
+  if (new Set(judges).size !== judges.length) throw new VerdictError(`duplicate judge ids: ${judges.join(', ')}`);
+  mkdirSync(join(root, 'out'), { recursive: true });
+  const slots = judges.map((judge) => {
+    const dir = judgeDir(root, judge);
+    rmSync(dir, { recursive: true, force: true });
+    cpSync(packet, dir, { recursive: true });
+    const out = judgeOut(root, judge);
+    return { judge, dir, out, task: judgeTask(dir, out) };
+  });
+  const leaks = slots.flatMap((s) => leakCheck(s.dir));
+  if (leaks.length) {
+    for (const s of slots) rmSync(s.dir, { recursive: true, force: true });
+    throw new VerdictError(`blindness leak, judge copies removed:\n${leaks.map((l) => `  ${l.file}: ${l.problem}`).join('\n')}`);
+  }
+  return slots;
+}

@@ -3,6 +3,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import type { Scores } from './config.js';
+import { judgeRoot, leakCheck, stageForJudges } from './dispatch.js';
 import { fakeL3Verdict } from './fake.js';
 import { reviewHtml, trajectories } from './history.js';
 import { ingest } from './ingest.js';
@@ -204,5 +205,44 @@ describe('lean glyphs in the round', () => {
     expect(md).toContain('Lean glyphs: signature and distinctiveness do not count; median rank ≤ 2');
     expect(md).toContain('Lean glyphs in this round: x.');
     expect(md).toMatch(/\| x \(lean\) \| pass \| 2\/4 \| 0\/3 \| 9\.0 \| 9\.0 \| 9\.0 \| – \| – \| 9\.00/);
+  });
+});
+
+describe('judge-prep staging', () => {
+  const packet = (): string => {
+    const p = join(tmp, 'packet');
+    rmSync(p, { recursive: true, force: true });
+    write(join(p, 'prompt.md'), '# Icon arena\n\n- `arena-home.png`\n');
+    writeJson(join(p, 'schema.json'), { type: 'object' });
+    write(join(p, 'arena-home.png'), 'png');
+    return p;
+  };
+
+  it('copies the packet once per judge, wipes old copies, and fills the task text', () => {
+    const root = judgeRoot(7, join(tmp, 'stage'));
+    expect(root).toBe(join(tmp, 'stage', 'castalia-judge-r07'));
+    write(join(root, 'l3-opus', 'stale.txt'), 'old');
+    const slots = stageForJudges(packet(), root, ['opus', 'codex', 'muse']);
+    expect(slots.map((s) => s.judge)).toEqual(['opus', 'codex', 'muse']);
+    expect(existsSync(join(root, 'l3-opus', 'stale.txt'))).toBe(false);
+    expect(existsSync(join(root, 'l3-codex', 'arena-home.png'))).toBe(true);
+    expect(existsSync(join(root, 'out'))).toBe(true);
+    const opus = slots[0]!;
+    expect(opus.out).toBe(join(root, 'out', 'l3-opus.json'));
+    expect(opus.task).toBe(
+      `You are a judge. Everything you need is in the folder \`${join(root, 'l3-opus')}\`. Read \`prompt.md\` there and follow it exactly. Look at every PNG it lists, at real size as well as zoomed. Write your verdict as a single JSON object to \`${opus.out}\`, validating against \`schema.json\` in the same folder. Do not read any other files or folders, and do not search the web. Reply with only the output path when done.`,
+    );
+  });
+
+  it('fails loudly on library names or key files and removes the copies', () => {
+    const root = judgeRoot(8, join(tmp, 'stage'));
+    const p = packet();
+    write(join(p, 'prompt.md'), 'Entry B is from Material Symbols');
+    expect(() => stageForJudges(p, root, ['opus'])).toThrow(/blindness leak[\s\S]*mentions material/);
+    expect(existsSync(join(root, 'l3-opus'))).toBe(false);
+    const q = packet();
+    writeJson(join(q, 'key.json'), { level: 'l3' });
+    expect(() => stageForJudges(q, root, ['opus'])).toThrow(/unblinding file key\.json/);
+    expect(leakCheck(packet())).toEqual([]);
   });
 });

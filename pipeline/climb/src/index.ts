@@ -1,4 +1,5 @@
 export * from './config.js';
+export * from './dispatch.js';
 export * from './fake.js';
 export * from './history.js';
 export * from './icons.js';

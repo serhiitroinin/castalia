@@ -2,6 +2,7 @@
 import { existsSync } from 'node:fs';
 import { join, relative, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
+import { DEFAULT_JUDGES, judgeRoot, stageForJudges } from './dispatch.js';
 import { fakeL2Verdict, fakeL3Verdict } from './fake.js';
 import { formatTrajectories, trajectories, writeReview } from './history.js';
 import { resolveIconFiles } from './icons.js';
@@ -15,6 +16,9 @@ const USAGE = `castalia-climb — hill-climbing loop (see pipeline/climb/ORCHEST
 
   prepare --batch <name> [--icons <ids|glob>] [--round N] [--level l2|l3]
       L1 checks + blind judge packet. L2 starts a new round; L3 reuses the latest round.
+  judge-prep --batch <name> [--round N] [--icons <ids|glob>] [--judges opus,codex,muse] [--json]
+      L3 prepare, then one blind, leak-checked copy of the packet per judge in $TMPDIR/castalia-judge-rNN/
+      and the dispatch task for each (verdicts go to $TMPDIR/castalia-judge-rNN/out/l3-<judge>.json).
   ingest  --batch <name> --round N --judge <id> --file <verdict.json>
       Validate a judge's JSON verdict and unblind it with the round's key.
   score   --batch <name> [--round N] [--judges 3]
@@ -82,6 +86,26 @@ async function main(argv: string[]): Promise<number> {
       console.log(`round ${r.round}: L1 ${ok}/${r.l1.length} pass`);
       for (const x of r.l1) console.log(`  ${x.ok ? 'ok  ' : 'FAIL'} ${x.icon}${x.failures.length ? ` — ${x.failures.join(' | ')}` : ''}${x.warnings.length ? `  (warn: ${x.warnings.join(' | ')})` : ''}`);
       if (r.packet) console.log(`packet (give ONLY this folder to judges): ${rel(r.packet)}\n${lv === 'l3' ? 'key' : 'manifest'} (never give to judges): ${rel(r.key!)}`);
+      return 0;
+    }
+    case 'judge-prep': {
+      const batch = need(a.batch, 'batch');
+      const judges = (a.judges ?? DEFAULT_JUDGES.join(',')).split(',').map((s) => s.trim()).filter(Boolean);
+      const r = await prepare({ batch, ...(a.icons ? { icons: a.icons } : {}), ...(a.round ? { round: roundOf(batch, a.round) } : {}), level: 'l3', log });
+      const failed = r.l1.filter((x) => !x.ok);
+      log(`round ${r.round}: L1 ${r.l1.length - failed.length}/${r.l1.length} pass`);
+      for (const x of failed) log(`  FAIL ${x.icon} — ${x.failures.join(' | ')}`);
+      const slots = r.packet ? stageForJudges(r.packet, judgeRoot(r.round), judges) : [];
+      if (a.json) {
+        console.log(JSON.stringify({ round: r.round, judges: slots }, null, 2));
+        return 0;
+      }
+      if (!slots.length) {
+        console.log(`round ${r.round}: nothing to judge`);
+        return 0;
+      }
+      console.log(`round ${r.round}: dispatch ${slots.length} judges in parallel, each with only its own task below`);
+      for (const s of slots) console.log(`\n## ${s.judge}\noutput: ${s.out}\ntask:\n${s.task}`);
       return 0;
     }
     case 'ingest': {
