@@ -81,3 +81,8 @@ Captured during the planning interview on 2026-11-23. Each line is a settled dec
 ## Pass rule revision (2026-11-24, after golden round 2)
 - **Beat the field on signature and distinctiveness.** In 40 golden arenas no entry from any library scored above 7.5 on distinctiveness, so an absolute ≥8 could not be met. With references, ours passes signature and distinctiveness when its median is at least the best reference's median + 0.5. Legibility, craft and consistency keep the absolute ≥8. Rank rule unchanged. No-reference concepts keep ≥8.5 everywhere. The L2 fast judge has no references, so it gates on the absolute three only.
 - **Open drawings keep the squared top-right end.** It reads as a quiet family detail (judges score it ~5, level with the references); containers carry the visible signature (8–8.5). No stronger terminal feature.
+
+## Loop speed-ups (2026-11-24)
+- **Unchanged passing icons are carried forward, not re-judged.** With `--only-changed`, an icon whose latest L3 result is a pass and whose construction file is byte-identical (content hash recorded in the round's meta) to the round it passed in skips the council; the report marks it `carried: <round>`. A carried result is not a new data point for deltas or plateaus.
+- **A full confirmation round is required.** A batch counts as passing only after one round in which every icon is judged and passes, with nothing carried. All-pass with carried icons is "passes pending a full confirmation round".
+- **L2 is not run alongside L3.** L3 rounds go judge-prep → dispatch the council → collect. The L2 fast judge is only for L2-only screening rounds.
