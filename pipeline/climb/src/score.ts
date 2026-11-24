@@ -1,6 +1,6 @@
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { categories, categoryLabels, leanRule, passRule, plateauRule, relativeRule, type Category, type Scores } from './config.js';
+import { categories, categoryLabels, leanRule, passRule, plateauRule, relativeRule, styleEpoch, type Category, type Scores } from './config.js';
 import { loadJudgements } from './ingest.js';
 import { decide, detectPlateau, mergeFeedback, type IconScore, type Judgement, type L2Manifest, type L3Key, type Level, type MergedFeedback } from './judging.js';
 import type { L1Result } from './l1.js';
@@ -83,8 +83,9 @@ export function score(o: ScoreOptions): { score: RoundScore; feedback: MergedFee
   const expected = level === 'l2' ? 1 : (o.expectedJudges ?? passRule.judges);
 
   // score history for deltas + plateau: earlier rounds' stored scores
+  const epoch = styleEpoch[o.batch] ?? 0;
   const earlier = rounds(o.batch)
-    .filter((r) => r < o.round)
+    .filter((r) => r < o.round && r >= epoch)
     .map((r) => loadRoundScore(o.batch, r, level))
     .filter((s): s is RoundScore => !!s);
   const carried = key?.carried ?? {};

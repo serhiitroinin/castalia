@@ -51,6 +51,13 @@ export const leanRule = {
 /** Plateau detection: no improvement of at least `threshold` in the last `rounds` judged rounds. */
 export const plateauRule = { rounds: 3, threshold: 0.25 } as const;
 
+/**
+ * First round judged under the current house style, per batch. Earlier rounds were judged on a different
+ * library-wide character, so they are left out of deltas and plateau detection (docs/decisions.md,
+ * 2026-11-24: chamfer + leaf locked after golden round 5).
+ */
+export const styleEpoch: Readonly<Record<string, number>> = { golden: 6 };
+
 /** L1 thresholds. `fail` excludes the icon from judging; `warn` goes into the brief. */
 export const l1Rules = {
   /** Any element pair merging at 16px fails. */
