@@ -11,7 +11,12 @@ export {
   chamferContainer,
   leafContainer,
   chamferLeafContainer,
+  chamferLeg,
+  clearOf,
+  tightenKept,
+  tunedChamferContainer,
   tightGrid,
+  type ChamferOptions,
   type CornerOccupant,
 } from './signature.js';
 export { signatureCandidates, pickSignature, markOpenForm, joints, slantMark, type SignatureCandidate, type MarkOptions } from './open.js';

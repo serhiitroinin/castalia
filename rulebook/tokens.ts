@@ -22,7 +22,8 @@ export type SignatureVariant =
   | 'chamfer-tr'
   | 'tight-tr'
   | 'leaf-tr'
-  // Locked house character (2026-11-24): chamfer + leaf.
+  // House character judged in golden round 6 (2026-11-24): chamfer + leaf. The locked style is now the
+  // tuned `chamfer-tr`.
   | 'chamfer-leaf-tr';
 
 /** Which container corner the corner signature sharpens: bottom-left or top-right. */
@@ -122,10 +123,14 @@ export const display: GridTokens = {
 
 export const grids: Readonly<Record<Size, GridTokens>> = { ui, display };
 
-/** Every radius a construction may use at a given size (0 = sharp), plus the leaf corner the character puts on containers. */
+/**
+ * Every radius a construction may use at a given size (0 = sharp), plus the tight container radii the
+ * locked chamfer puts on containers (outer and inner × character.tight).
+ */
 export function allowedRadii(size: Size): readonly number[] {
   const g = grids[size];
-  return [0, g.radii.detail, g.radii.inner, g.radii.outer, g.signature.cornerRadius, g.radii.outer * character.leaf];
+  const k = character.tight;
+  return [0, g.radii.detail, g.radii.inner, g.radii.outer, g.signature.cornerRadius, g.radii.outer * k, g.radii.inner * k];
 }
 
 /** Every stroke width a compiled SVG may contain at a given size. */
@@ -293,8 +298,9 @@ export const defaultMotionCharacter: MotionCharacter = 'precise';
 
 // ---------------------------------------------------------------------------
 // Signature selection: rulebook v1 locked `corner-tr`; the character bake-off then locked
-// `chamfer-leaf-tr` on top of it (2026-11-24, see docs/decisions.md). The other variants stay
-// compilable as comparison targets for the bake-off pages only.
+// `chamfer-leaf-tr` on top of it, and after golden round 6 the owner tuned it into `chamfer-tr`
+// (tight container radii, a pixel-snapped chamfer, no leaf, squared open-form terminals; 2026-11-24,
+// see docs/decisions.md). The other variants stay compilable as comparison targets only.
 // ---------------------------------------------------------------------------
 
 export const signatureVariants: readonly SignatureVariant[] = [
@@ -305,16 +311,18 @@ export const signatureVariants: readonly SignatureVariant[] = [
   'hybrid',
   'hybrid-tr',
   'chamfer-leaf-tr',
+  'chamfer-tr',
 ];
 
 export const signature: { readonly selected: SignatureVariant } = {
-  selected: 'chamfer-leaf-tr',
+  selected: 'chamfer-tr',
 };
 
 // ---------------------------------------------------------------------------
 // Character bake-off (2026-11-24, docs/decisions.md): library-wide traits layered on top of
 // `corner-tr`, applied by the compiler with no per-icon edits. The owner locked chamfer + leaf
-// (`chamfer-leaf-tr`, now `signature.selected`); the single traits stay as comparison targets and
+// (`chamfer-leaf-tr`), then tuned it after golden round 6 into `chamfer-tr` (now `signature.selected`,
+// so the `chamfer` candidate shows the tuned style). The other traits stay as comparison targets and
 // are not in `signatureVariants`.
 // ---------------------------------------------------------------------------
 
@@ -334,9 +342,20 @@ export const characterSignatures: Readonly<Record<CharacterVariant, SignatureVar
 
 /** Character trait sizes, as factors of the active grid's radii (so Display scales with them). */
 export const character = {
-  /** `chamfer`: leg length of the 45° cut at the signature corner, × radii.outer (3 UI, 4.8 Display). */
+  /** `chamfer-leaf`: leg length of the 45° cut at the signature corner, × radii.outer (3 UI, 4.8 Display). */
   chamfer: 1,
-  /** `tight`: container radii (outer, inner and the signature corner radius) × this. */
+  /**
+   * Tuned `chamfer` (locked): candidate legs of the 45° cut, longest first, × radii.outer. At UI that is
+   * 4.5 / 3 / 1.5 units = 3 / 2 / 1 whole pixels at 16px (one pixel is 1.5 units), so a cut from a corner
+   * on the pixel grid lands on pixel centres; Display scales with its radii (7.2 / 4.8 / 2.4).
+   */
+  chamferLegs: [1.5, 1, 0.5],
+  /**
+   * Tuned `chamfer`: the longest leg that is at most this share of both edges at the corner wins, so a
+   * short edge (a 10.5 lock body or copy sheet) takes the 3 leg and keeps a clear straight run.
+   */
+  chamferFit: 0.4,
+  /** `tight`: container radii (outer, inner and the signature corner radius) × this. The tuned chamfer uses it too. */
   tight: 0.5,
   /** `leaf`: the container's bottom-left corner radius, × radii.outer. */
   leaf: 1.5,

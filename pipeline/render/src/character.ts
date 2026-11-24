@@ -21,10 +21,10 @@ export const characterIds = [...comparisonConcepts, 'file', 'mail', 'user', 'dow
 export const characterNotes: Readonly<Record<CharacterVariant, string>> = {
   control: 'corner-tr (the pre-character baseline): sharp mitred top-right on containers; open forms square the top-right terminal or mitre that joint.',
   gaps: 'corner-tr + one breathing gap where strokes meet or cross (hybrid-tr), never on a container.',
-  chamfer: 'The signature corner is a 45° chamfer (legs = r.outer: 3 UI, 4.8 Display); open forms cut the top-right terminal at 45°.',
+  chamfer: 'Locked house style (tuned after golden round 6): container radii × 0.5 and a pixel-snapped 45° top-right chamfer (legs 4.5 / 3 / 1.5 UI, the longest that fits); open forms keep the squared top-right terminal.',
   tight: 'Container radii halved (outer 3 → 1.5, inner 2 → 1 UI; 4.8 → 2.4, 3.2 → 1.6 Display); top-right stays sharp.',
   leaf: 'corner-tr + the container’s bottom-left corner on r.outer × 1.5 (4.5 UI, 7.2 Display); a diagonal axis.',
-  'chamfer-leaf': 'Locked house style: the chamfered top-right signature corner plus the leaf bottom-left corner; open forms cut the top-right terminal at 45°.',
+  'chamfer-leaf': 'Golden round 6 style: the chamfered top-right signature corner plus the leaf bottom-left corner; open forms cut the top-right terminal at 45°.',
 };
 
 /** Sizes per cell: UI outline at 16 and 24, Display outline at 48. */

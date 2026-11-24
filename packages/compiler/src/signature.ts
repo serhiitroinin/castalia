@@ -1,5 +1,5 @@
-import { character, type GridTokens, type SignatureCorner, type SignatureVariant } from '@castalia/rulebook';
-import { geometry as G, type Element, type GapSite, type ResolvedIcon, type ShapeElement, type Vec } from '@castalia/dsl';
+import { character, ui, type GridTokens, type SignatureCorner, type SignatureVariant } from '@castalia/rulebook';
+import { elementGeometry, geometry as G, type Element, type GapSite, type ResolvedIcon, type ShapeElement, type Vec } from '@castalia/dsl';
 import { hasContainer, markOpenForm, type MarkOptions } from './open.js';
 import type { ChosenGap, PassContext, SignatureMark, SignaturePass, WorkElement } from './types.js';
 
@@ -91,11 +91,43 @@ const markTopRight = (els: WorkElement[], ctx: PassContext, opts: MarkOptions = 
 // ---------------------------------------------------------------------------
 
 /**
- * chamfer: the signature vertex becomes two sharp vertices `cut` back along its two edges, so the
- * corner reads as a 45° cut (on a right angle) instead of a point. The cut is clamped to half of
- * either edge. A feature or opening at the corner still wins: nothing is cut.
+ * The chamfer leg for a signature vertex: the first of `legs` (longest first) that is at most
+ * `fit` × the shorter of the two edges meeting there, or null when none fits (the corner then
+ * stays a sharp mitred point rather than taking a sub-pixel dent).
  */
-export function chamferContainer(shape: ShapeElement, radius: number, cut: number): ShapeElement {
+export function chamferLeg(
+  edges: readonly [number, number],
+  legs: readonly number[],
+  fit: number,
+  clear: (leg: number) => boolean = () => true,
+): number | null {
+  const room = Math.min(...edges) * fit;
+  return legs.find((l) => l <= room + 1e-9 && clear(l)) ?? null;
+}
+
+export interface ChamferOptions {
+  /** Ladder only: a leg fits when it is at most this share of both edges (default character.chamferFit). */
+  readonly fit?: number;
+  /**
+   * Ladder only: false when the stretch of edge from the corner `from` toward `to` (the part a leg
+   * removes) is touched by another stroke, so that leg would leave the stroke poking past the cut.
+   */
+  readonly clear?: (from: Vec, to: Vec) => boolean;
+}
+
+/**
+ * chamfer: the signature vertex becomes two sharp vertices `cut` back along its two edges, so the
+ * corner reads as a 45° cut (on a right angle) instead of a point. `cut` is one leg, or a ladder of
+ * legs (longest first) from which `chamferLeg` picks the first that fits both edges; when none fits
+ * the corner stays sharp (mitred, as corner-tr). A single `cut` is clamped to half of either edge. A
+ * feature or opening at the corner still wins: nothing is cut.
+ */
+export function chamferContainer(
+  shape: ShapeElement,
+  radius: number,
+  cut: number | readonly number[],
+  opts: ChamferOptions = {},
+): ShapeElement {
   const target = signatureVertex(shape, 'tr');
   const base = sharpenContainer(shape, radius, 'tr');
   if (target === null) return base;
@@ -106,10 +138,14 @@ export function chamferContainer(shape: ShapeElement, radius: number, cut: numbe
   const at: Vec = [v.x, v.y];
   const prev = P((target - 1 + n) % n);
   const next = P((target + 1) % n);
-  const c = Math.min(cut, G.dist(prev, at) / 2, G.dist(next, at) / 2);
-  const toward = (q: Vec): Vec => G.add(at, G.mul(G.norm(G.sub(q, at)), c));
-  const [ax, ay] = toward(prev);
-  const [bx, by] = toward(next);
+  const edges = [G.dist(prev, at), G.dist(next, at)] as const;
+  const toward = (q: Vec, c: number): Vec => G.add(at, G.mul(G.norm(G.sub(q, at)), c));
+  const clear = (l: number): boolean => !opts.clear || (opts.clear(at, toward(prev, l)) && opts.clear(at, toward(next, l)));
+  const leg = typeof cut === 'number' ? cut : chamferLeg(edges, cut, opts.fit ?? character.chamferFit, clear);
+  if (leg === null) return base;
+  const c = Math.min(leg, edges[0] / 2, edges[1] / 2);
+  const [ax, ay] = toward(prev, c);
+  const [bx, by] = toward(next, c);
   const vertices = [...vs.slice(0, target), { x: ax, y: ay, r: 0 }, { x: bx, y: by, r: 0 }, ...vs.slice(target + 1)];
   return {
     ...base,
@@ -118,6 +154,59 @@ export function chamferContainer(shape: ShapeElement, radius: number, cut: numbe
     miter: [target, target + 1],
   };
 }
+
+/**
+ * Tight container radii for the tuned chamfer: kept (feature) vertices on `radii.outer` or
+ * `radii.inner` move to that radius × character.tight. The other corners take the signature corner
+ * radius the caller passes (already tight), and detail radii stay as authored.
+ */
+export function tightenKept(shape: ShapeElement, grid: GridTokens): ShapeElement {
+  const k = character.tight;
+  const near = (a: number, b: number): boolean => Math.abs(a - b) < 1e-6;
+  const tighten = (r: number): number => (near(r, grid.radii.outer) || near(r, grid.radii.inner) ? r * k : r);
+  return { ...shape, vertices: shape.vertices.map((v, i) => (shape.keep.includes(i) ? { ...v, r: tighten(v.r) } : v)) };
+}
+
+/**
+ * A `clear` test for the chamfer ladder: the edge stretch a leg removes (from the corner to one
+ * stroke short of the new vertex, so a stroke may still meet the cut's end) keeps a full stroke of
+ * clearance from every other element's centreline (an envelope flap, a card stripe).
+ */
+export function clearOf(others: readonly G.Subpath[], stroke: number): (from: Vec, to: Vec) => boolean {
+  return (from, to) => {
+    const len = G.dist(from, to) - stroke;
+    if (len <= 0 || !others.length) return true;
+    const u = G.norm(G.sub(to, from));
+    const n = Math.max(2, Math.ceil(len / 0.25));
+    for (let i = 0; i <= n; i++) {
+      const q = G.add(from, G.mul(u, (i / n) * len));
+      if (others.some((sp) => G.nearestOnSubpath(sp, q).distance < stroke - 1e-6)) return false;
+    }
+    return true;
+  };
+}
+
+/**
+ * The house chamfer (tuned after golden round 6): container radii × character.tight, then the
+ * top-right signature corner cut at 45° with a leg from `character.chamferLegs` × radii.outer, the
+ * longest that fits (4.5 / 3 / 1.5 at UI: 3 / 2 / 1 whole pixels at 16px) and does not cut under
+ * another stroke; when none fits, the corner stays a sharp mitred point.
+ */
+export function tunedChamferContainer(shape: ShapeElement, grid: GridTokens, others: readonly G.Subpath[] = []): ShapeElement {
+  // Legs scale with the radii (×1.6 at Display) but edges with the grid (×2): judge the fit on UI
+  // proportions so both sizes pick the same step of the ladder.
+  const fit = (character.chamferFit * grid.radii.outer) / (ui.radii.outer * grid.scale);
+  return chamferContainer(
+    tightenKept(shape, grid),
+    grid.signature.cornerRadius * character.tight,
+    character.chamferLegs.map((f) => grid.radii.outer * f),
+    { fit, clear: clearOf(others, grid.stroke) },
+  );
+}
+
+/** Centrelines of every element of the icon except `self` (badges have none yet at spec time). */
+const otherGeometry = (icon: ResolvedIcon, self: Element): G.Subpath[] =>
+  icon.parts.flatMap((p) => p.elements.filter((e) => e !== self).flatMap((e) => elementGeometry(e, icon.grid)));
 
 /**
  * leaf: corner-tr plus the container's bottom-left corner (the vertex furthest toward the
@@ -139,7 +228,7 @@ function leafCorner(shape: ShapeElement, leafRadius: number): ShapeElement {
 }
 
 /**
- * chamfer + leaf (the locked house character): the top-right signature corner chamfered at 45°,
+ * chamfer + leaf (the house character judged in golden round 6): the top-right signature corner chamfered at 45°,
  * then the bottom-left corner on the leaf radius, picked after the chamfer's vertex insert.
  */
 export function chamferLeafContainer(shape: ShapeElement, radius: number, cut: number, leafRadius: number): ShapeElement {
@@ -288,15 +377,17 @@ export const signaturePasses: Record<SignatureVariant, SignaturePass> = {
   'chamfer-tr': {
     name: 'chamfer-tr',
     description:
-      'Character "chamfer": the container signature corner is a 45° chamfer (legs = radii.outer) instead of a point. ' +
-      'Open forms: the top-right terminal is cut at 45°; joints stay mitred.',
-    spec: containerSpec((el, ctx) => chamferContainer(el, ctx.grid.signature.cornerRadius, ctx.grid.radii.outer * character.chamfer)),
-    mark: (els, ctx) => markTopRight(els, ctx, { slant: true }),
+      'Locked house character "chamfer" (tuned after golden round 6): container radii × 0.5 (tight), and the container ' +
+      'top-right signature corner is a pixel-snapped 45° chamfer (legs 4.5 / 3 / 1.5 at UI, the longest that fits both ' +
+      'edges). Open forms: the top-right terminal is squared, or the joint mitred (as corner-tr); no slant.',
+    spec: containerSpec((el, ctx) => tunedChamferContainer(el, ctx.grid, otherGeometry(ctx.icon, el))),
+    mark: markTopRight,
   },
   'chamfer-leaf-tr': {
     name: 'chamfer-leaf-tr',
     description:
-      'Locked character "chamfer + leaf": the container top-right signature corner is a 45° chamfer (legs = radii.outer) ' +
+      'Character "chamfer + leaf" (golden round 6; replaced by the tuned chamfer-tr): the container top-right ' +
+      'signature corner is a 45° chamfer (legs = radii.outer) ' +
       'and the bottom-left corner sits on radii.outer × 1.5 (a feature, opening or mitred vertex there is left alone). ' +
       'Open forms: the top-right terminal is cut at 45°; joints stay mitred.',
     spec: containerSpec((el, ctx) =>

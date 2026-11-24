@@ -5,6 +5,7 @@ import * as samples from '../../../icons/index.ts';
 import {
   chamferContainer,
   chamferLeafContainer,
+  chamferLeg,
   compileIcon,
   compileTarget,
   cornerOccupant,
@@ -15,6 +16,7 @@ import {
   signatureVertex,
   targetsFor,
   tightGrid,
+  tunedChamferContainer,
 } from './index.js';
 
 const icons = Object.values(samples);
@@ -155,14 +157,14 @@ describe('signature passes', () => {
 });
 
 describe('defaults', () => {
-  it('compiles with the locked chamfer-leaf-tr signature unless told otherwise', () => {
-    expect(compileIcon(samples.mail).signature).toBe('chamfer-leaf-tr');
-    expect(compileTarget(samples.mail, 'ui').svg).toBe(compileTarget(samples.mail, 'ui', 'chamfer-leaf-tr').svg);
+  it('compiles with the locked chamfer-tr signature unless told otherwise', () => {
+    expect(compileIcon(samples.mail).signature).toBe('chamfer-tr');
+    expect(compileTarget(samples.mail, 'ui').svg).toBe(compileTarget(samples.mail, 'ui', 'chamfer-tr').svg);
   });
 });
 
 describe('emit', () => {
-  it('writes canonical chamfer-leaf-tr svg per target plus motion json for animated icons', () => {
+  it('writes canonical chamfer-tr svg per target plus motion json for animated icons', () => {
     const files = emitIcon(samples.bell).map((f) => f.path).sort();
     expect(files).toEqual([
       'display/bell.svg',
@@ -171,7 +173,7 @@ describe('emit', () => {
       'ui-solid/bell.svg',
       'ui/bell.svg',
     ]);
-    expect(emitIcon(samples.bell).find((f) => f.path === 'ui/bell.svg')!.compiled!.signature).toBe('chamfer-leaf-tr');
+    expect(emitIcon(samples.bell).find((f) => f.path === 'ui/bell.svg')!.compiled!.signature).toBe('chamfer-tr');
     const motion = JSON.parse(emitIcon(samples.trash).find((f) => f.path === 'motion/trash.motion.json')!.contents);
     const [ox, oy] = motion.parts.lid.origin as [number, number];
     expect(ox).toBeGreaterThanOrEqual(2);
@@ -297,14 +299,15 @@ describe('character bake-off targets', () => {
     return el;
   };
 
-  it('the locked default is chamfer + leaf; control stays corner-tr', () => {
+  it('the locked default is the tuned chamfer; control stays corner-tr', () => {
     expect(characterSignatures.control).toBe('corner-tr');
+    expect(characterSignatures.chamfer).toBe('chamfer-tr');
     expect(characterSignatures['chamfer-leaf']).toBe('chamfer-leaf-tr');
+    expect(signatureVariants).toContain('chamfer-tr');
     expect(signatureVariants).toContain('chamfer-leaf-tr');
-    expect(signatureVariants).not.toContain('chamfer-tr');
     for (const def of icons) {
       for (const target of targetsFor(def)) {
-        expect(compileTarget(def, target).svg).toBe(compileTarget(def, target, 'chamfer-leaf-tr').svg);
+        expect(compileTarget(def, target).svg).toBe(compileTarget(def, target, 'chamfer-tr').svg);
       }
     }
   });
@@ -328,13 +331,13 @@ describe('character bake-off targets', () => {
     // A feature at the top-right (file's dog-ear) wins over the chamfer; the leaf still applies.
     const c = compileTarget(samples.file, 'ui', 'chamfer-leaf-tr');
     expect(c.svg).toBe(compileTarget(samples.file, 'ui', 'leaf-tr').svg);
-    // Open forms: the same slanted terminal as chamfer-tr.
-    expect(compileTarget(samples.check, 'ui', 'chamfer-leaf-tr').svg).toBe(compileTarget(samples.check, 'ui', 'chamfer-tr').svg);
+    // Open forms: a slanted terminal (a clip-path cut), unlike the tuned chamfer-tr.
+    expect(compileTarget(samples.check, 'ui', 'chamfer-leaf-tr').svg).toContain('clip-path=');
   });
 
   it('the slanted terminal follows stroke-width: a clipped square-cap stroke, no filled stub', () => {
     for (const target of ['ui', 'display'] as const) {
-      const c = compileTarget(samples.check, target);
+      const c = compileTarget(samples.check, target, 'chamfer-leaf-tr');
       expect(c.mark?.kind).toBe('terminal');
       const id = `castalia-check${target === 'display' ? '-display' : ''}-cut`;
       expect(c.svg).not.toContain('fill="currentColor"');
@@ -369,17 +372,17 @@ describe('character bake-off targets', () => {
     const roof = container(polygon([[4, 20], [12, 4], [20, 20]]), { keep: [1] });
     expect(cornerOccupant(roof, 'tr')!.kind).toBe('feature');
     expect(chamferContainer(roof, 3, 3).vertices).toHaveLength(3);
-    // file: the dog-ear holds the top-right; chamfer output = corner-tr output
-    expect(compileTarget(samples.file, 'ui', 'chamfer-tr').svg).toBe(compileTarget(samples.file, 'ui', 'corner-tr').svg);
+    // file: the dog-ear holds the top-right; chamfer output = tight-tr output (tight radii, nothing cut)
+    expect(compileTarget(samples.file, 'ui', 'chamfer-tr').svg).toBe(compileTarget(samples.file, 'ui', 'tight-tr').svg);
     const flag = container(polygon([[4, 4], [20, 4], [20, 20], [4, 20]]), { keep: [3] });
     const out = chamferContainer(flag, 3, 3);
     expect(out.keep).toEqual([4]);
     expect(out.vertices[4]).toMatchObject({ x: 4, y: 20 });
   });
 
-  it('chamfer scales its cut with Display radii and draws in the svg', () => {
-    const uiShape = shapeOf(compileIcon(box, { signature: 'chamfer-tr' }));
-    const dShape = shapeOf(compileIcon(box, { size: 'display', signature: 'chamfer-tr' }));
+  it('chamfer + leaf scales its cut with Display radii and draws in the svg', () => {
+    const uiShape = shapeOf(compileIcon(box, { signature: 'chamfer-leaf-tr' }));
+    const dShape = shapeOf(compileIcon(box, { size: 'display', signature: 'chamfer-leaf-tr' }));
     expect(uiShape.vertices.filter((v) => v.r === 0)).toHaveLength(2);
     const leg = (s: typeof uiShape) => {
       const [a, b] = s.vertices.filter((v) => v.r === 0);
@@ -387,12 +390,12 @@ describe('character bake-off targets', () => {
     };
     expect(leg(uiShape)).toBeCloseTo(ui.radii.outer);
     expect(leg(dShape)).toBeCloseTo(grids.display.radii.outer);
-    expect(compileIcon(box, { signature: 'chamfer-tr' }).svg).toContain('stroke-linejoin="miter"');
+    expect(compileIcon(box, { signature: 'chamfer-leaf-tr' }).svg).toContain('stroke-linejoin="miter"');
   });
 
-  it('chamfer cuts an open-form terminal at 45° and trims the stroke under it', () => {
+  it('chamfer + leaf cuts an open-form terminal at 45° and trims the stroke under it', () => {
     const bar = defineIcon({ id: 'bar', tier: 'lean', parts: () => ({ bar: line([4, 12], [20, 12]) }) });
-    const c = compileIcon(bar, { signature: 'chamfer-tr' });
+    const c = compileIcon(bar, { signature: 'chamfer-leaf-tr' });
     expect(c.mark).toMatchObject({ kind: 'terminal', at: [20, 12] });
     const el = c.parts[0]!.elements[0]!;
     expect(el.signature!.kind).toBe('slant');
@@ -423,7 +426,54 @@ describe('character bake-off targets', () => {
     expect(c.svg).not.toContain('fill="currentColor"');
     // Joints stay mitred.
     const chev = defineIcon({ id: 'chev', tier: 'lean', parts: () => ({ mark: polyline([[6, 4], [18, 12], [6, 20]]) }) });
-    expect(compileIcon(chev, { signature: 'chamfer-tr' }).svg).toBe(compileIcon(chev, { signature: 'corner-tr' }).svg);
+    expect(compileIcon(chev, { signature: 'chamfer-leaf-tr' }).svg).toBe(compileIcon(chev, { signature: 'corner-tr' }).svg);
+  });
+
+  it('tuned chamfer: tight container radii, no leaf, the longest pixel-snapped leg that fits', () => {
+    const legOf = (s: { vertices: readonly { x: number; y: number; r: number }[]; miter: readonly number[] }) => {
+      if (s.miter.length !== 2) return null;
+      const [a, b] = s.miter.map((i) => s.vertices[i]!);
+      return Math.abs(b!.x - a!.x);
+    };
+    // 18-square box: 4.5 leg (3 px at 16px); the other corners on outer × tight; no leaf.
+    const c = shapeOf(compileIcon(box, { signature: 'chamfer-tr' }));
+    expect(legOf(c)).toBe(4.5);
+    expect(c.vertices.filter((v) => v.r !== 0).map((v) => v.r)).toEqual([1.5, 1.5, 1.5]);
+    expect(shapeOf(compileIcon(box, { size: 'display', signature: 'chamfer-tr' })).vertices.find((v) => v.r > 0)!.r).toBeCloseTo(
+      grids.display.radii.outer / 2,
+    );
+    // Display picks the same step, scaled with its radii.
+    expect(legOf(shapeOf(compileIcon(box, { size: 'display', signature: 'chamfer-tr' })))).toBeCloseTo(grids.display.radii.outer * 1.5);
+    // Ladder: the edge share decides the step; nothing fits → a sharp mitred corner.
+    const sq = (w: number, h: number) => container(polygon([[4, 4], [4 + w, 4], [4 + w, 4 + h], [4, 4 + h]]));
+    expect(legOf(tunedChamferContainer(sq(16.5, 12), ui))).toBe(4.5);
+    expect(legOf(tunedChamferContainer(sq(10.5, 10.5), ui))).toBe(3);
+    expect(legOf(tunedChamferContainer(sq(12, 3.75), ui))).toBe(1.5);
+    const sharp = tunedChamferContainer(sq(12, 3), ui);
+    expect(sharp.vertices).toHaveLength(4);
+    expect(sharp.miter).toEqual([1]);
+    expect(chamferLeg([16.5, 12], [4.5, 3, 1.5], 0.4)).toBe(4.5);
+    expect(chamferLeg([16.5, 12], [4.5, 3, 1.5], 0.4, (l) => l < 4)).toBe(3);
+    // A stroke meeting the edge inside the cut forces a shorter leg (mail's flap meets the side at 8.25).
+    const envelope = compileIcon(samples.mail).resolved.parts.find((p) => p.name === 'envelope')!.elements[0]!;
+    if (envelope.kind !== 'shape') throw new Error('not a shape');
+    expect(legOf(envelope)).toBe(3);
+    // Kept feature vertices on outer / inner tighten too; detail radii stay.
+    const folder = compileIcon(samples.folder).resolved.parts[0]!.elements[0]!;
+    if (folder.kind !== 'shape') throw new Error('not a shape');
+    expect(folder.vertices.slice(0, 3).map((v) => v.r)).toEqual([1, 1, 1]);
+  });
+
+  it('tuned chamfer: open forms keep the squared terminal of corner-tr, no clip-path anywhere', () => {
+    for (const def of icons) {
+      for (const target of targetsFor(def)) {
+        const c = compileTarget(def, target, 'chamfer-tr');
+        expect(c.svg).not.toContain('clip-path');
+        if (!c.parts.some((p) => p.elements.some((e) => e.source.kind === 'shape' && e.source.container))) {
+          expect(c.svg).toBe(compileTarget(def, target, 'corner-tr').svg);
+        }
+      }
+    }
   });
 
   it('tight halves outer, inner and the signature corner radius; the top-right stays sharp', () => {
