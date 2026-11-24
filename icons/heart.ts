@@ -3,16 +3,16 @@ import { amplitudes, defineIcon, motionCharacters, path } from '@castalia/dsl';
 const { precise, playful } = motionCharacters;
 
 /**
- * Heart: two full lobes (r 4.75) whose centres sit 7 apart, so they cross in a V notch about 1.6
- * deep. That still reads at 16px, where r 5 flattened the top. The outer edges stay on the
- * 3.75/20.25 pixel lines. The lobe centres drop to y 9 and the tip rises to 19.5, so the taper is
- * shorter, the lobes look rounder, and the mark sits on the optical centre. The flanks leave each
- * lobe a little below the straight tangent (drop 0.15 rad) and reach the tip along that tangent, so
- * the lower body stays full instead of narrowing straight off the shoulders, while the tip angle and
- * the 16px pixel fit are unchanged. The tip is the house point: one sharp, mitred tip.
+ * Heart: two full lobes (r 4.5) whose centres sit 7.5 apart, so they cross in a V notch 2 deep:
+ * deep enough to stay a clear cleft at 16px (a 1.6 notch went faint). The outer edges stay on the
+ * 3.75/20.25 pixel lines, so the heart fills the square keyline across; the lobe tops sit on the
+ * 3.75 row (centres at y 8.25) and the tip drops to the 20.25 row, so it also fills the box top to
+ * bottom and reads as big as its peers. The flanks leave each lobe a little below the straight
+ * tangent (drop 0.15 rad) and reach the tip along that tangent, so the lower body stays full
+ * instead of narrowing straight off the shoulders. The tip is the house point: one sharp, mitred tip.
  * Hover: `beat` (precise) or `pop` (playful). The `like` state pairs with the solid heart.
  */
-const V = { r: 4.75, half: 3.5, cy: 9, tip: 19.5, drop: 0.15, hand: 2.5, lead: 4 } as const;
+const V = { r: 4.5, half: 3.75, cy: 8.25, tip: 20.25, drop: 0.15, hand: 2.5, lead: 4 } as const;
 
 export default defineIcon({
   id: 'heart',

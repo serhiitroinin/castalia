@@ -3,16 +3,17 @@ import { circle, defineIcon, motionCharacters, part, polygon } from '@castalia/d
 const { precise, playful } = motionCharacters;
 
 /**
- * Settings gear: six wide trapezoid teeth around a small hub (rule 4: outer 9.25, root 6.5,
- * hub 2.5). The tooth tips span ±14°, so each tip is a flat land between two small detail
- * fillets and the wheel reads as machined, not as a six-petal flower; the roots (±16°) keep the
- * flanks near parallel and the valleys wide (28°), so teeth never merge at 16px on light or dark. The 2.5 hub
- * keeps the ring between hub and roots wide enough to stay open at 16px. Every corner is
+ * Settings gear: six wide square teeth around a small hub (rule 4: outer 9.25, root 6.5,
+ * hub 2.5). The tooth tips span ±13° and the roots ±18°, so a tooth is about 4.1 wide at both
+ * ends: the flanks run parallel, each tooth is a square block with small detail fillets on the tip,
+ * and the wheel reads as machined, not as a six-petal flower (tips wider than roots flared like
+ * petals at 48px). The valleys stay 24° wide at the root, so teeth never merge at 16px on light or
+ * dark. The 2.5 hub keeps the ring between hub and roots wide enough to stay open at 16px. Every corner is
  * softened on purpose, so the gear carries no signature (rulebook, fully rounded forms). Teeth
  * sit at 0° and ±60° (exact 60° steps), so the side teeth fall on whole pixel columns and the top
  * and bottom are flats. Solid: filled wheel with the hub cut out.
  */
-const V = { tip: 14, root: 16, hub: 2.5 } as const;
+const V = { tip: 13, root: 18, hub: 2.5 } as const;
 
 export default defineIcon({
   id: 'gear',

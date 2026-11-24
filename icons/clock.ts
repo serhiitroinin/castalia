@@ -7,10 +7,11 @@ import { circle, defineIcon, line, part, polygon } from '@castalia/dsl';
  * rim, its squared top ending on the 6.0 pixel edge with clear air to the rim; that long, square-
  * topped hand is the icon's signature (the face has no terminal). The hour hand lies on the 12.75
  * row, so both hands render as crisp single pixel strokes at 16px and meet in a clean L. The hour
- * hand is short (4), so its round end keeps two clear pixels to the rim at 16px.
+ * hand is short (3, about half the minute hand), so the time reads at a glance and its round end
+ * keeps three clear pixels to the rim at 16px.
  * Loops while loading.
  */
-const V = { R: 9.125, top: 6.875, hour: 4 } as const;
+const V = { R: 9.125, top: 6.875, hour: 3 } as const;
 
 export default defineIcon({
   id: 'clock',

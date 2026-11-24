@@ -6,10 +6,11 @@ import { circle, defineIcon, dot, part, path } from '@castalia/dsl';
  * is symmetric about the canvas centre, so it sits optically centred. Short handles (dx 3.5) keep
  * the corners pointed and the lids on the pixel grid. No wing: at 16px it read as a stray spur, so
  * the outer corner itself is the house corner (signature pinned there, mitred), the same as
- * `eye-off`. The pupil is a solid dot (a ring crowds the lids at 16px) at the centre, r 3: exactly
- * four pixels square at 16px. Solid: the same dot inside a one-pixel ring cut on the grid (hole r 4.5).
+ * `eye-off`. The pupil is a solid dot (a ring crowds the lids at 16px) at the centre, r 2.625 (3.5 px
+ * at 16px), small enough to leave a clear white ring inside the lids. Solid: the same dot inside a
+ * one-pixel ring cut out of the filled almond (hole r 4.125).
  */
-export const almond = { l: 3.75, rgt: 20.25, cy: 12, k: 7, dx: 3.5, pupil: 3, px: 12 } as const;
+export const almond = { l: 3.75, rgt: 20.25, cy: 12, k: 7, dx: 3.5, pupil: 2.625, px: 12 } as const;
 
 /** Eye: pointed almond from two mirrored cubics, mitred outer corner, solid pupil. State: the lid blinks (pairs with `eye-off`). */
 export default defineIcon({

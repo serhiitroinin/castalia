@@ -22,7 +22,7 @@ export function valley(a: Lobe, b: Lobe): [number, number] {
   return p1[1] < p2[1] ? p1 : p2;
 }
 
-const V = { lx: 8.25, lr: 4.5, tx: 12, ty: 9, tr: 5.25, rx: 15.75, rr: 4.5, base: 18.75 } as const;
+const V = { lx: 7.5, lr: 3.75, tx: 12.75, ty: 10.5, tr: 5.25, rx: 16.5, rr: 3.75, base: 17.25 } as const;
 export const lobes = {
   left: { cx: V.lx, cy: V.base - V.lr, r: V.lr },
   top: { cx: V.tx, cy: V.ty, r: V.tr },
@@ -55,11 +55,11 @@ export function cloudPath(s: (n: number) => number, from: number = lobes.left.cx
 }
 
 /**
- * Cloud: three round lobes on a flat, pixel-aligned base (18.75) that fill the live area (top 3.75,
- * sides 3.75/20.25, all on pixel centres). The dome (r 5.25) sits on the centre between two equal
- * side lobes (r 4.5) pushed out to the edges, so each shoulder turns into the dome with a notch at
- * 16px. The full side lobes round off the bottom corners and shorten the flat base, which keeps
- * the ink centred even though the base sits on 18.75.
+ * Cloud: a classic asymmetric cloud about 4:3 (16.5 wide, 12 tall) on a flat, pixel-aligned base
+ * (17.25), spread to the full live width (sides 3.75/20.25). Two equal side lobes (r 3.75) sit on
+ * the base at the edges, their tops on the 11.25 pixel row, and a larger dome (r 5.25, top on the
+ * 5.25 row) rises right of centre, so the silhouette has two distinct shoulders and a long flat
+ * base instead of one tall mound. Base 17.25 rather than 18.75 keeps the ink on the optical centre.
  * A closed curve has no terminal or joint, so the cloud carries no signature (rulebook, circles
  * and fully rounded forms).
  */
@@ -73,7 +73,7 @@ export default defineIcon({
     cloud: path(cloudPath(s), {
       fill: true,
       signature: 'none',
-      gap: { at: p(18.91, 10.63), mode: 'break' },
+      gap: { at: p(19.15, 10.85), mode: 'break' },
     }),
   }),
   motion: { recipes: [pop(['cloud'], 'state', 'sync')] },

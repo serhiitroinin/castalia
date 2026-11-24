@@ -6,12 +6,14 @@ import { drawOn } from './_motion.ts';
  * 11.25 column: a dot (r 1.5) over a stem with a short flag to the left at its top. The flag makes
  * the mark an i, not an l or an exclamation mark, at 16px, and turns the stem's top into a
  * right-angle joint: the compiler mitres it, so the i carries the house's one sharp top-right
- * corner. The dot is centred on the 7.5 pixel edge, so at 16px it fills two whole rows; the flag
- * sits exactly the 1.5 ink gap below it (centreline 11.375, top ink edge on the 10.5 pixel edge),
- * so the two never fuse, and the stem stays short (to 16.875) so the dot reads large. Solid:
+ * corner. The whole i sits 1.5 (one pixel at 16px) lower than it used to, so the dot no longer
+ * crowds the rim and the mark balances on the circle's optical centre: the dot is centred on the
+ * 9.0 pixel edge (r 1.5), so at 16px it fills two whole rows; the flag sits exactly the 1.5 ink gap
+ * below it (centreline 12.875, top ink edge on the 12.0 pixel edge), so the two never fuse, and the
+ * stem stays short (to 17.625, two clear pixels above the rim) so the dot reads large. Solid:
  * filled disc with the same i cut out (no signature). Reveal draws the body.
  */
-const V = { R: 9.125, dy: 7.5, dr: 1.5, top: 11.375, bottom: 16.875, flag: 1.5 } as const;
+const V = { R: 9.125, dy: 9, dr: 1.5, top: 12.875, bottom: 17.625, flag: 1.5 } as const;
 
 export default defineIcon({
   id: 'info',

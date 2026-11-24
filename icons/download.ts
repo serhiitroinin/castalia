@@ -4,9 +4,9 @@ import { amplitudes, container, defineIcon, line, part, polyline } from '@castal
  * Download: an arrow coming down onto a low tray. The tray is a container on the full 3.75..20.25
  * width with short inward lips (1.5) and shallow walls (4.5), so it reads as a tray, not a bucket or
  * an inbox; its top-right stays a sharp mitred corner (the lip is too short for a chamfer). The
- * arrow's tip stops a stroke above the lip row, well inside the opening, so head and tray never
- * merge at 16px. Arrow and tray sit 0.75 above centre to offset the tray's heavy base. The stem
- * sits on the 11.25 pixel column (rule 3). Hover nudges the arrow down.
+ * tray sits on the bottom keyline (15.75..20.25), so the lip row is 3 below the arrow's tip: one
+ * clear pixel row at 16px between the head and the lips' round ends, and the ink box is centred.
+ * The stem sits on the 11.25 pixel column (rule 3). Hover nudges the arrow down.
  */
 export default defineIcon({
   id: 'download',
@@ -25,12 +25,12 @@ export default defineIcon({
       tray: part(
         container(
           polyline([
-            p(5.25, 14.25),
-            [...p(3.75, 14.25), r.inner],
-            [...p(3.75, 18.75), r.inner],
-            [...p(20.25, 18.75), r.inner],
-            [...p(20.25, 14.25), r.inner],
-            p(18.75, 14.25),
+            p(5.25, 15.75),
+            [...p(3.75, 15.75), r.inner],
+            [...p(3.75, 20.25), r.inner],
+            [...p(20.25, 20.25), r.inner],
+            [...p(20.25, 15.75), r.inner],
+            p(18.75, 15.75),
           ]),
         ),
       ),

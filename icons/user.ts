@@ -3,15 +3,16 @@ import { pop } from './_motion.ts';
 
 /**
  * Person: head and shoulders. The sides rise straight for 0.75 from the base, then turn through two
- * tight shoulder arcs (r 3) into one flat crown arc. The ends stand on a short straight foot instead
- * of tapering out of an arc, and the squared right terminal sits on a crisp vertical. A longer foot
- * turns into lucide's user (a v-2 plus a quarter arc). The sides sit on
- * pixel columns 5.25 / 18.75 and the base on row 20.25, so the bust is no wider than the head can
- * carry. Head r 4.125 (centre 7.875: top on the 3.75 row) is big enough to read as a head, not a
- * pin, with an open counter at 16px. The crown sits on the 15.75 row, 1.25 lower than before, so
- * the neck gap is a clear 2.0 of ink and never closes at 16px. Solid: both filled.
+ * small shoulder arcs (r 2.25) into one crown arc (r about 15), so the slopes blend into a single
+ * dome instead of a flat bar on two knuckles. The ends stand on a short straight foot instead of
+ * tapering out of an arc, and the squared right terminal sits on a crisp vertical. A longer foot
+ * turns into lucide's user (a v-2 plus a quarter arc). The sides sit on pixel columns 3.75 / 20.25
+ * (the head's width plus about two units each side) and the base on row 20.25, so the bust fills the
+ * box at 16px. Head r 4.125 (centre 7.875: top on the 3.75 row) is big enough to read as a head, not
+ * a pin, with an open counter at 16px. The crown sits on the 15.75 row, so the neck gap is a clear
+ * 2.0 of ink and never closes at 16px. Solid: both filled.
  */
-const V = { x0: 5.25, base: 20.25, stub: 0.75, crown: 15.75, rs: 3, hy: 7.875, hr: 4.125 } as const;
+const V = { x0: 3.75, base: 20.25, stub: 0.75, crown: 15.75, rs: 2.25, hy: 7.875, hr: 4.125 } as const;
 
 export default defineIcon({
   id: 'user',
@@ -40,7 +41,7 @@ export default defineIcon({
       (solid ? 'Z' : '');
     return {
       head: circle(p(12, V.hy), s(V.hr), { fill: true }),
-      body: path(body, { fill: true, gap: { at: p(17.875, 17.375), mode: 'break' } }),
+      body: path(body, { fill: true, gap: { at: p(24 - x0 - rs + rs * Math.SQRT1_2, sb - rs * Math.SQRT1_2), mode: 'break' } }),
     };
   },
   motion: { recipes: [pop(['head', 'body'], 'state', 'select', 40)] },

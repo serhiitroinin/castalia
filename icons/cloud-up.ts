@@ -2,11 +2,12 @@ import { defineIcon, line, part, path, polyline } from '@castalia/dsl';
 import { cloudPath } from './cloud.ts';
 
 /**
- * Cloud upload: the round-lobed `cloud` with its base opened wide (±3.75, onto the left lobe's arc)
+ * Cloud upload: the wide, flat `cloud` with its base opened (±3.75, onto the left lobe's arc)
  * around an arrow rising through it (stem on 11.25, rule 3), so the shaft passes the base with more
- * than a pixel of air either side at 16px and stops 1.5 below it. The compact head (apex 11.25,
- * arms 2.25) leaves a clear band under the dome and clear of the side lobes. The cloud is a smooth curve and never carries the signature; the
- * arrow's apex does, mitred, as on `arrow-right`. Loops while syncing.
+ * than a pixel of air either side at 16px and runs 3 below it. The compact head (apex 11.25, on a
+ * pixel row, arms 2.25) sits under the dome, clear of both shoulders; the wide cloud keeps the
+ * arrow from dominating. The cloud is a smooth curve and never carries the signature; the arrow's
+ * apex does, mitred, as on `arrow-right`. Loops while syncing.
  */
 export default defineIcon({
   id: 'cloud-up',

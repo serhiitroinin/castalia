@@ -3,15 +3,17 @@ import { amplitudes, defineIcon, dot, line, motionCharacters, part, path } from 
 const { precise, playful } = motionCharacters;
 
 /**
- * Notification bell: a hand bell with straight sides (pixel columns 6.75/17.25) that kink into a
- * short flare (2.25 a side, so the rim stays close to the dome width) on the 15.75 row, and a round
- * clapper (r 1.6875) whose top sits on the 18 pixel boundary: a solid 2-pixel dot at 16px with a
- * clear pixel row between it and the rim, so rim and clapper never fuse. The house corner sits on the right lip: the rim ends square where
- * the flare lands on it, so that lip is one sharp, mitred corner and the left lip stays round.
+ * Notification bell: a hand bell with straight sides (pixel columns 6.75/17.25) that run down to
+ * 14.25 and kink into a short flare (2.25 a side, so the rim stays close to the dome width) on the
+ * 17.25 row, so the body stands taller than it is wide at the shoulders. The clapper is a disc whose
+ * top sits flush with the rim's top edge, so only its lower half shows: a semicircle hung from the
+ * skirt that reads as part of the bell at 16px instead of a stray dot. The house corner sits on the
+ * right lip: the rim ends square where the flare lands on it, so that lip is one sharp, mitred corner
+ * and the left lip stays round.
  * Body swings from its crown, clapper from the rim.
  * Two hover treatments: `swing` (precise) and `shake` (playful).
  */
-const V = { cy: 9, ar: 5.25, sh: 12.75, rim: 15.75, fl: 2.25, clapper: 19.6875, cr: 1.6875 } as const;
+const V = { cy: 9, ar: 5.25, sh: 14.25, rim: 17.25, fl: 2.25, clapper: 18.8125, cr: 2.4375 } as const;
 
 export default defineIcon({
   id: 'bell',

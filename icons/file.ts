@@ -1,11 +1,12 @@
 import { container, defineIcon, polygon, polyline, roundedRect } from '@castalia/dsl';
 
 /**
- * Blank page with a folded corner. The page is 13.5 × 16.5 (a sheet of paper, as wide as its
- * neighbours) and centred. The fold is 6 units, four pixels at 16px, with a crisp inner corner, so
- * the dog-ear reads as a deliberate fold at 16px on light and dark. No text lines: a single line read
- * as file-minus and two merged into a grey bar at 16px, so the generic outline file stays blank and
- * the fold carries the icon.
+ * Blank page with a folded corner. The page is 13.5 × 16.5 (the portrait keyline) and centred. The fold
+ * is 4.5 units, the same 3-pixel leg as the house chamfer at 16px, so it reads as a crisp solid dog-ear
+ * with no grey knot at its inner corner and a long clear top run (9) instead of a clipped page; the
+ * return lands square on the right wall at 8.25, a pixel row. No text lines: a single line read as
+ * file-minus and two merged into a grey bar at 16px, so the generic outline file stays blank and the
+ * fold carries the icon.
  */
 export default defineIcon({
   id: 'file',
@@ -18,8 +19,8 @@ export default defineIcon({
       polygon(
         [
           [...p(5.25, 3.75), r.inner],
-          p(12.75, 3.75),
-          p(18.75, 9.75),
+          p(14.25, 3.75),
+          p(18.75, 8.25),
           [...p(18.75, 20.25), r.inner],
           [...p(5.25, 20.25), r.inner],
         ],
@@ -37,8 +38,8 @@ export default defineIcon({
           ],
         }
       : {
-          fold: polyline([p(12.75, 3.75), p(12.75, 9.75), p(18.75, 9.75)], {
-            gap: { at: p(18.75, 9.75), mode: 'meet', priority: 1 },
+          fold: polyline([p(14.25, 3.75), p(14.25, 8.25), p(18.75, 8.25)], {
+            gap: { at: p(18.75, 8.25), mode: 'meet', priority: 1 },
           }),
         }),
   }),

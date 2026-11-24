@@ -3,16 +3,19 @@ import { almond } from './eye.ts';
 import { pop } from './_motion.ts';
 
 /**
- * Hidden: the `eye` almond (same lids, corners 3.75 / 20.25, crests 6.75 / 17.25) crossed by a
- * diagonal slash corner to corner on the 16px pixel diagonal, through the almond centre (12, 12).
- * The slash cuts the lids with the rulebook badge gap, so the eye splits into two long arcs, each
- * keeping one pointed corner; the outer corner is the house corner (the compiler mitres it, as in
- * `eye`). The pupil stays: a dot (r 1.5, two pixels square at 16px) at the centre, and the slash
- * breaks around it with the same gap, so it reads as an eye being struck out rather than two
- * brackets. The two lid arcs share one path to stay inside the lean budget. Cuts are built here,
- * not with `badge('off')`. Outline only.
+ * Hidden: the `eye` almond, crossed by a diagonal slash on the 16px pixel diagonal (3.75 → 20.25)
+ * through the almond centre (12, 12). The almond keeps the `eye` lid height (k 7, crests on the
+ * rows 6.75 / 17.25) but is about 9% wider (corners 3 / 21, handles 3.75), so the struck-out eye
+ * reads at full size beside the slash; the mitred right corner still clears the live area. The
+ * slash cuts the lids with exactly the rulebook badge gap (1.5, one pixel at 16px), so the almond
+ * stays one continuous outline broken only where the slash crosses; the outer corner is the house
+ * corner (the compiler mitres it, as in `eye`). The pupil stays: a dot (r 1.5, two pixels square at
+ * 16px) at the centre, and the slash breaks around it with the same minimum gap, so it reads as an
+ * eye being struck out rather than two brackets. A smaller pupil blurs to a grey pixel at 16px, and
+ * a tighter slash break would merge with it. The two lid arcs share one path to stay inside the
+ * lean budget. Cuts are built here, not with `badge('off')`. Outline only.
  */
-const off = { a: 3.75, b: 20.25, pupil: 1.5 } as const;
+const off = { a: 3.75, b: 20.25, pupil: 1.5, k: 7, l: 3, rgt: 21, dx: 3.75 } as const;
 
 export default defineIcon({
   id: 'eye-off',
@@ -21,7 +24,8 @@ export default defineIcon({
   category: 'actions',
   parts: ({ p, s, grid, hw }) => {
     const n = (v: number): number => s(v);
-    const { dx, k, cy, l, rgt } = almond;
+    const { cy } = almond;
+    const { k, l, rgt, dx } = off;
     type V = [number, number];
     type Cubic = [V, V, V, V];
     // The almond as two cubics running clockwise: upper lid left → right, lower lid right → left.
@@ -29,8 +33,7 @@ export default defineIcon({
       [[l, cy], [l + dx, cy - k], [rgt - dx, cy - k], [rgt, cy]],
       [[rgt, cy], [rgt - dx, cy + k], [l + dx, cy + k], [l, cy]],
     ];
-    // The slash: y = x, corner to corner on the 16px pixel diagonal (3.75 → 20.25). It passes
-    // within half a unit of the almond centre (11.625, 11.25).
+    // The slash: y = x on the 16px pixel diagonal (3.75 → 20.25), through the almond centre.
     const cx = (l + rgt) / 2;
     const { a, b } = off;
     // Slash end offset (per axis) so its round cap clears the pupil by the badge gap.

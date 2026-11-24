@@ -1,8 +1,13 @@
 import { defineIcon, line, path } from '@castalia/dsl';
 import { pop } from './_motion.ts';
 
-/** Link: two wide hooks (r 4.5) on a 45° axis with long legs, joined by a bar that runs well inside both. The slots beside the bar are 2.75 wide (was 2.25), so they stay open at 16px, and the leg ends still clear each other by 2.5. */
-const V = { r: 4.5, leg: 4, bar: 2.75, c: 4.5 } as const;
+/**
+ * Link: two wide hooks on a 45° axis with long legs, joined by a bar that runs well inside both.
+ * The hook radius is 3√2, so every leg sits on a 16px pixel-centre diagonal (x + y a multiple of
+ * 1.5, like the bar) and renders as one even pixel staircase; the slots beside the bar are 2.5 of
+ * clear ink. The bar's half-length is 2.25√2, so its ends land on pixel centres too.
+ */
+const V = { r: 3 * Math.SQRT2, leg: 4, bar: 2.25 * Math.SQRT2, c: 4.5 } as const;
 
 export default defineIcon({
   id: 'link',

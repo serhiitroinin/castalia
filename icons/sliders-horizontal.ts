@@ -5,10 +5,12 @@ const knobs = ['knob-top', 'knob-middle', 'knob-bottom'] as const;
 /**
  * Three tracks on pixel rows (5.25 / 11.25 / 17.25), each carrying a solid knob. A filled knob reads as a
  * handle at 16px where a ring's counter closed into a grey speck (and a short tick turned the rows into
- * hatching). Knobs sit on pixel columns and step left / right / centre so no two stack;
- * radius 2.25 makes each a crisp 3×3 px block at 16px that clears the neighbouring tracks by 2 units. The top knob
- * sits left so the top track's long right run carries the squared signature end. Tracks run unbroken
- * under the knobs (one path), so a knob sliding on hover never uncovers a gap.
+ * hatching). Knobs sit on pixel columns and step left / right / centre (6.75 / 14.25 / 11.25), at least
+ * two pixels apart column to column, so no two stack, and the right knob keeps a 3 px stub of track past
+ * it instead of crowding the end. Radius 2.625 makes each knob a round 3.5 px blob at 16px that stands
+ * well off its 1 px track (r 2.25 rendered as a small plus) and still clears the neighbouring tracks by
+ * 2.5 units. The top knob sits left so the top track's long right run carries the squared signature end.
+ * Tracks run unbroken under the knobs (one path), so a knob sliding on hover never uncovers a gap.
  */
 export default defineIcon({
   id: 'sliders-horizontal',
@@ -17,10 +19,10 @@ export default defineIcon({
   category: 'system',
   parts: ({ p, s }) => {
     const n = (v: number): number => s(v);
-    const kr = 2.25;
+    const kr = 2.625;
     const rows: [number, number][] = [
-      [5.25, 8.25],
-      [11.25, 15.75],
+      [5.25, 6.75],
+      [11.25, 14.25],
       [17.25, 11.25],
     ];
     const tracks = rows.map(([y]) => `M${n(3.875)} ${n(y)}H${n(20.125)}`).join('');

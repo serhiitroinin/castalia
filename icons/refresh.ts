@@ -2,15 +2,16 @@ import { arc, defineIcon, line, part, polyline } from '@castalia/dsl';
 
 /**
  * Refresh: a clockwise arc that leaves the circle at 45° and runs on along its tangent into the
- * corner of a large L head (arms 6.75 = 4.5px at 16px, so it reads as an arrowhead, not a notch; the
- * vertical arm on the 20.25 pixel column, the horizontal one on the 9.75 row). The loop is compact and sits low-left
+ * corner of an L head (arms 6 = 4px at 16px: big enough to read as an arrowhead, not a notch, but
+ * no longer heavier than the loop; the vertical arm on the 20.25 pixel column, the horizontal one
+ * on the 9.75 row). The loop is compact and sits low-left
  * (its left and bottom extremes at 4.875 / 20.625), so the tangent run reads as a flick out of the
  * circle rather than a ring with a hook on it, and the head has room to be big. The tail runs on to
  * 6° so it carries its own weight at 16px and the gap stays short; it still stops 4 below the head's
  * corner. At 45° the
  * arms are axis-aligned. Loops while loading.
  */
-const V = { cx: 20.25, cy: 9.75, arm: 6.75, start: 6, left: 4.875, bottom: 20.625 } as const;
+const V = { cx: 20.25, cy: 9.75, arm: 6, start: 6, left: 4.875, bottom: 20.625 } as const;
 
 export default defineIcon({
   id: 'refresh',
