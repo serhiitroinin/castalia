@@ -1,10 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-<defs><clipPath id="castalia-eye-solid-cut"><path d="M22.613 15.281L19.155 1.715L5.589 5.173L9.047 18.739L22.613 15.281Z"/></clipPath></defs>
 <g data-part="eye" data-origin="11.25 11.25">
 <path d="M3.25 11.25C8 3.25 14.5 3.25 19.25 11.25C14.5 19.25 8 19.25 3.25 11.25ZM11.25 7.5A3.75 3.75 0 0 1 11.25 15A3.75 3.75 0 0 1 11.25 7.5Z" fill="currentColor" fill-rule="evenodd" stroke="none"/>
 <path d="M3.25 11.25C8 3.25 14.5 3.25 19.25 11.25C14.5 19.25 8 19.25 3.25 11.25Z"/>
-<path d="M19.844 10.25L19.25 11.25"/>
-<path d="M19.844 10.25L20.884 8.498" stroke-linecap="square" clip-path="url(#castalia-eye-solid-cut)"/>
+<path d="M20.438 9.25L19.25 11.25"/>
+<path d="M20.438 9.25L19.844 10.25" stroke-linecap="square"/>
 <circle cx="11.25" cy="11.25" r="2.25" fill="currentColor" stroke="none"/>
 </g>
 </svg>

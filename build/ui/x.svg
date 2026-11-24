@@ -1,8 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-<defs><clipPath id="castalia-x-cut"><path d="M19.263 10.237L19.263 -3.763L5.263 -3.763L5.263 10.237L19.263 10.237Z"/></clipPath></defs>
 <g data-part="cross" data-origin="11.25 11.25">
 <path d="M3.75 3.75L18.75 18.75"/>
-<path d="M17.406 5.094L3.75 18.75"/>
-<path d="M17.406 5.094L19.263 3.237" stroke-linecap="square" clip-path="url(#castalia-x-cut)"/>
+<path d="M18.75 3.75L3.75 18.75"/>
+<path d="M18.75 3.75L17.513 4.987" stroke-linecap="square"/>
 </g>
 </svg>

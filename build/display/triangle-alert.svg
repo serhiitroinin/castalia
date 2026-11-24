@@ -1,11 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-<defs><clipPath id="castalia-triangle-alert-display-cut"><path d="M31.071 22.321L16.929 8.179L2.787 22.321L16.929 36.463L31.071 22.321Z"/></clipPath></defs>
 <g data-part="triangle" data-origin="24 21.889">
 <path d="M25.375 7.059L42.06 35.081A1.6 1.6 0 0 1 40.685 37.5L7.315 37.5A1.6 1.6 0 0 1 5.94 35.081L22.625 7.059A1.6 1.6 0 0 1 25.375 7.059Z"/>
 </g>
 <g data-part="mark" data-origin="24 24.125">
-<path d="M24 19L24 22.5"/>
-<path d="M24 19L24 15.25" stroke-linecap="square" clip-path="url(#castalia-triangle-alert-display-cut)"/>
+<path d="M24 16.5L24 22.5"/>
+<path d="M24 16.5L24 19" stroke-linecap="square"/>
 <circle cx="24" cy="29.5" r="2.25" fill="currentColor" stroke="none"/>
 </g>
 </svg>

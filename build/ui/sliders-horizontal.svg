@@ -1,8 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-<defs><clipPath id="castalia-sliders-horizontal-cut"><path d="M25.95 10.2L16.05 0.3L6.151 10.2L16.05 20.099L25.95 10.2Z"/></clipPath></defs>
 <g data-part="tracks" data-origin="12 11.25">
-<path d="M3.875 5.25L18.375 5.25M3.875 11.25L20.125 11.25M3.875 17.25L20.125 17.25"/>
-<path d="M18.375 5.25L21 5.25" stroke-linecap="square" clip-path="url(#castalia-sliders-horizontal-cut)"/>
+<path d="M3.875 5.25L20.125 5.25M3.875 11.25L20.125 11.25M3.875 17.25L20.125 17.25"/>
+<path d="M18.375 5.25L20.125 5.25" stroke-linecap="square"/>
 </g>
 <g data-part="knob-top" data-origin="8.25 5.25">
 <circle cx="8.25" cy="5.25" r="3" fill="currentColor" stroke="none"/>

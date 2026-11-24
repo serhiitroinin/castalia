@@ -1,11 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-<defs><clipPath id="castalia-clock-display-cut"><path d="M31.071 19.571L16.929 5.429L2.787 19.571L16.929 33.713L31.071 19.571Z"/></clipPath></defs>
 <g data-part="face" data-origin="24 24">
 <circle cx="24" cy="24" r="18.25"/>
 </g>
 <g data-part="minute" data-origin="24 24">
-<path d="M24 16.25L24 24"/>
-<path d="M24 16.25L24 12.5" stroke-linecap="square" clip-path="url(#castalia-clock-display-cut)"/>
+<path d="M24 13.75L24 24"/>
+<path d="M24 13.75L24 16.25" stroke-linecap="square"/>
 </g>
 <g data-part="hour" data-origin="24 24">
 <path d="M24 24L33 24"/>
