@@ -31,15 +31,18 @@ interface ElementSvg {
 
 /**
  * One standalone SVG per drawn element (labels: `part#index`). Relies on renderSvg's one-element-per-line output;
- * a signature stub line (the only element-level `stroke-linecap`) joins the element before it.
+ * a signature stub line (the only element-level `stroke-linecap`) joins the element before it, and the optional
+ * `<defs>` line after the root is kept in every piece.
  */
 export function elementSvgs(svg: string): ElementSvg[] {
   const lines = svg.trim().split('\n');
-  const root = lines[0] ?? '';
+  // The root plus its one-line <defs> (a slanted terminal's clip path), which every piece needs.
+  const head = lines[1]?.startsWith('<defs>') ? 2 : 1;
+  const root = lines.slice(0, head).join('\n');
   const out: ElementSvg[] = [];
   let part = '';
   let idx = 0;
-  for (const line of lines.slice(1)) {
+  for (const line of lines.slice(head)) {
     const g = /^<g data-part="([^"]+)"/.exec(line);
     if (g) {
       part = g[1] ?? '';

@@ -127,9 +127,15 @@ function parseSvg(svg: string): { attrs: string; body: string } {
  * attributes (stroke, fill, widths, caps) move onto an inner `<g>` so `<use>` inherits them.
  */
 export function toSymbol(svg: string, id: string): string {
-  const { attrs, body } = parseSvg(svg);
+  const { attrs, body: raw } = parseSvg(svg);
   const viewBox = /\sviewBox="([^"]*)"/.exec(attrs)?.[1] ?? '0 0 24 24';
   const presentation = attrs.replace(/\s(xmlns(:\w+)?|width|height|viewBox|class|id|style|color)="[^"]*"/g, '').trim();
+  // Internal ids (a slanted terminal's clip path) are scoped to the symbol, so the same icon can sit
+  // on one page under several targets without duplicate ids.
+  const inner = new Set([...raw.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]!));
+  const body = inner.size
+    ? raw.replace(/(\sid="|url\(#)([^")]+)/g, (m, lead: string, ref: string) => (inner.has(ref) ? `${lead}${id}--${ref}` : m))
+    : raw;
   return `<symbol id="${id}" viewBox="${viewBox}"><g ${presentation}>${body}</g></symbol>`;
 }
 
