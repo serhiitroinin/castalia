@@ -92,3 +92,15 @@ Captured during the planning interview on 2026-11-23. Each line is a settled dec
 - Icons the rulebook draws with no signature mark (round or fully rounded forms: globe, gear, star, cloud, …; detected as "the compiled UI outline has no mark") are still judged on `signature`, but the judges are told to score it as family discipline without a mark: consistent terminals, radii, stroke and proportions. The presence or absence of a sharp feature is neither rewarded nor penalised in those arenas.
 - The relative bar (best reference + 0.5) still applies to them.
 - Round forms must never be given a squared corner to chase the score (round 4 tried this and was reverted).
+
+## Golden loop paused for a character bake-off (2026-11-24, after golden round 5)
+
+- **Why:** after 5 rounds the golden set stood at 7/50 passes, 10 icons plateaued and round 5 added no new passes. Scores rose about 0.2 per round. Almost every failure is on signature and distinctiveness (beat the best reference by 0.5) and on rank 1. Loosening the pass rule only reaches 11–12/50 (scores-only 12, rank ≤ 2 gives 11), so the bar is not the main cause. The set is clean and consistent but reads close to Lucide: one sharp top-right corner is too quiet to give the family its own look, and per-icon edits cannot fix a style-level gap.
+- **Decision:** pause per-icon polishing. Add one or two library-wide **Character** traits on top of `corner-tr`, chosen by the user from a bake-off on the 8 comparison concepts (home, search, bell, chat, folder, calendar, heart, gear) beside the reference libraries. The winner goes into the rulebook, then the golden loop resumes (plateau counters reset, since the style changed).
+- **Candidates (compiler-level, applied uniformly, no per-icon edits):**
+  - `control`: current corner-tr.
+  - `gaps`: corner-tr + breathing gaps where strokes meet (the existing `hybrid-tr`).
+  - `chamfer`: the signature corner becomes a 45° chamfer instead of a sharp point (more visible at 16px); open forms cut their top-right terminal at 45°.
+  - `tight`: container radii halved (outer 3 → 1.5, inner 2 → 1); the sharp top-right corner stays. Squarer, engineered proportions.
+  - `leaf`: corner-tr plus a large bottom-left radius (outer × 1.5), the other two corners on outer. A diagonal axis that echoes the top-right signature.
+- Open questions from round-5 implementers, deferred until after the bake-off: circle ring size (20 keyline vs the 16px-crisp 18.25), near-copy threshold on simple shapes, in-container detail spacing (4.5 forced by grid + gap), lone-stem 11.25 offset in symmetric containers, thin 45° glyphs.
