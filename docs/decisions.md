@@ -147,3 +147,25 @@ Captured during the planning interview on 2026-11-23. Each line is a settled dec
   - Round forms are unchanged.
 - **Legs on the golden containers (UI):** 4.5 on bookmark, chat, calendar, image, credit-card; 3 on folder, mail, copy, lock, lock-open, home (eave); 1.5 on log-out; none (sharp) on download, share, filter; file keeps its dog-ear. See rulebook/golden.md.
 - **Judging:** `styleEpoch.golden` moves to 7, so round 7 is the first round on the tuned style and plateau counters reset. The judge rubric and the implementer brief now describe the tuned chamfer, the tight radii and the squared open-form end.
+
+## v2 style: squircle, per-size drawings (2026-11-24)
+Supersedes the `corner-tr` / chamfer signature and the stroke 1.75 token. Full rules: [design-statement.md](design-statement.md).
+- **Why:** the chamfer read as a gimmick, and ranking each icon against other libraries pulled the set toward generic shapes. Taste references are now Hugeicons (bubbly corners), Iconly (soft forms) and Fluent (small details); they guide the rules, never the drawing.
+- Signature `squircle` (rulebook `signature.selected`): container corners are cubics that reach along each edge (reaches 1.2 / 1.5 / 2 / 3.5 / 4.5 / 5) with handles 0.8 of the way to the vertex, clamped to 45% of an edge. Pointed shapes become soft continuous forms (alert trigon).
+- One physical stroke: 1.5px at 16/20/24 (2.25 / 1.8 / 1.5 units), 2.5 at display (48). Heavy weight = 2× (solid search handle).
+- Each size ships as its own drawing: targets `ui-16`, `ui-20`, `ui`, `ui-solid-16`, `ui-solid-20`, `ui-solid`, `display`. Details carry `min` (16/20/24) and drop below it. 16/20/24 are pixel-snapped (anchors to `k/2 + .25` px, everything else warped between them).
+- Solid: container filled, interior details cut out through an SVG mask (`knock`), parts outside the container stay lines, round holes are even-odd discs. Direction glyphs have no solid.
+- Live area: centrelines stay inside 2..22; ink may reach half a stroke into the padding, plus a quarter pixel of snapping. Round and pointed forms may overshoot slightly.
+- Seed set (12): search, file, folder, calendar, mail, bell, user, gear, heart, pencil, triangle-alert, arrow-right. Calendar is `rich` tier (5 date dots).
+- The 38 other v1 icons and the v1-only tests were deleted (2026-11-24); they get redrawn on v2 rules from scratch.
+- The v1 signature code (chamfer, leaf, corner variants, `legacyGrids`, the bake-off tools, `rulebook/golden.md`) was deleted the same day.
+- Judging: automated checks (lint, pixel metrics) are the gate. LLM judges only check that the metaphor reads; no style ranking against other libraries.
+
+## Climb: blind meaning check replaces arena ranking (2026-11-24)
+Supersedes "Hill-climbing" and "Batches, judging & pass criterion" above. Runbook: [pipeline/climb/ORCHESTRATION.md](../pipeline/climb/ORCHESTRATION.md).
+- **Why:** ranking each icon in an arena against Lucide, Phosphor, Tabler and the rest pulled the set toward generic shapes and graded style, which the rules now own. The one thing a model can judge that lint cannot is whether the picture says what it should.
+- **L1 gate (CLI):** lint in every target; in the 16px drawing no collision and optical centre ≤ 1px; ink 0.55–1.8× the seed-set median at 16px (warn outside 0.75–1.33; lean icons may run light); not a near-copy (≥ 0.92 similarity) of a reference library's drawing of the same concept. Reference libraries are used only here.
+- **Meaning test:** each L1-passing icon is shown alone (16px and 24px drawings at 16/24/48, light and dark) under a shuffled code. Three judges (Opus, Codex, Muse) give up to 3 short names, best first. An icon passes when ≥ 2 of 3 first guesses contain an accepted name: the id, its concepts, every library's name for them, or a hand list (`meaning.json`).
+- One icon per image on purpose: a sheet lets a judge name icons by elimination.
+- No carry-forward, plateau scoring, L2 screening or confirmation rounds: every round re-asks about every icon, and an icon that fails twice the same way goes to the user as a metaphor question.
+- The pre-release human naming test (~80% correct, design statement "Checks") still stands; this is the machine stand-in during development.
