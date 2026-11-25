@@ -6,10 +6,10 @@
   "parts": {
     "lens": {
       "origin": [
-        24.25,
-        24.25
+        24,
+        24
       ],
-      "pathLength": 98.357
+      "pathLength": 112.537
     }
   },
   "recipes": [

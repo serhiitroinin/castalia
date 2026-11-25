@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="envelope" data-origin="24 24">
-<path d="M9.9 10.5L35.7 10.5L40.5 15.3L40.5 35.1A2.4 2.4 0 0 1 38.1 37.5L9.9 37.5A2.4 2.4 0 0 1 7.5 35.1L7.5 12.9A2.4 2.4 0 0 1 9.9 10.5Z" stroke-linejoin="miter"/>
+<path d="M15 10L33 10C41 10 43 12 43 20L43 28C43 36 41 38 33 38L15 38C7 38 5 36 5 28L5 20C5 12 7 10 15 10Z"/>
 </g>
-<g data-part="flap" data-origin="24 21.9">
-<path d="M7.5 15.3L24 28.5L40.5 15.3"/>
+<g data-part="flap" data-origin="24 22.451">
+<path d="M13 19L21.8 25.2A3.8 3.8 0 0 0 26.2 25.2L35 19"/>
 </g>
 </svg>

@@ -1,5 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="folder" data-origin="24 22.5">
-<path d="M9.1 7.5L15.511 7.5A1.6 1.6 0 0 1 16.942 8.384L19.058 12.616A1.6 1.6 0 0 0 20.489 13.5L35.7 13.5L40.5 18.3L40.5 35.1A2.4 2.4 0 0 1 38.1 37.5L9.9 37.5A2.4 2.4 0 0 1 7.5 35.1L7.5 9.1A1.6 1.6 0 0 1 9.1 7.5Z" stroke-linejoin="miter"/>
+<g data-part="folder" data-origin="24 24">
+<path d="M11.3 8L16.6 8C18.52 8 19.325 8.353 20.625 9.766L21.975 11.234C23.275 12.647 24.08 13 26 13L34.27 13C41.254 13 43 14.8 43 22L43 31C43 38.2 41.2 40 34 40L14 40C6.8 40 5 38.2 5 31L5 15C5 9.4 6.26 8 11.3 8Z"/>
+<path d="M5 21L43 21"/>
+<path d="M30 31L36 31"/>
 </g>
 </svg>

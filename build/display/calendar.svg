@@ -1,13 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="page" data-origin="24 25.5">
-<path d="M9.9 10.5L35.7 10.5L40.5 15.3L40.5 38.1A2.4 2.4 0 0 1 38.1 40.5L9.9 40.5A2.4 2.4 0 0 1 7.5 38.1L7.5 12.9A2.4 2.4 0 0 1 9.9 10.5Z" stroke-linejoin="miter"/>
-<path d="M7.5 17L40.5 17"/>
+<path d="M16 9L32 9C40 9 42 11 42 19L42 32C42 40 40 42 32 42L16 42C8 42 6 40 6 32L6 19C6 11 8 9 16 9Z"/>
+<path d="M6 20L42 20"/>
 </g>
-<g data-part="today" data-origin="30 30">
-<circle cx="30" cy="30" r="3" fill="currentColor" stroke="none"/>
+<g data-part="rings" data-origin="24 8.75">
+<path d="M16 5.5L16 12"/>
+<path d="M32 5.5L32 12"/>
 </g>
-<g data-part="rings" data-origin="22.5 8.5">
-<path d="M16.5 5.75L16.5 11.25"/>
-<path d="M28.5 5.75L28.5 11.25"/>
+<g data-part="dates" data-origin="24 31.5">
+<circle cx="16" cy="28.5" r="1.25" fill="currentColor" stroke="none"/>
+<circle cx="24" cy="28.5" r="1.25" fill="currentColor" stroke="none"/>
+<circle cx="32" cy="28.5" r="1.25" fill="currentColor" stroke="none"/>
+<circle cx="16" cy="34.5" r="1.25" fill="currentColor" stroke="none"/>
+<circle cx="24" cy="34.5" r="1.25" fill="currentColor" stroke="none"/>
 </g>
 </svg>

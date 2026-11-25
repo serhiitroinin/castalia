@@ -6,10 +6,10 @@
   "parts": {
     "pencil": {
       "origin": [
-        8.5,
-        39.5
+        24,
+        24
       ],
-      "pathLength": 106.192
+      "pathLength": 112.297
     }
   },
   "recipes": [

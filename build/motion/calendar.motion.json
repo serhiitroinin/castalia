@@ -6,24 +6,24 @@
   "parts": {
     "page": {
       "origin": [
-        12,
-        12.75
+        12.25,
+        13
       ],
-      "pathLength": 75.811
-    },
-    "today": {
-      "origin": [
-        15,
-        15
-      ],
-      "pathLength": 9.425
+      "pathLength": 80.718
     },
     "rings": {
       "origin": [
-        11.25,
-        4.25
+        12.25,
+        4.5
       ],
-      "pathLength": 5.5
+      "pathLength": 7
+    },
+    "dates": {
+      "origin": [
+        12.25,
+        15.75
+      ],
+      "pathLength": 23.562
     }
   },
   "recipes": [

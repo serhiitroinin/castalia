@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="body" data-origin="12 3.75">
-<path d="M4.5 17.25L6.75 14.25L6.75 9A5.25 5.25 0 0 1 17.25 9L17.25 14.25L19.5 17.25"/>
-<path d="M4.5 17.25L17.75 17.25"/>
-<path d="M17.75 17.25L19.5 17.25L20.375 17.25" stroke-linecap="butt"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="body" data-origin="12 3.25">
+<path d="M4.75 17.25C5.75 16.674 6.25 15.714 6.25 14.274L6.25 10.982C6.25 7.475 8.936 4.75 12.25 4.75C15.564 4.75 18.25 7.475 18.25 10.982L18.25 14.274C18.25 15.714 18.75 16.674 19.75 17.25L4.75 17.25Z"/>
+<path d="M12.25 3.25L12.25 4.75"/>
+<path d="M10.75 8.25C10.035 8.78 9.298 9.944 9.25 11.25"/>
 </g>
 <g data-part="clapper" data-origin="12 17.25">
-<circle cx="12" cy="18.813" r="2.438" fill="currentColor" stroke="none"/>
+<path d="M10.25 20.25C10.405 21.143 11.005 21.75 12.25 21.75C13.163 21.75 13.972 21.143 14.25 20.25"/>
 </g>
 </svg>

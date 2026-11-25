@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="pencil" data-origin="4.25 19.75">
-<path d="M4.25 19.75L6.874 12.753A1 1 0 0 1 7.103 12.397L15.789 3.711L20.289 8.211L11.603 16.897A1 1 0 0 1 11.247 17.126L4.25 19.75Z" fill="currentColor"/>
-<path d="M5.889 19.136L4.25 19.75L4.864 18.111" stroke-linecap="butt" stroke-linejoin="miter"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-pencil-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M6.75 13.25L10.75 17.25" stroke="#000"/><path d="M12.25 7.75L16.25 12.25" stroke="#000"/></mask></defs>
+<g data-part="pencil" data-origin="12 12">
+<path d="M6.75 13.25L14.072 5.688C15.177 4.442 17.062 4.442 18.312 5.688C19.558 6.938 19.558 8.957 18.312 10.2L10.75 17.25L5.995 19.218C5.653 19.296 5.291 19.208 5.041 18.959C4.792 18.709 4.704 18.347 4.782 18.005L6.75 13.25Z" fill="currentColor" mask="url(#castalia-pencil-solid-knock)"/>
 </g>
 </svg>

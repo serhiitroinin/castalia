@@ -6,17 +6,17 @@
   "parts": {
     "envelope": {
       "origin": [
-        12,
-        12
+        12.25,
+        12.25
       ],
-      "pathLength": 56.311
+      "pathLength": 59.704
     },
     "flap": {
       "origin": [
-        12,
-        11.25
+        12.25,
+        11.259
       ],
-      "pathLength": 20.402
+      "pathLength": 12.644
     }
   },
   "recipes": [

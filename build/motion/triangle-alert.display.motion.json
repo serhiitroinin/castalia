@@ -7,16 +7,16 @@
     "triangle": {
       "origin": [
         24,
-        21.889
+        22.656
       ],
-      "pathLength": 108.651
+      "pathLength": 117.82
     },
     "mark": {
       "origin": [
         24,
-        23.75
+        23.455
       ],
-      "pathLength": 15.496
+      "pathLength": 16.854
     }
   },
   "recipes": [

@@ -6,10 +6,10 @@
   "parts": {
     "arrow": {
       "origin": [
-        22.625,
-        22.5
+        24.5,
+        24
       ],
-      "pathLength": 72.176
+      "pathLength": 55.456
     }
   },
   "recipes": [

@@ -7,16 +7,16 @@
     "head": {
       "origin": [
         12,
-        7.875
+        7.5
       ],
-      "pathLength": 25.918
+      "pathLength": 26.707
     },
     "body": {
       "origin": [
-        12,
-        18
+        12.25,
+        17.75
       ],
-      "pathLength": 21.044
+      "pathLength": 20.535
     }
   },
   "recipes": [
