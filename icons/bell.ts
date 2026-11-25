@@ -17,13 +17,13 @@ export default defineIcon({
     return {
       body: part(
         [
-          path(T('M4.5 17.25c1-.6 1.5-1.6 1.5-3.1v-3.4a6 6 0 0 1 12 0v3.4c0 1.5.5 2.5 1.5 3.1Z'), { fill: true }),
-          line(p(12, 4.75), p(12, 3.25), { min: 20 }),
-          path(T('M9 11a3.2 3.2 0 0 1 1.9-2.8'), { knock: true, min: 24 }),
+          path(T('M4.5 15.75c1-.6 1.5-1.6 1.5-3.1v-3.4a6 6 0 0 1 12 0v3.4c0 1.5.5 2.5 1.5 3.1Z'), { fill: true }),
+          line(p(12, 3.25), p(12, 2.25), { min: 20 }),
+          path(T('M9 9.5a3.2 3.2 0 0 1 1.9-2.8'), { knock: true, min: 24 }),
         ],
-        { origin: p(12, 3.25) },
+        { origin: p(12, 2.25) },
       ),
-      clapper: part(path(T('M10 20.25a2.1 2.1 0 0 0 4 0')), { origin: p(12, 17.25) }),
+      clapper: part(path(T('M10 20.25a2.2 2.2 0 0 0 4 0')), { origin: p(12, 15.75) }),
     };
   },
   motion: {

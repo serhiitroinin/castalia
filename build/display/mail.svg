@@ -2,7 +2,7 @@
 <g data-part="envelope" data-origin="24 24">
 <path d="M15 10L33 10C41 10 43 12 43 20L43 28C43 36 41 38 33 38L15 38C7 38 5 36 5 28L5 20C5 12 7 10 15 10Z"/>
 </g>
-<g data-part="flap" data-origin="24 22.451">
-<path d="M13 19L21.8 25.2A3.8 3.8 0 0 0 26.2 25.2L35 19"/>
+<g data-part="flap" data-origin="24 23.901">
+<path d="M5 20L17.674 26.003C22.735 28.401 25.265 28.401 30.326 26.003L43 20"/>
 </g>
 </svg>
