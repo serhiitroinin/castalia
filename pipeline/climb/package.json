@@ -3,7 +3,7 @@
   "version": "0.0.0",
   "private": true,
   "type": "module",
-  "description": "Hill-climbing loop: L1 metrics, blind judge packets, verdict ingest, pass rule, briefs, review page.",
+  "description": "Icon checks: the L1 gate (lint, 16px pixel metrics, ink, near-copy) and a blind naming test of each icon's meaning.",
   "exports": {
     ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" }
   },

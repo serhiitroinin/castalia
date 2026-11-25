@@ -1,0 +1,93 @@
+{
+  "$comment": "Meaning check: what a judge may call each icon for it to count as read. Accepted names are the icon id, the concept ids below, every library name for those concepts (research/concepts.json libs), and the accept list. A guess matches when it contains an accepted name as whole words (\"warning sign\" contains \"warning\"); plurals are folded.",
+  "concepts": {
+    "gear": [
+      "settings"
+    ]
+  },
+  "accept": {
+    "search": [
+      "magnifying glass",
+      "magnifier",
+      "find",
+      "zoom",
+      "lens"
+    ],
+    "file": [
+      "document",
+      "page",
+      "paper",
+      "text file"
+    ],
+    "folder": [
+      "directory"
+    ],
+    "calendar": [
+      "date",
+      "schedule",
+      "event"
+    ],
+    "mail": [
+      "email",
+      "e mail",
+      "envelope",
+      "letter",
+      "message",
+      "inbox"
+    ],
+    "bell": [
+      "notification",
+      "alert",
+      "alarm",
+      "reminder"
+    ],
+    "user": [
+      "person",
+      "profile",
+      "account",
+      "avatar",
+      "people",
+      "contact",
+      "human"
+    ],
+    "gear": [
+      "settings",
+      "cog",
+      "cogwheel",
+      "preferences",
+      "configuration",
+      "options"
+    ],
+    "heart": [
+      "like",
+      "favorite",
+      "favourite",
+      "love"
+    ],
+    "pencil": [
+      "edit",
+      "write",
+      "pen",
+      "compose",
+      "draw"
+    ],
+    "triangle-alert": [
+      "warning",
+      "caution",
+      "alert",
+      "danger",
+      "hazard",
+      "attention",
+      "exclamation"
+    ],
+    "arrow-right": [
+      "arrow",
+      "right arrow",
+      "next",
+      "forward",
+      "proceed",
+      "go",
+      "continue"
+    ]
+  }
+}

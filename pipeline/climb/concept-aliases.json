@@ -1,9 +1,0 @@
-{
-  "$comment": "Icon id -> concept ids in research/concepts.json. renames: the same concept under another name (normal pass bar). equivalents: closest equivalent when no library draws this concept (pass bar 8.5 in every category).",
-  "renames": {
-    "chat": ["message-square", "message"],
-    "gear": ["settings"],
-    "cloud-up": ["cloud-upload"]
-  },
-  "equivalents": {}
-}

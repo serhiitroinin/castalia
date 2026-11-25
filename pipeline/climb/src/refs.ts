@@ -1,7 +1,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { repoRoot } from '@castalia/render';
-import { arenaLibraries, type ReferenceLibrary } from './config.js';
+import { referenceLibraries, type ReferenceLibrary } from './config.js';
 import { climbDir, readJsonIf, refsCacheDir, write, writeJson } from './runs.js';
 
 export interface Concept {
@@ -19,17 +19,22 @@ export function loadConcepts(): Map<string, Concept> {
   return conceptsCache;
 }
 
-export interface Aliases {
-  /** Same concept under another name: normal pass bar. */
-  readonly renames: Readonly<Record<string, readonly string[]>>;
-  /** Closest equivalent for a concept no library draws: absolute bar applies. */
-  readonly equivalents: Readonly<Record<string, readonly string[]>>;
+export interface Meaning {
+  /** Icon id → concept ids in research/concepts.json, for icons whose id is not a concept id. */
+  readonly concepts: Readonly<Record<string, readonly string[]>>;
+  /** Icon id → extra names a judge may give that count as reading it right. */
+  readonly accept: Readonly<Record<string, readonly string[]>>;
 }
 
-/** Icon id → concept ids, for icons whose id is not a concept (pipeline/climb/concept-aliases.json). */
-export function loadAliases(): Aliases {
-  const a = readJsonIf<Partial<Aliases>>(join(climbDir(), 'concept-aliases.json')) ?? {};
-  return { renames: a.renames ?? {}, equivalents: a.equivalents ?? {} };
+/** pipeline/climb/meaning.json. */
+export function loadMeaning(): Meaning {
+  const m = readJsonIf<Partial<Meaning>>(join(climbDir(), 'meaning.json')) ?? {};
+  return { concepts: m.concepts ?? {}, accept: m.accept ?? {} };
+}
+
+/** Concepts an icon draws: its own id, then any mapped in meaning.json (only those that exist). */
+export function conceptsOf(icon: string, concepts: ReadonlyMap<string, Concept>, meaning: Pick<Meaning, 'concepts'>): Concept[] {
+  return [icon, ...(meaning.concepts[icon] ?? [])].map((id) => concepts.get(id)).filter((c): c is Concept => !!c);
 }
 
 export interface RefPlan {
@@ -40,30 +45,15 @@ export interface RefPlan {
   readonly concept: string;
 }
 
-export interface ConceptRefs {
-  readonly icon: string;
-  readonly plans: readonly RefPlan[];
-  /** First closest-equivalent concept used, when any reference came from one. */
-  readonly equivalent: string | null;
-  readonly noReference: boolean;
-}
-
-/**
- * Which reference icon each arena library contributes for one of our icons. The concept with our
- * id wins, then renames, then closest equivalents; each library takes the first concept it maps.
- */
-export function planReferences(icon: string, concepts: ReadonlyMap<string, Concept>, aliases: Aliases = { renames: {}, equivalents: {} }): ConceptRefs {
-  const equivalents = new Set(aliases.equivalents[icon] ?? []);
-  const chain = [icon, ...(aliases.renames[icon] ?? []), ...equivalents].map((id) => concepts.get(id)).filter((c): c is Concept => !!c);
+/** Which reference icon each library contributes to the near-copy check: the first concept it draws. */
+export function planReferences(icon: string, concepts: ReadonlyMap<string, Concept>, meaning: Pick<Meaning, 'concepts'> = { concepts: {} }): RefPlan[] {
+  const chain = conceptsOf(icon, concepts, meaning);
   const plans: RefPlan[] = [];
-  let equivalent: string | null = null;
-  for (const lib of arenaLibraries) {
+  for (const lib of referenceLibraries) {
     const c = chain.find((c) => c.libs?.[lib.conceptKey]);
-    if (!c) continue;
-    if (equivalents.has(c.id)) equivalent ??= c.id;
-    plans.push({ lib, name: c.libs![lib.conceptKey]!, concept: c.id });
+    if (c) plans.push({ lib, name: c.libs![lib.conceptKey]!, concept: c.id });
   }
-  return { icon, plans, equivalent, noReference: plans.length === 0 };
+  return plans;
 }
 
 /** Make a reference render with `color`: libraries that draw with default black fill get currentColor. */
