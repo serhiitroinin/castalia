@@ -1,4 +1,4 @@
-import type { GridTokens } from '@castalia/rulebook';
+import { squircle, type GridTokens } from '@castalia/rulebook';
 import type { Element, ShapeElement, Vertex } from './elements.js';
 import { add, dist, EPS, mul, norm, sub, type Segment, type Subpath, type Vec } from './geometry.js';
 import { parsePath } from './path-parser.js';
@@ -10,34 +10,26 @@ interface Fillet {
   readonly t1: Vec;
   /** Tangent point on the outgoing edge. */
   readonly t2: Vec;
+  /** The squircle corner curve (a cubic); null for a sharp corner. */
   readonly arc: Segment | null;
 }
 
-/** Fillet a corner at v between prev and next with radius r (clamped to half the shorter edge). */
-export function fillet(prev: Vec, v: Vec, next: Vec, r: number): Fillet {
+/**
+ * Squircle corner at v: the curve starts `reach` along each edge (each side clamped to
+ * `squircle.fit` of its edge) and both handles run `squircle.handle` of the way to the vertex.
+ */
+export function squircleCorner(prev: Vec, v: Vec, next: Vec, reach: number): Fillet {
   const pv: Vec = [v[0], v[1]];
-  if (r <= EPS) return { t1: pv, t2: pv, arc: null };
-  const u1 = norm(sub(prev, v));
-  const u2 = norm(sub(next, v));
-  const cosT = Math.max(-1, Math.min(1, u1[0] * u2[0] + u1[1] * u2[1]));
-  const theta = Math.acos(cosT);
-  if (theta < EPS || Math.PI - theta < 1e-4) return { t1: pv, t2: pv, arc: null };
-  let d = r / Math.tan(theta / 2);
-  const maxD = Math.min(dist(prev, v), dist(next, v)) / 2;
-  d = Math.min(d, maxD);
-  const rr = d * Math.tan(theta / 2);
-  const t1 = add(v, mul(u1, d));
-  const t2 = add(v, mul(u2, d));
-  const bis = norm(add(u1, u2));
-  const c = add(v, mul(bis, rr / Math.sin(theta / 2)));
-  const a0 = Math.atan2(t1[1] - c[1], t1[0] - c[0]);
-  let delta = Math.atan2(t2[1] - c[1], t2[0] - c[0]) - a0;
-  while (delta > Math.PI) delta -= 2 * Math.PI;
-  while (delta < -Math.PI) delta += 2 * Math.PI;
-  return { t1, t2, arc: { type: 'arc', c, r: rr, a0, a1: a0 + delta } };
+  if (reach <= EPS) return { t1: pv, t2: pv, arc: null };
+  const toward = (q: Vec): Vec => add(v, mul(norm(sub(q, v)), Math.min(reach, dist(q, v) * squircle.fit)));
+  const t1 = toward(prev);
+  const t2 = toward(next);
+  const K = squircle.handle;
+  const seg: Segment = { type: 'cubic', p0: t1, p1: add(t1, mul(sub(v, t1), K)), p2: add(t2, mul(sub(v, t2), K)), p3: t2 };
+  return { t1, t2, arc: seg };
 }
 
-function shapeSubpath(el: ShapeElement): Subpath {
+function shapeSubpath(el: ShapeElement, grid: GridTokens): Subpath {
   const vs = el.vertices;
   const n = vs.length;
   const P = (v: Vertex): Vec => [v.x, v.y];
@@ -50,14 +42,14 @@ function shapeSubpath(el: ShapeElement): Subpath {
         segs.push({ type: 'line', p0: cur, p1: P(v) });
         break;
       }
-      const f = fillet(P(vs[i - 1]!), P(v), P(vs[i + 1]!), v.r);
+      const f = squircleCorner(P(vs[i - 1]!), P(v), P(vs[i + 1]!), v.r);
       if (dist(cur, f.t1) > EPS) segs.push({ type: 'line', p0: cur, p1: f.t1 });
       if (f.arc) segs.push(f.arc);
       cur = f.t2;
     }
     return { closed: false, segments: segs };
   }
-  const fillets = vs.map((v, i) => fillet(P(vs[(i - 1 + n) % n]!), P(v), P(vs[(i + 1) % n]!), v.r));
+  const fillets = vs.map((v, i) => squircleCorner(P(vs[(i - 1 + n) % n]!), P(v), P(vs[(i + 1) % n]!), v.r));
   // Start right after vertex 0's fillet so the closing join is smooth when vertex 0 is rounded.
   for (let k = 0; k < n; k++) {
     const from = fillets[k]!.t2;
@@ -80,7 +72,7 @@ export function elementGeometry(el: Element, grid: GridTokens): Subpath[] {
     case 'line':
       return [{ closed: false, segments: [{ type: 'line', p0: el.a, p1: el.b }] }];
     case 'shape':
-      return [shapeSubpath(el)];
+      return [shapeSubpath(el, grid)];
     case 'arc':
       return [{ closed: false, segments: [{ type: 'arc', c: el.c, r: el.r, a0: rad(el.start), a1: rad(el.end) }] }];
     case 'circle':

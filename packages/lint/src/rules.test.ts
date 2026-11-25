@@ -1,34 +1,29 @@
 import { describe, expect, it } from 'vitest';
-import { circle, container, defineIcon, line, polygon, roundedRect, type PartsInput } from '@castalia/dsl';
+import { circle, defineIcon, line, roundedRect, type PartsInput } from '@castalia/dsl';
 import { compileIcon } from '@castalia/compiler';
 import * as samples from '../../../icons/index.ts';
 import { detailBudget, liveArea, lintIcon, minGap, naming, precision, radiusScale, strokeWidths } from './index.js';
 
 const icon = (parts: PartsInput, tier: 'lean' | 'standard' | 'rich' = 'standard') =>
-  compileIcon(defineIcon({ id: 'probe', tier, parts: () => parts }), { signature: 'control' });
+  compileIcon(defineIcon({ id: 'probe', tier, parts: () => parts }), { snap: false });
 
 describe('rules', () => {
-  it('live-area counts stroke extents', () => {
-    expect(liveArea(icon({ body: line([2.875, 12], [21.125, 12]) }))).toEqual([]);
-    const [issue] = liveArea(icon({ body: line([2, 12], [22, 12]) }));
+  it('live-area keeps centrelines inside 2..22; ink may reach half a stroke into the padding', () => {
+    expect(liveArea(icon({ body: line([2, 12], [22, 12]) }))).toEqual([]);
+    const [issue] = liveArea(icon({ body: line([1, 12], [23, 12]) }));
     expect(issue).toMatchObject({ icon: 'probe', part: 'body', rule: 'live-area' });
-    expect(issue!.fix).toMatch(/half a stroke/);
+    expect(issue!.fix).toMatch(/centreline/);
   });
 
-  it('live-area counts mitre tips of sharpened corners', () => {
-    const spike = defineIcon({
-      id: 'probe',
-      tier: 'lean',
-      parts: () => ({ body: container(polygon([[3, 3], [21, 3], [3, 21]])) }),
-    });
-    expect(liveArea(compileIcon(spike, { signature: 'control' }))).toEqual([]);
-    expect(liveArea(compileIcon(spike, { signature: 'corner' })).length).toBeGreaterThan(0);
+  it('live-area allows a quarter pixel of snapping at each size', () => {
+    const edge = defineIcon({ id: 'probe', tier: 'lean', parts: () => ({ body: line([2, 12], [22, 12]) }) });
+    for (const px of [16, 20, 24] as const) expect(liveArea(compileIcon(edge, { px }))).toEqual([]);
   });
 
   it('stroke-width only allows tokens', () => {
     const c = icon({ body: line([4, 12], [20, 12]) });
     expect(strokeWidths(c)).toEqual([]);
-    expect(strokeWidths({ ...c, svg: c.svg.replace('stroke-width="1.75"', 'stroke-width="2"') })[0]?.rule).toBe('stroke-width');
+    expect(strokeWidths({ ...c, svg: c.svg.replace('stroke-width="1.5"', 'stroke-width="2"') })[0]?.rule).toBe('stroke-width');
   });
 
   it('radius-scale rejects off-scale radii', () => {
@@ -78,7 +73,7 @@ describe('naming', () => {
 });
 
 describe('samples', () => {
-  it.each(Object.values(samples).map((d) => [d.id, d] as const))('%s is lint clean in every target × signature', (_id, def) => {
+  it.each(Object.values(samples).map((d) => [d.id, d] as const))('%s is lint clean in every target', (_id, def) => {
     expect(lintIcon(def)).toEqual([]);
   });
 });

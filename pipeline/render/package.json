@@ -14,11 +14,8 @@
     "test": "vitest run",
     "render": "node dist/cli.js render",
     "emit": "node dist/cli.js build",
-    "variants": "node dist/cli.js variants",
-    "dev": "node dist/cli.js dev",
-    "bakeoff": "node dist/cli.js bakeoff",
-    "bakeoff:character": "node dist/cli.js character",
-    "golden": "node dist/cli.js golden"
+    "sheets": "node dist/cli.js sheets",
+    "dev": "node dist/cli.js dev"
   },
   "dependencies": {
     "@castalia/compiler": "workspace:*",

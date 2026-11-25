@@ -4,22 +4,23 @@ import { compileIcon, compileTarget } from '@castalia/compiler';
 import * as samples from '../../../icons/index.ts';
 import { inkCoverage, inkDensity } from './density.js';
 
-const probe = (id: string, parts: PartsInput) => compileIcon(defineIcon({ id, tier: 'standard', parts: () => parts }), { signature: 'control' });
+const probe = (id: string, parts: PartsInput) => compileIcon(defineIcon({ id, tier: 'standard', parts: () => parts }), { snap: false });
 
 describe('ink density', () => {
   it('measures a stroked line as its capsule area', () => {
-    // 10 long, 1.75 wide, round caps: 10 * 1.75 + π * 0.875² ≈ 19.9 of 576.
-    const c = inkCoverage(probe('bar', { bar: line([7, 12], [17, 12]) }));
-    const area = 10 * 1.75 + Math.PI * 0.875 ** 2;
+    // 10 long, 1.5 wide, round caps: 10 * 1.5 + π * 0.75² ≈ 16.8 of 576.
+    // Nudged off the 0.1 sampling lattice: edges exactly on sample centres would count an extra row.
+    const c = inkCoverage(probe('bar', { bar: line([7.02, 12.02], [17.02, 12.02]) }));
+    const area = 10 * 1.5 + Math.PI * 0.75 ** 2;
     expect(Math.abs(c.density * 576 - area) / area).toBeLessThan(0.05);
-    expect(c.bbox.minX).toBeCloseTo(6.1, 1);
-    expect(c.bbox.maxX).toBeCloseTo(17.9, 1);
+    expect(c.bbox.minX).toBeCloseTo(6.27, 1);
+    expect(c.bbox.maxX).toBeCloseTo(17.77, 1);
   });
 
   it('counts fills minus holes for solid compiles', () => {
-    const outline = inkCoverage(compileTarget(samples.info, 'ui')).density;
-    const solid = inkCoverage(compileTarget(samples.info, 'ui-solid')).density;
-    expect(solid).toBeGreaterThan(outline * 2);
+    const outline = inkCoverage(compileTarget(samples.gear, 'ui')).density;
+    const solid = inkCoverage(compileTarget(samples.gear, 'ui-solid')).density;
+    expect(solid).toBeGreaterThan(outline * 1.5);
     expect(solid).toBeLessThan(0.3 * Math.PI * 1.1);
   });
 

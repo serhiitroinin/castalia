@@ -1,7 +1,6 @@
 import { mkdirSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
-import { signatureVariants, type SignatureVariant } from '@castalia/rulebook';
-import { compileTarget, emitIcon, targetsFor, type Target } from '@castalia/compiler';
+import { compileTarget, emitIcon, targetPx, targets, targetsFor, type Target } from '@castalia/compiler';
 import { lintSet, type Issue } from '@castalia/lint';
 import type { LoadedIcon } from './load.js';
 import { pixelMetrics, type PixelMetrics } from './metrics.js';
@@ -13,9 +12,9 @@ const write = (file: string, data: string | Buffer): void => {
   writeFileSync(file, data);
 };
 
-/** Compile every icon × target (locked signature) into `buildDir`, and lint. */
+/** Compile every icon × target into `buildDir`, and lint. */
 export function buildIcons(icons: readonly LoadedIcon[], buildDir: string): { files: number; issues: Issue[] } {
-  for (const t of ['ui', 'ui-solid', 'display', 'motion']) rmSync(join(buildDir, t), { recursive: true, force: true });
+  for (const t of [...targets, 'motion']) rmSync(join(buildDir, t), { recursive: true, force: true });
   let files = 0;
   for (const { def } of icons) {
     for (const f of emitIcon(def)) {
@@ -29,7 +28,6 @@ export function buildIcons(icons: readonly LoadedIcon[], buildDir: string): { fi
 
 export interface RenderOptions {
   readonly target: Target;
-  readonly signatures: readonly SignatureVariant[];
   /** Sheet PNG path. */
   readonly out: string;
   readonly refs?: readonly SheetColumn[];
@@ -49,28 +47,30 @@ export interface RenderResult {
 export function renderIcons(icons: readonly LoadedIcon[], opts: RenderOptions): RenderResult {
   const defs = icons.map((i) => i.def).filter((d) => targetsFor(d).includes(opts.target));
   const sizeKey = opts.target === 'display' ? 'display' : 'ui';
-  const sizes = pixelSizes[sizeKey];
+  // Pixel targets are drawn for one size: show it at 1x and 2x. Display keeps its range.
+  const px = targetPx(opts.target);
+  const sizes = px ? [px, px * 2] : pixelSizes[sizeKey];
   const outDir = dirname(opts.out);
   const metrics: PixelMetrics[] = [];
   let pngs = 0;
 
-  let columns: SheetColumn[] = opts.signatures.map((sig) => ({
-    label: sig,
+  const ours: SheetColumn = {
+    label: opts.target,
     cells: defs.map((def) => {
-      const c = compileTarget(def, opts.target, sig);
-      if (sizeKey === 'ui') metrics.push(pixelMetrics(c, 16, `${opts.target}/${sig}`));
+      const c = compileTarget(def, opts.target);
+      if (px) metrics.push(pixelMetrics(c, px, opts.target));
       if (opts.pngs) {
-        for (const px of sizes) {
+        for (const s of sizes) {
           for (const theme of [themes.light, themes.dark]) {
-            write(join(outDir, 'png', opts.target, sig, `${def.id}@${px}-${theme.name}.png`), renderPng(c.svg, px, theme));
+            write(join(outDir, 'png', opts.target, `${def.id}@${s}-${theme.name}.png`), renderPng(c.svg, s, theme));
             pngs++;
           }
         }
       }
       return c.svg;
     }),
-  }));
-  columns = [...columns, ...(opts.refs ?? [])];
+  };
+  let columns: SheetColumn[] = [ours, ...(opts.refs ?? [])];
 
   let key: string | undefined;
   if (opts.anonymise) {
@@ -82,7 +82,7 @@ export function renderIcons(icons: readonly LoadedIcon[], opts: RenderOptions): 
 
   const svg = sheetSvg({
     title: opts.title ?? `Castalia — ${opts.target}`,
-    subtitle: opts.anonymise ? 'Columns anonymised; key stored separately.' : `signatures: ${opts.signatures.join(', ')}`,
+    subtitle: opts.anonymise ? 'Columns anonymised; key stored separately.' : `${defs.length} icons`,
     rows: defs.map((d) => d.id),
     columns,
     sizes,
@@ -91,8 +91,6 @@ export function renderIcons(icons: readonly LoadedIcon[], opts: RenderOptions): 
   if (metrics.length) write(opts.out.replace(/\.png$/i, '') + '.metrics.json', JSON.stringify(metrics, null, 2) + '\n');
   return { sheet: opts.out, ...(key ? { key } : {}), metrics, pngs };
 }
-
-export const allSignatures = signatureVariants;
 
 /** Compact table of 16px metrics. */
 export function formatMetrics(ms: readonly PixelMetrics[]): string {

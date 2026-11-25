@@ -1,4 +1,4 @@
-import { goldenIds, signature as selected, type SignatureVariant } from '@castalia/rulebook';
+import { goldenIds } from '@castalia/rulebook';
 import type { IconDefinition } from '@castalia/dsl';
 import { compileTarget, targetsFor, type CompiledIcon } from '@castalia/compiler';
 import { inkDensity } from './density.js';
@@ -9,31 +9,29 @@ export { inkCoverage, inkDensity, type DensityEntry, type InkCoverage } from './
 
 /** Run every compiled-output rule on one compiled icon. */
 export function lintCompiled(c: CompiledIcon): Issue[] {
-  const target = `${c.size === 'display' ? 'display' : c.variant === 'solid' ? 'ui-solid' : 'ui'}/${c.signature}`;
+  const base = c.size === 'display' ? 'display' : c.variant === 'solid' ? 'ui-solid' : 'ui';
+  const target = `${base}${c.px && c.px !== 24 ? `-${c.px}` : ''}`;
   return Object.values(rules).flatMap((rule) => rule(c).map((i) => ({ ...i, target })));
 }
 
 /**
- * Lint an icon definition: naming once, then every target in the locked signature
- * (pass more signatures to lint bake-off variants too).
+ * Lint an icon definition: naming once, then every target it ships.
  * Construction errors (thrown by the DSL/compiler) are reported as `parts` issues.
  */
-export function lintIcon(def: IconDefinition, signatures: readonly SignatureVariant[] = [selected.selected]): Issue[] {
+export function lintIcon(def: IconDefinition): Issue[] {
   const issues: Issue[] = [...naming(def.id)];
   for (const target of targetsFor(def)) {
-    for (const sig of signatures) {
-      try {
-        issues.push(...lintCompiled(compileTarget(def, target, sig)));
-      } catch (err) {
-        issues.push({
-          icon: def.id,
-          rule: 'parts',
-          severity: 'error',
-          message: `${target}/${sig}: ${(err as Error).message}`,
-          fix: 'Fix the construction so it compiles.',
-          target: `${target}/${sig}`,
-        });
-      }
+    try {
+      issues.push(...lintCompiled(compileTarget(def, target)));
+    } catch (err) {
+      issues.push({
+        icon: def.id,
+        rule: 'parts',
+        severity: 'error',
+        message: `${target}: ${(err as Error).message}`,
+        fix: 'Fix the construction so it compiles.',
+        target,
+      });
     }
   }
   return dedupe(issues);
@@ -56,7 +54,7 @@ export function lintSet(defs: readonly IconDefinition[], golden: readonly string
   return [...issues, ...inkDensity(entries, golden)];
 }
 
-/** Same rule + part + message across signatures collapses into one issue. */
+/** Same rule + part + message across targets collapses into one issue. */
 function dedupe(issues: Issue[]): Issue[] {
   const seen = new Map<string, Issue>();
   for (const i of issues) {

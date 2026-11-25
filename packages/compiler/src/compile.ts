@@ -1,4 +1,4 @@
-import { grids, signature as selectedSignature, type GridTokens, type SignatureVariant } from '@castalia/rulebook';
+import { grids, heavyFactor, pixelGrid, type GridTokens, type PixelSize } from '@castalia/rulebook';
 import {
   elementGeometry,
   geometry as G,
@@ -12,7 +12,7 @@ import {
 } from '@castalia/dsl';
 import type { MotionSpec } from '@castalia/motion';
 import { opticalPasses } from './optical.js';
-import { signaturePasses } from './signature.js';
+import { snapPass } from './snap.js';
 import { ID_PREFIX, renderSvg } from './svg.js';
 import type {
   CompileOptions,
@@ -24,7 +24,19 @@ import type {
 } from './types.js';
 
 const strokeOf = (el: Element, grid: GridTokens): number =>
-  el.options.weight === 'hairline' ? (grid.hairline ?? grid.stroke) : grid.stroke;
+  el.options.weight === 'hairline'
+    ? (grid.hairline ?? grid.stroke)
+    : el.options.weight === 'heavy'
+      ? grid.stroke * heavyFactor
+      : grid.stroke;
+
+/** Drop details tagged with a `min` size larger than the drawing's pixel size. */
+function dropDetails(icon: ResolvedIcon, px: PixelSize): ResolvedIcon {
+  const parts = icon.parts
+    .map((p) => ({ ...p, elements: p.elements.filter((el) => (el.options.min ?? 0) <= px) }))
+    .filter((p) => p.elements.length > 0);
+  return { ...icon, parts };
+}
 
 /** Replace the badge element with its modifier glyph (in the same part). */
 function expandBadge(icon: ResolvedIcon): { icon: ResolvedIcon; glyph: Set<Element> } {
@@ -88,11 +100,19 @@ function knockout(els: WorkElement[], grid: GridTokens): void {
   }
 }
 
-/** Solid variant: `fill` shapes become filled; `hole` shapes merge into the previous fill (even-odd). */
+/**
+ * Solid variant: `fill` shapes become filled; `hole` shapes merge into the previous fill (even-odd);
+ * `knock` elements cut the fills as strokes (rendered through a mask).
+ */
 function applySolid(els: WorkElement[]): WorkElement[] {
   const out: WorkElement[] = [];
   let lastFill: WorkElement | null = null;
   for (const el of els) {
+    if (el.source.options.knock) {
+      el.knock = true;
+      out.push(el);
+      continue;
+    }
     if (el.source.options.fill && el.geometry.every((sp) => sp.closed)) {
       el.filled = true;
       lastFill = el;
@@ -104,39 +124,25 @@ function applySolid(els: WorkElement[]): WorkElement[] {
   return out;
 }
 
-/**
- * The centreline an element draws, for motion: its geometry plus, for a squared or slanted
- * terminal, the stretch trimmed off and redrawn as its stub (stub start to the terminal point), so
- * the mark moves neither the part origin nor its path length.
- */
-function drawnCentreline(e: WorkElement): Subpath[] {
-  const m = e.mark;
-  if (m?.kind !== 'slant' && m?.kind !== 'terminal') return e.geometry;
-  return [...e.geometry, { closed: false, segments: [{ type: 'line', p0: G.subpathStart(m.stub), p1: m.at }] }];
-}
-
 function partOrigin(els: readonly WorkElement[], explicit: Vec | undefined): Vec {
   if (explicit) return explicit;
-  const b = G.subpathBounds(els.flatMap(drawnCentreline));
+  const b = G.subpathBounds(els.flatMap((e) => e.geometry));
   return [(b.minX + b.maxX) / 2, (b.minY + b.maxY) / 2];
 }
 
-/** Compile one icon for one size / variant / signature. */
+/** Compile one icon for one size / variant (and, at UI size, one pixel size). */
 export function compileIcon(def: IconDefinition, options: CompileOptions = {}): CompiledIcon {
   const size = options.size ?? 'ui';
   const variant = options.variant ?? 'outline';
-  const signature: SignatureVariant = options.signature ?? selectedSignature.selected;
-  const sigPass = signaturePasses[signature];
-  if (!sigPass) throw new Error(`unknown signature "${signature}"`);
 
-  let icon = sigPass.grid ? resolveIcon(def, size, variant, sigPass.grid(grids[size])) : resolveIcon(def, size, variant);
-  const ctx = (): PassContext => ({ icon, grid: icon.grid, signature });
+  // Each UI pixel size is its own drawing: its stroke, its details and its pixel snapping.
+  const px: PixelSize | null = size === 'ui' ? (options.px ?? 24) : null;
+  let icon = resolveIcon(def, size, variant, px ? pixelGrid(px) : grids[size]);
+  if (px) icon = dropDetails(icon, px);
+  const ctx = (): PassContext => ({ icon, grid: icon.grid });
 
-  // (a) signature — spec level
-  if (sigPass.spec) icon = sigPass.spec(icon, ctx());
-  // (b) optical — spec level
   for (const pass of opticalPasses) if (pass.spec) icon = pass.spec(icon, ctx());
-  // Badges expand after spec passes so signature/optical rules never touch modifier glyphs.
+  // Badges expand after spec passes so optical rules never touch modifier glyphs.
   const expanded = expandBadge(icon);
   icon = expanded.icon;
   const glyph = expanded.glyph;
@@ -154,16 +160,13 @@ export function compileIcon(def: IconDefinition, options: CompileOptions = {}): 
       filled: source.kind === 'dot',
       holes: [],
       cut: false,
+      knock: false,
     })),
   );
   if (variant === 'solid') els = applySolid(els);
-  // (a) signature — geometry level
-  const gap = sigPass.geometry ? sigPass.geometry(els, ctx()) : null;
-  // (b) optical — geometry level
   for (const pass of opticalPasses) pass.geometry?.(els, ctx());
   knockout(els, icon.grid);
-  // (a) signature — mark the one sharp feature (after knockouts, so a cut end is never squared)
-  const mark = sigPass.mark ? sigPass.mark(els, ctx()) : null;
+  if (px && options.snap !== false) snapPass(els, px);
 
   els = els.filter((e) => e.geometry.length > 0);
 
@@ -176,20 +179,20 @@ export function compileIcon(def: IconDefinition, options: CompileOptions = {}): 
         role: e.role,
         strokeWidth: e.strokeWidth,
         filled: e.filled,
-        miter: e.source.kind === 'shape' && e.source.miter.length > 0,
         subpaths: e.geometry,
         holes: e.holes,
+        knock: e.knock,
         source: e.source,
-        ...(e.mark ? { signature: e.mark } : {}),
       }));
-      const pathLength = pe.reduce((acc, e) => acc + drawnCentreline(e).reduce((a, sp) => a + G.subpathLength(sp), 0), 0);
+      const pathLength = pe.reduce((acc, e) => acc + e.geometry.reduce((a, sp) => a + G.subpathLength(sp), 0), 0);
       return { name: p.name, origin: partOrigin(pe, p.origin), pathLength, elements };
     })
     .filter((p) => p.elements.length > 0);
 
-  const svg = renderSvg(icon.grid, parts, `${ID_PREFIX}-${def.id}${size === 'display' ? '-display' : ''}${variant === 'solid' ? '-solid' : ''}`);
+  const idBase = `${ID_PREFIX}-${def.id}${size === 'display' ? '-display' : ''}${px && px !== 24 ? `-${px}` : ''}${variant === 'solid' ? '-solid' : ''}`;
+  const svg = renderSvg(icon.grid, parts, idBase);
   const motion = icon.motion ? motionSkeleton(def.id, icon, parts) : null;
-  return { id: def.id, tier: def.tier, size, variant, signature, grid: icon.grid, svg, parts, resolved: icon, gap, mark, motion };
+  return { id: def.id, tier: def.tier, size, variant, px, grid: icon.grid, svg, parts, resolved: icon, motion };
 }
 
 const r3 = (n: number): number => Math.round(n * 1000) / 1000;

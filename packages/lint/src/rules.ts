@@ -6,7 +6,7 @@ import {
   modifiers,
   optical,
 } from '@castalia/rulebook';
-import { geometry as G, type ShapeElement, type Vec } from '@castalia/dsl';
+import { geometry as G, type Vec } from '@castalia/dsl';
 import type { CompiledIcon } from '@castalia/compiler';
 import { validateMotion } from '@castalia/motion';
 
@@ -29,7 +29,7 @@ export interface Issue {
   readonly severity: 'error' | 'warning';
   readonly message: string;
   readonly fix: string;
-  /** Which compile target produced it, e.g. `ui/corner`. */
+  /** Which compile target produced it, e.g. `ui-16`. */
   readonly target?: string;
 }
 
@@ -38,26 +38,6 @@ const f = G.fmt;
 
 // ---------------------------------------------------------------------------
 
-/** Miter tips of sharp vertices that use a mitre join (ink pokes past half a stroke there). */
-function miterTips(shape: ShapeElement, hw: number): Vec[] {
-  const tips: Vec[] = [];
-  const n = shape.vertices.length;
-  for (const i of shape.miter) {
-    const v = shape.vertices[i];
-    const prev = shape.vertices[(i - 1 + n) % n];
-    const next = shape.vertices[(i + 1) % n];
-    if (!v || !prev || !next) continue;
-    const V: Vec = [v.x, v.y];
-    const u1 = G.norm(G.sub([prev.x, prev.y], V));
-    const u2 = G.norm(G.sub([next.x, next.y], V));
-    const theta = Math.acos(Math.max(-1, Math.min(1, G.dot(u1, u2))));
-    if (theta < 1e-6) continue;
-    const out = G.norm(G.mul(G.add(u1, u2), -1));
-    tips.push(G.add(V, G.mul(out, hw / Math.sin(theta / 2))));
-  }
-  return tips;
-}
-
 export function liveArea(c: CompiledIcon): Issue[] {
   const { grid } = c;
   const issues: Issue[] = [];
@@ -65,21 +45,20 @@ export function liveArea(c: CompiledIcon): Issue[] {
     for (const el of part.elements) {
       // Overshoot (round / pointed) ink may bleed into the padding.
       const bleed = 'options' in el.source && el.source.options.overshoot ? optical.bleed * grid.scale : 0;
-      const lo = grid.padding - bleed - TOL;
-      const hi = grid.viewBox - grid.padding + bleed + TOL;
-      const pad = el.kind === 'dot' ? 0 : el.strokeWidth / 2;
-      const b = G.subpathBounds([...el.subpaths, ...el.holes], pad);
-      if (el.source.kind === 'shape') for (const t of miterTips(el.source, el.strokeWidth / 2)) G.extendBounds(b, t);
-      // Open-form signature: square-cap corners and mitre tips poke past the half-stroke envelope.
-      for (const t of el.signature?.tips ?? []) G.extendBounds(b, t);
+      // Centrelines stay inside the live area (ink may reach half a stroke into the padding);
+      // pixel snapping may move them up to a quarter pixel.
+      const snap = c.px ? (optical.snap.step / 2) * (grid.viewBox / c.px) : 0;
+      const lo = grid.padding - bleed - snap - TOL;
+      const hi = grid.viewBox - grid.padding + bleed + snap + TOL;
+      const b = G.subpathBounds([...el.subpaths, ...el.holes]);
       if (b.minX < lo || b.minY < lo || b.maxX > hi || b.maxY > hi) {
         issues.push({
           icon: c.id,
           part: part.name,
           rule: 'live-area',
           severity: 'error',
-          message: `${el.kind} ink spans x ${f(b.minX)}..${f(b.maxX)}, y ${f(b.minY)}..${f(b.maxY)}; live area is ${grid.padding}..${grid.viewBox - grid.padding}${bleed ? ` (+${bleed} overshoot bleed)` : ''}`,
-          fix: 'Move or shrink the element so its centreline sits at least half a stroke inside the live area (use ctx.hw).',
+          message: `${el.kind} centreline spans x ${f(b.minX)}..${f(b.maxX)}, y ${f(b.minY)}..${f(b.maxY)}; live area is ${grid.padding}..${grid.viewBox - grid.padding}${bleed ? ` (+${bleed} overshoot bleed)` : ''}`,
+          fix: 'Move or shrink the element: every centreline stays inside the live area; only round or pointed forms overshoot.',
         });
       }
     }
@@ -88,7 +67,7 @@ export function liveArea(c: CompiledIcon): Issue[] {
 }
 
 export function strokeWidths(c: CompiledIcon): Issue[] {
-  const allowed = allowedStrokeWidths(c.size);
+  const allowed = allowedStrokeWidths(c.size, c.px);
   const issues: Issue[] = [];
   for (const m of c.svg.matchAll(/stroke-width="([^"]+)"/g)) {
     const w = Number(m[1]);

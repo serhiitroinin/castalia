@@ -2,11 +2,11 @@ import { describe, expect, it } from 'vitest';
 import { compileIcon, compileTarget } from '@castalia/compiler';
 import { defineIcon, line } from '@castalia/dsl';
 import * as samples from '../../../icons/index.ts';
-import { anonymise, bakeoffHtml, characterHtml, characterIds, elementSvgs, nestSvg, pixelMetrics, rasterize, renderSheetPng, sheetSvg, toSymbol } from './index.js';
+import { anonymise, elementSvgs, nestSvg, pixelMetrics, rasterize, renderSheetPng, sheetSvg } from './index.js';
 
 describe('raster', () => {
   it('renders currentColor ink at the requested pixel size', () => {
-    const px = rasterize(compileTarget(samples.search, 'ui', 'control').svg, 16);
+    const px = rasterize(compileTarget(samples.search, 'ui').svg, 16);
     expect(px.width).toBe(16);
     let ink = 0;
     for (let i = 3; i < px.data.length; i += 4) ink += px.data[i]!;
@@ -16,13 +16,9 @@ describe('raster', () => {
 
 describe('metrics', () => {
   it('splits elements and measures a horizontal bar exactly', () => {
-    // Opted out of the open-form signature so both ends stay round and the bar is symmetric.
-    const bar = compileIcon(defineIcon({ id: 'bar', tier: 'lean', parts: () => ({ body: line([4, 12], [20, 12], { signature: 'none' }) }) }));
+    // Unsnapped so the bar stays exactly centred.
+    const bar = compileIcon(defineIcon({ id: 'bar', tier: 'lean', parts: () => ({ body: line([4, 12], [20, 12]) }) }), { snap: false });
     expect(elementSvgs(bar.svg)).toHaveLength(1);
-    // With the signature, the squared-end stub joins its element instead of counting as a second one.
-    const marked = compileIcon(defineIcon({ id: 'marked', tier: 'lean', parts: () => ({ body: line([4, 12], [20, 12]) }) }));
-    expect(marked.svg).toMatch(/stroke-linecap="butt"/);
-    expect(elementSvgs(marked.svg)).toHaveLength(1);
     const m = pixelMetrics(bar, 24);
     expect(m.collisions).toBe(0);
     expect(Math.abs(m.opticalOffset[0])).toBeLessThan(0.15);
@@ -59,7 +55,7 @@ describe('sheet', () => {
   });
 
   it('anonymises deterministically and returns a key', () => {
-    const cols = ['control', 'corner', 'gaps', 'hybrid', 'lucide', 'phosphor'].map((label) => ({ label, cells: [] }));
+    const cols = ['ui', 'ui-20', 'ui-16', 'display', 'lucide', 'phosphor'].map((label) => ({ label, cells: [] }));
     const a = anonymise(cols, 3);
     expect(a.columns.map((c) => c.label)).toEqual(['A', 'B', 'C', 'D', 'E', 'F']);
     expect(Object.values(a.key).sort()).toEqual(cols.map((c) => c.label).sort());
@@ -70,54 +66,10 @@ describe('sheet', () => {
     const svg = sheetSvg({
       title: 't',
       rows: ['bell'],
-      columns: [{ label: 'control', cells: [compileTarget(samples.bell, 'ui', 'control').svg] }],
+      columns: [{ label: 'ui', cells: [compileTarget(samples.bell, 'ui').svg] }],
       sizes: [16, 24],
     });
     const png = renderSheetPng(svg);
     expect(png.subarray(1, 4).toString()).toBe('PNG');
-  });
-});
-
-describe('bakeoff', () => {
-  const icons = Object.values(samples).map((def) => ({ file: `${def.id}.ts`, def }));
-  const ref = '<?xml version="1.0"?><!-- licence --><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M4 4h16"/></svg>';
-
-  it('turns an SVG into a symbol that keeps its presentation attributes', () => {
-    expect(toSymbol(ref, 'x')).toBe('<symbol id="x" viewBox="0 0 24 24"><g fill="none" stroke="currentColor"><path d="M4 4h16"/></g></symbol>');
-  });
-
-  it('writes a self-contained page with every icon in every variant', () => {
-    const html = bakeoffHtml(icons, { 'lucide/home': ref }, ['control', 'hybrid']);
-    expect(html).not.toMatch(/https?:\/\//);
-    expect(html).not.toMatch(/<(script|link|img)\b[^>]*\b(src|href)=/);
-    for (const v of ['control', 'hybrid']) {
-      for (const { def } of icons) expect(html).toContain(`id="${v}--${def.id}--ui"`);
-    }
-    expect(html).toContain('href="#ref--lucide--home"');
-    const ids = [...html.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]);
-    expect(new Set(ids).size).toBe(ids.length);
-  });
-});
-
-describe('character bake-off', () => {
-  const icons = Object.values(samples).map((def) => ({ file: `${def.id}.ts`, def }));
-  const ref = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M4 4h16"/></svg>';
-
-  it('writes a self-contained page with every target, icon, size and reference', () => {
-    const html = characterHtml(icons, { 'lucide/home': ref, 'tabler/gear': ref });
-    expect(html).not.toMatch(/https?:\/\//);
-    expect(html).not.toMatch(/<(script|link|img)\b[^>]*\b(src|href)=/);
-    for (const ch of ['control', 'gaps', 'chamfer', 'tight', 'leaf', 'chamfer-leaf']) {
-      for (const id of characterIds) {
-        expect(html).toContain(`id="ch-${ch}--${id}--ui"`);
-        expect(html).toContain(`id="ch-${ch}--${id}--display"`);
-      }
-    }
-    expect(html).toContain('href="#ref--lucide--home"');
-    expect(html).toContain('href="#ref--tabler--gear"');
-    for (const px of [16, 24, 48]) expect(html).toContain(`width="${px}"`);
-    expect(html).toContain('class="dark"');
-    const ids = [...html.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]);
-    expect(new Set(ids).size).toBe(ids.length);
   });
 });

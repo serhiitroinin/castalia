@@ -1,20 +1,11 @@
 import type { ModifierName } from '@castalia/rulebook';
 import type { Vec } from './geometry.js';
 
-export type Weight = 'main' | 'hairline';
+/** `heavy` (2× stroke) is for solid-variant emphasis only, such as the solid search handle. */
+export type Weight = 'main' | 'hairline' | 'heavy';
 
-/**
- * A candidate site for the breathing-gap signature (`gaps` / `hybrid`).
- * - `break`: a gap centred on `at` in a continuous stroke.
- * - `meet`: this stroke ends on another stroke at `at`; the end nearest `at` is pulled back.
- * - `cross`: this stroke passes under another at `at`; a gap opens on both sides.
- */
-export interface GapSite {
-  readonly at: Vec;
-  readonly mode: 'break' | 'meet' | 'cross';
-  /** Higher wins when the compiler picks one site per icon. Default 0. */
-  readonly priority?: number;
-}
+/** UI pixel size below which a detail is dropped (it would blur into its neighbours). */
+export type MinSize = 16 | 20 | 24;
 
 export interface ElementOptions {
   /** Stroke weight. `hairline` is Display / rich tier only — use `hairline()`. */
@@ -23,24 +14,15 @@ export interface ElementOptions {
   readonly fill?: boolean;
   /** In the solid variant, cut out of the preceding filled shape (even-odd). */
   readonly hole?: boolean;
-  /** Candidate site for the breathing-gap signature. */
-  readonly gap?: GapSite;
+  /** In the solid variant, cut out of the filled shapes as a stroke (lines, dots, highlights inside a container). */
+  readonly knock?: boolean;
+  /** Smallest UI pixel size this detail ships at (16 / 20 / 24); smaller drawings drop it. Display keeps it. */
+  readonly min?: MinSize;
   /** Optical overshoot: grow circles/arcs slightly so they read as large as flat shapes. */
   readonly overshoot?: boolean;
   /** `auto` (default) normalises direction: open strokes start top-most then left-most, closed run clockwise. */
   readonly direction?: 'auto' | 'as-authored';
-  /**
-   * Open-form signature override (icons without a container). `here`: the signature must land on
-   * this element (its own top-right terminal or joint, even one that touches another stroke).
-   * A point (grid coordinates, e.g. `p(19.5, 11.25)`): the signature lands on this element's terminal
-   * or joint nearest that point, such as an arrowhead tip.
-   * `none`: never put the signature on this element.
-   */
-  readonly signature?: SignatureMarker;
 }
-
-/** Construction override for the open-form signature. */
-export type SignatureMarker = 'here' | 'none' | Vec;
 
 /** A polygon vertex with an optional corner radius. */
 export interface Vertex {
@@ -62,17 +44,11 @@ export interface LineElement extends Base {
   readonly b: Vec;
 }
 
-/** Polylines, polygons, rounded rects and containers. */
+/** Polylines, polygons and rounded rects. */
 export interface ShapeElement extends Base {
   readonly kind: 'shape';
   readonly vertices: readonly Vertex[];
   readonly closed: boolean;
-  /** Containers take the `corner` signature. */
-  readonly container: boolean;
-  /** Vertex indices the signature pass must leave alone. */
-  readonly keep: readonly number[];
-  /** Vertices that end with a mitred (sharp) join. Set by the corner signature. */
-  readonly miter: readonly number[];
 }
 
 export interface ArcElement extends Base {

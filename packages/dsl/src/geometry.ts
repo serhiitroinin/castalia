@@ -418,3 +418,84 @@ export function subpathToD(sp: Subpath): string {
 export function subpathsToD(sps: readonly Subpath[]): string {
   return sps.map(subpathToD).join('');
 }
+
+// ---------------------------------------------------------------------------
+// Transforms
+// ---------------------------------------------------------------------------
+
+/** Rotate a subpath by `rad` (clockwise on screen) about `c`. Arcs stay arcs. */
+export function rotateSubpath(sp: Subpath, rad: number, c: Vec): Subpath {
+  const cos = Math.cos(rad);
+  const sin = Math.sin(rad);
+  const R = (p: Vec): Vec => {
+    const d = sub(p, c);
+    return [c[0] + d[0] * cos - d[1] * sin, c[1] + d[0] * sin + d[1] * cos];
+  };
+  const segments = sp.segments.map((s): Segment => {
+    switch (s.type) {
+      case 'line':
+        return { type: 'line', p0: R(s.p0), p1: R(s.p1) };
+      case 'arc':
+        return { type: 'arc', c: R(s.c), r: s.r, a0: s.a0 + rad, a1: s.a1 + rad };
+      case 'cubic':
+        return { type: 'cubic', p0: R(s.p0), p1: R(s.p1), p2: R(s.p2), p3: R(s.p3) };
+    }
+  });
+  return { closed: sp.closed, segments };
+}
+
+/** Scale a subpath uniformly about the origin. Arcs stay arcs. */
+export function scaleSubpath(sp: Subpath, k: number): Subpath {
+  if (k === 1) return sp;
+  const S = (p: Vec): Vec => [p[0] * k, p[1] * k];
+  const segments = sp.segments.map((s): Segment => {
+    switch (s.type) {
+      case 'line':
+        return { type: 'line', p0: S(s.p0), p1: S(s.p1) };
+      case 'arc':
+        return { type: 'arc', c: S(s.c), r: s.r * k, a0: s.a0, a1: s.a1 };
+      case 'cubic':
+        return { type: 'cubic', p0: S(s.p0), p1: S(s.p1), p2: S(s.p2), p3: S(s.p3) };
+    }
+  });
+  return { closed: sp.closed, segments };
+}
+
+/** A circular arc as cubics, one per ≤ 90° (max radial error ≈ 0.03% of r). */
+export function arcToCubics(s: Segment & { type: 'arc' }): Segment[] {
+  const sweep = s.a1 - s.a0;
+  const n = Math.max(1, Math.ceil(Math.abs(sweep) / (Math.PI / 2) - 1e-9));
+  const d = sweep / n;
+  const k = (4 / 3) * Math.tan(d / 4) * s.r;
+  const out: Segment[] = [];
+  for (let i = 0; i < n; i++) {
+    const a = s.a0 + d * i;
+    const b = a + d;
+    const p0 = polar(s.c, s.r, a);
+    const p3 = polar(s.c, s.r, b);
+    const p1: Vec = [p0[0] - k * Math.sin(a), p0[1] + k * Math.cos(a)];
+    const p2: Vec = [p3[0] + k * Math.sin(b), p3[1] - k * Math.cos(b)];
+    out.push({ type: 'cubic', p0, p1, p2, p3 });
+  }
+  return out;
+}
+
+/** Map every point of a cubic/line subpath (arcs are converted to cubics first). */
+export function mapSubpath(sp: Subpath, f: (p: Vec) => Vec): Subpath {
+  const segments = sp.segments.flatMap((s): Segment[] => {
+    if (s.type === 'arc') return arcToCubics(s).map((c) => mapSeg(c, f));
+    return [mapSeg(s, f)];
+  });
+  return { closed: sp.closed, segments };
+}
+
+function mapSeg(s: Segment, f: (p: Vec) => Vec): Segment {
+  switch (s.type) {
+    case 'line':
+      return { type: 'line', p0: f(s.p0), p1: f(s.p1) };
+    case 'cubic':
+      return { type: 'cubic', p0: f(s.p0), p1: f(s.p1), p2: f(s.p2), p3: f(s.p3) };
+    case 'arc':
+      throw new Error('mapSeg: convert arcs first');
+  }
+}

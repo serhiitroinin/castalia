@@ -31,12 +31,11 @@ interface ElementSvg {
 
 /**
  * One standalone SVG per drawn element (labels: `part#index`). Relies on renderSvg's one-element-per-line output;
- * a signature stub line (the only element-level `stroke-linecap`) joins the element before it, and the optional
- * `<defs>` line after the root is kept in every piece.
+ * the optional `<defs>` line after the root (the solid knockout mask) is kept in every piece.
  */
 export function elementSvgs(svg: string): ElementSvg[] {
   const lines = svg.trim().split('\n');
-  // The root plus its one-line <defs> (a slanted terminal's clip path), which every piece needs.
+  // The root plus its one-line <defs> (the solid knockout mask), which every piece needs.
   const head = lines[1]?.startsWith('<defs>') ? 2 : 1;
   const root = lines.slice(0, head).join('\n');
   const out: ElementSvg[] = [];
@@ -47,10 +46,6 @@ export function elementSvgs(svg: string): ElementSvg[] {
     if (g) {
       part = g[1] ?? '';
       idx = 0;
-    } else if (/^<path\b[^>]*\bstroke-linecap=/.test(line) && out.length) {
-      // The open-form signature stub (squared end / mitred joint) belongs to the element drawn just before it.
-      const prev = out[out.length - 1]!;
-      out[out.length - 1] = { label: prev.label, svg: prev.svg.replace(/\n<\/svg>$/, `\n${line}\n</svg>`) };
     } else if (/^<(path|circle)\b/.test(line)) {
       out.push({ label: `${part}#${idx++}`, svg: `${root}\n${line}\n</svg>` });
     }

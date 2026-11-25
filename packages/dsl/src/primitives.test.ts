@@ -3,7 +3,6 @@ import { grids } from '@castalia/rulebook';
 import {
   badge,
   circle,
-  container,
   createCtx,
   defineIcon,
   elementGeometry,
@@ -33,26 +32,22 @@ describe('primitives', () => {
     ]);
   });
 
-  it('each rounded 90° corner shortens the perimeter by (2 − π/2)·r', () => {
+  it('squircle corners hug the corner more than a circular arc of the same reach', () => {
     const sharp = G.subpathLength(elementGeometry(roundedRect(4, 4, 16, 16, 0), ui)[0]!);
     const round = G.subpathLength(elementGeometry(roundedRect(4, 4, 16, 16, 2), ui)[0]!);
     expect(sharp).toBeCloseTo(64, 6);
-    expect(round).toBeCloseTo(64 - 4 * (2 - Math.PI / 2) * 2, 3);
+    // An arc would shorten each corner by (2 − π/2)·r; the 0.8-handle squircle cuts less.
+    expect(round).toBeLessThan(sharp);
+    expect(round).toBeGreaterThan(64 - 4 * (2 - Math.PI / 2) * 2);
   });
 
-  it('container marks the shape and keeps listed vertices', () => {
-    const c = container(polyline([[3, 20], [3, 4], [21, 4]]), { keep: [1] });
-    expect(c.container).toBe(true);
-    expect(c.keep).toEqual([1]);
-  });
-
-  it('lens = overshooting circle + handle with a default meet gap at the rim', () => {
+  it('lens = overshooting circle + handle from the rim', () => {
     const [ring, handle] = lens([10, 10], 6, { handle: 4 });
     expect(ring.kind).toBe('circle');
     expect(ring.options.overshoot).toBe(true);
     expect(handle.a[0]).toBeCloseTo(10 + 6 * Math.SQRT1_2);
     expect(handle.b[0]).toBeCloseTo(10 + 10 * Math.SQRT1_2);
-    expect(handle.options.gap).toEqual({ at: handle.a, mode: 'meet' });
+    expect(handle.options.overshoot).toBe(false);
   });
 
   it('badge only accepts the closed modifier vocabulary', () => {

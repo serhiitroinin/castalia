@@ -1,46 +1,29 @@
-import { amplitudes, defineIcon, dot, line, motionCharacters, part, path } from '@castalia/dsl';
+import { amplitudes, defineIcon, line, motionCharacters, part, path, transformPath } from '@castalia/dsl';
 
 const { precise, playful } = motionCharacters;
 
 /**
- * Notification bell: a hand bell with straight sides (pixel columns 6.75/17.25) that run down to
- * 14.25 and kink into a short flare (2.25 a side, so the rim stays close to the dome width) on the
- * 17.25 row, so the body stands taller than it is wide at the shoulders. The clapper is a disc whose
- * top sits flush with the rim's top edge, so only its lower half shows: a semicircle hung from the
- * skirt that reads as part of the bell at 16px instead of a stray dot. The house corner sits on the
- * right lip: the rim ends square where the flare lands on it, so that lip is one sharp, mitred corner
- * and the left lip stays round.
- * Body swings from its crown, clapper from the rim.
- * Two hover treatments: `swing` (precise) and `shake` (playful).
+ * Bell: dome r 6 flaring into a soft rim, a clapper arc below, a knob from 20px and a highlight
+ * (upper left) from 24px. Solid: filled body with the highlight cut out; clapper and knob stay drawn.
  */
-const V = { cy: 9, ar: 5.25, sh: 14.25, rim: 17.25, fl: 2.25, clapper: 18.8125, cr: 2.4375 } as const;
-
 export default defineIcon({
   id: 'bell',
   tier: 'standard',
   tags: ['notification', 'alert', 'reminder', 'alarm'],
   category: 'communication',
   solid: true,
-  parts: ({ p, s, solid }) => {
-    const n = (v: number): number => s(v);
-    const { cy, ar, sh, rim, fl } = V;
-    const L = 12 - ar;
-    const Rx = 12 + ar;
-    const lip = Rx + fl;
-    const dome =
-      `M${n(L - fl)} ${n(rim)}L${n(L)} ${n(sh)}L${n(L)} ${n(cy)}` +
-      `A${n(ar)} ${n(ar)} 0 0 1 ${n(Rx)} ${n(cy)}` +
-      `L${n(Rx)} ${n(sh)}L${n(lip)} ${n(rim)}` +
-      (solid ? 'Z' : '');
+  parts: ({ p, s }) => {
+    const T = (d: string): string => transformPath(d, { scale: s(1) });
     return {
       body: part(
         [
-          path(dome, { fill: true, gap: { at: p(lip, rim), mode: 'meet' } }),
-          line(p(L - fl, rim), p(lip, rim), { signature: p(lip, rim) }),
+          path(T('M4.5 17.25c1-.6 1.5-1.6 1.5-3.1v-3.4a6 6 0 0 1 12 0v3.4c0 1.5.5 2.5 1.5 3.1Z'), { fill: true }),
+          line(p(12, 4.75), p(12, 3.25), { min: 20 }),
+          path(T('M9 11a3.2 3.2 0 0 1 1.9-2.8'), { knock: true, min: 24 }),
         ],
-        { origin: p(12, 3.75) },
+        { origin: p(12, 3.25) },
       ),
-      clapper: part(dot(p(12, V.clapper), s(V.cr)), { origin: p(12, rim) }),
+      clapper: part(path(T('M10 20.25a2.1 2.1 0 0 0 4 0')), { origin: p(12, 17.25) }),
     };
   },
   motion: {

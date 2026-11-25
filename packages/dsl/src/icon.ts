@@ -37,8 +37,6 @@ export interface Ctx {
 
 export interface PartInput {
   readonly origin?: Vec;
-  /** `none`: no element of this part may carry the open-form signature. */
-  readonly signature?: 'none';
   readonly elements: readonly ElementInput[];
 }
 
@@ -51,7 +49,7 @@ export interface IconDefinition {
   readonly tier: Tier;
   /**
    * An abstract mark with no object behind it (x, plus, minus, check, chevrons, bare arrows, menu, dots,
-   * play, pause). Glyphs are judged on the lean-glyph rule: signature and distinctiveness do not count.
+   * play, pause). Glyphs are checked on the lean-glyph rule (fewest elements, no details).
    * Simple objects (bookmark, heart, folder) are not glyphs, even at the lean tier.
    */
   readonly glyph?: boolean;
@@ -79,12 +77,11 @@ export function defineIcon(def: IconDefinition): Icon {
 /** Group elements into a named part with an animation origin (pivot). */
 export function part(
   elements: ElementInput | readonly ElementInput[],
-  opts: { readonly origin?: Vec; readonly signature?: 'none' } = {},
+  opts: { readonly origin?: Vec } = {},
 ): PartInput {
   const els = Array.isArray(elements) ? (elements as readonly ElementInput[]) : [elements as ElementInput];
   return {
     ...(opts.origin ? { origin: opts.origin } : {}),
-    ...(opts.signature ? { signature: opts.signature } : {}),
     elements: els,
   };
 }
@@ -110,8 +107,6 @@ export function createCtx(size: Size, variant: Variant, tier: Tier, grid: GridTo
 export interface ResolvedPart {
   readonly name: string;
   readonly origin: Vec | undefined;
-  /** `none`: the part opted out of the open-form signature. */
-  readonly signature?: 'none';
   readonly elements: readonly Element[];
 }
 
@@ -133,7 +128,7 @@ export function resolveIcon(
   icon: IconDefinition,
   size: Size,
   variant: Variant = 'outline',
-  /** Token override (comparison targets such as the `tight` character); defaults to the rulebook grid. */
+  /** Grid tokens (a UI pixel size's grid); defaults to the rulebook grid. */
   grid: GridTokens = grids[size],
 ): ResolvedIcon {
   if (variant === 'solid' && !icon.solid) throw new Error(`${icon.id}: no solid variant defined`);
@@ -152,7 +147,7 @@ export function resolveIcon(
       }
       if (el.kind === 'badge') badges++;
     }
-    parts.push({ name, origin: p.origin, ...(p.signature ? { signature: p.signature } : {}), elements });
+    parts.push({ name, origin: p.origin, elements });
   }
   if (parts.length === 0) throw new Error(`${icon.id}: construction returned no parts`);
   if (badges > 1) throw new Error(`${icon.id}: at most one modifier badge per icon`);
