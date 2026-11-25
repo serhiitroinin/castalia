@@ -177,8 +177,7 @@ exports[`seed snapshots > calendar ui 1`] = `
 exports[`seed snapshots > calendar ui-16 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="page" data-origin="12.375 13.125">
-<path d="M7.875 4.875L16.125 4.875C20.325 4.875 21.375 5.875 21.375 9.656L21.375 16.261C21.375 20.352 20.325 21.375 16.125 21.375L7.875 21.375C4.275 21.375 3.375 20.352 3.375 16.261L3.375 9.656C3.375 5.875 4.275 4.875 7.875 4.875Z"/>
-<path d="M3.375 10.125L21.375 10.125"/>
+<path d="M7.875 4.875L16.125 4.875C20.325 4.875 21.375 5.875 21.375 9.875L21.375 16.375C21.375 20.375 20.325 21.375 16.125 21.375L7.875 21.375C4.275 21.375 3.375 20.375 3.375 16.375L3.375 9.875C3.375 5.875 4.275 4.875 7.875 4.875Z"/>
 </g>
 <g data-part="rings" data-origin="12 4.5">
 <path d="M7.875 2.625L7.875 6.375"/>
@@ -218,9 +217,8 @@ exports[`seed snapshots > calendar ui-solid 1`] = `
 
 exports[`seed snapshots > calendar ui-solid-16 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
-<defs><mask id="castalia-calendar-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M3.375 10.125L21.375 10.125" stroke="#000"/></mask></defs>
 <g data-part="page" data-origin="12.375 13.125">
-<path d="M7.875 4.875L16.125 4.875C20.325 4.875 21.375 5.875 21.375 9.656L21.375 16.261C21.375 20.352 20.325 21.375 16.125 21.375L7.875 21.375C4.275 21.375 3.375 20.352 3.375 16.261L3.375 9.656C3.375 5.875 4.275 4.875 7.875 4.875Z" fill="currentColor" mask="url(#castalia-calendar-16-solid-knock)"/>
+<path d="M7.875 4.875L16.125 4.875C20.325 4.875 21.375 5.875 21.375 9.875L21.375 16.375C21.375 20.375 20.325 21.375 16.125 21.375L7.875 21.375C4.275 21.375 3.375 20.375 3.375 16.375L3.375 9.875C3.375 5.875 4.275 4.875 7.875 4.875Z" fill="currentColor"/>
 </g>
 <g data-part="rings" data-origin="12 4.5">
 <path d="M7.875 2.625L7.875 6.375"/>
@@ -490,7 +488,7 @@ exports[`seed snapshots > heart ui 1`] = `
 exports[`seed snapshots > heart ui-16 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="heart" data-origin="12 12">
-<path d="M12.375 6.738C13.375 4.996 14.875 4.125 16.475 4.125C19.175 4.125 21.375 6.431 21.375 9.249C21.375 14.373 15.375 18.678 12.375 20.625C9.375 18.678 3.375 14.373 3.375 9.249C3.375 6.431 5.575 4.125 8.275 4.125C9.875 4.125 11.375 4.996 12.375 6.738Z"/>
+<path d="M12 6.961C13 5.002 14.5 4.125 16.1 4.125C18.8 4.125 20.625 6.961 20.625 9.797C20.625 14.438 15 19.233 12 20.625C9 19.233 3.375 14.438 3.375 9.797C3.375 6.961 5.2 4.125 7.9 4.125C9.5 4.125 11 5.002 12 6.961Z"/>
 </g>
 </svg>
 "
@@ -518,7 +516,7 @@ exports[`seed snapshots > heart ui-solid 1`] = `
 exports[`seed snapshots > heart ui-solid-16 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="heart" data-origin="12 12">
-<path d="M12.375 6.738C13.375 4.996 14.875 4.125 16.475 4.125C19.175 4.125 21.375 6.431 21.375 9.249C21.375 14.373 15.375 18.678 12.375 20.625C9.375 18.678 3.375 14.373 3.375 9.249C3.375 6.431 5.575 4.125 8.275 4.125C9.875 4.125 11.375 4.996 12.375 6.738Z" fill="currentColor"/>
+<path d="M12 6.961C13 5.002 14.5 4.125 16.1 4.125C18.8 4.125 20.625 6.961 20.625 9.797C20.625 14.438 15 19.233 12 20.625C9 19.233 3.375 14.438 3.375 9.797C3.375 6.961 5.2 4.125 7.9 4.125C9.5 4.125 11 5.002 12 6.961Z" fill="currentColor"/>
 </g>
 </svg>
 "
@@ -869,7 +867,7 @@ exports[`seed snapshots > user ui-16 1`] = `
 <path d="M12 3.375C14.278 3.375 16.125 5.222 16.125 7.5C16.125 9.778 14.278 11.625 12 11.625C9.722 11.625 7.875 9.778 7.875 7.5C7.875 5.222 9.722 3.375 12 3.375Z"/>
 </g>
 <g data-part="body" data-origin="12 17.625">
-<path d="M4.875 20.625C4.875 17.175 8.215 14.625 12 14.625C15.785 14.625 19.125 17.175 19.125 20.625"/>
+<path d="M4.875 20.625C4.875 16.725 7.924 14.625 12 14.625C16.076 14.625 19.125 16.725 19.125 20.625"/>
 </g>
 </svg>
 "
@@ -905,7 +903,7 @@ exports[`seed snapshots > user ui-solid-16 1`] = `
 <path d="M12 3.375C14.278 3.375 16.125 5.222 16.125 7.5C16.125 9.778 14.278 11.625 12 11.625C9.722 11.625 7.875 9.778 7.875 7.5C7.875 5.222 9.722 3.375 12 3.375Z" fill="currentColor"/>
 </g>
 <g data-part="body" data-origin="12 17.625">
-<path d="M4.875 20.625C4.875 17.175 8.215 14.625 12 14.625C15.785 14.625 19.125 17.175 19.125 20.625L4.875 20.625Z" fill="currentColor"/>
+<path d="M4.875 20.625C4.875 16.725 7.924 14.625 12 14.625C16.076 14.625 19.125 16.725 19.125 20.625L4.875 20.625Z" fill="currentColor"/>
 </g>
 </svg>
 "
