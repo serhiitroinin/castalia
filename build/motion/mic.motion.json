@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "icon": "mic",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "capsule": {
+      "origin": [
+        12,
+        7.75
+      ],
+      "pathLength": 28.43
+    },
+    "stand": {
+      "origin": [
+        12,
+        17.5
+      ],
+      "pathLength": 38.353
+    }
+  },
+  "recipes": [
+    {
+      "name": "unmute",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "capsule",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

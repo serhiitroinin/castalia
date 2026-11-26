@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="back" data-origin="17.5 17.5">
+<circle cx="17.5" cy="17.5" r="13"/>
+</g>
+<g data-part="front" data-origin="30.5 30.5">
+<circle cx="30.5" cy="30.5" r="13"/>
+</g>
+<g data-part="overlap" data-origin="24 24">
+<path d="M30.5 17.5A23.471 23.471 0 0 1 17.5 30.5A23.471 23.471 0 0 1 30.5 17.5Z"/>
+<path d="M30.5 17.5L17.5 30.5"/>
+</g>
+</svg>

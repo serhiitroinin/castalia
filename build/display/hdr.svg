@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="box" data-origin="24 24">
+<path d="M14 10L34 10C42 10 44 12 44 20L44 28C44 36 42 38 34 38L14 38C6 38 4 36 4 28L4 20C4 12 6 10 14 10Z"/>
+</g>
+<g data-part="letters" data-origin="24.251 24">
+<path d="M9.576 16.5L9.576 31.5M15.876 16.5L15.876 31.5M9.576 24L15.876 24"/>
+<path d="M21.376 16.5A7.5 7.5 0 0 1 28.876 24L28.876 24A7.5 7.5 0 0 1 21.376 31.5L21.376 16.5Z"/>
+<path d="M33.876 24.6L34.876 24.6A4.05 4.05 0 0 0 34.876 16.5L33.876 16.5L33.876 31.5M34.876 24.6L38.926 31.5"/>
+</g>
+</svg>

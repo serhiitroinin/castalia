@@ -35,7 +35,7 @@ TypeScript constructions, one per file, `icons/<id>.ts`, built with `@castalia/d
   functions or `@resvg/resvg-js` if available in node_modules) at 1× and zoomed, outline and solid. Judge them
   like a user would: would someone name this instantly at 16px?
 - Do not read anything under `pipeline/climb/.runs/`.
-- Scratch files go in $TMPDIR (delete them when done). Create no other files in the repo. Do not commit.
+- Scratch files go in your own folder `$TMPDIR/castalia-<your first icon id>/` (other drawers run at the same time; never use a shared path). Delete it when done. Create no other files in the repo. Do not commit.
 
 ## Accepted names
 For each icon write `$TMPDIR/castalia-accept/<id>.json`: a JSON array of 0–6 extra names a user would naturally

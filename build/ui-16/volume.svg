@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="speaker" data-origin="11.5 12">
+<path d="M4.476 8.625L5.505 8.625C6.492 8.625 6.923 8.335 7.659 7.529L10.475 5.337C11.395 4.379 11.625 4.553 11.625 5.784L11.625 18.216C11.625 19.447 11.395 19.621 10.475 18.663L7.659 16.471C6.923 15.665 6.492 15.375 5.505 15.375L4.476 15.375C2.995 15.375 2.625 14.989 2.625 13.446L2.625 10.554C2.625 9.011 2.995 8.625 4.476 8.625Z"/>
+</g>
+<g data-part="wave-inner" data-origin="10 12">
+<path d="M16.125 7.875C17.262 10.507 17.262 13.493 16.125 16.125"/>
+</g>
+<g data-part="wave-outer" data-origin="10 12">
+<path d="M18.375 4.125C22.36 8.798 22.36 15.202 18.375 19.875"/>
+</g>
+</svg>

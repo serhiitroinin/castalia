@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-disc-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M9.9 6.3C8.358 6.95 6.95 8.358 6.3 9.9" stroke="#000"/></mask></defs>
+<g data-part="platter" data-origin="12 12">
+<path d="M11.932 2.7C17.011 2.7 21.3 6.957 21.3 11.932C21.3 17.011 17.011 21.3 11.932 21.3C6.957 21.3 2.7 17.011 2.7 11.932C2.7 6.957 6.957 2.7 11.932 2.7ZM11.932 8.7C13.792 8.7 15.3 10.073 15.3 11.932C15.3 13.792 13.792 15.3 11.932 15.3C10.073 15.3 8.7 13.792 8.7 11.932C8.7 10.073 10.073 8.7 11.932 8.7Z" fill="currentColor" fill-rule="evenodd" stroke="none" mask="url(#castalia-disc-20-solid-knock)"/>
+<path d="M11.932 2.7C17.011 2.7 21.3 6.957 21.3 11.932C21.3 17.011 17.011 21.3 11.932 21.3C6.957 21.3 2.7 17.011 2.7 11.932C2.7 6.957 6.957 2.7 11.932 2.7Z" mask="url(#castalia-disc-20-solid-knock)"/>
+</g>
+</svg>

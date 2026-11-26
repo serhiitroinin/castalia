@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="bar" data-origin="12 18.375">
+<path d="M4.875 18.375L19.125 18.375"/>
+</g>
+<g data-part="triangle" data-origin="12 8.627">
+<path d="M6.127 12.159L10.936 4.404C11.787 3.037 12.213 3.037 13.064 4.404L17.873 12.159C18.841 13.532 18.596 13.875 16.955 13.875L7.045 13.875C5.404 13.875 5.159 13.532 6.127 12.159Z"/>
+</g>
+</svg>

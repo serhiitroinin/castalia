@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-camera-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M12 9.3C13.823 9.3 15.3 10.912 15.3 12.9C15.3 14.888 13.823 16.5 12 16.5C10.177 16.5 8.7 14.888 8.7 12.9C8.7 10.912 10.177 9.3 12 9.3Z" stroke="#000"/></mask></defs>
+<g data-part="body" data-origin="12 11.7">
+<path d="M5.165 6.3L6.926 6.3C7.928 6.3 8.29 6.085 8.735 5.227L9.01 4.642C9.516 3.568 9.926 3.3 11.057 3.3L12.943 3.3C14.074 3.3 14.484 3.568 14.99 4.642L15.265 5.227C15.71 6.085 16.072 6.3 17.074 6.3L18.835 6.3C20.807 6.3 21.3 7.282 21.3 11.1L21.3 15.729C21.3 19.236 20.361 20.1 16.604 20.1L7.396 20.1C3.639 20.1 2.7 19.236 2.7 15.729L2.7 11.1C2.7 7.282 3.193 6.3 5.165 6.3Z" fill="currentColor" mask="url(#castalia-camera-20-solid-knock)"/>
+</g>
+</svg>

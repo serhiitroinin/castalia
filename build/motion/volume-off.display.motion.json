@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "icon": "volume-off",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "speaker": {
+      "origin": [
+        23,
+        24
+      ],
+      "pathLength": 80.295
+    },
+    "x": {
+      "origin": [
+        38,
+        24
+      ],
+      "pathLength": 31.113
+    }
+  },
+  "recipes": [
+    {
+      "name": "mute",
+      "trigger": "state",
+      "stagger": 90,
+      "tracks": [
+        {
+          "part": "x",
+          "property": "draw",
+          "duration": "lg",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

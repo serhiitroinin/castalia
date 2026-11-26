@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="frame" data-origin="24 24">
+<path d="M42 23.126L42 16C42 8 40 6 32 6L16 6C8 6 6 8 6 16L6 32C6 40 8 42 16 42L25.203 42"/>
+</g>
+<g data-part="ridge" data-origin="21.706 29.237">
+<path d="M37.019 26.019L35.95 24.95C31.99 20.99 29.842 20.787 25.21 23.933L6.392 36.717"/>
+</g>
+<g data-part="sun" data-origin="17 17">
+<circle cx="17" cy="17" r="4"/>
+</g>
+<g data-part="sparkle" data-origin="36 36">
+<path d="M34 32C34.72 35.28 36.72 37.28 40 38C36.72 38.72 34.72 40.72 34 44C33.28 40.72 31.28 38.72 28 38C31.28 37.28 33.28 35.28 34 32Z"/>
+<path d="M41.5 28C41.8 29.367 42.633 30.2 44 30.5C42.633 30.8 41.8 31.633 41.5 33C41.2 31.633 40.367 30.8 39 30.5C40.367 30.2 41.2 29.367 41.5 28Z"/>
+</g>
+</svg>

@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "icon": "play",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "play": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 85.534
+    }
+  },
+  "recipes": [
+    {
+      "name": "press",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "play",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

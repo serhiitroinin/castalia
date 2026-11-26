@@ -11,3 +11,6 @@ Icons that shipped without passing the naming test (at least 2 of 3 judges right
 | step-out | 0/3 | turn right / redirect / upload | as step-into |
 | transition-left | 0/3 | card stack / sidebar / next slide | judges read "slide" but not "transition"; the direction they gave is the reverse |
 | transition-right | 0/3 | card stack / sidebar / previous slide | as transition-left |
+| camera-ai | 1/3 (both rounds) | camera effects / magic camera / AI camera | the sparkle is the AI convention, but judges also read it as "effects/enhance" |
+| image-ai | 1/3 (both rounds) | enhance photo / AI image | as camera-ai |
+| image-in-image-exit | 1/3 (round 2) | expand video / pop out / exit picture in picture | "pop out" is close; the exit-PiP action has no strong convention |

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="frame" data-origin="24 24">
+<path d="M14 8L34 8C42 8 44 10 44 18L44 30C44 38 42 40 34 40L14 40C6 40 4 38 4 30L4 18C4 10 6 8 14 8Z"/>
+</g>
+<g data-part="inset" data-origin="31 29">
+<path d="M27.5 23.5L34.5 23.5C37.7 23.5 38.5 24.3 38.5 27.5L38.5 30.5C38.5 33.7 37.7 34.5 34.5 34.5L27.5 34.5C24.3 34.5 23.5 33.7 23.5 30.5L23.5 27.5C23.5 24.3 24.3 23.5 27.5 23.5Z"/>
+</g>
+</svg>

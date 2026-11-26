@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="corners" data-origin="24 24">
+<path d="M18 6L11.4 6C7.08 6 6 7.08 6 11.4L6 18"/>
+<path d="M30 6L36.6 6C40.92 6 42 7.08 42 11.4L42 18"/>
+<path d="M42 30L42 36.6C42 40.92 40.92 42 36.6 42L30 42"/>
+<path d="M6 30L6 36.6C6 40.92 7.08 42 11.4 42L18 42"/>
+</g>
+<g data-part="point" data-origin="24 24">
+<circle cx="24" cy="24" r="5.5"/>
+</g>
+</svg>

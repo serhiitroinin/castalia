@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "icon": "volume",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "speaker": {
+      "origin": [
+        11.5,
+        12
+      ],
+      "pathLength": 40.603
+    },
+    "wave-inner": {
+      "origin": [
+        10,
+        12
+      ],
+      "pathLength": 8.642
+    },
+    "wave-outer": {
+      "origin": [
+        10,
+        12
+      ],
+      "pathLength": 16.993
+    }
+  },
+  "recipes": [
+    {
+      "name": "unmute",
+      "trigger": "state",
+      "stagger": 60,
+      "tracks": [
+        {
+          "part": "wave-inner",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        },
+        {
+          "part": "wave-outer",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

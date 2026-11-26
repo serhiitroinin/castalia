@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "icon": "camera",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "body": {
+      "origin": [
+        24,
+        23.5
+      ],
+      "pathLength": 124.161
+    },
+    "lens": {
+      "origin": [
+        24,
+        25.5
+      ],
+      "pathLength": 47.124
+    },
+    "flash": {
+      "origin": [
+        36.5,
+        19
+      ],
+      "pathLength": 7.854
+    }
+  },
+  "recipes": [
+    {
+      "name": "shutter",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "lens",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

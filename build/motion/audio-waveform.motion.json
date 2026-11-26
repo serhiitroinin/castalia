@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "icon": "audio-waveform",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "wave": {
+      "origin": [
+        12.25,
+        13.5
+      ],
+      "pathLength": 52.323
+    }
+  },
+  "recipes": [
+    {
+      "name": "listen",
+      "trigger": "loop",
+      "stagger": 150,
+      "tracks": [
+        {
+          "part": "wave",
+          "property": "scale",
+          "duration": "xl",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 1
+            },
+            {
+              "at": 0.5,
+              "value": 0.85
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

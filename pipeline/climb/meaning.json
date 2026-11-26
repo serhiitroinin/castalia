@@ -788,6 +788,320 @@
       "revert",
       "back",
       "step back"
+    ],
+    "aperture": [
+      "iris",
+      "shutter",
+      "lens",
+      "camera"
+    ],
+    "aspect-ratio": [
+      "ratio",
+      "resize",
+      "dimensions",
+      "fullscreen",
+      "full screen"
+    ],
+    "audio-lines": [
+      "equalizer",
+      "sound levels",
+      "voice",
+      "audio waveform"
+    ],
+    "audio-waveform": [
+      "waveform",
+      "sound wave",
+      "voice recording"
+    ],
+    "auto-flash": [
+      "flash",
+      "flash auto",
+      "automatic flash"
+    ],
+    "blend": [
+      "mix",
+      "overlay",
+      "blend mode",
+      "overlap",
+      "overlapping circles"
+    ],
+    "brightness": [
+      "screen brightness",
+      "light",
+      "sun",
+      "display brightness",
+      "backlight"
+    ],
+    "camera-ai": [
+      "ai camera",
+      "smart camera"
+    ],
+    "camera-off": [
+      "no camera",
+      "camera disabled",
+      "video off"
+    ],
+    "camera-plus": [
+      "add photo",
+      "new photo",
+      "take photo"
+    ],
+    "camera": [
+      "photo",
+      "take photo",
+      "capture",
+      "snapshot"
+    ],
+    "cassette-tape": [
+      "cassette",
+      "tape",
+      "mixtape",
+      "audio tape"
+    ],
+    "circle-pause": [
+      "pause",
+      "pause button",
+      "hold"
+    ],
+    "circle-play": [
+      "play",
+      "play button",
+      "start",
+      "resume"
+    ],
+    "circle-stop": [
+      "stop",
+      "stop button",
+      "end"
+    ],
+    "clapperboard": [
+      "clapper",
+      "film slate",
+      "slate",
+      "movie",
+      "scene",
+      "action"
+    ],
+    "closed-caption": [
+      "captions",
+      "subtitles",
+      "cc",
+      "closed captions"
+    ],
+    "contrast": [
+      "high contrast",
+      "dark mode",
+      "theme",
+      "invert colors"
+    ],
+    "disc": [
+      "cd",
+      "dvd",
+      "compact disc",
+      "optical disc",
+      "record"
+    ],
+    "eighth-note": [
+      "music",
+      "note",
+      "quaver",
+      "song"
+    ],
+    "eighth-notes": [
+      "music",
+      "notes",
+      "quavers",
+      "song"
+    ],
+    "eject": [
+      "eject media",
+      "unmount",
+      "remove disk"
+    ],
+    "exposure": [
+      "exposure compensation",
+      "exposure value",
+      "ev",
+      "plus minus exposure"
+    ],
+    "fast-forward-circle": [
+      "fast forward",
+      "skip ahead",
+      "seek",
+      "forward"
+    ],
+    "fast-forward": [
+      "skip ahead",
+      "seek",
+      "forward"
+    ],
+    "film": [
+      "film strip",
+      "filmstrip",
+      "movie",
+      "cinema",
+      "video"
+    ],
+    "focus": [
+      "focus frame",
+      "autofocus",
+      "viewfinder",
+      "focus area"
+    ],
+    "gif": [
+      "animated image",
+      "gif badge"
+    ],
+    "guitar": [
+      "acoustic guitar",
+      "instrument",
+      "string instrument"
+    ],
+    "hd": [
+      "high definition",
+      "hd badge",
+      "hd video"
+    ],
+    "hdr": [
+      "high dynamic range",
+      "hdr badge",
+      "hdr mode"
+    ],
+    "headphones": [
+      "headset",
+      "earphones",
+      "audio",
+      "listen"
+    ],
+    "image-ai": [
+      "ai image",
+      "generate image"
+    ],
+    "image-circle": [
+      "round image",
+      "circle photo",
+      "photo",
+      "image"
+    ],
+    "image-down": [
+      "download image",
+      "save image"
+    ],
+    "image-edit": [
+      "edit image",
+      "edit photo"
+    ],
+    "image-in-image-exit": [
+      "exit picture in picture",
+      "exit pip"
+    ],
+    "image-in-image": [
+      "picture in picture",
+      "pip"
+    ],
+    "image-minus": [
+      "remove image",
+      "remove photo"
+    ],
+    "image-off": [
+      "no image",
+      "image unavailable",
+      "hide image"
+    ],
+    "image-plus": [
+      "add image",
+      "add photo"
+    ],
+    "image-search": [
+      "reverse image search",
+      "find image",
+      "search photos"
+    ],
+    "image-up": [
+      "upload image",
+      "upload photo"
+    ],
+    "image": [
+      "photo",
+      "picture"
+    ],
+    "lens-concave": [
+      "diverging lens"
+    ],
+    "lens-convex": [
+      "converging lens",
+      "magnify"
+    ],
+    "mic-off": [
+      "mute",
+      "unmute",
+      "microphone off"
+    ],
+    "mic-vocal": [
+      "karaoke",
+      "singing",
+      "microphone"
+    ],
+    "mic": [
+      "microphone",
+      "record",
+      "voice"
+    ],
+    "play-pause": [
+      "toggle play",
+      "play or pause",
+      "toggle playback"
+    ],
+    "play": [
+      "start",
+      "resume",
+      "run"
+    ],
+    "playlist-plus": [
+      "add to playlist",
+      "add to queue",
+      "queue add"
+    ],
+    "playlist": [
+      "queue",
+      "track list",
+      "song list"
+    ],
+    "radio-off": [
+      "radio disabled",
+      "no radio",
+      "radio muted"
+    ],
+    "radio": [
+      "fm radio",
+      "tuner",
+      "receiver",
+      "broadcast"
+    ],
+    "skip-back": [
+      "previous",
+      "previous track",
+      "skip previous"
+    ],
+    "skip-forward": [
+      "next",
+      "next track",
+      "skip next"
+    ],
+    "volume-low": [
+      "volume down",
+      "quiet",
+      "speaker low"
+    ],
+    "volume-off": [
+      "mute",
+      "sound off",
+      "volume x"
+    ],
+    "volume": [
+      "sound",
+      "speaker",
+      "audio"
     ]
   }
 }

@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "icon": "volume-low",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "speaker": {
+      "origin": [
+        27,
+        24
+      ],
+      "pathLength": 80.295
+    },
+    "wave-inner": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 16.616
+    }
+  },
+  "recipes": [
+    {
+      "name": "quieter",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "wave-inner",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

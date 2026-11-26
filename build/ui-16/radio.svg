@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="antenna" data-origin="13.875 4.875">
+<path d="M18.375 2.625L9.375 7.125"/>
+</g>
+<g data-part="body" data-origin="12 13.875">
+<path d="M6.125 7.125L17.732 7.125C20.611 7.125 21.375 7.825 21.375 10.625L21.375 17.125C21.375 19.925 20.611 20.625 17.732 20.625L6.125 20.625C3.325 20.625 2.625 19.925 2.625 17.125L2.625 10.625C2.625 7.825 3.325 7.125 6.125 7.125Z"/>
+</g>
+<g data-part="speaker" data-origin="9.5 13.75">
+<path d="M9.784 11.625C10.801 11.625 11.625 12.632 11.625 13.875C11.625 15.118 10.801 16.125 9.784 16.125C8.42 16.125 7.125 15.118 7.125 13.875C7.125 12.632 8.42 11.625 9.784 11.625Z"/>
+</g>
+<g data-part="tuning" data-origin="16.5 13.875">
+<path d="M16.125 13.875L16.875 13.875"/>
+</g>
+</svg>

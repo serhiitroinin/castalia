@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "icon": "mic-off",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "capsule": {
+      "origin": [
+        12,
+        7.75
+      ],
+      "pathLength": 28.535
+    },
+    "stand": {
+      "origin": [
+        12,
+        17.5
+      ],
+      "pathLength": 32.187
+    },
+    "slash": {
+      "origin": [
+        12,
+        12.25
+      ],
+      "pathLength": 12.426
+    }
+  },
+  "recipes": [
+    {
+      "name": "mute",
+      "trigger": "state",
+      "stagger": 90,
+      "tracks": [
+        {
+          "part": "slash",
+          "property": "draw",
+          "duration": "lg",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

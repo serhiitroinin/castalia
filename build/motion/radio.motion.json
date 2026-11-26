@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "icon": "radio",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "antenna": {
+      "origin": [
+        14,
+        5
+      ],
+      "pathLength": 10.512
+    },
+    "body": {
+      "origin": [
+        12,
+        14
+      ],
+      "pathLength": 59.691
+    },
+    "speaker": {
+      "origin": [
+        8.75,
+        13.75
+      ],
+      "pathLength": 18.867
+    },
+    "tuning": {
+      "origin": [
+        16.5,
+        13.75
+      ],
+      "pathLength": 7
+    }
+  },
+  "recipes": [
+    {
+      "name": "play",
+      "trigger": "loop",
+      "stagger": 150,
+      "tracks": [
+        {
+          "part": "speaker",
+          "property": "scale",
+          "duration": "xl",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 1
+            },
+            {
+              "at": 0.5,
+              "value": 0.85
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

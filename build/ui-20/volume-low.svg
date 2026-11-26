@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="speaker" data-origin="13.5 12">
+<path d="M6.351 8.7L7.38 8.7C8.367 8.7 8.798 8.468 9.534 7.685L12.35 5.054C13.27 4.216 13.5 4.316 13.5 5.591L13.5 18.409C13.5 19.684 13.27 19.784 12.35 18.946L9.534 16.315C8.798 15.532 8.367 15.3 7.38 15.3L6.351 15.3C4.87 15.3 4.5 14.923 4.5 13.414L4.5 10.586C4.5 9.077 4.87 8.7 6.351 8.7Z"/>
+</g>
+<g data-part="wave-inner" data-origin="12 12">
+<path d="M17.7 8.1C19.299 10.54 19.299 13.46 17.7 15.9"/>
+</g>
+</svg>

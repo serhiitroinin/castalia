@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "icon": "clapperboard",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "board": {
+      "origin": [
+        12.25,
+        16
+      ],
+      "pathLength": 53.594
+    },
+    "stick": {
+      "origin": [
+        3.75,
+        10.5
+      ],
+      "pathLength": 45.332
+    }
+  },
+  "recipes": [
+    {
+      "name": "clap",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "stick",
+          "property": "translate",
+          "duration": "md",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": [
+                0,
+                0
+              ]
+            },
+            {
+              "at": 0.45,
+              "value": [
+                0,
+                1
+              ]
+            },
+            {
+              "at": 1,
+              "value": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

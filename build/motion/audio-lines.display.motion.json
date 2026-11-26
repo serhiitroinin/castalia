@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "icon": "audio-lines",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "one": {
+      "origin": [
+        6,
+        24
+      ],
+      "pathLength": 8
+    },
+    "two": {
+      "origin": [
+        15,
+        24
+      ],
+      "pathLength": 22
+    },
+    "three": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 36
+    },
+    "four": {
+      "origin": [
+        33,
+        24
+      ],
+      "pathLength": 16
+    },
+    "five": {
+      "origin": [
+        42,
+        24
+      ],
+      "pathLength": 26
+    }
+  },
+  "recipes": [
+    {
+      "name": "levels",
+      "trigger": "loop",
+      "stagger": 150,
+      "tracks": [
+        {
+          "part": "one",
+          "property": "scale",
+          "duration": "xl",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 1
+            },
+            {
+              "at": 0.5,
+              "value": 0.85
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        },
+        {
+          "part": "two",
+          "property": "scale",
+          "duration": "xl",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 1
+            },
+            {
+              "at": 0.5,
+              "value": 0.85
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        },
+        {
+          "part": "three",
+          "property": "scale",
+          "duration": "xl",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 1
+            },
+            {
+              "at": 0.5,
+              "value": 0.85
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        },
+        {
+          "part": "four",
+          "property": "scale",
+          "duration": "xl",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 1
+            },
+            {
+              "at": 0.5,
+              "value": 0.85
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        },
+        {
+          "part": "five",
+          "property": "scale",
+          "duration": "xl",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 1
+            },
+            {
+              "at": 0.5,
+              "value": 0.85
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

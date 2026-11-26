@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-image-plus-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M16.875 11.42C15.743 10.471 14.68 10.74 12.728 12.062L4.125 19.125" stroke="#000"/></mask></defs>
+<g data-part="frame" data-origin="12.375 12.375">
+<path d="M12.007 21.375L8.196 21.375C4.804 21.375 3.375 20.523 3.375 16.375L3.375 8.196C3.375 4.375 4.804 3.375 8.196 3.375L16.264 3.375C20.375 3.375 21.375 4.375 21.375 8.196L21.375 12.047C18.779 10.619 15.62 11.2 13.415 13.438C11.15 15.651 10.583 19.164 12.007 21.375ZM8.625 7.125C9.453 7.125 10.125 7.797 10.125 8.625C10.125 9.453 9.453 10.125 8.625 10.125C7.797 10.125 7.125 9.453 7.125 8.625C7.125 7.797 7.797 7.125 8.625 7.125Z" fill="currentColor" fill-rule="evenodd" stroke="none" mask="url(#castalia-image-plus-16-solid-knock)"/>
+<path d="M12.007 21.375L8.196 21.375C4.804 21.375 3.375 20.523 3.375 16.375L3.375 8.196C3.375 4.375 4.804 3.375 8.196 3.375L16.264 3.375C20.375 3.375 21.375 4.375 21.375 8.196L21.375 12.047C18.779 10.619 15.62 11.2 13.415 13.438C11.15 15.651 10.583 19.164 12.007 21.375Z" mask="url(#castalia-image-plus-16-solid-knock)"/>
+</g>
+<g data-part="plus" data-origin="18.375 18.375">
+<path d="M15.375 18.375L21.375 18.375"/>
+<path d="M18.375 15.375L18.375 21.375"/>
+</g>
+</svg>

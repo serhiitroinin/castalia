@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="board" data-origin="24 31.5">
+<path d="M8.4 21L39.6 21C41.52 21 42 21.48 42 23.4L42 33C42 40.2 40.2 42 33 42L15 42C7.8 42 6 40.2 6 33L6 23.4C6 21.48 6.48 21 8.4 21Z"/>
+</g>
+<g data-part="stick" data-origin="7.5 21">
+<path d="M9.829 20.419C7.966 20.884 7.577 20.526 7.884 18.631L8.334 15.851C8.641 13.956 9.183 13.366 11.046 12.902L36.468 6.563C38.331 6.099 38.72 6.456 38.413 8.352L37.963 11.131C37.656 13.027 37.113 13.617 35.25 14.081L9.829 20.419Z"/>
+<path d="M18.744 10.982L17.526 18.5"/>
+<path d="M28.77 8.482L27.553 16"/>
+</g>
+</svg>

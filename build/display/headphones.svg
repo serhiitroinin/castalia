@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="band" data-origin="24 15">
+<path d="M11 25L11 22C11 12.5 16.8 5.5 24 5.5C31.2 5.5 37 12.5 37 22L37 25"/>
+</g>
+<g data-part="left-cup" data-origin="11 33">
+<path d="M10 25L12 25C15.2 25 16 25.8 16 29L16 37C16 40.2 15.2 41 12 41L10 41C6.8 41 6 40.2 6 37L6 29C6 25.8 6.8 25 10 25Z"/>
+</g>
+<g data-part="right-cup" data-origin="37 33">
+<path d="M36 25L38 25C41.2 25 42 25.8 42 29L42 37C42 40.2 41.2 41 38 41L36 41C32.8 41 32 40.2 32 37L32 29C32 25.8 32.8 25 36 25Z"/>
+</g>
+</svg>
