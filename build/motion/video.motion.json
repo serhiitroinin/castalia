@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "icon": "video",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "body": {
+      "origin": [
+        9,
+        12.25
+      ],
+      "pathLength": 47.191
+    },
+    "lens": {
+      "origin": [
+        15.25,
+        12
+      ],
+      "pathLength": 30.298
+    },
+    "light": {
+      "origin": [
+        7.25,
+        9.75
+      ],
+      "pathLength": 4.712
+    }
+  },
+  "recipes": [
+    {
+      "name": "record",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "lens",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

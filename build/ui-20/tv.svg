@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="screen" data-origin="12 12.6">
+<path d="M7.247 6.9L16.753 6.9C20.391 6.9 21.3 7.773 21.3 11.266L21.3 13.934C21.3 17.427 20.391 18.3 16.753 18.3L7.247 18.3C3.609 18.3 2.7 17.427 2.7 13.934L2.7 11.266C2.7 7.773 3.609 6.9 7.247 6.9Z"/>
+</g>
+<g data-part="antenna" data-origin="12 6.75">
+<path d="M8.1 2.7L12 6.9L15.9 2.7"/>
+</g>
+<g data-part="feet" data-origin="12 19.8">
+<path d="M7.5 18.3L7.5 21.3"/>
+<path d="M16.5 18.3L16.5 21.3"/>
+</g>
+</svg>

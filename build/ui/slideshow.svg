@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="board" data-origin="12 10.25">
+<path d="M7.5 3.25L17.037 3.25C20.403 3.25 21.25 4.135 21.25 7.656L21.25 12.344C21.25 16.254 20.403 17.25 17.037 17.25L7.5 17.25C3.703 17.25 2.75 16.254 2.75 12.344L2.75 7.656C2.75 4.135 3.703 3.25 7.5 3.25Z"/>
+</g>
+<g data-part="legs" data-origin="12.25 19.25">
+<path d="M9.25 17.25L7.25 21.25"/>
+<path d="M15.25 17.25L17.25 21.25"/>
+</g>
+<g data-part="play" data-origin="12 10">
+<path d="M12.09 7.725L14.409 8.993C16.038 9.799 16.038 10.201 14.409 11.007L12.09 12.275C10.618 13.14 10.25 12.935 10.25 11.406L10.25 8.594C10.25 7.086 10.618 6.904 12.09 7.725Z"/>
+</g>
+</svg>

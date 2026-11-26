@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "icon": "pause",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "bars": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 62
+    }
+  },
+  "recipes": [
+    {
+      "name": "press",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "bars",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

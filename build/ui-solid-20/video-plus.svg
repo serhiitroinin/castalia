@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-video-plus-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M6.3 12.3L11.7 12.3" stroke="#000"/><path d="M9.3 9.3L9.3 14.7" stroke="#000"/></mask></defs>
+<g data-part="body" data-origin="9 12">
+<path d="M7.391 5.1L10.827 5.1C14.374 5.1 15.3 6.133 15.3 9.573L15.3 14.482C15.3 17.867 14.374 18.9 10.827 18.9L7.391 18.9C3.626 18.9 2.7 17.867 2.7 14.482L2.7 9.573C2.7 6.133 3.626 5.1 7.391 5.1Z" fill="currentColor" mask="url(#castalia-video-plus-20-solid-knock)"/>
+</g>
+<g data-part="lens" data-origin="15.25 12">
+<path d="M15.3 9.066L19.572 6.732C20.954 5.905 21.3 6.133 21.3 7.661L21.3 16.339C21.3 17.867 20.954 18.095 19.572 17.268L15.3 14.934L15.3 9.066Z" fill="currentColor" mask="url(#castalia-video-plus-20-solid-knock)"/>
+</g>
+</svg>
