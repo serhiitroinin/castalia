@@ -51,7 +51,8 @@ describe('defaults and targets', () => {
   it('svg ids are unique per drawing', () => {
     const ids = icons.flatMap((d) => targetsFor(d).map((t) => /id="([^"]+)"/.exec(compileTarget(d, t).svg)?.[1])).filter(Boolean);
     expect(new Set(ids).size).toBe(ids.length);
-  });
+    // compiles every target of every icon, so it grows with the set
+  }, 120_000);
 });
 
 describe('squircle corners', () => {
