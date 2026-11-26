@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "icon": "battery",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "body": {
+      "origin": [
+        21.5,
+        24
+      ],
+      "pathLength": 101.324
+    },
+    "nub": {
+      "origin": [
+        40,
+        24
+      ],
+      "pathLength": 14.43
+    },
+    "level": {
+      "origin": [
+        21.5,
+        24
+      ],
+      "pathLength": 33
+    }
+  },
+  "recipes": [
+    {
+      "name": "charge",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "level",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

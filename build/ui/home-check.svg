@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="house" data-origin="12 12">
+<path d="M20.25 13.369L20.25 12.124C20.25 10.495 19.954 9.813 18.768 8.719L13.732 4.07C12.546 2.981 11.954 2.981 10.768 4.07L5.732 8.719C4.546 9.813 4.25 10.495 4.25 12.124L4.25 17.681C4.25 20.47 4.95 21.25 7.75 21.25L13.557 21.25"/>
+</g>
+<g data-part="badge" data-origin="18 18">
+<path d="M21.25 16.25L18.057 19.716C17.411 20.439 17.08 20.448 16.401 19.755L15.25 18.619"/>
+</g>
+</svg>

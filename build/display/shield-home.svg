@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="shield" data-origin="24 24">
+<path d="M24 5.5C27.2 5.5 30 10 34.5 10C37.7 10 38.5 10.8 38.5 14L38.5 23C38.5 32.8 32 39.2 24 42.5C16 39.2 9.5 32.8 9.5 23L9.5 14C9.5 10.8 10.3 10 13.5 10C18 10 20.8 5.5 24 5.5Z"/>
+</g>
+<g data-part="house" data-origin="24 23.5">
+<path d="M25.778 15.862L30.222 19.888C31.644 21.178 32 21.98 32 23.9L32 29.5C32 31.9 31.4 32.5 29 32.5L19 32.5C16.6 32.5 16 31.9 16 29.5L16 23.9C16 21.98 16.356 21.178 17.778 19.888L22.222 15.862C23.644 14.572 24.356 14.572 25.778 15.862Z"/>
+</g>
+</svg>

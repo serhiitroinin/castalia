@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="house" data-origin="12 12">
+<path d="M13.506 4.121L18.516 8.77C19.783 9.865 20.1 10.546 20.1 12.176L20.1 17.482C20.1 20.536 19.352 21.3 16.358 21.3L7.642 21.3C4.648 21.3 3.9 20.536 3.9 17.482L3.9 12.176C3.9 10.546 4.217 9.865 5.484 8.77L10.792 4.121C11.998 3.032 12.541 3.032 13.506 4.121Z"/>
+</g>
+<g data-part="wifi" data-origin="12 21">
+<circle cx="12.3" cy="17.1" r="0.9" fill="currentColor" stroke="none"/>
+<path d="M9.3 14.7C10.044 13.939 11.142 13.5 12.3 13.5C13.226 13.5 14.105 13.939 14.7 14.7"/>
+</g>
+</svg>

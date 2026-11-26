@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "icon": "dots",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "start": {
+      "origin": [
+        9,
+        24
+      ],
+      "pathLength": 25.133
+    },
+    "middle": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 25.133
+    },
+    "end": {
+      "origin": [
+        39,
+        24
+      ],
+      "pathLength": 25.133
+    }
+  },
+  "recipes": [
+    {
+      "name": "typing",
+      "trigger": "loop",
+      "stagger": 150,
+      "tracks": [
+        {
+          "part": "start",
+          "property": "opacity",
+          "duration": "xl",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 1
+            },
+            {
+              "at": 0.5,
+              "value": 0.35
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        },
+        {
+          "part": "middle",
+          "property": "opacity",
+          "duration": "xl",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 1
+            },
+            {
+              "at": 0.5,
+              "value": 0.35
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        },
+        {
+          "part": "end",
+          "property": "opacity",
+          "duration": "xl",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 1
+            },
+            {
+              "at": 0.5,
+              "value": 0.35
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

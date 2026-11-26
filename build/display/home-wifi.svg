@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="house" data-origin="24 24">
+<path d="M26.964 8.186L37.036 17.314C39.407 19.463 40 20.8 40 24L40 35C40 40.6 38.6 42 33 42L15 42C9.4 42 8 40.6 8 35L8 24C8 20.8 8.593 19.463 10.964 17.314L21.036 8.186C23.407 6.037 24.593 6.037 26.964 8.186Z"/>
+</g>
+<g data-part="wifi" data-origin="24 42">
+<circle cx="24" cy="36.5" r="1.25" fill="currentColor" stroke="none"/>
+<path d="M19.787 32.965A5.5 5.5 0 0 1 28.213 32.965"/>
+<path d="M15.574 29.429A11 11 0 0 1 32.426 29.429"/>
+</g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-battery-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M6.9 9.3L6.9 14.7" stroke="#000"/><path d="M10.5 9.3L10.5 14.7" stroke="#000"/><path d="M14.7 9.3L14.7 14.7" stroke="#000"/></mask></defs>
+<g data-part="body" data-origin="10.8 12">
+<path d="M6.375 6.3L15.225 6.3C18.165 6.3 18.9 7 18.9 9.9L18.9 14.1C18.9 17 18.165 17.7 15.225 17.7L6.375 17.7C3.435 17.7 2.7 17 2.7 14.1L2.7 9.9C2.7 7 3.435 6.3 6.375 6.3Z" fill="currentColor" mask="url(#castalia-battery-20-solid-knock)"/>
+</g>
+<g data-part="nub" data-origin="20.1 12">
+<path d="M18.9 10.5C20.82 10.5 21.3 10.8 21.3 12C21.3 13.2 20.82 13.5 18.9 13.5"/>
+</g>
+</svg>

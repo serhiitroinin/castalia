@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="sheet" data-origin="22 23.5">
+<path d="M37 29L37 14.5C37 7.3 35.2 5.5 28 5.5L16 5.5C8.8 5.5 7 7.3 7 14.5L7 32.5C7 39.7 8.8 41.5 16 41.5L18.387 41.5M32.911 40.982C32.602 41.073 32.272 41.151 31.919 41.217"/>
+</g>
+<g data-part="text" data-origin="23 20">
+<path d="M15.5 13.5L30.5 13.5"/>
+<path d="M15.5 20L30.5 20"/>
+<path d="M15.5 26.5L20.5 26.5"/>
+</g>
+<g data-part="key" data-origin="25 34">
+<circle cx="25" cy="34" r="5"/>
+<path d="M30 34L40.1 34C42.02 34 42.5 34.45 42.5 36.25L42.5 39"/>
+<path d="M36.5 34L36.5 37.5"/>
+</g>
+</svg>

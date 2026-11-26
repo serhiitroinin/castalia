@@ -2259,7 +2259,11 @@
       "shell script",
       "macro",
       "automation",
-      "run script"
+      "run script",
+      "code script",
+      "script file",
+      "scripting",
+      "code scroll"
     ],
     "scroll": [
       "parchment",
@@ -2282,7 +2286,11 @@
     "sql": [
       "query",
       "database query",
-      "sql query"
+      "sql query",
+      "run query",
+      "data query",
+      "db query",
+      "database lookup"
     ],
     "sticky-note": [
       "memo",
@@ -2294,6 +2302,318 @@
       "separate",
       "split apart",
       "detach"
+    ],
+    "anchor": [
+      "nautical",
+      "harbor",
+      "port",
+      "dock"
+    ],
+    "circle-dots": [
+      "more",
+      "ellipsis",
+      "more options",
+      "overflow menu"
+    ],
+    "dots-vertical": [
+      "more",
+      "kebab",
+      "ellipsis vertical",
+      "more options",
+      "overflow menu"
+    ],
+    "dots": [
+      "more",
+      "ellipsis",
+      "more options",
+      "overflow menu",
+      "meatballs"
+    ],
+    "grip-horizontal": [
+      "drag handle",
+      "drag",
+      "grab",
+      "reorder"
+    ],
+    "grip-vertical": [
+      "drag handle",
+      "drag",
+      "reorder",
+      "grab",
+      "sort"
+    ],
+    "grip": [
+      "drag handle",
+      "apps",
+      "app grid",
+      "grab"
+    ],
+    "home-check": [
+      "house check",
+      "home verified",
+      "house verified"
+    ],
+    "home-heart": [
+      "house heart",
+      "favourite home",
+      "home sweet home",
+      "saved home",
+      "favorite home"
+    ],
+    "home-plus": [
+      "add home",
+      "house plus",
+      "add house",
+      "new home"
+    ],
+    "home-settings": [
+      "home gear",
+      "house settings",
+      "house gear",
+      "home preferences"
+    ],
+    "home-wifi": [
+      "house wifi",
+      "home network",
+      "smart home",
+      "wifi home"
+    ],
+    "home": [
+      "house",
+      "homepage",
+      "start",
+      "main page"
+    ],
+    "invoice": [
+      "bill",
+      "billing",
+      "statement",
+      "payment due"
+    ],
+    "library": [
+      "bookshelf",
+      "bookcase",
+      "shelf"
+    ],
+    "license": [
+      "permit",
+      "credential",
+      "license key",
+      "licence"
+    ],
+    "link-plus": [
+      "add link",
+      "insert link",
+      "new link"
+    ],
+    "link-x": [
+      "remove link",
+      "delete link",
+      "clear link"
+    ],
+    "news": [
+      "article",
+      "headline",
+      "feed"
+    ],
+    "newspaper": [
+      "press",
+      "paper",
+      "gazette"
+    ],
+    "note": [
+      "sticky note",
+      "memo",
+      "post-it"
+    ],
+    "notes": [
+      "sticky notes",
+      "memos",
+      "notepad",
+      "memo",
+      "jotter",
+      "scratchpad"
+    ],
+    "package": [
+      "parcel",
+      "box",
+      "delivery",
+      "shipping"
+    ],
+    "panel-bottom-open": [
+      "open bottom panel",
+      "show bottom panel",
+      "expand panel",
+      "show drawer"
+    ],
+    "panel-bottom-x": [
+      "close bottom panel",
+      "hide bottom panel",
+      "close panel",
+      "hide drawer"
+    ],
+    "panel-bottom": [
+      "bottom panel",
+      "bottom drawer",
+      "dock",
+      "console",
+      "terminal panel"
+    ],
+    "panel-left": [
+      "sidebar",
+      "left sidebar",
+      "toggle sidebar",
+      "side panel",
+      "layout sidebar"
+    ],
+    "panel-open-left": [
+      "open sidebar",
+      "show sidebar",
+      "expand sidebar",
+      "open left panel"
+    ],
+    "panel-open-right": [
+      "open right panel",
+      "show right panel",
+      "expand panel",
+      "show inspector",
+      "open side panel"
+    ],
+    "panel-right": [
+      "right sidebar",
+      "right panel",
+      "inspector",
+      "side panel",
+      "toggle sidebar"
+    ],
+    "panel-top-open": [
+      "open top panel",
+      "show top panel",
+      "expand header",
+      "show toolbar",
+      "expand panel"
+    ],
+    "panel-top-x": [
+      "close top panel",
+      "hide top panel",
+      "hide header",
+      "close panel"
+    ],
+    "panel-x-left": [
+      "close sidebar",
+      "hide sidebar",
+      "collapse sidebar",
+      "close left panel"
+    ],
+    "panel-x-right": [
+      "close right panel",
+      "hide right panel",
+      "hide inspector",
+      "close panel",
+      "close right sidebar",
+      "hide right sidebar"
+    ],
+    "shield-home": [
+      "home security",
+      "house shield",
+      "home insurance",
+      "protected home"
+    ],
+    "command": [
+      "cmd",
+      "command key",
+      "shortcut"
+    ],
+    "compass": [
+      "explore",
+      "navigation",
+      "direction"
+    ],
+    "external-link": [
+      "open in new tab",
+      "open externally",
+      "new window"
+    ],
+    "layout-dashboard": [
+      "dashboard",
+      "overview",
+      "board",
+      "analytics"
+    ],
+    "log-in": [
+      "sign in",
+      "login",
+      "enter"
+    ],
+    "log-out": [
+      "sign out",
+      "logout",
+      "exit"
+    ],
+    "maximize": [
+      "fullscreen",
+      "expand",
+      "enlarge"
+    ],
+    "menu": [
+      "hamburger",
+      "navigation menu"
+    ],
+    "minimize": [
+      "exit fullscreen",
+      "collapse",
+      "shrink"
+    ],
+    "tabs": [
+      "tab",
+      "browser tabs",
+      "browser tab",
+      "tabbed view"
+    ],
+    "airplay": [
+      "cast",
+      "screen mirroring",
+      "mirror screen",
+      "stream to tv"
+    ],
+    "battery-alert": [
+      "battery warning",
+      "battery error",
+      "battery exclamation",
+      "battery critical"
+    ],
+    "battery-charging": [
+      "charging",
+      "battery bolt",
+      "power charging",
+      "recharge"
+    ],
+    "battery-empty": [
+      "dead battery",
+      "battery dead",
+      "battery drained",
+      "no battery"
+    ],
+    "battery-low": [
+      "low battery",
+      "battery weak",
+      "low power"
+    ],
+    "battery-medium": [
+      "battery half",
+      "half battery",
+      "battery 2/3"
+    ],
+    "battery-plus": [
+      "add battery",
+      "battery saver",
+      "power boost"
+    ],
+    "battery": [
+      "battery full",
+      "power",
+      "charge",
+      "battery level"
     ]
   }
 }

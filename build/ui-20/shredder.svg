@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="page" data-origin="12 6.3">
+<path d="M6.3 9.9L6.3 4.757C6.3 3.111 6.78 2.7 8.567 2.7L14.1 2.7L17.7 6.3L17.7 9.9"/>
+<path d="M14.1 2.7L14.1 4.757C14.1 5.609 14.745 6.3 15.54 6.3L17.7 6.3"/>
+</g>
+<g data-part="machine" data-origin="12 12.6">
+<path d="M6.06 9.9L17.94 9.9C20.628 9.9 21.3 10.386 21.3 12.33L21.3 12.87C21.3 14.814 20.628 15.3 17.94 15.3L6.06 15.3C3.372 15.3 2.7 14.814 2.7 12.87L2.7 12.33C2.7 10.386 3.372 9.9 6.06 9.9Z"/>
+</g>
+<g data-part="strips" data-origin="12 18.3">
+<path d="M7.5 15.3L7.5 21.3"/>
+<path d="M12.3 15.3L12.3 19.5"/>
+<path d="M16.5 15.3L16.5 21.3"/>
+</g>
+</svg>

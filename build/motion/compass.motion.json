@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "icon": "compass",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "ring": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 58.465
+    },
+    "needle": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 33.103
+    }
+  },
+  "recipes": [
+    {
+      "name": "wiggle",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "needle",
+          "property": "rotate",
+          "duration": "md",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 0.3,
+              "value": -8
+            },
+            {
+              "at": 0.65,
+              "value": 4
+            },
+            {
+              "at": 1,
+              "value": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

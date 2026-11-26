@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="box" data-origin="21 27">
+<path d="M28.929 12L15 12C7.8 12 6 13.8 6 21L6 33C6 40.2 7.8 42 15 42L27 42C34.2 42 36 40.2 36 33L36 19.071"/>
+</g>
+<g data-part="arrow" data-origin="31.5 16.5">
+<path d="M41.293 6.707L21 27"/>
+<path d="M25.821 6L42 6L42 22.179"/>
+</g>
+</svg>
