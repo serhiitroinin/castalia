@@ -18,3 +18,4 @@ Icons that shipped without passing the naming test (at least 2 of 3 judges right
 | lens-convex | 1/3 (round 2) | send / rocket ship / lens | as lens-concave; the light rays read as motion |
 | keyframe-align-center | 0/3 (both rounds) | sparkle / crosshair, then keyframes / link | an animation-editor alignment action; diamonds on a guide read as keyframes or a chain |
 | keyframe-align-vertical | 0/3 (both rounds) | vertical slider / commit, then keyframes / chain link | as keyframe-align-center |
+| book-open-text | 0/3 (round 1) | open book / reading mode | judges named the object right; the text lines only set it apart from book-open when the two are seen together |

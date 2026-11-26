@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-archive-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M10.25 15.25L14.25 15.25" stroke="#000"/></mask></defs>
+<g data-part="lid" data-origin="12 4.75">
+<path d="M4.75 2.75L19.25 2.75C20.85 2.75 21.25 3.11 21.25 4.55L21.25 4.95C21.25 6.39 20.85 6.75 19.25 6.75L4.75 6.75C3.15 6.75 2.75 6.39 2.75 4.95L2.75 4.55C2.75 3.11 3.15 2.75 4.75 2.75Z" fill="currentColor" mask="url(#castalia-archive-solid-knock)"/>
+</g>
+<g data-part="body" data-origin="12 15.5">
+<path d="M6.513 9.75L17.613 9.75C18.523 9.75 18.75 9.985 18.75 10.923L18.75 16.45C18.75 20.29 17.897 21.25 14.487 21.25L9.987 21.25C6.197 21.25 5.25 20.29 5.25 16.45L5.25 10.923C5.25 9.985 5.503 9.75 6.513 9.75Z" fill="currentColor" mask="url(#castalia-archive-solid-knock)"/>
+</g>
+</svg>

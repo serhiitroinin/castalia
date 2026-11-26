@@ -1609,6 +1609,159 @@
       "buzz",
       "silent mode",
       "phone vibrate"
+    ],
+    "book-alert": [
+      "book warning",
+      "book error",
+      "important book"
+    ],
+    "book-bookmark": [
+      "bookmarked book",
+      "saved book",
+      "reading progress"
+    ],
+    "book-heart": [
+      "favorite book",
+      "favorite books",
+      "favourite book",
+      "loved book"
+    ],
+    "book-lock": [
+      "locked book",
+      "private book"
+    ],
+    "book-user": [
+      "address book",
+      "contacts book",
+      "author",
+      "contacts",
+      "biography"
+    ],
+    "archive-arrow-up": [
+      "unarchive",
+      "restore",
+      "retrieve"
+    ],
+    "archive": [
+      "storage",
+      "store",
+      "box",
+      "archived"
+    ],
+    "book-open-text": [
+      "open book text",
+      "reading",
+      "article",
+      "read"
+    ],
+    "book-open": [
+      "open book",
+      "reading",
+      "read"
+    ],
+    "book-plus": [
+      "add book",
+      "new book"
+    ],
+    "book-search": [
+      "search books",
+      "find book",
+      "search library"
+    ],
+    "book-x": [
+      "remove book",
+      "unavailable book",
+      "delete book"
+    ],
+    "book": [
+      "reading",
+      "novel",
+      "library",
+      "read"
+    ],
+    "bookmarks": [
+      "saved",
+      "collection",
+      "reading list",
+      "favourites"
+    ],
+    "books": [
+      "library",
+      "bookshelf",
+      "shelf"
+    ],
+    "certificate": [
+      "diploma",
+      "credential",
+      "license",
+      "qualification"
+    ],
+    "clipboard-check": [
+      "task done",
+      "completed",
+      "approved",
+      "checklist done"
+    ],
+    "clipboard-clock": [
+      "pending",
+      "scheduled",
+      "timesheet",
+      "time log",
+      "clipboard history",
+      "recent clipboard",
+      "task history"
+    ],
+    "clipboard-copy": [
+      "copy to clipboard",
+      "duplicate",
+      "clone",
+      "copy",
+      "copy note"
+    ],
+    "clipboard-edit": [
+      "clipboard pen",
+      "edit notes",
+      "edit report",
+      "write"
+    ],
+    "clipboard-heart": [
+      "medical record",
+      "health record",
+      "patient chart",
+      "health"
+    ],
+    "clipboard-list": [
+      "checklist",
+      "task list",
+      "todo list",
+      "list"
+    ],
+    "clipboard-minus": [
+      "remove from clipboard",
+      "remove item",
+      "clipboard remove",
+      "remove task",
+      "remove note"
+    ],
+    "clipboard-plus": [
+      "add to clipboard",
+      "new report",
+      "add item",
+      "clipboard add",
+      "add task",
+      "add note"
+    ],
+    "clipboard-text": [
+      "notes",
+      "report",
+      "document",
+      "clipboard notes"
+    ],
+    "clipboard-x": [
+      "rejected",
+      "failed",
+      "cancel",
+      "clear clipboard"
     ]
   }
 }

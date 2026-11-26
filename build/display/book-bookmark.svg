@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="book" data-origin="24 24">
+<path d="M16 5.5L30 5.5C37.2 5.5 39 7.3 39 14.5L39 32C39 34.4 38.685 35 37.425 35L35.5 35L35.5 39.5C35.5 41.9 34.9 42.5 32.5 42.5L13 42.5C9.8 42.5 9 41.7 9 38.5L9 12.5C9 6.9 10.4 5.5 16 5.5Z"/>
+<path d="M9 35L35.5 35"/>
+<path d="M16.5 5.5L16.5 35"/>
+</g>
+<g data-part="ribbon" data-origin="27.75 12.15">
+<path d="M24 5.5L24 17.1C24 19.02 24.338 19.23 25.688 18.15L26.063 17.85C27.413 16.77 28.088 16.77 29.438 17.85L29.813 18.15C31.163 19.23 31.5 19.02 31.5 17.1L31.5 5.5"/>
+</g>
+</svg>

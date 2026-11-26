@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-clipboard-x-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M8.1 5.1L8.1 6.06C8.1 7.212 8.58 7.5 10.05 7.5L14.55 7.5C15.66 7.5 15.9 7.212 15.9 6.06L15.9 5.1" stroke="#000"/><path d="M9.3 11.7L15.3 17.7" stroke="#000"/><path d="M15.3 11.7L9.3 17.7" stroke="#000"/></mask></defs>
+<g data-part="board" data-origin="12 12">
+<path d="M8.1 5.1L8.1 4.14C8.1 2.988 8.58 2.7 10.05 2.7L14.55 2.7C15.66 2.7 15.9 2.988 15.9 4.14L15.9 5.1L16.35 5.1C18.87 5.1 19.5 5.772 19.5 8.62L19.5 16.95C19.5 20.436 18.69 21.3 15.5 21.3L8.9 21.3C5.31 21.3 4.5 20.436 4.5 16.95L4.5 8.62C4.5 5.772 5.13 5.1 7.65 5.1L8.1 5.1Z" fill="currentColor" mask="url(#castalia-clipboard-x-20-solid-knock)"/>
+</g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="book" data-origin="12 12">
+<path d="M7.86 2.7L15.1 2.7C18.574 2.7 19.5 3.608 19.5 7.242L19.5 16.186C19.5 17.397 19.338 17.7 18.69 17.7L17.7 17.7L17.7 19.86C17.7 21.012 17.408 21.3 16.241 21.3L6.42 21.3C4.884 21.3 4.5 20.916 4.5 19.38L4.5 6.233C4.5 3.407 5.172 2.7 7.86 2.7Z"/>
+<path d="M4.5 17.7L17.7 17.7"/>
+<path d="M8.1 2.7L8.1 17.7"/>
+</g>
+<g data-part="mark" data-origin="13.8 10.2">
+<path d="M11.7 9.9L15.9 9.9"/>
+<path d="M14.1 8.1L14.1 12.3"/>
+</g>
+</svg>

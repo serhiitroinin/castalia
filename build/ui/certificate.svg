@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="sheet" data-origin="12 10.25">
+<path d="M21.25 11.002L21.25 8.487C21.25 4.697 20.35 3.75 16.727 3.75L7.5 3.75C3.703 3.75 2.75 4.697 2.75 8.487L2.75 12.487C2.75 15.897 3.703 16.75 7.5 16.75L10.75 16.75"/>
+</g>
+<g data-part="text" data-origin="10.75 10.5">
+<path d="M7.25 8.75L14.25 8.75"/>
+<path d="M7.25 12.25L10.75 12.25"/>
+</g>
+<g data-part="seal" data-origin="16.5 15">
+<path d="M16.5 11.75C18.209 11.75 19.75 13.392 19.75 15.092C19.75 16.788 18.209 18.25 16.5 18.25C14.876 18.25 13.25 16.788 13.25 15.092C13.25 13.392 14.876 11.75 16.5 11.75Z"/>
+<path d="M15.25 17.75L13.75 21.25"/>
+<path d="M17.75 17.75L19.25 21.25"/>
+</g>
+</svg>

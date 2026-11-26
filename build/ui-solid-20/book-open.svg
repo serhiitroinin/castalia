@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-book-open-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M12.3 8.7L12.3 18.875" stroke="#000"/></mask></defs>
+<g data-part="book" data-origin="12 12">
+<path d="M12.3 6.833C14.003 5.381 16.289 4.5 19.111 4.5C20.862 4.5 21.3 4.967 21.3 6.833L21.3 16.92C21.3 18.524 20.862 18.925 19.111 18.925C16.581 18.925 13.954 19.534 12.3 20.7C10.536 19.534 7.734 18.925 5.035 18.925C3.167 18.925 2.7 18.524 2.7 16.92L2.7 6.833C2.7 4.967 3.167 4.5 5.035 4.5C8.045 4.5 10.484 5.381 12.3 6.833Z" fill="currentColor" mask="url(#castalia-book-open-20-solid-knock)"/>
+</g>
+</svg>

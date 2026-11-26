@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "icon": "clipboard-check",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "board": {
+      "origin": [
+        12,
+        13.25
+      ],
+      "pathLength": 51.047
+    },
+    "clip": {
+      "origin": [
+        12.25,
+        5.25
+      ],
+      "pathLength": 22.204
+    },
+    "mark": {
+      "origin": [
+        12,
+        14.5
+      ],
+      "pathLength": 11.272
+    }
+  },
+  "recipes": [
+    {
+      "name": "draw",
+      "trigger": "reveal",
+      "stagger": 90,
+      "tracks": [
+        {
+          "part": "mark",
+          "property": "draw",
+          "duration": "lg",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

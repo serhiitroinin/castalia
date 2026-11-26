@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "icon": "clipboard-edit",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "board": {
+      "origin": [
+        24,
+        26.5
+      ],
+      "pathLength": 67.664
+    },
+    "clip": {
+      "origin": [
+        24,
+        10.5
+      ],
+      "pathLength": 46.282
+    },
+    "badge": {
+      "origin": [
+        38.5,
+        33.2
+      ],
+      "pathLength": 58.897
+    }
+  },
+  "recipes": [
+    {
+      "name": "wiggle",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "badge",
+          "property": "rotate",
+          "duration": "md",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 0.3,
+              "value": -8
+            },
+            {
+              "at": 0.65,
+              "value": 4
+            },
+            {
+              "at": 1,
+              "value": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
