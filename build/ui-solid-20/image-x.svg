@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-image-x-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M17.1 11.799C15.726 10.722 14.673 10.883 12.787 12.164L3.9 18.3" stroke="#000"/></mask></defs>
+<g data-part="frame" data-origin="12.3 12.3">
+<path d="M12.44 21.3L8.2 21.3C4.564 21.3 3.3 19.862 3.3 16.13L3.3 8.204C3.3 4.268 4.564 3.3 8.2 3.3L16.141 3.3C19.87 3.3 21.3 4.268 21.3 8.204L21.3 12.448C18.478 11.153 15.572 11.618 13.591 13.596C11.609 15.573 11.143 18.425 12.44 21.3ZM8.7 6.3C10.025 6.3 11.1 7.377 11.1 8.705C11.1 10.034 10.025 11.11 8.7 11.11C7.375 11.11 6.3 10.034 6.3 8.705C6.3 7.377 7.375 6.3 8.7 6.3Z" fill="currentColor" fill-rule="evenodd" stroke="none" mask="url(#castalia-image-x-20-solid-knock)"/>
+<path d="M12.44 21.3L8.2 21.3C4.564 21.3 3.3 19.862 3.3 16.13L3.3 8.204C3.3 4.268 4.564 3.3 8.2 3.3L16.141 3.3C19.87 3.3 21.3 4.268 21.3 8.204L21.3 12.448C18.478 11.153 15.572 11.618 13.591 13.596C11.609 15.573 11.143 18.425 12.44 21.3Z" mask="url(#castalia-image-x-20-solid-knock)"/>
+</g>
+<g data-part="x" data-origin="18 18">
+<path d="M15.9 15.9L20.1 20.1"/>
+<path d="M20.1 15.9L15.9 20.1"/>
+</g>
+</svg>

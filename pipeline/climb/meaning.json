@@ -1117,7 +1117,9 @@
     "keyframe-align-center": [
       "center keyframe",
       "align middle",
-      "keyframe guides"
+      "keyframe guides",
+      "align keyframes center",
+      "center keyframes"
     ],
     "keyframe-align-horizontal": [
       "align horizontally",
@@ -1128,7 +1130,9 @@
     "keyframe-align-vertical": [
       "align vertically",
       "keyframe column",
-      "vertical guide"
+      "vertical guide",
+      "align keyframes vertically",
+      "stack keyframes"
     ],
     "keyframe": [
       "animation key",
@@ -1169,7 +1173,9 @@
       "screen capture",
       "capture",
       "snapshot",
-      "print screen"
+      "print screen",
+      "snip",
+      "capture region"
     ],
     "shuffle": [
       "random",
@@ -1189,7 +1195,10 @@
     "subtitles-off": [
       "captions off",
       "hide subtitles",
-      "no captions"
+      "no captions",
+      "no subtitles",
+      "hide captions",
+      "cc off"
     ],
     "subtitles": [
       "captions",
@@ -1346,6 +1355,109 @@
       "wishlist",
       "add favorite",
       "add to favorites"
+    ],
+    "badge-alert": [
+      "alert badge",
+      "warning badge",
+      "unverified",
+      "attention"
+    ],
+    "badge-check": [
+      "verified",
+      "check badge",
+      "approved",
+      "certified",
+      "verified badge"
+    ],
+    "badge": [
+      "seal",
+      "verified seal",
+      "emblem",
+      "rosette",
+      "stamp"
+    ],
+    "bell-minus": [
+      "remove notification",
+      "remove reminder",
+      "unsubscribe"
+    ],
+    "bell-off": [
+      "mute",
+      "silent",
+      "notifications off",
+      "mute notifications",
+      "disable notifications"
+    ],
+    "bell-plus": [
+      "add notification",
+      "new alert",
+      "add reminder",
+      "subscribe"
+    ],
+    "bell-ring": [
+      "ringing",
+      "notification active",
+      "alert on",
+      "alarm ringing",
+      "new notification"
+    ],
+    "bell-snooze": [
+      "snooze",
+      "remind later",
+      "snooze notification",
+      "snooze alarm"
+    ],
+    "circle-check": [
+      "success",
+      "done",
+      "complete",
+      "verified",
+      "approved",
+      "ok",
+      "completed"
+    ],
+    "circle-help": [
+      "question",
+      "faq",
+      "support",
+      "question mark"
+    ],
+    "help-square": [
+      "question",
+      "faq",
+      "support",
+      "question mark",
+      "help"
+    ],
+    "help": [
+      "question",
+      "question mark",
+      "faq",
+      "ask"
+    ],
+    "octagon-alert": [
+      "error",
+      "danger",
+      "critical",
+      "stop alert",
+      "warning"
+    ],
+    "octagon-minus": [
+      "blocked",
+      "no entry",
+      "remove"
+    ],
+    "octagon-x": [
+      "cancel",
+      "error",
+      "abort",
+      "stop",
+      "close"
+    ],
+    "octagon": [
+      "stop sign",
+      "stop",
+      "halt"
     ]
   }
 }
