@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-inbox-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M2.75 12.75L6.55 12.75C7.51 12.75 7.851 12.985 8.253 13.923L8.747 15.077C9.149 16.015 9.49 16.25 10.45 16.25L13.55 16.25C14.51 16.25 14.851 16.015 15.253 15.077L15.747 13.923C16.149 12.985 16.49 12.75 17.45 12.75L21.25 12.75" stroke="#000"/></mask></defs>
+<g data-part="tray" data-origin="12 12">
+<path d="M7.25 3.75L16.75 3.75C20.35 3.75 21.25 4.65 21.25 8.25L21.25 15.981C21.25 19.403 20.35 20.25 16.75 20.25L7.25 20.25C3.65 20.25 2.75 19.403 2.75 15.981L2.75 8.25C2.75 4.65 3.65 3.75 7.25 3.75Z" fill="currentColor" mask="url(#castalia-inbox-solid-knock)"/>
+</g>
+</svg>

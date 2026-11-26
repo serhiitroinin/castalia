@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="page" data-origin="24 24">
+<path d="M28 5L40 17L40 33C40 41 38 43 30 43L18 43C10 43 8 41 8 33L8 15C8 7 9.8 5 17 5L28 5Z"/>
+<path d="M28 5L28 12.6A4.4 4.4 0 0 0 32.4 17L40 17"/>
+</g>
+<g data-part="mark" data-origin="24 30">
+<path d="M24 24.786C24.948 23.174 26.37 22.369 27.887 22.369C30.446 22.369 32.532 24.502 32.532 27.109C32.532 31.849 26.844 35.83 24 37.631C21.156 35.83 15.468 31.849 15.468 27.109C15.468 24.502 17.554 22.369 20.113 22.369C21.63 22.369 23.052 23.174 24 24.786Z"/>
+</g>
+</svg>

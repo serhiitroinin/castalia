@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-receipt-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M8.25 8.25L15.75 8.25" stroke="#000"/><path d="M8.25 12.75L12.75 12.75" stroke="#000"/></mask></defs>
+<g data-part="slip" data-origin="12.25 12">
+<path d="M8.515 2.75L15.519 2.75C19.297 2.75 20.25 3.65 20.25 7.25L20.25 17.438C20.25 18.427 20.065 18.843 19.323 19.52L17.426 21.25L14.75 18.674L12.221 21.25L9.397 18.674L6.76 21.25L5.074 19.52C4.415 18.843 4.25 18.427 4.25 17.438L4.25 7.25C4.25 3.65 5.097 2.75 8.515 2.75Z" fill="currentColor" mask="url(#castalia-receipt-solid-knock)"/>
+</g>
+</svg>

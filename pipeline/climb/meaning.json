@@ -1864,6 +1864,293 @@
       "stylesheet file",
       "css",
       "file code braces"
+    ],
+    "file-database": [
+      "database file",
+      "sql file",
+      "db file",
+      "data file"
+    ],
+    "file-diff": [
+      "compare",
+      "changes",
+      "patch",
+      "diff file"
+    ],
+    "file-digit": [
+      "number file",
+      "numeric file",
+      "binary file",
+      "digits"
+    ],
+    "file-down": [
+      "download file",
+      "save file",
+      "download"
+    ],
+    "file-edit": [
+      "edit file",
+      "rename",
+      "write",
+      "edit document"
+    ],
+    "file-excel": [
+      "spreadsheet",
+      "xlsx",
+      "sheet",
+      "table file"
+    ],
+    "file-export": [
+      "export",
+      "export file",
+      "send file",
+      "save as"
+    ],
+    "file-headphone": [
+      "audio file",
+      "podcast",
+      "sound file",
+      "listen"
+    ],
+    "file-heart": [
+      "favourite file",
+      "favorite file",
+      "like",
+      "love"
+    ],
+    "folder-alert": [
+      "folder warning",
+      "folder error",
+      "important folder"
+    ],
+    "folder-check": [
+      "folder done",
+      "approved folder",
+      "folder verified",
+      "completed folder"
+    ],
+    "folder-code": [
+      "code folder",
+      "source folder",
+      "project folder"
+    ],
+    "folder-down": [
+      "download to folder",
+      "folder download",
+      "save to folder"
+    ],
+    "folder-git": [
+      "repository",
+      "repo",
+      "git folder",
+      "git repository"
+    ],
+    "folder-heart": [
+      "favourite folder",
+      "favorite folder",
+      "folder favourite",
+      "liked folder"
+    ],
+    "folder-input": [
+      "import",
+      "import to folder",
+      "move to folder",
+      "folder import"
+    ],
+    "folder-kanban": [
+      "project board",
+      "kanban",
+      "project folder",
+      "board folder"
+    ],
+    "folder-key": [
+      "secret folder",
+      "folder password",
+      "credentials folder",
+      "keys folder",
+      "secure folder",
+      "private folder"
+    ],
+    "folder-lock": [
+      "locked folder",
+      "private folder",
+      "secure folder",
+      "protected folder"
+    ],
+    "folders": [
+      "directories",
+      "folder stack",
+      "multiple folders"
+    ],
+    "html": [
+      "code",
+      "markup",
+      "web code",
+      "tags"
+    ],
+    "inbox": [
+      "tray",
+      "in tray",
+      "incoming mail",
+      "received"
+    ],
+    "notebook-edit": [
+      "edit notes",
+      "write notes",
+      "journal edit"
+    ],
+    "notebook-text": [
+      "notes",
+      "journal entry",
+      "written notebook"
+    ],
+    "notebook": [
+      "notepad",
+      "journal",
+      "jotter",
+      "exercise book"
+    ],
+    "receipt-euro": [
+      "euro bill",
+      "euro invoice",
+      "eur receipt"
+    ],
+    "receipt": [
+      "bill",
+      "sales slip",
+      "till receipt",
+      "purchase"
+    ],
+    "file-zip": [
+      "zip",
+      "zip file",
+      "compressed file",
+      "zipped file",
+      "archive file"
+    ],
+    "files": [
+      "documents",
+      "multiple files",
+      "pages",
+      "file stack"
+    ],
+    "folder-up": [
+      "upload folder",
+      "folder upload",
+      "export folder"
+    ],
+    "folder-user": [
+      "user folder",
+      "personal folder",
+      "home folder",
+      "shared with me"
+    ],
+    "folder-x": [
+      "delete folder",
+      "remove folder",
+      "folder delete",
+      "close folder"
+    ],
+    "folder-zip": [
+      "zip folder",
+      "compressed folder",
+      "archive folder",
+      "zipped folder"
+    ],
+    "folder-minus": [
+      "remove folder",
+      "delete folder"
+    ],
+    "folder-off": [
+      "folder disabled",
+      "no folder access",
+      "disabled folder",
+      "blocked folder",
+      "folder unavailable"
+    ],
+    "folder-open": [
+      "open folder",
+      "opened directory"
+    ],
+    "folder-plus": [
+      "new folder",
+      "add folder",
+      "create folder"
+    ],
+    "folder-root": [
+      "root directory",
+      "top level folder",
+      "folder tree",
+      "folder structure"
+    ],
+    "folder-search": [
+      "find in folder",
+      "search folder"
+    ],
+    "folder-settings": [
+      "folder cog",
+      "folder options"
+    ],
+    "folder-share": [
+      "shared folder",
+      "share folder"
+    ],
+    "folder-symlink": [
+      "shortcut",
+      "alias",
+      "symbolic link"
+    ],
+    "folder-sync": [
+      "sync folder",
+      "synchronize folder"
+    ],
+    "file-help": [
+      "question",
+      "faq",
+      "help document",
+      "unknown file"
+    ],
+    "file-image": [
+      "photo",
+      "picture",
+      "image file"
+    ],
+    "file-key": [
+      "credentials",
+      "password",
+      "key file"
+    ],
+    "file-lock": [
+      "locked file",
+      "private",
+      "encrypted"
+    ],
+    "file-minus": [
+      "remove file",
+      "delete file"
+    ],
+    "file-music": [
+      "audio file",
+      "song",
+      "mp3"
+    ],
+    "file-pdf": [
+      "pdf",
+      "acrobat"
+    ],
+    "file-play": [
+      "video file",
+      "movie"
+    ],
+    "file-plus": [
+      "new file",
+      "add file",
+      "create file"
+    ],
+    "file-ppt": [
+      "presentation",
+      "slides",
+      "powerpoint"
     ]
   }
 }

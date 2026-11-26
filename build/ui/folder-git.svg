@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="folder" data-origin="12 12">
+<path d="M5.9 4.25L8.55 4.25C9.51 4.25 9.912 4.427 10.562 5.133L11.238 5.867C11.888 6.573 12.29 6.75 13.25 6.75L17.385 6.75C20.877 6.75 21.75 7.568 21.75 10.88L21.75 15.409C21.75 19.315 20.85 20.25 17.25 20.25L7.25 20.25C3.65 20.25 2.75 19.315 2.75 15.409L2.75 7.659C2.75 4.95 3.38 4.25 5.9 4.25Z"/>
+</g>
+<g data-part="mark" data-origin="12 13.25">
+<path d="M9.25 10.25L9.25 16.25"/>
+<path d="M15.25 10.25C15.25 13.063 9.25 12.219 9.25 14.75"/>
+<circle cx="9.25" cy="16.25" r="1.35" fill="currentColor" stroke="none"/>
+<circle cx="15.25" cy="10.25" r="1.35" fill="currentColor" stroke="none"/>
+</g>
+</svg>

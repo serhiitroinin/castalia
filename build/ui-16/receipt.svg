@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="slip" data-origin="12 12">
+<path d="M8.625 2.625L15.375 2.625C18.975 2.625 19.875 3.525 19.875 7.125L19.875 17.559C19.875 18.549 19.7 18.966 19 19.643L17.208 21.375L14.542 18.797L11.906 21.375L9.406 18.797L6.792 21.375L5 19.643C4.3 18.966 4.125 18.549 4.125 17.559L4.125 7.125C4.125 3.525 5.025 2.625 8.625 2.625Z"/>
+<path d="M8.625 7.875L15.375 7.875"/>
+<path d="M8.625 13.125L12.375 13.125"/>
+</g>
+</svg>

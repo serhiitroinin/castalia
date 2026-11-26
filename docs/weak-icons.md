@@ -20,3 +20,4 @@ Icons that shipped without passing the naming test (at least 2 of 3 judges right
 | keyframe-align-vertical | 0/3 (both rounds) | vertical slider / commit, then keyframes / chain link | as keyframe-align-center |
 | book-open-text | 0/3 (round 1) | open book / reading mode | judges named the object right; the text lines only set it apart from book-open when the two are seen together |
 | file-css | 0/3 (round 1) | code file (all three) | braces are CSS syntax, but telling CSS from other code needs the letters, which the brief rules out; file-code must use angle brackets so the two stay apart |
+| folder-kanban | 1/3 (round 1) | analytics folder / data folder / project folder, then folder (all three) | a kanban board is too small inside a folder; columns read as a bar chart, separate cards read as nothing. Round-2 drawing kept: a plain-folder miss beats a wrong "analytics" reading |
