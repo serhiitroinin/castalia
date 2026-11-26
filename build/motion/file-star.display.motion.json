@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "icon": "file-star",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "page": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 145.947
+    },
+    "mark": {
+      "origin": [
+        24,
+        29
+      ],
+      "pathLength": 60.412
+    }
+  },
+  "recipes": [
+    {
+      "name": "star",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "mark",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

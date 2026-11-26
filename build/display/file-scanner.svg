@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="page" data-origin="24 24">
+<path d="M8 21L8 15C8 7 9.8 5 17 5L28 5L40 17L40 21M8 31L8 33C8 41 10 43 18 43L30 43C38 43 40 41 40 33L40 31"/>
+<path d="M28 5L28 12.6A4.4 4.4 0 0 0 32.4 17L40 17"/>
+</g>
+<g data-part="beam" data-origin="24 26">
+<path d="M4 26L44 26"/>
+</g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="folder" data-origin="24 24">
+<path d="M5 29.766L5 15C5 9.4 6.26 8 11.3 8L16.6 8C18.52 8 19.325 8.353 20.625 9.766L21.975 11.234C23.275 12.647 24.08 13 26 13L34.27 13C41.254 13 43 14.8 43 22L43 31C43 38.2 41.2 40 34 40L18 40"/>
+</g>
+<g data-part="badge" data-origin="12 37">
+<path d="M19 31L13.5 31C9.925 31 7 33.925 7 37.5L7 44"/>
+<path d="M15 26L20 31L15 36"/>
+</g>
+</svg>

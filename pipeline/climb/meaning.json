@@ -2098,7 +2098,10 @@
     "folder-symlink": [
       "shortcut",
       "alias",
-      "symbolic link"
+      "symbolic link",
+      "linked folder",
+      "folder shortcut",
+      "folder alias"
     ],
     "folder-sync": [
       "sync folder",
@@ -2151,6 +2154,146 @@
       "presentation",
       "slides",
       "powerpoint"
+    ],
+    "file-report": [
+      "report",
+      "document chart",
+      "statistics",
+      "analytics report"
+    ],
+    "file-scan": [
+      "scan document",
+      "document scan",
+      "capture document"
+    ],
+    "file-scanner": [
+      "document scanner",
+      "scanner",
+      "scan document",
+      "digitize"
+    ],
+    "file-search": [
+      "search document",
+      "find file",
+      "document search",
+      "find document"
+    ],
+    "file-settings": [
+      "file cog",
+      "document settings",
+      "file config",
+      "file preferences"
+    ],
+    "file-signal": [
+      "document signal",
+      "file broadcast",
+      "file wireless",
+      "online document",
+      "wireless file sharing",
+      "wireless file"
+    ],
+    "file-spreadsheet": [
+      "spreadsheet",
+      "sheet",
+      "table",
+      "document table",
+      "xls"
+    ],
+    "file-star": [
+      "starred file",
+      "favorite file",
+      "document star",
+      "featured document"
+    ],
+    "file-symlink": [
+      "file shortcut",
+      "file alias",
+      "file link",
+      "document link",
+      "shortcut",
+      "alias",
+      "linked file"
+    ],
+    "file-text": [
+      "document",
+      "text document",
+      "article",
+      "document text",
+      "txt"
+    ],
+    "file-unknown": [
+      "unknown file",
+      "unsupported file"
+    ],
+    "file-up": [
+      "upload file",
+      "upload document"
+    ],
+    "file-user": [
+      "profile",
+      "resume",
+      "cv",
+      "contact file"
+    ],
+    "file-video": [
+      "video",
+      "movie file",
+      "clip"
+    ],
+    "file-word": [
+      "word document",
+      "docx",
+      "text document"
+    ],
+    "file-x": [
+      "delete file",
+      "remove file"
+    ],
+    "paperclip": [
+      "attach",
+      "attachment",
+      "attach file",
+      "clip"
+    ],
+    "script": [
+      "shell script",
+      "macro",
+      "automation",
+      "run script"
+    ],
+    "scroll": [
+      "parchment",
+      "document",
+      "story",
+      "log"
+    ],
+    "sheet": [
+      "spreadsheet",
+      "table",
+      "excel",
+      "csv"
+    ],
+    "shredder": [
+      "shred",
+      "destroy",
+      "secure delete",
+      "dispose"
+    ],
+    "sql": [
+      "query",
+      "database query",
+      "sql query"
+    ],
+    "sticky-note": [
+      "memo",
+      "post-it",
+      "note",
+      "reminder"
+    ],
+    "ungroup": [
+      "separate",
+      "split apart",
+      "detach"
     ]
   }
 }

@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "icon": "folder-open",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "folder": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 77.796
+    }
+  },
+  "recipes": [
+    {
+      "name": "open",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "folder",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-folder-minus-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M8.25 13.25L15.75 13.25" stroke="#000"/></mask></defs>
+<g data-part="folder" data-origin="12 12">
+<path d="M5.763 4.25L8.3 4.25C9.26 4.25 9.662 4.427 10.312 5.133L10.988 5.867C11.638 6.573 12.04 6.75 13 6.75L17.195 6.75C20.839 6.75 21.75 7.617 21.75 11.083L21.75 15.583C21.75 19.317 20.811 20.25 17.054 20.25L7.054 20.25C3.611 20.25 2.75 19.317 2.75 15.583L2.75 7.713C2.75 4.95 3.353 4.25 5.763 4.25Z" fill="currentColor" mask="url(#castalia-folder-minus-solid-knock)"/>
+</g>
+</svg>
