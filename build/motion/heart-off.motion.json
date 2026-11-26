@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "icon": "heart-off",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "heart": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 39.509
+    },
+    "slash": {
+      "origin": [
+        12.25,
+        12
+      ],
+      "pathLength": 26.519
+    }
+  },
+  "recipes": [
+    {
+      "name": "off",
+      "trigger": "state",
+      "stagger": 90,
+      "tracks": [
+        {
+          "part": "slash",
+          "property": "draw",
+          "duration": "lg",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

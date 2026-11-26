@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-heart-minus-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M8.25 7.25C7.209 7.457 6.412 8.254 6.25 9.25" stroke="#000"/></mask></defs>
+<g data-part="heart" data-origin="12 12">
+<path d="M18.174 15.75L18.008 15.75L17.839 15.75L17.665 15.75L17.485 15.75L17.299 15.75L17.105 15.75L16.9 15.75L16.683 15.75L16.453 15.75L16.206 15.75L15.938 15.75L15.654 15.752L15.377 15.775L15.102 15.825L14.832 15.902L14.569 16.006L14.317 16.136L14.077 16.29L13.852 16.469L13.645 16.67L13.457 16.89L13.291 17.129L13.148 17.384L13.031 17.652L12.939 17.931L12.874 18.218L12.838 18.511L12.829 18.795L12.847 19.033L12.895 19.269L12.97 19.499L13.071 19.723C12.723 19.917 12.394 20.094 12.097 20.25C9.175 18.7 3.25 14.45 3.25 9.25C3.25 6.427 5.281 4.25 8.083 4.25C9.662 4.25 11.123 5.073 12.097 6.718C13.071 5.073 14.532 4.25 16.117 4.25C18.945 4.25 21.25 6.427 21.25 9.25C21.25 11.644 19.918 13.861 18.174 15.75Z" fill="currentColor" mask="url(#castalia-heart-minus-solid-knock)"/>
+</g>
+<g data-part="badge" data-origin="18.75 18.75">
+<path d="M15.75 18.75L21.75 18.75"/>
+</g>
+</svg>

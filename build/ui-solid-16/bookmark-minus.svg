@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-bookmark-minus-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M10.125 9.375L13.875 9.375" stroke="#000"/></mask></defs>
+<g data-part="bookmark" data-origin="12 12">
+<path d="M9.721 2.625L14.279 2.625C18.156 2.625 19.125 3.542 19.125 7.21L19.125 19.61C19.125 20.796 18.875 20.906 17.877 20.15L13.364 16.67C12.273 15.668 11.727 15.668 10.636 16.67L6.123 20.15C5.125 20.906 4.875 20.796 4.875 19.61L4.875 7.21C4.875 3.542 5.844 2.625 9.721 2.625Z" fill="currentColor" mask="url(#castalia-bookmark-minus-16-solid-knock)"/>
+</g>
+</svg>

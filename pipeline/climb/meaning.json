@@ -1102,6 +1102,250 @@
       "sound",
       "speaker",
       "audio"
+    ],
+    "image-x": [
+      "remove image",
+      "delete photo",
+      "cancel image"
+    ],
+    "images": [
+      "photos",
+      "gallery",
+      "album",
+      "pictures"
+    ],
+    "keyframe-align-center": [
+      "center keyframe",
+      "align middle",
+      "keyframe guides"
+    ],
+    "keyframe-align-horizontal": [
+      "align horizontally",
+      "keyframe row",
+      "horizontal guide",
+      "keyframe"
+    ],
+    "keyframe-align-vertical": [
+      "align vertically",
+      "keyframe column",
+      "vertical guide"
+    ],
+    "keyframe": [
+      "animation key",
+      "key frame",
+      "tween point",
+      "diamond"
+    ],
+    "metronome": [
+      "tempo",
+      "beat",
+      "bpm"
+    ],
+    "music": [
+      "song",
+      "notes",
+      "audio"
+    ],
+    "pause": [
+      "hold",
+      "halt"
+    ],
+    "piano": [
+      "keyboard",
+      "keys",
+      "instrument"
+    ],
+    "replay": [
+      "play again",
+      "restart",
+      "replay video"
+    ],
+    "rewind": [
+      "fast rewind",
+      "seek back",
+      "rewind back"
+    ],
+    "screenshot": [
+      "screen capture",
+      "capture",
+      "snapshot",
+      "print screen"
+    ],
+    "shuffle": [
+      "random",
+      "shuffle play",
+      "randomize"
+    ],
+    "slideshow": [
+      "presentation",
+      "present",
+      "slides",
+      "start slideshow"
+    ],
+    "stop": [
+      "halt",
+      "end"
+    ],
+    "subtitles-off": [
+      "captions off",
+      "hide subtitles",
+      "no captions"
+    ],
+    "subtitles": [
+      "captions",
+      "cc",
+      "transcript"
+    ],
+    "transform": [
+      "free transform",
+      "resize",
+      "scale",
+      "bounding box"
+    ],
+    "tv": [
+      "television",
+      "watch tv"
+    ],
+    "video-message": [
+      "video chat",
+      "video call",
+      "video comment",
+      "send video"
+    ],
+    "video-off": [
+      "camera off",
+      "no video",
+      "stop video",
+      "video disabled"
+    ],
+    "video-plus": [
+      "add video",
+      "new video",
+      "new recording",
+      "upload video"
+    ],
+    "video": [
+      "camcorder",
+      "video camera",
+      "record",
+      "movie",
+      "film"
+    ],
+    "wallpaper": [
+      "background",
+      "desktop background",
+      "backdrop"
+    ],
+    "wave-square": [
+      "square wave",
+      "signal",
+      "pulse"
+    ],
+    "webcam": [
+      "web camera",
+      "camera",
+      "video call"
+    ],
+    "award": [
+      "medal",
+      "prize",
+      "achievement",
+      "rosette"
+    ],
+    "ban": [
+      "block",
+      "prohibited",
+      "forbidden",
+      "not allowed",
+      "no entry",
+      "banned"
+    ],
+    "bookmark-check": [
+      "saved",
+      "bookmarked"
+    ],
+    "bookmark-heart": [
+      "favourite",
+      "saved favourite",
+      "favorite bookmark",
+      "saved favorites"
+    ],
+    "bookmark-minus": [
+      "remove bookmark",
+      "unsave"
+    ],
+    "bookmark-off": [
+      "unbookmark",
+      "unsave",
+      "remove bookmark"
+    ],
+    "bookmark-plus": [
+      "add bookmark",
+      "save"
+    ],
+    "bookmark-star": [
+      "starred",
+      "featured"
+    ],
+    "bookmark-x": [
+      "remove bookmark",
+      "unsave"
+    ],
+    "circle-heart": [
+      "heart circle",
+      "favourite circle",
+      "love circle",
+      "like button",
+      "favorite"
+    ],
+    "heart-broken": [
+      "broken heart",
+      "heartbreak",
+      "heart crack",
+      "breakup",
+      "sad"
+    ],
+    "heart-check": [
+      "favourite added",
+      "liked",
+      "loved",
+      "heart tick",
+      "saved favourite",
+      "favorite",
+      "favorited"
+    ],
+    "heart-handshake": [
+      "charity",
+      "donation",
+      "care",
+      "support",
+      "volunteer",
+      "kindness",
+      "heart"
+    ],
+    "heart-minus": [
+      "remove favourite",
+      "unlike",
+      "unfavourite",
+      "heart remove",
+      "remove favorite",
+      "remove from favorites"
+    ],
+    "heart-off": [
+      "unlike",
+      "unfavourite",
+      "no favourite",
+      "heart disabled",
+      "heart slash"
+    ],
+    "heart-plus": [
+      "add favourite",
+      "add to favourites",
+      "like",
+      "heart add",
+      "wishlist",
+      "add favorite",
+      "add to favorites"
     ]
   }
 }

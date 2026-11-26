@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-ban-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M4.499 4.499L19.501 19.501" stroke="#000"/></mask></defs>
+<g data-part="ring" data-origin="12 12">
+<path d="M12 2.7C16.891 2.7 21.3 7.109 21.3 12C21.3 16.891 16.891 21.3 12 21.3C7.109 21.3 2.7 16.891 2.7 12C2.7 7.109 7.109 2.7 12 2.7Z" fill="currentColor" mask="url(#castalia-ban-20-solid-knock)"/>
+</g>
+</svg>

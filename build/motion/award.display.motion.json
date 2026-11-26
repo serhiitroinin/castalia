@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "icon": "award",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "medal": {
+      "origin": [
+        24,
+        15
+      ],
+      "pathLength": 64.49
+    },
+    "tails": {
+      "origin": [
+        24,
+        33.364
+      ],
+      "pathLength": 98.739
+    }
+  },
+  "recipes": [
+    {
+      "name": "swing",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "medal",
+          "property": "rotate",
+          "duration": "md",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 0.3,
+              "value": -8
+            },
+            {
+              "at": 0.65,
+              "value": 4
+            },
+            {
+              "at": 1,
+              "value": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-bookmark-off-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M2.7 3.3L12.9 12.9" stroke="#000" stroke-width="3.6"/></mask></defs>
+<g data-part="bookmark" data-origin="12 12">
+<path d="M9.616 2.7L14.564 2.7C18.033 2.7 18.9 4.029 18.9 7.53L18.9 19.697C18.9 20.871 18.677 20.981 17.783 20.231L13.644 16.794C12.434 15.804 11.814 15.804 10.573 16.794L6.263 20.231C5.333 20.981 5.1 20.871 5.1 19.697L5.1 7.53C5.1 4.029 6.003 2.7 9.616 2.7Z" fill="currentColor" mask="url(#castalia-bookmark-off-20-solid-knock)"/>
+</g>
+<g data-part="off" data-origin="7.8 8.1">
+<path d="M2.7 3.3L12.9 12.9"/>
+</g>
+</svg>

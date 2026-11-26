@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="ring" data-origin="24 24">
+<circle cx="24" cy="24" r="18.75"/>
+</g>
+<g data-part="mark" data-origin="24 24.4">
+<path d="M24 18.24C25.12 16.336 26.8 15.384 28.592 15.384C31.616 15.384 34.08 17.904 34.08 20.984C34.08 26.584 27.36 31.288 24 33.416C20.64 31.288 13.92 26.584 13.92 20.984C13.92 17.904 16.384 15.384 19.408 15.384C21.2 15.384 22.88 16.336 24 18.24Z"/>
+</g>
+</svg>

@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "icon": "bookmark-check",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "bookmark": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 64.068
+    },
+    "mark": {
+      "origin": [
+        12,
+        9.375
+      ],
+      "pathLength": 10.42
+    }
+  },
+  "recipes": [
+    {
+      "name": "check",
+      "trigger": "state",
+      "stagger": 90,
+      "tracks": [
+        {
+          "part": "mark",
+          "property": "draw",
+          "duration": "lg",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
