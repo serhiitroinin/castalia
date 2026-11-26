@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "icon": "star",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "star": {
+      "origin": [
+        24,
+        26.006
+      ],
+      "pathLength": 130.788
+    }
+  },
+  "recipes": [
+    {
+      "name": "star",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "star",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

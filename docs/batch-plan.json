@@ -234,7 +234,7 @@
    "name": "status-1",
    "category": "status",
    "icons": [
-    "alert-off",
+    "exclamation-off",
     "award",
     "badge",
     "badge-alert",

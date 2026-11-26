@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "icon": "thumbs-up",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "hand": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 77.495
+    }
+  },
+  "recipes": [
+    {
+      "name": "like",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "hand",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

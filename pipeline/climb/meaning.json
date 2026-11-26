@@ -1175,7 +1175,9 @@
       "snapshot",
       "print screen",
       "snip",
-      "capture region"
+      "capture region",
+      "capture screen",
+      "screen grab"
     ],
     "shuffle": [
       "random",
@@ -1458,6 +1460,95 @@
       "stop sign",
       "stop",
       "halt"
+    ],
+    "circle-alert": [
+      "error",
+      "warning",
+      "exclamation"
+    ],
+    "circle-dot": [
+      "record",
+      "radio button",
+      "selected option"
+    ],
+    "exclamation-off": [
+      "warning off",
+      "exclamation off",
+      "alerts off",
+      "no warning",
+      "dismiss warning"
+    ],
+    "flag-off": [
+      "unflag",
+      "unmark",
+      "remove flag"
+    ],
+    "flag": [
+      "report",
+      "mark",
+      "milestone"
+    ],
+    "info-square": [
+      "information",
+      "about",
+      "details",
+      "info box"
+    ],
+    "info": [
+      "information",
+      "about",
+      "details",
+      "info circle"
+    ],
+    "loader-circle": [
+      "spinner",
+      "loading",
+      "busy",
+      "progress"
+    ],
+    "loader": [
+      "spinner",
+      "loading",
+      "busy",
+      "progress"
+    ],
+    "shield-help": [
+      "shield question",
+      "security help",
+      "privacy help"
+    ],
+    "shield-star": [
+      "shield favourite",
+      "premium security",
+      "protected star",
+      "security badge",
+      "trusted protection"
+    ],
+    "star-half": [
+      "half rating",
+      "rating half"
+    ],
+    "star-off": [
+      "unfavorite",
+      "unstar",
+      "favorite off",
+      "remove favorite"
+    ],
+    "star": [
+      "favorite",
+      "rate"
+    ],
+    "thumbs-down": [
+      "dislike",
+      "reject",
+      "downvote",
+      "bad"
+    ],
+    "thumbs-up": [
+      "like",
+      "approve",
+      "upvote",
+      "good"
     ]
   }
 }

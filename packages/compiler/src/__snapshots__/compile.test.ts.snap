@@ -3931,6 +3931,88 @@ exports[`seed snapshots > chevrons-up-down ui-20 1`] = `
 "
 `;
 
+exports[`seed snapshots > circle-alert display 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="ring" data-origin="24 24">
+<circle cx="24" cy="24" r="18.75"/>
+</g>
+<g data-part="mark" data-origin="24 24.625">
+<path d="M24 16.45L24 25.45"/>
+<circle cx="24" cy="31.55" r="1.25" fill="currentColor" stroke="none"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > circle-alert ui 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="ring" data-origin="12 12">
+<path d="M12.25 2.75C17.221 2.75 21.25 6.91 21.25 12.025C21.25 17.09 17.221 21.25 12.25 21.25C7.003 21.25 2.75 17.09 2.75 12.025C2.75 6.91 7.003 2.75 12.25 2.75Z"/>
+</g>
+<g data-part="mark" data-origin="12.25 12.375">
+<path d="M12.25 8.25L12.25 12.75"/>
+<circle cx="12.25" cy="15.75" r="0.75" fill="currentColor" stroke="none"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > circle-alert ui-16 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="ring" data-origin="12 12">
+<path d="M12.375 3.375C16.931 3.375 20.625 6.881 20.625 11.65C20.625 17.119 16.931 20.625 12.375 20.625C7.404 20.625 3.375 17.119 3.375 11.65C3.375 6.881 7.404 3.375 12.375 3.375Z"/>
+</g>
+<g data-part="mark" data-origin="12.375 12.562">
+<path d="M12.375 7.875L12.375 12.375"/>
+<circle cx="12.375" cy="16.125" r="1.125" fill="currentColor" stroke="none"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > circle-alert ui-20 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="ring" data-origin="12 12">
+<path d="M12.3 2.7C17.271 2.7 21.3 6.832 21.3 12.127C21.3 17.168 17.271 21.3 12.3 21.3C6.998 21.3 2.7 17.168 2.7 12.127C2.7 6.832 6.998 2.7 12.3 2.7Z"/>
+</g>
+<g data-part="mark" data-origin="12.3 12.45">
+<path d="M12.3 8.1L12.3 12.9"/>
+<circle cx="12.3" cy="15.9" r="0.9" fill="currentColor" stroke="none"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > circle-alert ui-solid 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-circle-alert-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M12.25 8.25L12.25 12.75" stroke="#000"/><circle cx="12.25" cy="15.75" r="0.75" fill="#000" stroke="none"/></mask></defs>
+<g data-part="ring" data-origin="12 12">
+<path d="M12.25 2.75C17.221 2.75 21.25 6.91 21.25 12.025C21.25 17.09 17.221 21.25 12.25 21.25C7.003 21.25 2.75 17.09 2.75 12.025C2.75 6.91 7.003 2.75 12.25 2.75Z" fill="currentColor" mask="url(#castalia-circle-alert-solid-knock)"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > circle-alert ui-solid-16 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-circle-alert-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M12.375 7.875L12.375 12.375" stroke="#000"/><circle cx="12.375" cy="16.125" r="1.125" fill="#000" stroke="none"/></mask></defs>
+<g data-part="ring" data-origin="12 12">
+<path d="M12.375 3.375C16.931 3.375 20.625 6.881 20.625 11.65C20.625 17.119 16.931 20.625 12.375 20.625C7.404 20.625 3.375 17.119 3.375 11.65C3.375 6.881 7.404 3.375 12.375 3.375Z" fill="currentColor" mask="url(#castalia-circle-alert-16-solid-knock)"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > circle-alert ui-solid-20 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-circle-alert-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M12.3 8.1L12.3 12.9" stroke="#000"/><circle cx="12.3" cy="15.9" r="0.9" fill="#000" stroke="none"/></mask></defs>
+<g data-part="ring" data-origin="12 12">
+<path d="M12.3 2.7C17.271 2.7 21.3 6.832 21.3 12.127C21.3 17.168 17.271 21.3 12.3 21.3C6.998 21.3 2.7 17.168 2.7 12.127C2.7 6.832 6.998 2.7 12.3 2.7Z" fill="currentColor" mask="url(#castalia-circle-alert-20-solid-knock)"/>
+</g>
+</svg>
+"
+`;
+
 exports[`seed snapshots > circle-arrow-down display 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="ring" data-origin="24 24">
@@ -4852,6 +4934,93 @@ exports[`seed snapshots > circle-chevron-up ui-solid-20 1`] = `
 <defs><mask id="castalia-circle-chevron-up-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M8.7 14.1L12.3 10.5L15.9 14.1" stroke="#000"/></mask></defs>
 <g data-part="ring" data-origin="12 12">
 <path d="M12.3 2.7C17.3 2.7 21.3 6.937 21.3 12.1C21.3 17.168 17.3 21.3 12.3 21.3C7.145 21.3 2.7 17.168 2.7 12.1C2.7 6.937 7.145 2.7 12.3 2.7Z" fill="currentColor" mask="url(#castalia-circle-chevron-up-20-solid-knock)"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > circle-dot display 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="ring" data-origin="24 24">
+<circle cx="24" cy="24" r="18.75"/>
+</g>
+<g data-part="mark" data-origin="24 24">
+<circle cx="24" cy="24" r="8" fill="currentColor" stroke="none"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > circle-dot ui 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="ring" data-origin="12 12">
+<path d="M12.25 2.75C17.221 2.75 21.25 7.003 21.25 12.25C21.25 17.221 17.221 21.25 12.25 21.25C7.003 21.25 2.75 17.221 2.75 12.25C2.75 7.003 7.003 2.75 12.25 2.75Z"/>
+</g>
+<g data-part="mark" data-origin="12.25 12.25">
+<circle cx="12.25" cy="12.25" r="4" fill="currentColor" stroke="none"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > circle-dot ui-16 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="ring" data-origin="12 12">
+<path d="M12.375 3.375C16.931 3.375 20.625 7.404 20.625 12.375C20.625 16.931 16.931 20.625 12.375 20.625C7.404 20.625 3.375 16.931 3.375 12.375C3.375 7.404 7.404 3.375 12.375 3.375Z"/>
+</g>
+<g data-part="mark" data-origin="12.375 12.375">
+<circle cx="12.375" cy="12.375" r="3.5" fill="currentColor" stroke="none"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > circle-dot ui-20 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="ring" data-origin="12 12">
+<path d="M12.3 2.7C17.271 2.7 21.3 6.998 21.3 12.3C21.3 17.271 17.271 21.3 12.3 21.3C6.998 21.3 2.7 17.271 2.7 12.3C2.7 6.998 6.998 2.7 12.3 2.7Z"/>
+</g>
+<g data-part="mark" data-origin="12.3 12.3">
+<circle cx="12.3" cy="12.3" r="4" fill="currentColor" stroke="none"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > circle-dot ui-solid 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="ring" data-origin="12 12">
+<path d="M12.25 2.75C17.359 2.75 21.25 7.141 21.25 12.25C21.25 17.359 17.359 21.25 12.25 21.25C7.141 21.25 2.75 17.359 2.75 12.25C2.75 7.141 7.141 2.75 12.25 2.75ZM12.25 6.75C15.288 6.75 17.75 9.212 17.75 12.25C17.75 15.288 15.288 17.75 12.25 17.75C9.212 17.75 6.75 15.288 6.75 12.25C6.75 9.212 9.212 6.75 12.25 6.75Z" fill="currentColor" fill-rule="evenodd" stroke="none"/>
+<path d="M12.25 2.75C17.359 2.75 21.25 7.141 21.25 12.25C21.25 17.359 17.359 21.25 12.25 21.25C7.141 21.25 2.75 17.359 2.75 12.25C2.75 7.141 7.141 2.75 12.25 2.75Z"/>
+</g>
+<g data-part="mark" data-origin="12.25 12.25">
+<circle cx="12.25" cy="12.25" r="4" fill="currentColor" stroke="none"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > circle-dot ui-solid-16 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="ring" data-origin="12 12">
+<path d="M12.375 3.375C16.85 3.375 20.625 7.26 20.625 12.375C20.625 16.85 16.85 20.625 12.375 20.625C7.26 20.625 3.375 16.85 3.375 12.375C3.375 7.26 7.26 3.375 12.375 3.375ZM12.375 6.375C15.274 6.375 17.625 9.061 17.625 12.375C17.625 15.274 15.274 17.625 12.375 17.625C9.061 17.625 6.375 15.274 6.375 12.375C6.375 9.061 9.061 6.375 12.375 6.375Z" fill="currentColor" fill-rule="evenodd" stroke="none"/>
+<path d="M12.375 3.375C16.85 3.375 20.625 7.26 20.625 12.375C20.625 16.85 16.85 20.625 12.375 20.625C7.26 20.625 3.375 16.85 3.375 12.375C3.375 7.26 7.26 3.375 12.375 3.375Z"/>
+</g>
+<g data-part="mark" data-origin="12.375 12.375">
+<circle cx="12.375" cy="12.375" r="3.5" fill="currentColor" stroke="none"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > circle-dot ui-solid-20 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="ring" data-origin="12 12">
+<path d="M12.3 2.7C16.979 2.7 21.3 7.101 21.3 12.3C21.3 16.979 16.979 21.3 12.3 21.3C7.101 21.3 2.7 16.979 2.7 12.3C2.7 7.101 7.101 2.7 12.3 2.7ZM12.3 6.3C15.282 6.3 17.7 8.986 17.7 12.3C17.7 15.282 15.282 17.7 12.3 17.7C8.986 17.7 6.3 15.282 6.3 12.3C6.3 8.986 8.986 6.3 12.3 6.3Z" fill="currentColor" fill-rule="evenodd" stroke="none"/>
+<path d="M12.3 2.7C16.979 2.7 21.3 7.101 21.3 12.3C21.3 16.979 16.979 21.3 12.3 21.3C7.101 21.3 2.7 16.979 2.7 12.3C2.7 7.101 7.101 2.7 12.3 2.7Z"/>
+</g>
+<g data-part="mark" data-origin="12.3 12.3">
+<circle cx="12.3" cy="12.3" r="4" fill="currentColor" stroke="none"/>
 </g>
 </svg>
 "
@@ -6547,6 +6716,58 @@ exports[`seed snapshots > eject ui-20 1`] = `
 "
 `;
 
+exports[`seed snapshots > exclamation-off display 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="mark" data-origin="24 24.6">
+<path d="M23.5 7.5L24.5 7.5C27.7 7.5 28.389 8.292 27.947 11.462L25.832 26.623C25.566 28.525 25.23 29 24.15 29L23.85 29C22.77 29 22.434 28.525 22.168 26.623L20.053 11.462C19.611 8.292 20.3 7.5 23.5 7.5Z"/>
+<circle cx="24" cy="38.5" r="3.2" fill="currentColor" stroke="none"/>
+</g>
+<g data-part="slash" data-origin="24 24">
+<path d="M5.25 5.25L17.926 17.926M28.521 28.521L42.75 42.75"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > exclamation-off ui 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="mark" data-origin="12.003 12.3">
+<path d="M11.943 3.75L12.496 3.75C14.069 3.75 14.378 4.135 14.191 5.677L13.151 13.489C13.02 14.498 12.855 14.75 12.324 14.75L12.158 14.75C11.494 14.75 11.287 14.498 11.124 13.489L9.824 5.677C9.598 4.135 9.976 3.75 11.943 3.75Z"/>
+<circle cx="12.25" cy="19.25" r="1.6" fill="currentColor" stroke="none"/>
+</g>
+<g data-part="slash" data-origin="12 12">
+<path d="M2.75 2.75L8.25 8.25M14.75 15.25L21.25 21.25"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > exclamation-off ui-16 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="mark" data-origin="12.054 12.425">
+<path d="M12.098 4.125L12.559 4.125C13.739 4.125 14.027 4.501 13.83 6.006L13.05 13.451C12.953 14.39 12.829 14.625 12.43 14.625L12.292 14.625C11.695 14.625 11.509 14.39 11.362 13.451L10.192 6.006C9.967 4.501 10.329 4.125 12.098 4.125Z"/>
+<circle cx="12.375" cy="19.125" r="1.6" fill="currentColor" stroke="none"/>
+</g>
+<g data-part="slash" data-origin="12 12">
+<path d="M3.375 3.375L7.125 7.125M15.375 15.375L20.625 20.625"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > exclamation-off ui-20 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="mark" data-origin="12.002 12.5">
+<path d="M12.005 3.9L12.521 3.9C13.937 3.9 14.212 4.289 14.047 5.847L13.11 13.489C12.993 14.458 12.844 14.7 12.366 14.7L12.212 14.7C11.574 14.7 11.376 14.458 11.219 13.489L9.971 5.847C9.751 4.289 10.117 3.9 12.005 3.9Z"/>
+<circle cx="12.3" cy="19.5" r="1.6" fill="currentColor" stroke="none"/>
+</g>
+<g data-part="slash" data-origin="12 12">
+<path d="M2.7 2.7L8.1 8.1M14.7 15.3L21.3 21.3"/>
+</g>
+</svg>
+"
+`;
+
 exports[`seed snapshots > exposure display 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="box" data-origin="24 24">
@@ -7186,6 +7407,198 @@ exports[`seed snapshots > filter ui-solid-20 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="funnel" data-origin="12 12">
 <path d="M5.2 3.9L18.8 3.9C20.317 3.9 20.471 4.221 19.526 5.507L14.966 11.858C14.273 12.823 14.1 13.369 14.1 14.591L14.1 19.173C14.1 20.395 13.785 20.7 12.525 20.7L11.475 20.7C10.215 20.7 9.9 20.395 9.9 19.173L9.9 14.591C9.9 13.369 9.727 12.823 9.034 11.858L4.474 5.507C3.529 4.221 3.683 3.9 5.2 3.9Z" fill="currentColor"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > flag display 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="pole" data-origin="11 24">
+<path d="M11 6L11 42"/>
+</g>
+<g data-part="cloth" data-origin="11 9.5">
+<path d="M11 9.5L12.125 10.103L13.25 10.671L14.375 11.169L15.5 11.569L16.625 11.847L17.75 11.985L18.875 11.977L20 11.822L21.125 11.53L22.25 11.118L23.375 10.611L24.5 10.037L25.625 9.432L26.75 8.831L27.875 8.27L29 7.781L30.125 7.394L31.25 7.131L32.375 7.008L33.5 7.033L34.625 7.203L35.75 7.51L36.875 7.934L38 8.45C39.333 9.15 40 10.167 40 11.5L40 25.5C40 26.833 39.333 27.15 38 26.45L36.875 25.934L35.75 25.51L34.625 25.203L33.5 25.033L32.375 25.008L31.25 25.131L30.125 25.394L29 25.781L27.875 26.27L26.75 26.831L25.625 27.432L24.5 28.037L23.375 28.611L22.25 29.118L21.125 29.53L20 29.822L18.875 29.977L17.75 29.985L16.625 29.847L15.5 29.569L14.375 29.169L13.25 28.671L12.125 28.103L11 27.5L11 9.5Z"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > flag ui 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="pole" data-origin="5.75 12.25">
+<path d="M5.75 3.25L5.75 21.25"/>
+</g>
+<g data-part="cloth" data-origin="5.5 4.75">
+<path d="M5.75 4.943L6.313 5.232L6.875 5.504L7.438 5.742L8 5.934L8.563 6.066L9.125 6.133L9.688 6.129L10.25 6.055L10.813 5.915L11.375 5.718L11.938 5.474L12.5 5.201L13.063 4.91L13.625 4.623L14.188 4.354L14.75 4.12L15.313 3.935L15.875 3.808L16.438 3.75L17 3.761L17.563 3.844L18.125 3.99L18.688 4.193L19.25 4.44C19.917 4.775 20.25 5.262 20.25 5.9L20.25 12.602C20.25 13.241 19.917 13.392 19.25 13.057L18.688 12.81L18.125 12.607L17.563 12.461L17 12.378L16.438 12.367L15.875 12.425L15.313 12.552L14.75 12.737L14.188 12.971L13.625 13.24L13.063 13.527L12.5 13.817L11.938 14.091L11.375 14.334L10.813 14.532L10.25 14.671L9.688 14.746L9.125 14.75L8.563 14.683L8 14.551L7.438 14.359L6.875 14.121L6.313 13.849L5.75 13.56L5.75 4.943Z"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > flag ui-16 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="pole" data-origin="5.625 12.375">
+<path d="M5.625 3.375L5.625 21.375"/>
+</g>
+<g data-part="cloth" data-origin="5.5 4.75">
+<path d="M5.625 5.264L6.178 5.54L6.731 5.799L7.284 6.027L7.836 6.21L8.39 6.336L8.942 6.4L9.495 6.396L10.047 6.325L10.601 6.191L11.153 6.003L11.706 5.771L12.259 5.51L12.812 5.233L13.364 4.958L13.918 4.702L14.47 4.478L15.023 4.301L15.575 4.181L16.129 4.125L16.681 4.136L17.234 4.215L17.787 4.354L18.34 4.548L18.892 4.784C19.547 5.104 19.875 5.568 19.875 6.178L19.875 12.575C19.875 13.184 19.547 13.329 18.892 13.009L18.34 12.773L17.787 12.58L17.234 12.44L16.681 12.361L16.129 12.35L15.575 12.406L15.023 12.527L14.47 12.703L13.918 12.927L13.364 13.184L12.812 13.458L12.259 13.735L11.706 13.996L11.153 14.228L10.601 14.417L10.047 14.55L9.495 14.621L8.942 14.625L8.39 14.561L7.836 14.435L7.284 14.252L6.731 14.025L6.178 13.765L5.625 13.489L5.625 5.264Z"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > flag ui-20 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="pole" data-origin="5.7 12.3">
+<path d="M5.7 3.3L5.7 21.3"/>
+</g>
+<g data-part="cloth" data-origin="5.5 4.75">
+<path d="M5.7 5.071L6.259 5.355L6.817 5.622L7.376 5.856L7.934 6.044L8.494 6.174L9.052 6.24L9.611 6.236L10.169 6.163L10.728 6.025L11.286 5.832L11.845 5.593L12.403 5.324L12.963 5.039L13.521 4.757L14.08 4.493L14.638 4.263L15.197 4.081L15.755 3.957L16.314 3.9L16.872 3.911L17.432 3.992L17.99 4.136L18.549 4.335L19.107 4.578C19.769 4.907 20.1 5.385 20.1 6.011L20.1 12.592C20.1 13.218 19.769 13.367 19.107 13.038L18.549 12.796L17.99 12.596L17.432 12.452L16.872 12.372L16.314 12.36L15.755 12.418L15.197 12.542L14.638 12.723L14.08 12.953L13.521 13.218L12.963 13.5L12.403 13.784L11.845 14.053L11.286 14.292L10.728 14.486L10.169 14.623L9.611 14.696L9.052 14.7L8.494 14.634L7.934 14.504L7.376 14.316L6.817 14.082L6.259 13.815L5.7 13.532L5.7 5.071Z"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > flag ui-solid 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="pole" data-origin="5.75 12.25">
+<path d="M5.75 3.25L5.75 21.25"/>
+</g>
+<g data-part="cloth" data-origin="5.5 4.75">
+<path d="M5.75 4.943L6.313 5.232L6.875 5.504L7.438 5.742L8 5.934L8.563 6.066L9.125 6.133L9.688 6.129L10.25 6.055L10.813 5.915L11.375 5.718L11.938 5.474L12.5 5.201L13.063 4.91L13.625 4.623L14.188 4.354L14.75 4.12L15.313 3.935L15.875 3.808L16.438 3.75L17 3.761L17.563 3.844L18.125 3.99L18.688 4.193L19.25 4.44C19.917 4.775 20.25 5.262 20.25 5.9L20.25 12.602C20.25 13.241 19.917 13.392 19.25 13.057L18.688 12.81L18.125 12.607L17.563 12.461L17 12.378L16.438 12.367L15.875 12.425L15.313 12.552L14.75 12.737L14.188 12.971L13.625 13.24L13.063 13.527L12.5 13.817L11.938 14.091L11.375 14.334L10.813 14.532L10.25 14.671L9.688 14.746L9.125 14.75L8.563 14.683L8 14.551L7.438 14.359L6.875 14.121L6.313 13.849L5.75 13.56L5.75 4.943Z" fill="currentColor"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > flag ui-solid-16 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="pole" data-origin="5.625 12.375">
+<path d="M5.625 3.375L5.625 21.375"/>
+</g>
+<g data-part="cloth" data-origin="5.5 4.75">
+<path d="M5.625 5.264L6.178 5.54L6.731 5.799L7.284 6.027L7.836 6.21L8.39 6.336L8.942 6.4L9.495 6.396L10.047 6.325L10.601 6.191L11.153 6.003L11.706 5.771L12.259 5.51L12.812 5.233L13.364 4.958L13.918 4.702L14.47 4.478L15.023 4.301L15.575 4.181L16.129 4.125L16.681 4.136L17.234 4.215L17.787 4.354L18.34 4.548L18.892 4.784C19.547 5.104 19.875 5.568 19.875 6.178L19.875 12.575C19.875 13.184 19.547 13.329 18.892 13.009L18.34 12.773L17.787 12.58L17.234 12.44L16.681 12.361L16.129 12.35L15.575 12.406L15.023 12.527L14.47 12.703L13.918 12.927L13.364 13.184L12.812 13.458L12.259 13.735L11.706 13.996L11.153 14.228L10.601 14.417L10.047 14.55L9.495 14.621L8.942 14.625L8.39 14.561L7.836 14.435L7.284 14.252L6.731 14.025L6.178 13.765L5.625 13.489L5.625 5.264Z" fill="currentColor"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > flag ui-solid-20 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="pole" data-origin="5.7 12.3">
+<path d="M5.7 3.3L5.7 21.3"/>
+</g>
+<g data-part="cloth" data-origin="5.5 4.75">
+<path d="M5.7 5.071L6.259 5.355L6.817 5.622L7.376 5.856L7.934 6.044L8.494 6.174L9.052 6.24L9.611 6.236L10.169 6.163L10.728 6.025L11.286 5.832L11.845 5.593L12.403 5.324L12.963 5.039L13.521 4.757L14.08 4.493L14.638 4.263L15.197 4.081L15.755 3.957L16.314 3.9L16.872 3.911L17.432 3.992L17.99 4.136L18.549 4.335L19.107 4.578C19.769 4.907 20.1 5.385 20.1 6.011L20.1 12.592C20.1 13.218 19.769 13.367 19.107 13.038L18.549 12.796L17.99 12.596L17.432 12.452L16.872 12.372L16.314 12.36L15.755 12.418L15.197 12.542L14.638 12.723L14.08 12.953L13.521 13.218L12.963 13.5L12.403 13.784L11.845 14.053L11.286 14.292L10.728 14.486L10.169 14.623L9.611 14.696L9.052 14.7L8.494 14.634L7.934 14.504L7.376 14.316L6.817 14.082L6.259 13.815L5.7 13.532L5.7 5.071Z" fill="currentColor"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > flag-off display 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="pole" data-origin="11 28.798">
+<path d="M11 15.596L11 42"/>
+</g>
+<g data-part="cloth" data-origin="11 9.5">
+<path d="M16.383 11.787L16.625 11.847L17.75 11.985L18.875 11.977L20 11.822L21.125 11.53L22.25 11.118L23.375 10.611L24.5 10.037L25.625 9.432L26.75 8.831L27.875 8.27L29 7.781L30.125 7.394L31.25 7.131L32.375 7.008L33.5 7.033L34.625 7.203L35.75 7.51L36.875 7.934L38 8.45C39.333 9.15 40 10.167 40 11.5L40 25.5C40 26.833 39.333 27.15 38 26.45L36.875 25.934L35.75 25.51L34.625 25.203L33.5 25.033L32.375 25.008L31.25 25.131L30.125 25.394L30.025 25.429M11 15.596L11 27.5L12.125 28.103L13.25 28.671L14.375 29.169L15.5 29.569L16.625 29.847L17.75 29.985L18.875 29.977L20 29.822L21.125 29.53L22.25 29.118L23.375 28.611L23.799 28.395"/>
+</g>
+<g data-part="off" data-origin="24 24">
+<path d="M5.25 5.25L42.75 42.75"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > flag-off ui 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="pole" data-origin="5.75 15">
+<path d="M5.75 8.75L5.75 21.25"/>
+</g>
+<g data-part="cloth" data-origin="5.5 4.75">
+<path d="M9.25 6.152L9.5 6.15L10.029 6.075L10.558 5.934L11.086 5.735L11.652 5.489L12.234 5.213L12.816 4.921L13.397 4.631L13.98 4.359L14.561 4.123L15.143 3.936L15.725 3.809L16.307 3.75L16.888 3.762L17.471 3.845L18.052 3.992L18.634 4.197L19.216 4.446C19.906 4.784 20.25 5.275 20.25 5.919L20.25 12.627C20.25 13.262 19.906 13.411 19.216 13.079L18.634 12.834L18.052 12.632L17.471 12.486L16.888 12.404L16.307 12.392L15.838 12.439M5.75 8.75L5.75 13.577L6.287 13.862L6.822 14.13L7.359 14.365L7.895 14.554L8.431 14.684L8.967 14.75L9.5 14.746L10.029 14.673L10.558 14.535L11.086 14.34L11.25 14.266"/>
+</g>
+<g data-part="off" data-origin="12 12.25">
+<path d="M2.75 2.75L21.25 21.75"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > flag-off ui-16 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="pole" data-origin="5.625 16.125">
+<path d="M5.625 10.875L5.625 21.375"/>
+</g>
+<g data-part="cloth" data-origin="5.5 4.75">
+<path d="M10.875 6.09L11.066 6.025L11.624 5.791L12.182 5.526L12.741 5.246L13.299 4.968L13.858 4.709L14.416 4.482L14.974 4.303L15.532 4.181L16.091 4.125L16.649 4.136L17.208 4.216L17.766 4.357L18.325 4.553L18.882 4.792C19.544 5.115 19.875 5.585 19.875 6.202L19.875 12.559C19.875 13.137 19.544 13.286 18.882 12.97L18.325 12.747L18.058 12.66M5.625 10.875L5.625 13.452L6.133 13.737L6.64 14.005L7.148 14.24L7.655 14.429L8.163 14.559L8.67 14.625L9.178 14.621L9.375 14.593"/>
+</g>
+<g data-part="off" data-origin="12 12">
+<path d="M3.375 3.375L20.625 20.625"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > flag-off ui-20 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="pole" data-origin="5.7 15.273">
+<path d="M5.7 9.3L5.7 21.246"/>
+</g>
+<g data-part="cloth" data-origin="5.5 4.75">
+<path d="M9.3 5.941L9.836 5.878L10.548 5.722L11.226 5.501L11.789 5.229L12.351 4.923L12.914 4.598L13.476 4.277L14.039 3.976L14.601 3.713L15.164 3.507L15.725 3.365L16.288 3.3L16.85 3.313L17.413 3.405L17.975 3.569L18.538 3.796L19.1 4.072C19.767 4.447 20.1 4.991 20.1 5.706L20.1 12.861C20.1 13.51 19.767 13.629 19.1 13.325L18.538 13.073L17.975 12.866L17.413 12.716L16.85 12.632L16.288 12.621L16.218 12.628M5.7 9.3L5.7 13.761L6.197 13.989L6.694 14.204L7.191 14.392L7.687 14.543L8.184 14.647L8.681 14.7L9.178 14.697L9.836 14.638L10.548 14.528L11.1 14.407"/>
+</g>
+<g data-part="off" data-origin="12 12.025">
+<path d="M2.7 2.7L21.3 21.35"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > flag-off ui-solid 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-flag-off-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M2.75 2.75L21.25 21.75" stroke="#000" stroke-width="3"/></mask></defs>
+<g data-part="pole" data-origin="5.75 13">
+<path d="M5.75 4.75L5.75 21.25"/>
+</g>
+<g data-part="cloth" data-origin="5.5 4.75">
+<path d="M5.75 4.75L6.313 5.045L6.875 5.322L7.438 5.565L8 5.76L8.563 5.895L9.125 5.964L9.688 5.96L10.25 5.883L10.813 5.741L11.375 5.54L11.938 5.292L12.5 5.013L13.063 4.723L13.625 4.482L14.188 4.256L14.75 4.06L15.313 3.905L15.875 3.799L16.438 3.75L17 3.76L17.563 3.829L18.125 3.951L18.688 4.122L19.25 4.329C19.917 4.61 20.25 5.075 20.25 5.726L20.25 12.56C20.25 13.211 19.917 13.366 19.25 13.024L18.688 12.772L18.125 12.565L17.563 12.416L17 12.332L16.438 12.32L15.875 12.38L15.313 12.508L14.75 12.697L14.188 12.936L13.625 13.21L13.063 13.503L12.5 13.799L11.938 14.078L11.375 14.326L10.813 14.527L10.25 14.67L9.688 14.746L9.125 14.75L8.563 14.682L8 14.547L7.438 14.352L6.875 14.109L6.313 13.831L5.75 13.536L5.75 4.75Z" fill="currentColor" mask="url(#castalia-flag-off-solid-knock)"/>
+</g>
+<g data-part="off" data-origin="12 12.25">
+<path d="M2.75 2.75L21.25 21.75"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > flag-off ui-solid-16 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-flag-off-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M3.375 3.375L20.625 20.625" stroke="#000" stroke-width="4.5"/></mask></defs>
+<g data-part="pole" data-origin="5.625 13.125">
+<path d="M5.625 4.875L5.625 21.375"/>
+</g>
+<g data-part="cloth" data-origin="5.5 4.75">
+<path d="M5.625 4.875L6.178 5.162L6.731 5.433L7.284 5.67L7.836 5.86L8.39 5.992L8.942 6.058L9.495 6.054L10.047 5.98L10.601 5.841L11.153 5.645L11.706 5.403L12.259 5.131L12.812 4.855L13.364 4.674L13.918 4.505L14.47 4.357L15.023 4.241L15.575 4.162L16.129 4.125L16.681 4.132L17.234 4.184L17.787 4.276L18.34 4.404L18.892 4.559C19.547 4.77 19.875 5.192 19.875 5.827L19.875 12.49C19.875 13.125 19.547 13.275 18.892 12.942L18.34 12.697L17.787 12.495L17.234 12.349L16.681 12.267L16.129 12.256L15.575 12.314L15.023 12.44L14.47 12.623L13.918 12.856L13.364 13.124L12.812 13.409L12.259 13.698L11.706 13.97L11.153 14.212L10.601 14.408L10.047 14.547L9.495 14.621L8.942 14.625L8.39 14.558L7.836 14.427L7.284 14.237L6.731 14L6.178 13.729L5.625 13.442L5.625 4.875Z" fill="currentColor" mask="url(#castalia-flag-off-16-solid-knock)"/>
+</g>
+<g data-part="off" data-origin="12 12">
+<path d="M3.375 3.375L20.625 20.625"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > flag-off ui-solid-20 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-flag-off-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M2.7 2.7L21.3 21.35" stroke="#000" stroke-width="3.6"/></mask></defs>
+<g data-part="pole" data-origin="5.7 12.873">
+<path d="M5.7 4.5L5.7 21.246"/>
+</g>
+<g data-part="cloth" data-origin="5.5 4.75">
+<path d="M5.7 4.5L6.259 4.801L6.817 5.084L7.376 5.331L7.934 5.531L8.494 5.668L9.052 5.738L9.611 5.734L10.169 5.656L10.728 5.511L11.286 5.306L11.845 5.053L12.403 4.768L12.963 4.467L13.521 4.178L14.08 3.908L14.638 3.672L15.197 3.486L15.755 3.359L16.314 3.3L16.872 3.312L17.432 3.394L17.99 3.542L18.549 3.746L19.107 3.994C19.769 4.331 20.1 4.832 20.1 5.496L20.1 12.466C20.1 13.13 19.769 13.288 19.107 12.939L18.549 12.683L17.99 12.471L17.432 12.319L16.872 12.233L16.314 12.221L15.755 12.282L15.197 12.414L14.638 12.606L14.08 12.85L13.521 13.13L12.963 13.428L12.403 13.73L11.845 14.015L11.286 14.268L10.728 14.473L10.169 14.618L9.611 14.696L9.052 14.7L8.494 14.63L7.934 14.493L7.376 14.294L6.817 14.046L6.259 13.763L5.7 13.462L5.7 4.5Z" fill="currentColor" mask="url(#castalia-flag-off-20-solid-knock)"/>
+</g>
+<g data-part="off" data-origin="12 12.025">
+<path d="M2.7 2.7L21.3 21.35"/>
 </g>
 </svg>
 "
@@ -9532,6 +9945,148 @@ exports[`seed snapshots > images ui-solid-20 1`] = `
 "
 `;
 
+exports[`seed snapshots > info display 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="ring" data-origin="24 24">
+<circle cx="24" cy="24" r="18.75"/>
+</g>
+<g data-part="mark" data-origin="24 23.375">
+<circle cx="24" cy="13.25" r="1.25" fill="currentColor" stroke="none"/>
+<path d="M21 19.25L24 19.25L24 34.75"/>
+<path d="M18 34.75L30 34.75"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > info ui 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="ring" data-origin="12 12">
+<path d="M12.25 2.75C17.274 2.75 21.25 7.016 21.25 12.048C21.25 16.992 17.274 21.25 12.25 21.25C7.057 21.25 2.75 16.992 2.75 12.048C2.75 7.016 7.057 2.75 12.25 2.75Z"/>
+</g>
+<g data-part="mark" data-origin="12.25 11.625">
+<circle cx="12.25" cy="6.75" r="0.75" fill="currentColor" stroke="none"/>
+<path d="M10.75 9.75L12.25 9.75L12.25 17.25"/>
+<path d="M9.25 17.25L15.25 17.25"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > info ui-16 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="ring" data-origin="12 12">
+<path d="M12.375 3.375C17.074 3.375 20.625 6.987 20.625 11.942C20.625 17.013 17.074 20.625 12.375 20.625C7.433 20.625 3.375 17.013 3.375 11.942C3.375 6.987 7.433 3.375 12.375 3.375Z"/>
+</g>
+<g data-part="mark" data-origin="12.375 11.438">
+<circle cx="12.375" cy="7.125" r="1.125" fill="currentColor" stroke="none"/>
+<path d="M10.875 10.125L12.375 10.125L12.375 16.875"/>
+<path d="M9.375 16.875L15.375 16.875"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > info ui-20 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="ring" data-origin="12 12">
+<path d="M12.3 2.7C17.293 2.7 21.3 7.249 21.3 12.106C21.3 16.776 17.293 21.3 12.3 21.3C7.108 21.3 2.7 16.776 2.7 12.106C2.7 7.249 7.108 2.7 12.3 2.7Z"/>
+</g>
+<g data-part="mark" data-origin="12.3 11.55">
+<circle cx="12.3" cy="6.9" r="0.9" fill="currentColor" stroke="none"/>
+<path d="M10.5 9.9L12.3 9.9L12.3 17.1"/>
+<path d="M9.3 17.1L15.3 17.1"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > info ui-solid 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-info-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><circle cx="12.25" cy="6.75" r="0.75" fill="#000" stroke="none"/><path d="M10.75 9.75L12.25 9.75L12.25 17.25" stroke="#000"/><path d="M9.25 17.25L15.25 17.25" stroke="#000"/></mask></defs>
+<g data-part="ring" data-origin="12 12">
+<path d="M12.25 2.75C17.274 2.75 21.25 7.016 21.25 12.048C21.25 16.992 17.274 21.25 12.25 21.25C7.057 21.25 2.75 16.992 2.75 12.048C2.75 7.016 7.057 2.75 12.25 2.75Z" fill="currentColor" mask="url(#castalia-info-solid-knock)"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > info ui-solid-16 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-info-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><circle cx="12.375" cy="7.125" r="1.125" fill="#000" stroke="none"/><path d="M10.875 10.125L12.375 10.125L12.375 16.875" stroke="#000"/><path d="M9.375 16.875L15.375 16.875" stroke="#000"/></mask></defs>
+<g data-part="ring" data-origin="12 12">
+<path d="M12.375 3.375C17.074 3.375 20.625 6.987 20.625 11.942C20.625 17.013 17.074 20.625 12.375 20.625C7.433 20.625 3.375 17.013 3.375 11.942C3.375 6.987 7.433 3.375 12.375 3.375Z" fill="currentColor" mask="url(#castalia-info-16-solid-knock)"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > info ui-solid-20 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-info-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><circle cx="12.3" cy="6.9" r="0.9" fill="#000" stroke="none"/><path d="M10.5 9.9L12.3 9.9L12.3 17.1" stroke="#000"/><path d="M9.3 17.1L15.3 17.1" stroke="#000"/></mask></defs>
+<g data-part="ring" data-origin="12 12">
+<path d="M12.3 2.7C17.293 2.7 21.3 7.249 21.3 12.106C21.3 16.776 17.293 21.3 12.3 21.3C7.108 21.3 2.7 16.776 2.7 12.106C2.7 7.249 7.108 2.7 12.3 2.7Z" fill="currentColor" mask="url(#castalia-info-20-solid-knock)"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > info-square display 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="box" data-origin="24 24">
+<path d="M16 6L32 6C40 6 42 8 42 16L42 32C42 40 40 42 32 42L16 42C8 42 6 40 6 32L6 16C6 8 8 6 16 6Z"/>
+</g>
+<g data-part="mark" data-origin="24 22.625">
+<circle cx="24" cy="11.5" r="1.25" fill="currentColor" stroke="none"/>
+<path d="M20.75 18L24 18L24 35"/>
+<path d="M17.5 35L30.5 35"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > info-square ui 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="box" data-origin="12.25 12.25">
+<path d="M8.033 3.25L16.033 3.25C20.207 3.25 21.25 4.159 21.25 8.173L21.25 16.25C21.25 20.25 20.207 21.25 16.033 21.25L8.033 21.25C4.207 21.25 3.25 20.25 3.25 16.25L3.25 8.173C3.25 4.159 4.207 3.25 8.033 3.25Z"/>
+</g>
+<g data-part="mark" data-origin="12 11.375">
+<circle cx="12.25" cy="5.75" r="0.75" fill="currentColor" stroke="none"/>
+<path d="M10.25 9.25L12.25 9.25L12.25 17.75"/>
+<path d="M8.75 17.75L15.25 17.75"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > info-square ui-16 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="box" data-origin="12.375 12.375">
+<path d="M7.94 3.375L16.158 3.375C20.332 3.375 21.375 4.257 21.375 7.875L21.375 16.096C21.375 20.316 20.332 21.375 16.158 21.375L7.94 21.375C4.288 21.375 3.375 20.316 3.375 16.096L3.375 7.875C3.375 4.257 4.288 3.375 7.94 3.375Z"/>
+</g>
+<g data-part="mark" data-origin="12 11.438">
+<circle cx="12.375" cy="7.125" r="1.125" fill="currentColor" stroke="none"/>
+<path d="M10.125 10.125L12.375 10.125L12.375 16.875"/>
+<path d="M8.625 16.875L15.375 16.875"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > info-square ui-20 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="box" data-origin="12.3 12.3">
+<path d="M7.996 3.3L16.083 3.3C20.257 3.3 21.3 4.173 21.3 8.192L21.3 16.218C21.3 20.271 20.257 21.3 16.083 21.3L7.996 21.3C4.239 21.3 3.3 20.271 3.3 16.218L3.3 8.192C3.3 4.173 4.239 3.3 7.996 3.3Z"/>
+</g>
+<g data-part="mark" data-origin="12 11.25">
+<circle cx="12.3" cy="5.7" r="0.9" fill="currentColor" stroke="none"/>
+<path d="M10.5 9.3L12.3 9.3L12.3 17.7"/>
+<path d="M8.7 17.7L15.3 17.7"/>
+</g>
+</svg>
+"
+`;
+
 exports[`seed snapshots > keyframe display 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="diamond" data-origin="24 24">
@@ -9993,6 +10548,114 @@ exports[`seed snapshots > link-off ui-20 1`] = `
 </g>
 <g data-part="off" data-origin="12 12">
 <path d="M2.7 2.7L21.3 21.3"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > loader display 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="vertical" data-origin="24 24">
+<path d="M24 5.25L24 14M24 34L24 42.75"/>
+</g>
+<g data-part="rising" data-origin="24 24">
+<path d="M37.258 10.742L31.071 16.929M16.929 31.071L10.742 37.258"/>
+</g>
+<g data-part="horizontal" data-origin="24 24">
+<path d="M34 24L42.75 24M5.25 24L14 24"/>
+</g>
+<g data-part="falling" data-origin="24 24">
+<path d="M31.071 31.071L37.258 37.258M10.742 10.742L16.929 16.929"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > loader ui 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="vertical" data-origin="12 12">
+<path d="M12.25 2.75L12.25 7.25M12.25 17.25L12.25 21.25"/>
+</g>
+<g data-part="rising" data-origin="12 12">
+<path d="M18.75 5.25L15.75 8.25M8.25 15.75L5.25 18.75"/>
+</g>
+<g data-part="horizontal" data-origin="12 12">
+<path d="M17.25 12.25L21.25 12.25M2.75 12.25L7.25 12.25"/>
+</g>
+<g data-part="falling" data-origin="12 12">
+<path d="M15.75 15.75L18.75 18.75M5.25 5.25L8.25 8.25"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > loader ui-16 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="vertical" data-origin="12 12">
+<path d="M12.375 3.375L12.375 6.375M12.375 18.375L12.375 20.625"/>
+</g>
+<g data-part="rising" data-origin="12 12">
+<path d="M19.124 5.626L16.125 7.875M7.875 16.125L5.626 19.124"/>
+</g>
+<g data-part="horizontal" data-origin="12 12">
+<path d="M18.375 12.375L20.625 12.375M3.375 12.375L6.375 12.375"/>
+</g>
+<g data-part="falling" data-origin="12 12">
+<path d="M16.125 16.125L19.124 19.124M5.626 5.626L7.875 7.875"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > loader ui-20 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="vertical" data-origin="12 12">
+<path d="M12.3 2.7L12.3 6.9M12.3 17.1L12.3 21.3"/>
+</g>
+<g data-part="rising" data-origin="12 12">
+<path d="M18.3 5.7L15.3 8.699M8.699 15.3L5.7 18.3"/>
+</g>
+<g data-part="horizontal" data-origin="12 12">
+<path d="M17.1 12.3L21.3 12.3M2.7 12.3L6.9 12.3"/>
+</g>
+<g data-part="falling" data-origin="12 12">
+<path d="M15.3 15.3L18.3 18.3M5.7 5.7L8.699 8.699"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > loader-circle display 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="arc" data-origin="24 24">
+<path d="M24 5.25A18.75 18.75 0 0 1 37.258 37.258A18.75 18.75 0 0 1 5.25 24"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > loader-circle ui 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="arc" data-origin="12 12">
+<path d="M12 2.75C17.109 2.75 21.25 6.891 21.25 12C21.25 17.109 17.109 21.25 12 21.25C6.891 21.25 2.75 17.109 2.75 12"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > loader-circle ui-16 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="arc" data-origin="12 12">
+<path d="M12 3.375C16.763 3.375 20.625 7.237 20.625 12C20.625 16.763 16.763 20.625 12 20.625C7.237 20.625 3.375 16.763 3.375 12"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > loader-circle ui-20 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="arc" data-origin="12 12">
+<path d="M12 2.7C17.136 2.7 21.3 6.864 21.3 12C21.3 17.136 17.136 21.3 12 21.3C6.864 21.3 2.7 17.136 2.7 12"/>
 </g>
 </svg>
 "
@@ -12512,6 +13175,78 @@ exports[`seed snapshots > scissors ui-20 1`] = `
 "
 `;
 
+exports[`seed snapshots > screenshot display 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="window" data-origin="22 19.5">
+<path d="M38.5 19.6L38.5 11.5C38.5 5.9 37.1 4.5 31.5 4.5L12.5 4.5C6.9 4.5 5.5 5.9 5.5 11.5L5.5 27.5C5.5 33.1 6.9 34.5 12.5 34.5L13.6 34.5"/>
+</g>
+<g data-part="bar" data-origin="22 13.5">
+<path d="M5.5 13.5L38.5 13.5"/>
+</g>
+<g data-part="camera" data-origin="30.5 31.875">
+<path d="M21.65 24.5L23.1 24.5C25.02 24.5 25.725 24.208 26.625 23.038L26.875 22.713C27.775 21.543 28.45 21.25 30.25 21.25L30.75 21.25C32.55 21.25 33.225 21.543 34.125 22.713L34.375 23.038C35.275 24.208 35.98 24.5 37.9 24.5L39.35 24.5C41.87 24.5 42.5 25.9 42.5 31.5L42.5 35.5C42.5 41.1 41.1 42.5 35.5 42.5L25.5 42.5C19.9 42.5 18.5 41.1 18.5 35.5L18.5 31.5C18.5 25.9 19.13 24.5 21.65 24.5Z"/>
+</g>
+<g data-part="lens" data-origin="30.5 33.5">
+<circle cx="30.5" cy="33.5" r="3"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > screenshot ui 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="window" data-origin="11 9.75">
+<path d="M19.25 9.331L19.25 5.75C19.25 2.95 18.55 2.25 15.75 2.25L6.25 2.25C3.45 2.25 2.75 2.95 2.75 5.75L2.75 13.75C2.75 16.55 3.45 17.25 6.25 17.25L6.25 17.25"/>
+</g>
+<g data-part="bar" data-origin="11 6.75">
+<path d="M2.75 6.75L19.25 6.75"/>
+</g>
+<g data-part="camera" data-origin="15.25 16">
+<path d="M10.825 12.25L11.55 12.25C12.51 12.25 12.863 12.115 13.313 11.575L13.438 11.425C13.888 10.885 14.225 10.75 15.125 10.75L15.375 10.75C16.275 10.75 16.613 10.885 17.063 11.425L17.188 11.575C17.638 12.115 17.99 12.25 18.95 12.25L19.675 12.25C20.935 12.25 21.25 12.95 21.25 15.75L21.25 17.75C21.25 20.55 20.55 21.25 17.75 21.25L12.75 21.25C9.95 21.25 9.25 20.55 9.25 17.75L9.25 15.75C9.25 12.95 9.565 12.25 10.825 12.25Z"/>
+</g>
+<g data-part="lens" data-origin="15.25 16.75">
+<path d="M15.25 15.25C16.078 15.25 16.75 15.922 16.75 16.75C16.75 17.578 16.078 18.25 15.25 18.25C14.422 18.25 13.75 17.578 13.75 16.75C13.75 15.922 14.422 15.25 15.25 15.25Z"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > screenshot ui-16 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="window" data-origin="10.875 10.125">
+<path d="M19.125 8.541L19.125 6.125C19.125 3.325 18.469 2.625 15.844 2.625L6.26 2.625C3.352 2.625 2.625 3.325 2.625 6.125L2.625 13.875C2.625 16.406 3.219 17.417 5.481 17.625"/>
+</g>
+<g data-part="bar" data-origin="10.875 7.125">
+<path d="M2.625 7.125L19.125 7.125"/>
+</g>
+<g data-part="camera" data-origin="15.375 16.125">
+<path d="M10.95 12.375L11.675 12.375C12.635 12.375 12.988 12.24 13.438 11.7L13.563 11.55C14.013 11.01 14.35 10.875 15.25 10.875L15.492 10.875C16.336 10.875 16.652 11.01 17.074 11.55L17.191 11.7C17.613 12.24 17.944 12.375 18.844 12.375L19.603 12.375C21.021 12.375 21.375 13.075 21.375 15.875L21.375 18.111C21.375 20.722 20.588 21.375 17.719 21.375L12.875 21.375C10.075 21.375 9.375 20.722 9.375 18.111L9.375 15.875C9.375 13.075 9.69 12.375 10.95 12.375Z"/>
+</g>
+<g data-part="lens" data-origin="15.25 16.75">
+<circle cx="15.375" cy="16.875" r="1.125" fill="currentColor" stroke="none"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > screenshot ui-20 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="window" data-origin="11.1 9.6">
+<path d="M19.5 8.843L19.5 5.833C19.5 2.847 18.765 2.1 15.825 2.1L6.254 2.1C3.411 2.1 2.7 2.847 2.7 5.833L2.7 13.7C2.7 16.217 3.36 17.038 5.949 17.1"/>
+</g>
+<g data-part="bar" data-origin="11.1 6.9">
+<path d="M2.7 6.9L19.5 6.9"/>
+</g>
+<g data-part="camera" data-origin="15.3 15.9">
+<path d="M10.875 12.3L11.6 12.3C12.56 12.3 12.913 12.138 13.362 11.49L13.487 11.31C13.937 10.662 14.275 10.5 15.175 10.5L15.431 10.5C16.376 10.5 16.731 10.662 17.203 11.31L17.334 11.49C17.807 12.138 18.177 12.3 19.185 12.3L19.883 12.3C21.017 12.3 21.3 12.953 21.3 15.567L21.3 17.628C21.3 20.566 20.67 21.3 17.925 21.3L12.8 21.3C10 21.3 9.3 20.566 9.3 17.628L9.3 15.567C9.3 12.953 9.615 12.3 10.875 12.3Z"/>
+</g>
+<g data-part="lens" data-origin="15.25 16.75">
+<circle cx="15.3" cy="16.5" r="0.9" fill="currentColor" stroke="none"/>
+</g>
+</svg>
+"
+`;
+
 exports[`seed snapshots > search display 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="lens" data-origin="24 24">
@@ -12666,6 +13401,136 @@ exports[`seed snapshots > select ui-solid-20 1`] = `
 <defs><mask id="castalia-select-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M12.3 10.5L15 12.9L17.7 10.5" stroke="#000"/></mask></defs>
 <g data-part="box" data-origin="12.3 12">
 <path d="M7.609 5.7L16.728 5.7C20.4 5.7 21.3 6.545 21.3 9.926L21.3 13.791C21.3 17.398 20.4 18.3 16.728 18.3L7.609 18.3C4.162 18.3 3.3 17.398 3.3 13.791L3.3 9.926C3.3 6.545 4.162 5.7 7.609 5.7Z" fill="currentColor" mask="url(#castalia-select-20-solid-knock)"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > shield-help display 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="shield" data-origin="24 24">
+<path d="M24 5.5C27.2 5.5 30 10 34.5 10C37.7 10 38.5 10.8 38.5 14L38.5 23C38.5 32.8 32 39.2 24 42.5C16 39.2 9.5 32.8 9.5 23L9.5 14C9.5 10.8 10.3 10 13.5 10C18 10 20.8 5.5 24 5.5Z"/>
+</g>
+<g data-part="mark" data-origin="24.18 24.125">
+<path d="M18.362 16.698A6 6 0 0 1 26.77 13.428A6 6 0 0 1 28.915 22.192C27.095 24.791 24 25.1 24 27.25L24 28.25"/>
+<circle cx="24" cy="34.25" r="1.25" fill="currentColor" stroke="none"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > shield-help ui 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="shield" data-origin="12 12">
+<path d="M12.25 2.75C13.584 2.75 14.751 5.25 17.133 5.25C18.827 5.25 19.25 5.541 19.25 6.895L19.25 11.54C19.25 16.525 15.81 19.65 12.25 21.25C8.051 19.65 4.75 16.525 4.75 11.54L4.75 6.895C4.75 5.541 5.156 5.25 6.781 5.25C9.066 5.25 10.547 2.75 12.25 2.75Z"/>
+</g>
+<g data-part="mark" data-origin="12.013 12.128">
+<path d="M9.25 8.288C9.674 7.157 10.736 6.367 11.972 6.262C13 6.185 13.93 6.756 14.416 7.798C14.943 8.841 14.885 10.137 14.299 11.123C13.54 12.465 12.25 12.624 12.25 13.734L12.25 14.25"/>
+<circle cx="12.25" cy="17.25" r="0.75" fill="currentColor" stroke="none"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > shield-help ui-16 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="shield" data-origin="12 12">
+<path d="M12.375 2.625C13.816 2.625 15.1 4.875 17.231 4.875C18.746 4.875 19.125 5.325 19.125 7.125L19.125 11.798C19.125 16.775 16.047 19.812 12.375 21.375C7.859 19.812 4.875 16.775 4.875 11.798L4.875 7.125C4.875 5.325 5.242 4.875 6.711 4.875C8.777 4.875 10.332 2.625 12.375 2.625Z"/>
+</g>
+<g data-part="mark" data-origin="12.003 12.562">
+<path d="M9.375 8.833C9.799 7.885 10.861 7.223 12.097 7.135C13.05 7.04 13.887 7.549 14.324 8.423C14.769 9.297 14.726 10.384 14.219 11.21C13.543 12.324 12.375 12.447 12.375 13.356L12.375 13.875"/>
+<circle cx="12.375" cy="16.875" r="1.125" fill="currentColor" stroke="none"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > shield-help ui-20 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="shield" data-origin="12 12">
+<path d="M12.3 2.7C13.58 2.7 14.701 5.1 17.242 5.1C19.048 5.1 19.5 5.449 19.5 6.929L19.5 11.458C19.5 16.375 15.83 19.62 12.3 21.3C8.021 19.62 4.5 16.375 4.5 11.458L4.5 6.929C4.5 5.449 4.933 5.1 6.667 5.1C9.104 5.1 10.597 2.7 12.3 2.7Z"/>
+</g>
+<g data-part="mark" data-origin="12.02 12.151">
+<path d="M9.3 8.287C9.724 7.184 10.786 6.414 12.022 6.312C13.02 6.221 13.913 6.794 14.379 7.81C14.905 8.826 14.844 10.09 14.267 11.051C13.538 12.36 12.3 12.515 12.3 13.597L12.3 14.1"/>
+<circle cx="12.3" cy="17.1" r="0.9" fill="currentColor" stroke="none"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > shield-help ui-solid 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-shield-help-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M9.25 8.288C9.674 7.157 10.736 6.367 11.972 6.262C13 6.185 13.93 6.756 14.416 7.798C14.943 8.841 14.885 10.137 14.299 11.123C13.54 12.465 12.25 12.624 12.25 13.734L12.25 14.25" stroke="#000"/><circle cx="12.25" cy="17.25" r="0.75" fill="#000" stroke="none"/></mask></defs>
+<g data-part="shield" data-origin="12 12">
+<path d="M12.25 2.75C13.584 2.75 14.751 5.25 17.133 5.25C18.827 5.25 19.25 5.541 19.25 6.895L19.25 11.54C19.25 16.525 15.81 19.65 12.25 21.25C8.051 19.65 4.75 16.525 4.75 11.54L4.75 6.895C4.75 5.541 5.156 5.25 6.781 5.25C9.066 5.25 10.547 2.75 12.25 2.75Z" fill="currentColor" mask="url(#castalia-shield-help-solid-knock)"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > shield-help ui-solid-16 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-shield-help-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M9.375 8.833C9.799 7.885 10.861 7.223 12.097 7.135C13.05 7.04 13.887 7.549 14.324 8.423C14.769 9.297 14.726 10.384 14.219 11.21C13.543 12.324 12.375 12.447 12.375 13.356L12.375 13.875" stroke="#000"/><circle cx="12.375" cy="16.875" r="1.125" fill="#000" stroke="none"/></mask></defs>
+<g data-part="shield" data-origin="12 12">
+<path d="M12.375 2.625C13.816 2.625 15.1 4.875 17.231 4.875C18.746 4.875 19.125 5.325 19.125 7.125L19.125 11.798C19.125 16.775 16.047 19.812 12.375 21.375C7.859 19.812 4.875 16.775 4.875 11.798L4.875 7.125C4.875 5.325 5.242 4.875 6.711 4.875C8.777 4.875 10.332 2.625 12.375 2.625Z" fill="currentColor" mask="url(#castalia-shield-help-16-solid-knock)"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > shield-help ui-solid-20 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-shield-help-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M9.3 8.287C9.724 7.184 10.786 6.414 12.022 6.312C13.02 6.221 13.913 6.794 14.379 7.81C14.905 8.826 14.844 10.09 14.267 11.051C13.538 12.36 12.3 12.515 12.3 13.597L12.3 14.1" stroke="#000"/><circle cx="12.3" cy="17.1" r="0.9" fill="#000" stroke="none"/></mask></defs>
+<g data-part="shield" data-origin="12 12">
+<path d="M12.3 2.7C13.58 2.7 14.701 5.1 17.242 5.1C19.048 5.1 19.5 5.449 19.5 6.929L19.5 11.458C19.5 16.375 15.83 19.62 12.3 21.3C8.021 19.62 4.5 16.375 4.5 11.458L4.5 6.929C4.5 5.449 4.933 5.1 6.667 5.1C9.104 5.1 10.597 2.7 12.3 2.7Z" fill="currentColor" mask="url(#castalia-shield-help-20-solid-knock)"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > shield-star display 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="shield" data-origin="24 24">
+<path d="M24 5.5C27.2 5.5 30 10 34.5 10C37.7 10 38.5 10.8 38.5 14L38.5 23C38.5 32.8 32 39.2 24 42.5C16 39.2 9.5 32.8 9.5 23L9.5 14C9.5 10.8 10.3 10 13.5 10C18 10 20.8 5.5 24 5.5Z"/>
+</g>
+<g data-part="star" data-origin="24 23.5">
+<path d="M25.062 17.507L26.645 20.714L30.184 21.229C32.084 21.505 32.216 21.909 30.841 23.249L28.28 25.746L28.884 29.271C29.209 31.163 28.865 31.413 27.166 30.519L24 28.855L20.834 30.519C19.135 31.413 18.791 31.163 19.116 29.271L19.72 25.746L17.159 23.249C15.784 21.909 15.916 21.505 17.816 21.229L21.355 20.714L22.938 17.507C23.788 15.785 24.212 15.785 25.062 17.507Z"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > shield-star ui 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="shield" data-origin="12 12">
+<path d="M12 2.75C13.547 2.75 14.9 5.25 17.173 5.25C18.835 5.25 19.25 5.636 19.25 7.181L19.25 11.688C19.25 16.604 15.876 19.67 12 21.25C8.124 19.67 4.75 16.604 4.75 11.688L4.75 7.181C4.75 5.636 5.165 5.25 6.827 5.25C9.1 5.25 10.453 2.75 12 2.75Z"/>
+</g>
+<g data-part="star" data-origin="12 11.75">
+<path d="M12.513 8.904L13.279 10.53L14.989 10.79C15.919 10.93 15.988 11.135 15.307 11.814L14.069 13.079L14.361 14.866C14.518 15.82 14.352 15.94 13.53 15.498L12 14.655L10.47 15.498C9.648 15.94 9.482 15.82 9.639 14.866L9.931 13.079L8.693 11.814C8.012 11.135 8.081 10.93 9.011 10.79L10.721 10.53L11.487 8.904C11.897 8.042 12.103 8.042 12.513 8.904Z"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > shield-star ui-16 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="shield" data-origin="12 12">
+<path d="M12 2.625C13.735 2.625 15.253 4.875 17.384 4.875C18.777 4.875 19.125 5.258 19.125 6.792L19.125 11.368C19.125 16.429 16.296 19.692 12 21.375C7.704 19.692 4.875 16.429 4.875 11.368L4.875 6.792C4.875 5.258 5.223 4.875 6.616 4.875C8.747 4.875 10.265 2.625 12 2.625Z"/>
+</g>
+<g data-part="star" data-origin="12 11.75">
+<path d="M12 7.875L13.071 10.612L16.125 10.74L13.733 12.559L14.55 15.375L12 13.762L9.45 15.375L10.267 12.559L7.875 10.74L10.929 10.612L12 7.875Z"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > shield-star ui-20 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="shield" data-origin="12 12">
+<path d="M12 2.7C13.609 2.7 15.016 5.1 17.364 5.1C19.073 5.1 19.5 5.486 19.5 7.031L19.5 11.4C19.5 16.232 16.029 19.576 12 21.3C7.971 19.576 4.5 16.232 4.5 11.4L4.5 7.031C4.5 5.486 4.927 5.1 6.636 5.1C8.984 5.1 10.391 2.7 12 2.7Z"/>
+</g>
+<g data-part="star" data-origin="12 11.75">
+<path d="M12.534 8.728L13.33 10.288L15.109 10.539C16.074 10.673 16.144 10.87 15.439 11.521L14.151 12.736L14.455 14.451C14.619 15.377 14.446 15.507 13.591 15.058L12 14.249L10.409 15.058C9.554 15.507 9.381 15.377 9.545 14.451L9.849 12.736L8.561 11.521C7.856 10.87 7.926 10.673 8.891 10.539L10.67 10.288L11.466 8.728C11.893 7.892 12.107 7.892 12.534 8.728Z"/>
 </g>
 </svg>
 "
@@ -14078,6 +14943,243 @@ exports[`seed snapshots > square-split-vertical ui-20 1`] = `
 "
 `;
 
+exports[`seed snapshots > star display 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="star" data-origin="24 26.006">
+<path d="M25.77 8.592L28.844 14.821C29.906 16.973 30.766 17.597 33.141 17.942L40.014 18.941C43.181 19.401 43.399 20.075 41.108 22.308L36.134 27.156C34.416 28.831 34.088 29.842 34.493 32.207L35.667 39.052C36.208 42.206 35.635 42.623 32.803 41.133L26.655 37.902C24.531 36.785 23.469 36.785 21.345 37.902L15.197 41.133C12.365 42.623 11.792 42.206 12.333 39.052L13.507 32.207C13.912 29.842 13.584 28.831 11.866 27.156L6.892 22.308C4.601 20.075 4.819 19.401 7.986 18.941L14.859 17.942C17.234 17.597 18.094 16.973 19.156 14.821L22.23 8.592C23.646 5.723 24.354 5.723 25.77 8.592Z"/>
+<path d="M23.045 20.589A5.5 5.5 0 0 0 19.495 22.851"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > star ui 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="star" data-origin="12 13.003">
+<path d="M13.072 4.315L14.562 7.396C15.077 8.461 15.494 8.769 16.645 8.94L19.978 9.434C21.521 9.662 21.631 9.995 20.508 11.01L18.097 13.39C17.264 14.223 17.104 14.725 17.301 15.901L17.87 19.304C18.133 20.872 17.855 21.08 16.482 20.338L13.501 18.732C12.471 18.177 11.956 18.177 10.793 18.732L7.622 20.338C6.219 21.08 5.935 20.872 6.203 19.304L6.784 15.901C6.985 14.725 6.823 14.223 5.971 13.39L3.508 11.01C2.369 9.995 2.479 9.662 4.05 9.434L7.454 8.94C8.631 8.769 9.056 8.461 9.583 7.396L11.291 4.315C12.042 2.891 12.385 2.891 13.072 4.315Z"/>
+<path d="M11.75 10.25C10.941 10.362 10.222 10.722 9.75 11.25"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > star ui-16 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="star" data-origin="12 13.003">
+<path d="M12.656 4.179L14.394 7.728C14.919 8.8 15.343 9.111 16.517 9.282L20.402 9.852C21.578 10.023 21.66 10.275 20.808 11.109L17.996 13.872C17.147 14.706 16.985 15.209 17.185 16.388L17.849 20.288C18.049 21.467 17.837 21.623 16.787 21.066L13.312 19.224C12.262 18.668 11.738 18.668 10.688 19.224L7.213 21.066C6.163 21.623 5.951 21.467 6.151 20.288L6.815 16.388C7.015 15.209 6.853 14.706 6.004 13.872L3.192 11.109C2.34 10.275 2.422 10.023 3.598 9.852L7.483 9.282C8.657 9.111 9.081 8.8 9.606 7.728L11.344 4.179C11.869 3.106 12.131 3.106 12.656 4.179Z"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > star ui-20 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="star" data-origin="12 13.003">
+<path d="M12.883 4.354L14.417 7.405C14.947 8.459 15.376 8.765 16.561 8.934L19.991 9.423C21.571 9.649 21.681 9.979 20.536 11.073L18.055 13.448C17.197 14.268 17.033 14.763 17.236 15.922L17.822 19.275C18.092 20.822 17.806 21.03 16.393 20.294L13.325 18.711C12.265 18.164 11.735 18.164 10.675 18.711L7.607 20.294C6.194 21.03 5.908 20.822 6.178 19.275L6.764 15.922C6.967 14.763 6.803 14.268 5.945 13.448L3.464 11.073C2.319 9.979 2.429 9.649 4.009 9.423L7.439 8.934C8.624 8.765 9.053 8.459 9.583 7.405L11.117 4.354C11.823 2.941 12.177 2.941 12.883 4.354Z"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > star ui-solid 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-star-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M11.75 10.25C10.941 10.362 10.222 10.722 9.75 11.25" stroke="#000"/></mask></defs>
+<g data-part="star" data-origin="12 13.003">
+<path d="M13.072 4.315L14.562 7.396C15.077 8.461 15.494 8.769 16.645 8.94L19.978 9.434C21.521 9.662 21.631 9.995 20.508 11.01L18.097 13.39C17.264 14.223 17.104 14.725 17.301 15.901L17.87 19.304C18.133 20.872 17.855 21.08 16.482 20.338L13.501 18.732C12.471 18.177 11.956 18.177 10.793 18.732L7.622 20.338C6.219 21.08 5.935 20.872 6.203 19.304L6.784 15.901C6.985 14.725 6.823 14.223 5.971 13.39L3.508 11.01C2.369 9.995 2.479 9.662 4.05 9.434L7.454 8.94C8.631 8.769 9.056 8.461 9.583 7.396L11.291 4.315C12.042 2.891 12.385 2.891 13.072 4.315Z" fill="currentColor" mask="url(#castalia-star-solid-knock)"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > star ui-solid-16 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="star" data-origin="12 13.003">
+<path d="M12.656 4.179L14.394 7.728C14.919 8.8 15.343 9.111 16.517 9.282L20.402 9.852C21.578 10.023 21.66 10.275 20.808 11.109L17.996 13.872C17.147 14.706 16.985 15.209 17.185 16.388L17.849 20.288C18.049 21.467 17.837 21.623 16.787 21.066L13.312 19.224C12.262 18.668 11.738 18.668 10.688 19.224L7.213 21.066C6.163 21.623 5.951 21.467 6.151 20.288L6.815 16.388C7.015 15.209 6.853 14.706 6.004 13.872L3.192 11.109C2.34 10.275 2.422 10.023 3.598 9.852L7.483 9.282C8.657 9.111 9.081 8.8 9.606 7.728L11.344 4.179C11.869 3.106 12.131 3.106 12.656 4.179Z" fill="currentColor"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > star ui-solid-20 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="star" data-origin="12 13.003">
+<path d="M12.883 4.354L14.417 7.405C14.947 8.459 15.376 8.765 16.561 8.934L19.991 9.423C21.571 9.649 21.681 9.979 20.536 11.073L18.055 13.448C17.197 14.268 17.033 14.763 17.236 15.922L17.822 19.275C18.092 20.822 17.806 21.03 16.393 20.294L13.325 18.711C12.265 18.164 11.735 18.164 10.675 18.711L7.607 20.294C6.194 21.03 5.908 20.822 6.178 19.275L6.764 15.922C6.967 14.763 6.803 14.268 5.945 13.448L3.464 11.073C2.319 9.979 2.429 9.649 4.009 9.423L7.439 8.934C8.624 8.765 9.053 8.459 9.583 7.405L11.117 4.354C11.823 2.941 12.177 2.941 12.883 4.354Z" fill="currentColor"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > star-half display 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="star" data-origin="24 26.006">
+<path d="M25.77 8.592L28.844 14.821C29.906 16.973 30.766 17.597 33.141 17.942L40.014 18.941C43.181 19.401 43.399 20.075 41.108 22.308L36.134 27.156C34.416 28.831 34.088 29.842 34.493 32.207L35.667 39.052C36.208 42.206 35.635 42.623 32.803 41.133L26.655 37.902C24.531 36.785 23.469 36.785 21.345 37.902L15.197 41.133C12.365 42.623 11.792 42.206 12.333 39.052L13.507 32.207C13.912 29.842 13.584 28.831 11.866 27.156L6.892 22.308C4.601 20.075 4.819 19.401 7.986 18.941L14.859 17.942C17.234 17.597 18.094 16.973 19.156 14.821L22.23 8.592C23.646 5.723 24.354 5.723 25.77 8.592Z"/>
+</g>
+<g data-part="half" data-origin="24 26.006">
+<path d="M24 26.006L24 37.064L24 26.006L22.817 37.259L24 26.006L21.487 37.827L24 26.006L19.885 38.669L24 26.006L17.896 39.714L24 26.006L15.296 41.082L24 26.006L12.5 41.834L24 26.006L12.352 38.942L24 26.006L12.848 36.047L24 26.006L13.228 33.832L24 26.006L13.533 32.049L24 26.006L13.663 30.608L24 26.006L13.483 29.423L24 26.006L12.932 28.358L24 26.006L11.98 27.269L24 26.006L10.685 26.005L24 26.006L9.076 24.437L24 26.006L6.972 22.386L24 26.006L5.392 19.96L24 26.006L8.097 18.925L24 26.006L11.004 18.502L24 26.006L13.228 18.179L24 26.006L15.018 17.918L24 26.006L16.429 17.597L24 26.006L17.5 17.059L24 26.006L18.342 16.206L24 26.006L19.084 14.964L24 26.006L19.886 13.342L24 26.006L20.88 11.327L24 26.006L22.18 8.693L24 26.006L24 6.44L24 26.006"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > star-half ui 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="star" data-origin="12 13.003">
+<path d="M13.105 4.35L14.589 7.533C15.102 8.633 15.517 8.952 16.664 9.129L19.983 9.639C21.521 9.874 21.631 10.218 20.511 11.36L18.109 13.793C17.28 14.583 17.121 15.06 17.317 16.176L17.884 19.407C18.145 20.904 17.869 21.112 16.501 20.389L13.532 18.864C12.506 18.337 11.979 18.337 10.895 18.864L7.759 20.389C6.315 21.112 6.022 20.904 6.298 19.407L6.897 16.176C7.104 15.06 6.937 14.583 6.06 13.793L3.523 11.36C2.362 10.218 2.471 9.874 4.081 9.639L7.587 9.129C8.799 8.952 9.237 8.633 9.779 7.533L11.347 4.35C12.069 2.891 12.421 2.891 13.105 4.35Z"/>
+</g>
+<g data-part="half" data-origin="12 13.003">
+<path d="M12.25 13.25L12.25 18.469L12.25 13.25L11.647 18.56L12.25 13.25L10.969 18.829L12.25 13.25L10.151 19.226L12.25 13.25L9.136 19.719L12.25 13.25L7.81 20.365L12.25 13.25L6.384 20.72L12.25 13.25L6.308 19.355L12.25 13.25L6.561 17.988L12.25 13.25L6.755 16.943L12.25 13.25L6.911 16.101L12.25 13.25L6.976 15.422L12.25 13.25L6.885 14.862L12.25 13.25L6.604 14.36L12.25 13.25L6.118 13.846L12.25 13.25L5.458 13.25L12.25 13.25L4.637 12.448L12.25 13.25L3.564 11.4L12.25 13.25L2.758 10.16L12.25 13.25L4.137 9.63L12.25 13.25L5.62 9.415L12.25 13.25L6.755 9.25L12.25 13.25L7.668 9.116L12.25 13.25L8.387 8.952L12.25 13.25L8.934 8.678L12.25 13.25L9.364 8.241L12.25 13.25L9.742 7.607L12.25 13.25L10.151 6.778L12.25 13.25L10.658 5.748L12.25 13.25L11.322 4.401L12.25 13.25L12.25 3.25L12.25 13.25"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > star-half ui-16 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="star" data-origin="12 13.003">
+<path d="M13.005 4.165L14.673 7.651C15.177 8.705 15.584 9.01 16.711 9.179L20.441 9.738C21.578 9.907 21.66 10.154 20.83 10.974L18.131 13.712C17.316 14.567 17.16 15.082 17.353 16.29L17.99 20.286C18.182 21.491 17.979 21.647 16.971 21.082L13.635 19.196C12.627 18.626 12.102 18.626 11.009 19.196L7.393 21.082C6.301 21.647 6.08 21.491 6.288 20.286L6.979 16.29C7.188 15.082 7.019 14.567 6.135 13.712L3.209 10.974C2.334 10.154 2.416 9.907 3.631 9.738L7.675 9.179C8.896 9.01 9.338 8.705 9.884 7.651L11.692 4.165C12.238 3.106 12.501 3.106 13.005 4.165Z"/>
+</g>
+<g data-part="half" data-origin="12 13.003">
+<path d="M12.375 13.125L12.375 18.768L12.375 13.125L11.767 18.867L12.375 13.125L10.259 19.587L12.375 13.125L9.236 20.121L12.375 13.125L7.899 20.819L12.375 13.125L6.353 21.351L12.375 13.125L6.385 19.727L12.375 13.125L6.64 18.249L12.375 13.125L6.836 17.119L12.375 13.125L7.059 15.474L12.375 13.125L6.966 14.868L12.375 13.125L6.683 14.325L12.375 13.125L5.528 13.125L12.375 13.125L4.7 12.357L12.375 13.125L3.619 11.354L12.375 13.125L2.631 10.112L12.375 13.125L4.197 9.659L12.375 13.125L5.692 9.453L12.375 13.125L6.836 9.295L12.375 13.125L8.481 9.009L12.375 13.125L9.032 8.747L12.375 13.125L9.465 8.329L12.375 13.125L10.259 6.928L12.375 13.125L10.771 5.942L12.375 13.125L11.439 4.652L12.375 13.125L12.375 3.375L12.375 13.125"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > star-half ui-20 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="star" data-origin="12 13.003">
+<path d="M13.155 4.356L14.639 7.412C15.152 8.468 15.567 8.774 16.714 8.944L20.033 9.434C21.571 9.659 21.681 9.99 20.561 11.086L18.159 13.465C17.33 14.287 17.171 14.783 17.367 15.944L17.934 19.303C18.195 20.854 17.919 21.062 16.551 20.325L13.582 18.738C12.556 18.19 12.026 18.19 10.931 18.738L7.762 20.325C6.302 21.062 6.007 20.854 6.286 19.303L6.891 15.944C7.1 14.783 6.931 14.287 6.045 13.465L3.481 11.086C2.312 9.99 2.421 9.659 4.045 9.434L7.588 8.944C8.812 8.774 9.255 8.468 9.803 7.412L11.387 4.356C12.117 2.941 12.471 2.941 13.155 4.356Z"/>
+</g>
+<g data-part="half" data-origin="12 13.003">
+<path d="M12.3 12.9L12.3 18.327L12.3 12.9L11.691 18.423L12.3 12.9L11.005 18.702L12.3 12.9L10.179 19.115L12.3 12.9L9.153 19.628L12.3 12.9L7.813 20.299L12.3 12.9L6.372 20.669L12.3 12.9L6.296 19.249L12.3 12.9L6.551 17.828L12.3 12.9L6.747 16.741L12.3 12.9L6.905 15.865L12.3 12.9L6.971 15.159L12.3 12.9L6.878 14.577L12.3 12.9L6.595 14.054L12.3 12.9L6.104 13.519L12.3 12.9L5.437 12.9L12.3 12.9L4.607 12.13L12.3 12.9L3.522 11.124L12.3 12.9L2.708 9.934L12.3 12.9L4.102 9.425L12.3 12.9L5.601 9.218L12.3 12.9L6.747 9.06L12.3 12.9L7.67 8.932L12.3 12.9L8.397 8.774L12.3 12.9L8.949 8.511L12.3 12.9L9.383 8.092L12.3 12.9L9.766 7.482L12.3 12.9L10.179 6.686L12.3 12.9L10.692 5.698L12.3 12.9L11.362 4.405L12.3 12.9L12.3 3.3L12.3 12.9"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > star-half ui-solid 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="star" data-origin="12 13.003">
+<path d="M13.104 4.339L14.588 7.492C15.101 8.581 15.516 8.897 16.663 9.072L19.983 9.577C21.521 9.81 21.631 10.151 20.511 11.282L18.109 13.735C17.279 14.583 17.121 15.094 17.317 16.292L17.884 19.562C18.145 20.873 17.868 21.081 16.5 20.412L13.531 19.092C12.506 18.609 11.978 18.609 10.896 19.092L7.762 20.412C6.319 21.081 6.027 20.873 6.303 19.562L6.901 16.292C7.108 15.094 6.941 14.583 6.065 13.735L3.53 11.282C2.369 10.151 2.479 9.81 4.087 9.577L7.59 9.072C8.801 8.897 9.239 8.581 9.78 7.492L11.347 4.339C12.069 2.891 12.42 2.891 13.104 4.339Z"/>
+</g>
+<g data-part="half" data-origin="12 13.003">
+<path d="M12.25 18.75C11.843 18.75 11.438 18.864 10.895 19.092L7.763 20.412C6.319 21.081 6.027 20.873 6.302 19.562L6.901 16.292C7.108 15.095 6.94 14.583 6.065 13.735L3.53 11.281C2.369 10.151 2.479 9.811 4.087 9.577L7.591 9.072C8.801 8.897 9.239 8.581 9.78 7.491L11.347 4.339C11.708 3.612 11.979 3.249 12.25 3.25L12.25 18.75Z" fill="currentColor"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > star-half ui-solid-16 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="star" data-origin="12 13.003">
+<path d="M13.004 4.156L14.672 7.606C15.176 8.648 15.584 8.95 16.711 9.117L20.441 9.67C21.578 9.837 21.66 10.082 20.83 10.893L18.131 13.578C17.316 14.389 17.16 14.878 17.352 16.023L17.99 20.105C18.182 21.467 17.978 21.623 16.97 21.014L13.634 18.862C12.626 18.24 12.101 18.24 11.009 18.862L7.395 21.014C6.304 21.623 6.083 21.467 6.291 20.105L6.982 16.023C7.19 14.878 7.021 14.389 6.138 13.578L3.214 10.893C2.339 10.082 2.421 9.837 3.636 9.67L7.677 9.117C8.897 8.95 9.339 8.648 9.885 7.606L11.692 4.156C12.238 3.106 12.5 3.106 13.004 4.156Z"/>
+</g>
+<g data-part="half" data-origin="12 13.003">
+<path d="M12.375 18.375C11.965 18.375 11.556 18.537 11.009 18.863L7.395 21.013C6.304 21.623 6.083 21.467 6.292 20.105L6.981 16.024C7.19 14.878 7.021 14.389 6.138 13.578L3.214 10.893C2.34 10.081 2.422 9.837 3.636 9.67L7.677 9.117C8.897 8.95 9.339 8.647 9.885 7.606L11.692 4.156C11.965 3.635 12.17 3.374 12.375 3.375L12.375 18.375Z" fill="currentColor"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > star-half ui-solid-20 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="star" data-origin="12 13.003">
+<path d="M13.154 4.354L14.638 7.405C15.151 8.459 15.566 8.765 16.713 8.934L20.033 9.423C21.571 9.649 21.681 9.978 20.561 11.072L18.159 13.447C17.329 14.268 17.171 14.762 17.367 15.921L17.934 19.275C18.195 20.823 17.918 21.031 16.55 20.294L13.581 18.71C12.556 18.163 12.025 18.163 10.931 18.71L7.765 20.294C6.306 21.031 6.011 20.823 6.29 19.275L6.895 15.921C7.104 14.762 6.935 14.268 6.05 13.447L3.488 11.072C2.319 9.978 2.429 9.649 4.052 9.423L7.591 8.934C8.815 8.765 9.257 8.459 9.804 7.405L11.387 4.354C12.117 2.941 12.47 2.941 13.154 4.354Z"/>
+</g>
+<g data-part="half" data-origin="12 13.003">
+<path d="M12.3 18.3C11.889 18.3 11.479 18.436 10.931 18.711L7.766 20.295C6.306 21.03 6.012 20.822 6.29 19.274L6.894 15.921C7.103 14.763 6.935 14.268 6.05 13.447L3.488 11.072C2.319 9.978 2.429 9.649 4.051 9.423L7.592 8.934C8.814 8.765 9.257 8.459 9.804 7.405L11.387 4.354C11.752 3.651 12.026 3.299 12.3 3.3L12.3 18.3Z" fill="currentColor"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > star-off display 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="star" data-origin="24 26.006">
+<path d="M20.013 13.084L22.23 8.592C23.646 5.723 24.354 5.723 25.77 8.592L28.844 14.821C29.906 16.973 30.766 17.597 33.141 17.942L40.014 18.941C43.181 19.401 43.399 20.075 41.108 22.308L36.134 27.156C35.739 27.542 35.417 27.892 35.161 28.232M11.501 18.43L7.986 18.941C4.819 19.401 4.601 20.075 6.892 22.308L11.866 27.156C13.584 28.831 13.912 29.842 13.507 32.207L12.333 39.052C11.792 42.206 12.365 42.623 15.197 41.133L21.345 37.902C23.469 36.785 24.531 36.785 26.655 37.902L32.803 41.133C33.82 41.668 34.545 41.957 35.032 41.962"/>
+</g>
+<g data-part="off" data-origin="24 24">
+<path d="M5.25 5.25L42.75 42.75"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > star-off ui 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="star" data-origin="12 13.003">
+<path d="M10.25 6.008L11.105 4.309C11.816 2.868 12.171 2.868 12.882 4.309L14.426 7.375C14.959 8.435 15.391 8.743 16.579 8.912L19.984 9.41C21.556 9.647 21.666 9.992 20.526 11.137L18.062 13.624C18.02 13.667 17.979 13.709 17.94 13.75M5.09 9.25L4.019 9.41C2.445 9.647 2.335 9.992 3.476 11.137L5.947 13.624C6.8 14.438 6.963 14.923 6.762 16.061L6.178 19.352C5.91 20.978 6.194 21.311 7.602 20.353L10.66 18.799C11.726 18.261 12.261 18.261 13.327 18.799L16.25 20.27"/>
+</g>
+<g data-part="off" data-origin="12 12">
+<path d="M2.784 2.75L21.216 21.25"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > star-off ui-16 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="star" data-origin="11.6 13.403">
+<path d="M10.125 5.569L10.625 4.797C11.204 3.487 11.495 3.487 12.074 4.797L13.992 7.762C14.572 8.658 15.041 8.919 16.203 9.062L19.898 9.588C21.579 9.777 21.661 10.052 20.284 10.967L18.378 13.125M4.586 9.375L3.335 9.588C1.671 9.777 1.589 10.052 2.726 10.967L5.586 13.902C6.374 14.719 6.525 15.211 6.338 16.364L5.722 20.18C5.536 21.467 5.733 21.623 6.708 21.008L9.936 19.139C11.059 18.595 11.64 18.595 12.799 19.139L15.375 20.349"/>
+</g>
+<g data-part="off" data-origin="12 12">
+<path d="M3.375 3.375L20.625 20.625"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > star-off ui-20 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="star" data-origin="12 13.003">
+<path d="M10.5 5.756L11.191 4.35C11.879 2.661 12.222 2.661 12.91 4.35L14.403 7.389C14.919 8.439 15.34 8.745 16.577 8.913L20.16 9.404C22.171 9.639 22.281 9.982 20.731 11.12L18.232 13.5M5.028 9.3L4.349 9.404C2.429 9.639 2.319 9.982 3.824 11.12L6.21 13.585C7.034 14.39 7.192 14.876 6.997 16.013L6.434 19.302C6.175 21.303 6.449 21.511 7.809 20.303L10.76 18.75C11.792 18.212 12.309 18.212 13.341 18.75L15.3 19.769"/>
+</g>
+<g data-part="off" data-origin="12.3 12">
+<path d="M3.3 2.7L21.3 21.3"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > star-off ui-solid 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-star-off-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M2.784 2.75L21.216 21.25" stroke="#000" stroke-width="3"/></mask></defs>
+<g data-part="star" data-origin="12 13.003">
+<path d="M12.882 4.31L14.413 7.379C14.942 8.439 15.37 8.747 16.553 8.917L19.977 9.409C21.556 9.635 21.665 9.967 20.522 11.068L18.045 13.456C17.189 14.281 17.025 14.779 17.227 15.944L17.812 19.317C18.081 20.977 17.796 21.311 16.385 20.342L13.323 18.75C12.265 18.199 11.735 18.199 10.677 18.75L7.615 20.342C6.204 21.311 5.919 20.977 6.188 19.317L6.773 15.944C6.975 14.779 6.811 14.281 5.955 13.456L3.478 11.068C2.335 9.967 2.444 9.635 4.023 9.409L7.447 8.917C8.63 8.747 9.058 8.439 9.587 7.379L11.118 4.31C11.824 2.869 12.176 2.869 12.882 4.31Z" fill="currentColor" mask="url(#castalia-star-off-solid-knock)"/>
+</g>
+<g data-part="off" data-origin="12 12">
+<path d="M2.784 2.75L21.216 21.25"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > star-off ui-solid-16 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-star-off-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M3.375 3.375L20.625 20.625" stroke="#000" stroke-width="4.5"/></mask></defs>
+<g data-part="star" data-origin="11.6 13.403">
+<path d="M12.256 4.889L13.965 8.26C14.481 9.279 14.899 9.574 16.053 9.737L19.873 10.278C21.578 10.441 21.66 10.68 20.272 11.473L17.508 14.098C16.672 14.89 16.513 15.368 16.71 16.488L17.363 20.193C17.56 21.467 17.351 21.623 16.319 21.008L12.902 19.182C11.869 18.654 11.353 18.654 10.321 19.182L6.904 21.008C5.871 21.623 5.663 21.467 5.86 20.193L6.512 16.488C6.71 15.368 6.55 14.89 5.715 14.098L2.727 11.473C1.59 10.68 1.672 10.441 3.335 10.278L7.17 9.737C8.324 9.574 8.741 9.279 9.257 8.26L10.966 4.889C11.482 3.486 11.74 3.486 12.256 4.889Z" fill="currentColor" mask="url(#castalia-star-off-16-solid-knock)"/>
+</g>
+<g data-part="off" data-origin="12 12">
+<path d="M3.375 3.375L20.625 20.625"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > star-off ui-solid-20 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-star-off-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M3.3 2.7L21.3 21.36" stroke="#000" stroke-width="3.6"/></mask></defs>
+<g data-part="star" data-origin="12 13.003">
+<path d="M13.175 4.387L14.695 7.533C15.221 8.619 15.646 8.935 16.82 9.109L20.219 9.613C22.171 9.846 22.281 10.186 20.76 11.314L18.301 13.762C17.451 14.608 17.288 15.119 17.489 16.313L18.07 19.77C18.337 21.363 18.054 21.571 16.653 20.821L13.613 19.189C12.563 18.625 12.037 18.625 10.987 19.189L7.947 20.821C6.546 21.571 6.263 21.363 6.53 19.77L7.111 16.313C7.312 15.119 7.149 14.608 6.299 13.762L3.84 11.314C2.319 10.186 2.429 9.846 4.381 9.613L7.78 9.109C8.954 8.935 9.379 8.619 9.905 7.533L11.425 4.387C12.125 2.661 12.475 2.661 13.175 4.387Z" fill="currentColor" mask="url(#castalia-star-off-20-solid-knock)"/>
+</g>
+<g data-part="off" data-origin="12.3 12.03">
+<path d="M3.3 2.7L21.3 21.36"/>
+</g>
+</svg>
+"
+`;
+
 exports[`seed snapshots > step-back display 1`] = `
 "<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="bar" data-origin="37.5 24">
@@ -14579,6 +15681,146 @@ exports[`seed snapshots > switch-camera ui-20 1`] = `
 </g>
 <g data-part="lens" data-origin="12.3 12.3">
 <path d="M12.3 9.3C13.791 9.3 15.3 10.643 15.3 12.3C15.3 13.957 13.791 15.3 12.3 15.3C10.809 15.3 9.3 13.957 9.3 12.3C9.3 10.643 10.809 9.3 12.3 9.3Z"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > thumbs-down display 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="hand" data-origin="24 24">
+<path d="M8.5 28C6.1 28 5.5 27.4 5.5 25L5.5 8.5C5.5 6.1 6.1 5.5 8.5 5.5L32.5 5.5C38.1 5.5 39.67 6.89 40.351 12.448L41.649 23.052C42.33 28.61 41.285 30 36.425 30L31.4 30C29.48 30 29 30.48 29 32.4L29 38.5C29 41.7 28.235 42.5 25.175 42.5L24.325 42.5C21.265 42.5 20.391 41.708 19.953 38.538L18.91 30.972C18.582 28.594 17.9 28 15.5 28L8.5 28Z"/>
+<path d="M14.5 5.5L14.5 28"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > thumbs-down ui 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="hand" data-origin="12 12">
+<path d="M4.25 14.25C3.05 14.25 2.75 13.943 2.75 12.717L2.75 4.283C2.75 3.057 3.05 2.75 4.25 2.75L16.386 2.75C19.004 2.75 19.738 3.46 20.056 6.301L20.663 11.721C20.997 14.555 20.492 15.25 18.221 15.25L15.872 15.25C14.974 15.25 14.75 15.48 14.75 16.402L14.75 19.33C14.75 20.866 14.354 21.25 12.772 21.25L12.332 21.25C10.749 21.25 10.297 20.87 10.071 19.348L9.531 15.716C9.361 14.547 9.009 14.25 7.767 14.25L4.25 14.25Z"/>
+<path d="M7.25 2.75L7.25 14.25"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > thumbs-down ui-16 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="hand" data-origin="12 12">
+<path d="M4.125 13.875C2.925 13.875 2.625 13.575 2.625 12.375L2.625 4.125C2.625 2.925 2.925 2.625 4.125 2.625L16.261 2.625C18.879 2.625 19.613 3.32 19.931 6.099L20.538 11.401C20.872 14.333 20.367 15.375 18.096 15.375L15.747 15.375C14.849 15.375 14.625 15.605 14.625 16.527L14.625 19.455C14.625 20.991 14.229 21.375 12.647 21.375L12.207 21.375C10.624 21.375 10.172 20.995 9.946 19.473L9.406 15.841C9.236 14.321 8.884 13.875 7.642 13.875L4.125 13.875Z"/>
+<path d="M7.125 2.625L7.125 13.875"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > thumbs-down ui-20 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="hand" data-origin="12 12">
+<path d="M4.3 14.1C3.02 14.1 2.7 13.796 2.7 12.58L2.7 4.22C2.7 3.004 3.02 2.7 4.3 2.7L16.336 2.7C18.954 2.7 19.688 3.404 20.006 6.22L20.613 11.593C20.947 14.466 20.442 15.3 18.171 15.3L15.822 15.3C14.924 15.3 14.7 15.53 14.7 16.452L14.7 19.38C14.7 20.916 14.32 21.3 12.801 21.3L12.379 21.3C10.859 21.3 10.425 20.92 10.208 19.398L9.69 15.766C9.527 14.457 9.188 14.1 7.997 14.1L4.3 14.1Z"/>
+<path d="M7.5 2.7L7.5 14.1"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > thumbs-down ui-solid 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-thumbs-down-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M7.25 2.75L7.25 14.25" stroke="#000"/></mask></defs>
+<g data-part="hand" data-origin="12 12">
+<path d="M4.25 14.25C3.05 14.25 2.75 13.943 2.75 12.717L2.75 4.283C2.75 3.057 3.05 2.75 4.25 2.75L16.386 2.75C19.004 2.75 19.738 3.46 20.056 6.301L20.663 11.721C20.997 14.555 20.492 15.25 18.221 15.25L15.872 15.25C14.974 15.25 14.75 15.48 14.75 16.402L14.75 19.33C14.75 20.866 14.354 21.25 12.772 21.25L12.332 21.25C10.749 21.25 10.297 20.87 10.071 19.348L9.531 15.716C9.361 14.547 9.009 14.25 7.767 14.25L4.25 14.25Z" fill="currentColor" mask="url(#castalia-thumbs-down-solid-knock)"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > thumbs-down ui-solid-16 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-thumbs-down-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M7.125 2.625L7.125 13.875" stroke="#000"/></mask></defs>
+<g data-part="hand" data-origin="12 12">
+<path d="M4.125 13.875C2.925 13.875 2.625 13.575 2.625 12.375L2.625 4.125C2.625 2.925 2.925 2.625 4.125 2.625L16.261 2.625C18.879 2.625 19.613 3.32 19.931 6.099L20.538 11.401C20.872 14.333 20.367 15.375 18.096 15.375L15.747 15.375C14.849 15.375 14.625 15.605 14.625 16.527L14.625 19.455C14.625 20.991 14.229 21.375 12.647 21.375L12.207 21.375C10.624 21.375 10.172 20.995 9.946 19.473L9.406 15.841C9.236 14.321 8.884 13.875 7.642 13.875L4.125 13.875Z" fill="currentColor" mask="url(#castalia-thumbs-down-16-solid-knock)"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > thumbs-down ui-solid-20 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-thumbs-down-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M7.5 2.7L7.5 14.1" stroke="#000"/></mask></defs>
+<g data-part="hand" data-origin="12 12">
+<path d="M4.3 14.1C3.02 14.1 2.7 13.796 2.7 12.58L2.7 4.22C2.7 3.004 3.02 2.7 4.3 2.7L16.336 2.7C18.954 2.7 19.688 3.404 20.006 6.22L20.613 11.593C20.947 14.466 20.442 15.3 18.171 15.3L15.822 15.3C14.924 15.3 14.7 15.53 14.7 16.452L14.7 19.38C14.7 20.916 14.32 21.3 12.801 21.3L12.379 21.3C10.859 21.3 10.425 20.92 10.208 19.398L9.69 15.766C9.527 14.457 9.188 14.1 7.997 14.1L4.3 14.1Z" fill="currentColor" mask="url(#castalia-thumbs-down-20-solid-knock)"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > thumbs-up display 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="hand" data-origin="24 24">
+<path d="M8.5 20L15.5 20C17.9 20 18.582 19.406 18.91 17.028L19.953 9.462C20.391 6.292 21.265 5.5 24.325 5.5L25.175 5.5C28.235 5.5 29 6.3 29 9.5L29 15.6C29 17.52 29.48 18 31.4 18L36.425 18C41.285 18 42.33 19.39 41.649 24.948L40.351 35.552C39.67 41.11 38.1 42.5 32.5 42.5L8.5 42.5C6.1 42.5 5.5 41.9 5.5 39.5L5.5 23C5.5 20.6 6.1 20 8.5 20Z"/>
+<path d="M14.5 20L14.5 42.5"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > thumbs-up ui 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="hand" data-origin="12 12">
+<path d="M4.25 10.25L7.767 10.25C9.009 10.25 9.361 9.953 9.531 8.745L10.071 4.81C10.297 3.162 10.749 2.75 12.332 2.75L12.772 2.75C14.354 2.75 14.75 3.166 14.75 4.83L14.75 8.002C14.75 9 14.974 9.25 15.872 9.25L18.221 9.25C20.492 9.25 20.997 9.945 20.663 12.669L20.056 17.853C19.738 20.571 19.004 21.25 16.386 21.25L4.25 21.25C3.05 21.25 2.75 20.957 2.75 19.783L2.75 11.717C2.75 10.543 3.05 10.25 4.25 10.25Z"/>
+<path d="M7.25 10.25L7.25 21.25"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > thumbs-up ui-16 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="hand" data-origin="12 12">
+<path d="M4.125 10.125L7.642 10.125C8.884 10.125 9.236 9.902 9.406 8.85L9.946 4.765C10.172 3.053 10.624 2.625 12.207 2.625L12.647 2.625C14.229 2.625 14.625 3.057 14.625 4.785L14.625 8.079C14.625 9.116 14.849 9.375 15.747 9.375L18.096 9.375C20.367 9.375 20.872 9.896 20.538 12.599L19.931 17.901C19.613 20.68 18.879 21.375 16.261 21.375L4.125 21.375C2.925 21.375 2.625 21.075 2.625 19.875L2.625 11.625C2.625 10.425 2.925 10.125 4.125 10.125Z"/>
+<path d="M7.125 10.125L7.125 21.375"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > thumbs-up ui-20 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="hand" data-origin="12 12">
+<path d="M4.3 9.9L7.997 9.9C9.188 9.9 9.527 9.722 9.69 8.787L10.208 4.792C10.425 3.118 10.859 2.7 12.379 2.7L12.801 2.7C14.32 2.7 14.7 3.122 14.7 4.812L14.7 8.033C14.7 9.047 14.924 9.3 15.822 9.3L18.171 9.3C20.442 9.3 20.947 9.717 20.613 12.407L20.006 17.78C19.688 20.596 18.954 21.3 16.336 21.3L4.3 21.3C3.02 21.3 2.7 20.996 2.7 19.78L2.7 11.42C2.7 10.204 3.02 9.9 4.3 9.9Z"/>
+<path d="M7.5 9.9L7.5 21.3"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > thumbs-up ui-solid 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-thumbs-up-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M7.25 10.25L7.25 21.25" stroke="#000"/></mask></defs>
+<g data-part="hand" data-origin="12 12">
+<path d="M4.25 10.25L7.767 10.25C9.009 10.25 9.361 9.953 9.531 8.745L10.071 4.81C10.297 3.162 10.749 2.75 12.332 2.75L12.772 2.75C14.354 2.75 14.75 3.166 14.75 4.83L14.75 8.002C14.75 9 14.974 9.25 15.872 9.25L18.221 9.25C20.492 9.25 20.997 9.945 20.663 12.669L20.056 17.853C19.738 20.571 19.004 21.25 16.386 21.25L4.25 21.25C3.05 21.25 2.75 20.957 2.75 19.783L2.75 11.717C2.75 10.543 3.05 10.25 4.25 10.25Z" fill="currentColor" mask="url(#castalia-thumbs-up-solid-knock)"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > thumbs-up ui-solid-16 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-thumbs-up-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M7.125 10.125L7.125 21.375" stroke="#000"/></mask></defs>
+<g data-part="hand" data-origin="12 12">
+<path d="M4.125 10.125L7.642 10.125C8.884 10.125 9.236 9.902 9.406 8.85L9.946 4.765C10.172 3.053 10.624 2.625 12.207 2.625L12.647 2.625C14.229 2.625 14.625 3.057 14.625 4.785L14.625 8.079C14.625 9.116 14.849 9.375 15.747 9.375L18.096 9.375C20.367 9.375 20.872 9.896 20.538 12.599L19.931 17.901C19.613 20.68 18.879 21.375 16.261 21.375L4.125 21.375C2.925 21.375 2.625 21.075 2.625 19.875L2.625 11.625C2.625 10.425 2.925 10.125 4.125 10.125Z" fill="currentColor" mask="url(#castalia-thumbs-up-16-solid-knock)"/>
+</g>
+</svg>
+"
+`;
+
+exports[`seed snapshots > thumbs-up ui-solid-20 1`] = `
+"<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-thumbs-up-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M7.5 9.9L7.5 21.3" stroke="#000"/></mask></defs>
+<g data-part="hand" data-origin="12 12">
+<path d="M4.3 9.9L7.997 9.9C9.188 9.9 9.527 9.722 9.69 8.787L10.208 4.792C10.425 3.118 10.859 2.7 12.379 2.7L12.801 2.7C14.32 2.7 14.7 3.122 14.7 4.812L14.7 8.033C14.7 9.047 14.924 9.3 15.822 9.3L18.171 9.3C20.442 9.3 20.947 9.717 20.613 12.407L20.006 17.78C19.688 20.596 18.954 21.3 16.336 21.3L4.3 21.3C3.02 21.3 2.7 20.996 2.7 19.78L2.7 11.42C2.7 10.204 3.02 9.9 4.3 9.9Z" fill="currentColor" mask="url(#castalia-thumbs-up-20-solid-knock)"/>
 </g>
 </svg>
 "

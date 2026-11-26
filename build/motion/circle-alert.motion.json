@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "icon": "circle-alert",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "ring": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 58.112
+    },
+    "mark": {
+      "origin": [
+        12.25,
+        12.375
+      ],
+      "pathLength": 9.212
+    }
+  },
+  "recipes": [
+    {
+      "name": "draw",
+      "trigger": "reveal",
+      "stagger": 90,
+      "tracks": [
+        {
+          "part": "ring",
+          "property": "draw",
+          "duration": "lg",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        },
+        {
+          "part": "mark",
+          "property": "draw",
+          "duration": "lg",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

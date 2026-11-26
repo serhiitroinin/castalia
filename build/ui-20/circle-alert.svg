@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="ring" data-origin="12 12">
+<path d="M12.3 2.7C17.271 2.7 21.3 6.832 21.3 12.127C21.3 17.168 17.271 21.3 12.3 21.3C6.998 21.3 2.7 17.168 2.7 12.127C2.7 6.832 6.998 2.7 12.3 2.7Z"/>
+</g>
+<g data-part="mark" data-origin="12.3 12.45">
+<path d="M12.3 8.1L12.3 12.9"/>
+<circle cx="12.3" cy="15.9" r="0.9" fill="currentColor" stroke="none"/>
+</g>
+</svg>

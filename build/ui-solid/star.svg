@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-star-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M11.75 10.25C10.941 10.362 10.222 10.722 9.75 11.25" stroke="#000"/></mask></defs>
+<g data-part="star" data-origin="12 13.003">
+<path d="M13.072 4.315L14.562 7.396C15.077 8.461 15.494 8.769 16.645 8.94L19.978 9.434C21.521 9.662 21.631 9.995 20.508 11.01L18.097 13.39C17.264 14.223 17.104 14.725 17.301 15.901L17.87 19.304C18.133 20.872 17.855 21.08 16.482 20.338L13.501 18.732C12.471 18.177 11.956 18.177 10.793 18.732L7.622 20.338C6.219 21.08 5.935 20.872 6.203 19.304L6.784 15.901C6.985 14.725 6.823 14.223 5.971 13.39L3.508 11.01C2.369 9.995 2.479 9.662 4.05 9.434L7.454 8.94C8.631 8.769 9.056 8.461 9.583 7.396L11.291 4.315C12.042 2.891 12.385 2.891 13.072 4.315Z" fill="currentColor" mask="url(#castalia-star-solid-knock)"/>
+</g>
+</svg>

@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "icon": "loader",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "vertical": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 8.5
+    },
+    "rising": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 8.485
+    },
+    "horizontal": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 8.5
+    },
+    "falling": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 8.485
+    }
+  },
+  "recipes": [
+    {
+      "name": "spin",
+      "trigger": "loop",
+      "stagger": 150,
+      "tracks": [
+        {
+          "part": "vertical",
+          "property": "opacity",
+          "duration": "xl",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 1
+            },
+            {
+              "at": 0.5,
+              "value": 0.35
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        },
+        {
+          "part": "rising",
+          "property": "opacity",
+          "duration": "xl",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 1
+            },
+            {
+              "at": 0.5,
+              "value": 0.35
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        },
+        {
+          "part": "horizontal",
+          "property": "opacity",
+          "duration": "xl",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 1
+            },
+            {
+              "at": 0.5,
+              "value": 0.35
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        },
+        {
+          "part": "falling",
+          "property": "opacity",
+          "duration": "xl",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 1
+            },
+            {
+              "at": 0.5,
+              "value": 0.35
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

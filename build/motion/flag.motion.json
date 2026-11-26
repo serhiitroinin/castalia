@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "icon": "flag",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "pole": {
+      "origin": [
+        5.75,
+        12.25
+      ],
+      "pathLength": 18
+    },
+    "cloth": {
+      "origin": [
+        5.5,
+        4.75
+      ],
+      "pathLength": 47.273
+    }
+  },
+  "recipes": [
+    {
+      "name": "wave",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "cloth",
+          "property": "rotate",
+          "duration": "md",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 0.3,
+              "value": -8
+            },
+            {
+              "at": 0.65,
+              "value": 4
+            },
+            {
+              "at": 1,
+              "value": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

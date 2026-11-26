@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "icon": "loader-circle",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "arc": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 88.357
+    }
+  },
+  "recipes": [
+    {
+      "name": "spin",
+      "trigger": "loop",
+      "tracks": [
+        {
+          "part": "arc",
+          "property": "rotate",
+          "duration": "md",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 360
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
