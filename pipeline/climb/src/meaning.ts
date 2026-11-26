@@ -30,10 +30,14 @@ export function acceptedNames(icon: string, concepts: ReadonlyMap<string, Concep
   return [...seen.keys()];
 }
 
-/** True when the guess contains one accepted name as consecutive whole words ("warning sign" ⊇ "warning"). */
+/**
+ * True when the guess contains every word of one accepted name as whole words, in any order ("warning sign" ⊇
+ * "warning", "down left arrow" ⊇ "arrow down left"). Order is ignored because judges say directions and
+ * modifiers in natural order while ids put them last.
+ */
 export function matches(guess: string, accepted: readonly string[]): boolean {
-  const g = ` ${words(guess).join(' ')} `;
-  return accepted.some((a) => g.includes(` ${a} `));
+  const g = new Set(words(guess));
+  return accepted.some((a) => a.split(' ').every((w) => g.has(w)));
 }
 
 /** 1-based position of the first correct guess, or null when none is right. */

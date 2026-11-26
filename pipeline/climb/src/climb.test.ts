@@ -40,6 +40,8 @@ describe('name matching', () => {
     expect(matches('app settings cog', a)).toBe(true);
     expect(matches('sun', a)).toBe(false);
     expect(matches('gearbox', a)).toBe(false);
+    expect(matches('down left arrow', ['arrow down left'])).toBe(true);
+    expect(matches('down arrow', ['arrow down left'])).toBe(false);
   });
 
   it('reports the position of the first right guess', () => {
