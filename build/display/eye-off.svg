@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="lid" data-origin="24 24">
+<path d="M9.874 16.804C8.497 18.37 7.264 20.179 6.2 22.2C5.6 23.4 5.6 24.6 6.2 25.8C10.2 33.4 16.6 38 24 38C26.092 38 28.104 37.632 30.004 36.934M17.996 11.066C19.896 10.368 21.908 10 24 10C31.4 10 37.8 14.6 41.8 22.2C42.4 23.4 42.4 24.6 41.8 25.8C40.736 27.821 39.503 29.63 38.126 31.196"/>
+</g>
+<g data-part="iris" data-origin="24 24">
+<path d="M21.525 17.99A6.5 6.5 0 0 1 24 17.5A6.5 6.5 0 0 1 30.01 26.475M17.99 21.525A6.5 6.5 0 0 0 26.475 30.01"/>
+</g>
+<g data-part="slash" data-origin="24 24">
+<path d="M5.25 5.25L42.75 42.75"/>
+</g>
+</svg>

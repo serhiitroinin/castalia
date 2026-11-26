@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="scissors" data-origin="12 8.896">
+<path d="M6.5 13.75C8.157 13.75 9.75 15.095 9.75 16.929C9.75 18.763 8.157 20.25 6.5 20.25C4.705 20.25 3.25 18.763 3.25 16.929C3.25 15.095 4.705 13.75 6.5 13.75Z"/>
+<path d="M18 13.75C19.795 13.75 21.25 15.095 21.25 16.929C21.25 18.763 19.795 20.25 18 20.25C15.937 20.25 14.75 18.763 14.75 16.929C14.75 15.095 15.937 13.75 18 13.75Z"/>
+<path d="M16.75 2.75L8.25 14.25"/>
+<path d="M7.75 2.75L15.75 14.25"/>
+</g>
+</svg>

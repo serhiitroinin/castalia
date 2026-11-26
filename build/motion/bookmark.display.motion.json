@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "icon": "bookmark",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "bookmark": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 134.174
+    }
+  },
+  "recipes": [
+    {
+      "name": "save",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "bookmark",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

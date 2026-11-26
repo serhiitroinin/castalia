@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="box" data-origin="12.375 12.375">
+<path d="M8.375 3.375L16.375 3.375C20.375 3.375 21.375 4.296 21.375 7.98L21.375 15.794C21.375 20.259 20.375 21.375 16.375 21.375L8.375 21.375C4.375 21.375 3.375 20.259 3.375 15.794L3.375 7.98C3.375 4.296 4.375 3.375 8.375 3.375Z"/>
+</g>
+<g data-part="check" data-origin="12.375 11.635">
+<path d="M16.875 8.625L11.682 14.106C11.036 14.814 10.705 14.823 10.026 14.144L7.875 12.079"/>
+</g>
+</svg>

@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "icon": "plus",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "horizontal": {
+      "origin": [
+        12.25,
+        12.25
+      ],
+      "pathLength": 15
+    },
+    "vertical": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 15
+    }
+  },
+  "recipes": [
+    {
+      "name": "to-minus",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "vertical",
+          "property": "rotate",
+          "duration": "md",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 90
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

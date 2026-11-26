@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "icon": "minus",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "minus": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 30
+    }
+  },
+  "recipes": [
+    {
+      "name": "pop",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "minus",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

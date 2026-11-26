@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "icon": "eye-off",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "lid": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 36.528
+    },
+    "iris": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 13.081
+    },
+    "slash": {
+      "origin": [
+        12.25,
+        12
+      ],
+      "pathLength": 26.519
+    }
+  },
+  "recipes": [
+    {
+      "name": "hide",
+      "trigger": "state",
+      "stagger": 90,
+      "tracks": [
+        {
+          "part": "slash",
+          "property": "draw",
+          "duration": "lg",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

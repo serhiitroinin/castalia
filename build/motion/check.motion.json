@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "icon": "check",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "check": {
+      "origin": [
+        12.25,
+        12
+      ],
+      "pathLength": 21.38
+    }
+  },
+  "recipes": [
+    {
+      "name": "confirm",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "check",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "icon": "square-check",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "box": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 131.605
+    },
+    "check": {
+      "origin": [
+        24,
+        23.653
+      ],
+      "pathLength": 25.54
+    }
+  },
+  "recipes": [
+    {
+      "name": "check",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "check",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

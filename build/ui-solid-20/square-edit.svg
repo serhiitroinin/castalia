@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-square-edit-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M15.3 5.1L18.3 8.7" stroke="#000"/></mask></defs>
+<g data-part="box" data-origin="11.4 12.6">
+<path d="M10.56 4.5L8.14 6.744C7.451 7.503 7.285 7.962 7.309 8.982L7.452 14.428C7.483 15.701 7.795 16.027 9.012 16.059L14.983 16.209C15.915 16.234 16.297 16.06 16.93 15.34L19.5 12.648L19.5 17.027C19.5 19.965 18.475 20.7 14.654 20.7L8.376 20.7C4.315 20.7 3.3 19.639 3.3 15.393L3.3 9.54C3.3 5.224 3.951 4.5 6.555 4.5L10.56 4.5Z" fill="currentColor" mask="url(#castalia-square-edit-20-solid-knock)"/>
+</g>
+<g data-part="pencil" data-origin="15.111 8.606">
+<path d="M11.126 9.389L16.668 3.932C17.499 3.076 18.878 3.087 19.848 3.955C20.913 4.719 20.924 6.06 19.877 7.058L14.525 12.41L10.663 13.482C10.454 13.535 10.231 13.477 10.079 13.341C9.926 13.205 9.867 13.008 9.92 12.822L11.126 9.389Z" fill="currentColor" mask="url(#castalia-square-edit-20-solid-knock)"/>
+</g>
+</svg>

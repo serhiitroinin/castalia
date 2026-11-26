@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "icon": "link",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "upper": {
+      "origin": [
+        15.503,
+        8.497
+      ],
+      "pathLength": 19.612
+    },
+    "bar": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 9.192
+    },
+    "lower": {
+      "origin": [
+        8.497,
+        15.503
+      ],
+      "pathLength": 19.612
+    }
+  },
+  "recipes": [
+    {
+      "name": "connect",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "upper",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        },
+        {
+          "part": "bar",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        },
+        {
+          "part": "lower",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "icon": "eye",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "lid": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 98.374
+    },
+    "iris": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 40.841
+    }
+  },
+  "recipes": [
+    {
+      "name": "show",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "iris",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "icon": "trash",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "lid": {
+      "origin": [
+        24,
+        11
+      ],
+      "pathLength": 56.238
+    },
+    "can": {
+      "origin": [
+        24,
+        26.25
+      ],
+      "pathLength": 100.502
+    }
+  },
+  "recipes": [
+    {
+      "name": "lift",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "lid",
+          "property": "translate",
+          "duration": "md",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": [
+                0,
+                0
+              ]
+            },
+            {
+              "at": 0.45,
+              "value": [
+                0,
+                -1
+              ]
+            },
+            {
+              "at": 1,
+              "value": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
