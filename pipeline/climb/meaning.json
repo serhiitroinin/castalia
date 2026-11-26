@@ -88,6 +88,104 @@
       "proceed",
       "go",
       "continue"
+    ],
+    "plus": [
+      "add",
+      "new",
+      "create"
+    ],
+    "minus": [
+      "remove",
+      "subtract"
+    ],
+    "x": [
+      "close",
+      "cancel",
+      "dismiss",
+      "clear"
+    ],
+    "check": [
+      "done",
+      "confirm",
+      "tick",
+      "complete"
+    ],
+    "circle-plus": [
+      "add",
+      "new",
+      "create"
+    ],
+    "circle-minus": [
+      "remove",
+      "subtract"
+    ],
+    "square-check": [
+      "checkbox",
+      "checked",
+      "done",
+      "task",
+      "todo",
+      "to do"
+    ],
+    "cloud-download": [
+      "download"
+    ],
+    "cloud-upload": [
+      "upload"
+    ],
+    "copy": [
+      "duplicate"
+    ],
+    "clipboard": [
+      "paste"
+    ],
+    "scissors": [
+      "cut"
+    ],
+    "link": [
+      "chain",
+      "hyperlink",
+      "url"
+    ],
+    "link-off": [
+      "unlink",
+      "broken link",
+      "remove link"
+    ],
+    "bookmark": [
+      "saved",
+      "ribbon"
+    ],
+    "eye": [
+      "show",
+      "view",
+      "visible",
+      "reveal",
+      "see"
+    ],
+    "eye-off": [
+      "hide",
+      "hidden",
+      "invisible"
+    ],
+    "filter": [
+      "funnel"
+    ],
+    "trash": [
+      "delete",
+      "bin",
+      "garbage",
+      "rubbish",
+      "remove"
+    ],
+    "save": [
+      "floppy",
+      "disk"
+    ],
+    "square-edit": [
+      "edit",
+      "compose",
+      "write"
     ]
   }
 }
