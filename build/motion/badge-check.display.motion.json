@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "icon": "badge-check",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "seal": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 121.161
+    },
+    "mark": {
+      "origin": [
+        23.5,
+        24.153
+      ],
+      "pathLength": 21.153
+    }
+  },
+  "recipes": [
+    {
+      "name": "verify",
+      "trigger": "reveal",
+      "stagger": 90,
+      "tracks": [
+        {
+          "part": "mark",
+          "property": "draw",
+          "duration": "lg",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

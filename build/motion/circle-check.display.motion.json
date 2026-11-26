@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "icon": "circle-check",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "ring": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 117.81
+    },
+    "check": {
+      "origin": [
+        24,
+        23.653
+      ],
+      "pathLength": 23.346
+    }
+  },
+  "recipes": [
+    {
+      "name": "check",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "check",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="body" data-origin="12 2.25">
+<path d="M6.25 10.25L6.25 12.553C6.25 14.019 5.75 15.101 4.75 15.75L11.75 15.75M8.75 4.328C10.652 3.049 13.046 2.897 15.027 3.932C17.008 4.967 18.25 7.019 18.25 9.256L18.25 12.553C18.25 12.997 18.418 13.395 18.75 13.75"/>
+<path d="M12.25 2.25L12.25 3.25"/>
+</g>
+<g data-part="clapper" data-origin="12 15.75">
+<path d="M10.25 20.25C10.607 21.032 11.384 21.75 12.25 21.75C13.11 21.75 13.892 21.032 14.25 20.25"/>
+</g>
+<g data-part="off" data-origin="12 12">
+<path d="M2.75 2.75L21.25 21.25"/>
+</g>
+</svg>

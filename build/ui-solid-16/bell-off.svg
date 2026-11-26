@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-bell-off-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M3.375 3.375L20.625 21.375" stroke="#000" stroke-width="4.5"/></mask></defs>
+<g data-part="body" data-origin="12 2.25">
+<path d="M4.875 16.125C5.875 15.549 6.375 14.589 6.375 13.149L6.375 9.885C6.375 6.704 8.893 4.125 12 4.125C15.353 4.125 18.375 6.704 18.375 9.885L18.375 13.149C18.375 14.589 18.875 15.549 19.875 16.125L4.875 16.125Z" fill="currentColor" mask="url(#castalia-bell-off-16-solid-knock)"/>
+</g>
+<g data-part="clapper" data-origin="12 15.75">
+<path d="M10.125 20.625C10.461 21.554 11.193 22.125 12 22.125C12.807 22.125 13.539 21.554 13.875 20.625"/>
+</g>
+<g data-part="off" data-origin="12 12.375">
+<path d="M3.375 3.375L20.625 21.375"/>
+</g>
+</svg>

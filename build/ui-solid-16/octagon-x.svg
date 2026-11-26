@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-octagon-x-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M9.375 9.375L15.375 15.375" stroke="#000"/><path d="M15.375 9.375L9.375 15.375" stroke="#000"/></mask></defs>
+<g data-part="octagon" data-origin="12 12">
+<path d="M8.623 4.125L16.019 4.125L19.875 8.623L19.875 16.019L16.019 19.875L8.623 19.875L4.125 16.019L4.125 8.623L8.623 4.125Z" fill="currentColor" mask="url(#castalia-octagon-x-16-solid-knock)"/>
+</g>
+</svg>
