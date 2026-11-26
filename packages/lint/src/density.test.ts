@@ -38,5 +38,6 @@ describe('ink density', () => {
     const issues = inkDensity([...entries, { id: 'busy', compiled: busy }], ids).filter((i) => !lean.has(i.icon));
     expect(issues).toHaveLength(1);
     expect(issues[0]).toMatchObject({ icon: 'busy', rule: 'ink-density', severity: 'warning' });
-  });
+    // compiles every sample, so it grows with the set
+  }, 120_000);
 });

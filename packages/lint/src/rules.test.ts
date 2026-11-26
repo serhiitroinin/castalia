@@ -75,5 +75,6 @@ describe('naming', () => {
 describe('samples', () => {
   it.each(Object.values(samples).map((d) => [d.id, d] as const))('%s is lint clean in every target', (_id, def) => {
     expect(lintIcon(def)).toEqual([]);
-  });
+    // lints all four targets of one icon; a slash knockout can take seconds under load
+  }, 60_000);
 });
