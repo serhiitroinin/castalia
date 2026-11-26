@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "icon": "move",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "arrows": {
+      "origin": [
+        12.25,
+        12.25
+      ],
+      "pathLength": 65.941
+    }
+  },
+  "recipes": [
+    {
+      "name": "pop",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "arrows",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

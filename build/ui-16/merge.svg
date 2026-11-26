@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="arrow" data-origin="12.375 7.125">
+<path d="M12.375 4.125L12.375 10.875"/>
+<path d="M7.875 7.875L12.375 3.375L16.875 7.875"/>
+</g>
+<g data-part="branches" data-origin="12 15.75">
+<path d="M12.375 10.875C12.375 14.98 5.625 16.52 5.625 20.625M12.375 10.875C12.375 14.98 18.375 16.52 18.375 20.625"/>
+</g>
+</svg>

@@ -1,0 +1,13 @@
+# Weak icons
+
+Icons that shipped without passing the naming test (at least 2 of 3 judges right on their first guess) after two drawing rounds. Each one names a concept that relies on context: a debugger toolbar, a slide editor, a shipping label. With no context, judges can't tell it apart from a more common neighbour. They stay in the set because the concept is needed. Revisit them in a context test, with the icon shown inside the UI it belongs to.
+
+| icon | best round | judges said | why it stays |
+| --- | --- | --- | --- |
+| arrows-ground-up | 1/3 (both rounds) | this side up / upload / move all up | the packing mark ("this way up") is the convention; "upload" is the nearest common icon |
+| move-up-right | 1/3 (round 1) | up right / trending up | a plain diagonal arrow; concept tags are only direction words. A stopper bar was tried and read as "resize" |
+| repeat-off | 1/3 (both rounds) | repeat off / shuffle / swap | the loop reads as repeat; the slash competes with the crossing arrows of shuffle |
+| step-into | 0/3 | move to point / turn down / download | the debugger metaphor (arrow into a dot) has no meaning out of context |
+| step-out | 0/3 | turn right / redirect / upload | as step-into |
+| transition-left | 0/3 | card stack / sidebar / next slide | judges read "slide" but not "transition"; the direction they gave is the reverse |
+| transition-right | 0/3 | card stack / sidebar / previous slide | as transition-left |

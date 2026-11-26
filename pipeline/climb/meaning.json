@@ -3,6 +3,27 @@
   "concepts": {
     "gear": [
       "settings"
+    ],
+    "circle-arrow-down-left": [
+      "arrow-down-left-circle"
+    ],
+    "circle-arrow-down-right": [
+      "arrow-down-right-circle"
+    ],
+    "circle-arrow-up-left": [
+      "arrow-up-left-circle"
+    ],
+    "circle-arrow-up-right": [
+      "arrow-up-right-circle"
+    ],
+    "box-arrow-left": [
+      "arrow-left-box"
+    ],
+    "arrow-short-left": [
+      "arrow-left-short"
+    ],
+    "arrows-ground-up": [
+      "arrows-up-from-line"
     ]
   },
   "accept": {
@@ -186,6 +207,587 @@
       "edit",
       "compose",
       "write"
+    ],
+    "arrow-big-down": [
+      "down",
+      "bold arrow down",
+      "thick arrow down",
+      "downvote",
+      "download",
+      "down arrow"
+    ],
+    "arrow-big-left": [
+      "left",
+      "bold arrow left",
+      "thick arrow left",
+      "back"
+    ],
+    "arrow-big-right": [
+      "right",
+      "bold arrow right",
+      "thick arrow right",
+      "forward"
+    ],
+    "arrow-big-up": [
+      "up",
+      "bold arrow up",
+      "thick arrow up",
+      "upvote",
+      "shift",
+      "upload",
+      "up arrow"
+    ],
+    "arrow-down-left": [
+      "arrow bottom left",
+      "southwest",
+      "diagonal arrow",
+      "bottom left"
+    ],
+    "arrow-down-right": [
+      "arrow bottom right",
+      "southeast",
+      "diagonal arrow",
+      "bottom right"
+    ],
+    "arrow-down": [
+      "down",
+      "arrow downward",
+      "south",
+      "descend"
+    ],
+    "arrow-left-right": [
+      "swap",
+      "exchange",
+      "transfer",
+      "switch"
+    ],
+    "arrow-left": [
+      "back",
+      "previous",
+      "go back",
+      "arrow back"
+    ],
+    "arrow-short-left": [
+      "back",
+      "previous",
+      "left"
+    ],
+    "arrow-up-down": [
+      "sort",
+      "swap vertical",
+      "reorder"
+    ],
+    "arrow-up-left": [
+      "northwest",
+      "diagonal",
+      "top left"
+    ],
+    "arrow-up-right": [
+      "external link",
+      "northeast",
+      "open",
+      "diagonal",
+      "top right"
+    ],
+    "arrow-up": [
+      "up",
+      "upward",
+      "ascend"
+    ],
+    "arrows-ground-up": [
+      "this way up",
+      "this side up",
+      "keep upright"
+    ],
+    "arrows-vertical": [
+      "up down",
+      "resize vertical",
+      "height",
+      "vertical resize",
+      "resize",
+      "stretch vertically"
+    ],
+    "box-arrow-down": [
+      "save",
+      "archive",
+      "download",
+      "export"
+    ],
+    "box-arrow-left": [
+      "exit",
+      "leave",
+      "log out",
+      "sign out"
+    ],
+    "box-arrow-up": [
+      "share",
+      "export",
+      "send out"
+    ],
+    "chevron-down": [
+      "expand",
+      "dropdown",
+      "caret down",
+      "open"
+    ],
+    "chevron-first": [
+      "first",
+      "first page",
+      "go to start",
+      "skip back",
+      "previous",
+      "jump to start"
+    ],
+    "chevron-last": [
+      "last",
+      "last page",
+      "go to end",
+      "skip forward",
+      "next",
+      "jump to end"
+    ],
+    "chevron-left": [
+      "back",
+      "previous",
+      "caret left"
+    ],
+    "chevron-right": [
+      "next",
+      "forward",
+      "caret right"
+    ],
+    "chevron-up": [
+      "collapse",
+      "caret up",
+      "close"
+    ],
+    "chevrons-down-up": [
+      "collapse",
+      "unfold less",
+      "fold",
+      "shrink"
+    ],
+    "chevrons-down": [
+      "double down",
+      "scroll down",
+      "jump to bottom",
+      "double arrow down",
+      "scroll to bottom",
+      "jump down"
+    ],
+    "chevrons-left": [
+      "double left",
+      "first",
+      "rewind",
+      "double arrow left"
+    ],
+    "chevrons-right": [
+      "double right",
+      "last",
+      "fast forward",
+      "double arrow right"
+    ],
+    "chevrons-up-down": [
+      "select",
+      "selector",
+      "expand",
+      "unfold more",
+      "sort",
+      "dropdown"
+    ],
+    "chevrons-up": [
+      "double up",
+      "scroll up",
+      "jump to top",
+      "double arrow up",
+      "scroll to top",
+      "jump up"
+    ],
+    "circle-arrow-down-left": [
+      "circle arrow down left",
+      "arrow circle down left",
+      "southwest",
+      "bottom left",
+      "arrow down left"
+    ],
+    "circle-arrow-down-right": [
+      "circle arrow down right",
+      "arrow circle down right",
+      "southeast",
+      "bottom right",
+      "arrow down right"
+    ],
+    "circle-arrow-down": [
+      "down",
+      "arrow down",
+      "download"
+    ],
+    "circle-arrow-left": [
+      "back",
+      "previous"
+    ],
+    "circle-arrow-right": [
+      "next",
+      "forward"
+    ],
+    "circle-arrow-up-left": [
+      "northwest",
+      "diagonal",
+      "top left",
+      "arrow up left"
+    ],
+    "circle-arrow-up-right": [
+      "external link",
+      "northeast",
+      "open",
+      "top right",
+      "arrow up right"
+    ],
+    "circle-arrow-up": [
+      "up",
+      "arrow up",
+      "upload"
+    ],
+    "circle-chevron-down": [
+      "expand",
+      "dropdown",
+      "next"
+    ],
+    "circle-chevron-left": [
+      "back",
+      "previous"
+    ],
+    "circle-chevron-right": [
+      "next",
+      "forward"
+    ],
+    "circle-chevron-up": [
+      "collapse",
+      "previous",
+      "scroll up"
+    ],
+    "corner-down-left": [
+      "enter",
+      "return",
+      "enter key",
+      "return key",
+      "newline",
+      "submit",
+      "turn left"
+    ],
+    "corner-down-right": [
+      "indent",
+      "reply arrow",
+      "nested",
+      "sub item",
+      "turn right"
+    ],
+    "corner-left-down": [
+      "turn left down",
+      "bend down",
+      "turn down",
+      "turn downward"
+    ],
+    "corner-left-up": [
+      "turn left up",
+      "bend up",
+      "turn up",
+      "turn upward"
+    ],
+    "corner-right-down": [
+      "turn right down",
+      "bend down",
+      "turn down",
+      "turn downward"
+    ],
+    "corner-right-up": [
+      "turn up",
+      "bend up",
+      "turn upward"
+    ],
+    "corner-up-left": [
+      "reply",
+      "undo",
+      "back",
+      "turn left"
+    ],
+    "corner-up-right": [
+      "forward",
+      "redo",
+      "share",
+      "turn right"
+    ],
+    "forward": [
+      "forward message",
+      "forward email",
+      "pass on"
+    ],
+    "merge": [
+      "combine",
+      "join",
+      "converge",
+      "unite"
+    ],
+    "move-down": [
+      "arrow down",
+      "move down",
+      "down",
+      "long arrow down"
+    ],
+    "move-up-right": [
+      "arrow up right",
+      "diagonal arrow",
+      "northeast",
+      "long arrow up right",
+      "up right"
+    ],
+    "move-up": [
+      "arrow up",
+      "move up",
+      "up",
+      "long arrow up"
+    ],
+    "move": [
+      "drag",
+      "pan",
+      "reposition",
+      "move tool",
+      "four way arrows"
+    ],
+    "redo": [
+      "repeat",
+      "again",
+      "step forward"
+    ],
+    "refresh": [
+      "reload",
+      "sync",
+      "update",
+      "renew"
+    ],
+    "repeat-off": [
+      "no repeat",
+      "loop off",
+      "repeat disabled"
+    ],
+    "repeat-once": [
+      "repeat one",
+      "repeat single",
+      "loop once",
+      "loop one"
+    ],
+    "repeat": [
+      "loop",
+      "repeat all",
+      "cycle"
+    ],
+    "reply-all": [
+      "answer all",
+      "respond all",
+      "reply to all"
+    ],
+    "reply": [
+      "answer",
+      "respond",
+      "response"
+    ],
+    "rotate-ccw-clock": [
+      "history",
+      "restore",
+      "revert",
+      "time",
+      "recent",
+      "version history"
+    ],
+    "rotate-ccw": [
+      "rotate left",
+      "counterclockwise",
+      "undo",
+      "reset",
+      "revert",
+      "reload"
+    ],
+    "rotate-cw": [
+      "rotate right",
+      "clockwise",
+      "redo",
+      "reload",
+      "restart",
+      "refresh"
+    ],
+    "select": [
+      "dropdown",
+      "combobox",
+      "picker",
+      "select box",
+      "choose"
+    ],
+    "split-horizontal": [
+      "split view",
+      "columns",
+      "side by side",
+      "dual pane",
+      "two columns"
+    ],
+    "split-vertical": [
+      "split view",
+      "rows",
+      "stacked",
+      "dual pane",
+      "two rows",
+      "stack"
+    ],
+    "split": [
+      "fork",
+      "branch",
+      "diverge",
+      "separate"
+    ],
+    "square-arrow-down-left": [
+      "arrow down left square",
+      "southwest",
+      "diagonal arrow",
+      "bottom left",
+      "arrow down left"
+    ],
+    "square-arrow-down-right": [
+      "arrow down right square",
+      "southeast",
+      "diagonal arrow",
+      "bottom right",
+      "arrow down right"
+    ],
+    "square-arrow-down": [
+      "arrow down square",
+      "move down",
+      "scroll down",
+      "down button",
+      "download"
+    ],
+    "square-arrow-left": [
+      "arrow left square",
+      "back",
+      "previous",
+      "left button"
+    ],
+    "square-arrow-right": [
+      "arrow right square",
+      "next",
+      "forward",
+      "right button"
+    ],
+    "square-arrow-up-left": [
+      "arrow up left square",
+      "northwest",
+      "diagonal arrow",
+      "top left",
+      "arrow up left"
+    ],
+    "square-arrow-up-right": [
+      "arrow up right square",
+      "external link",
+      "open in new",
+      "northeast",
+      "top right",
+      "arrow up right"
+    ],
+    "square-arrow-up": [
+      "arrow up square",
+      "move up",
+      "scroll up",
+      "up button",
+      "upload"
+    ],
+    "square-chevron-down": [
+      "expand",
+      "dropdown",
+      "show more",
+      "chevron down button"
+    ],
+    "square-chevron-left": [
+      "back",
+      "previous",
+      "chevron left button"
+    ],
+    "square-chevron-right": [
+      "next",
+      "forward",
+      "chevron right button"
+    ],
+    "square-chevron-up": [
+      "collapse",
+      "show less",
+      "chevron up button"
+    ],
+    "square-split-horizontal": [
+      "columns",
+      "split columns",
+      "two columns",
+      "divide",
+      "split view",
+      "split"
+    ],
+    "square-split-vertical": [
+      "rows",
+      "split rows",
+      "two rows",
+      "divide",
+      "split view",
+      "split"
+    ],
+    "step-back": [
+      "previous frame",
+      "frame back",
+      "step backward",
+      "previous",
+      "previous track",
+      "skip back"
+    ],
+    "step-forward": [
+      "next frame",
+      "frame forward",
+      "frame advance",
+      "next",
+      "next track",
+      "skip forward"
+    ],
+    "step-into": [
+      "debug step into",
+      "step in"
+    ],
+    "step-out": [
+      "debug step out",
+      "step return"
+    ],
+    "switch-camera": [
+      "flip camera",
+      "camera switch",
+      "switch camera",
+      "selfie",
+      "front camera",
+      "rotate camera"
+    ],
+    "switch": [
+      "swap",
+      "exchange",
+      "shuffle",
+      "switch lanes",
+      "cross"
+    ],
+    "transition-left": [
+      "slide left",
+      "slide in",
+      "slide transition"
+    ],
+    "transition-right": [
+      "slide right",
+      "slide in",
+      "slide transition"
+    ],
+    "undo": [
+      "revert",
+      "back",
+      "step back"
     ]
   }
 }

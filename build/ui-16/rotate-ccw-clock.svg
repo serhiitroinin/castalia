@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="arrow" data-origin="12 12">
+<path d="M4.875 7.443C6.758 4.196 10.743 2.688 14.66 3.677C18.042 4.677 20.411 7.971 20.613 11.721C20.838 15.34 18.805 18.69 15.626 20.03C12.057 21.412 7.646 20.4 5.437 17.622"/>
+<path d="M3.375 3.374L4.604 7.874L8.625 6.669"/>
+</g>
+<g data-part="hands" data-origin="12 12">
+<path d="M12.375 9.375L12.375 11.08C12.375 11.99 12.582 12.332 13.412 12.79L15.375 13.875"/>
+</g>
+</svg>

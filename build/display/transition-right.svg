@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="slide" data-origin="33 24">
+<path d="M30 12L36 12C41.6 12 43 13.4 43 19L43 29C43 34.6 41.6 36 36 36L30 36C24.4 36 23 34.6 23 29L23 19C23 13.4 24.4 12 30 12Z"/>
+</g>
+<g data-part="trail" data-origin="9.5 24">
+<path d="M14 16L14 32"/>
+<path d="M5 20L5 28"/>
+</g>
+</svg>

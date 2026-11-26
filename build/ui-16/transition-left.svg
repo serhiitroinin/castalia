@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="slide" data-origin="7.5 12.375">
+<path d="M6.038 6.375L8.963 6.375C11.693 6.375 12.375 6.9 12.375 9.563L12.375 14.438C12.375 17.588 11.693 18.375 8.963 18.375L6.038 18.375C3.307 18.375 2.625 17.588 2.625 14.438L2.625 9.563C2.625 6.9 3.307 6.375 6.038 6.375Z"/>
+</g>
+<g data-part="trail" data-origin="19.125 12">
+<path d="M16.875 7.875L16.875 16.125"/>
+<path d="M21.375 10.125L21.375 13.875"/>
+</g>
+</svg>
