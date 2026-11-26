@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "icon": "file-arrow-down",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "page": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 72.974
+    },
+    "arrow": {
+      "origin": [
+        12.25,
+        14.25
+      ],
+      "pathLength": 21.228
+    }
+  },
+  "recipes": [
+    {
+      "name": "nudge",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "arrow",
+          "property": "translate",
+          "duration": "md",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": [
+                0,
+                0
+              ]
+            },
+            {
+              "at": 0.45,
+              "value": [
+                0,
+                1
+              ]
+            },
+            {
+              "at": 1,
+              "value": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

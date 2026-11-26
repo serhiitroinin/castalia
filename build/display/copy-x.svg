@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="back" data-origin="17.933 18.998">
+<path d="M30.366 10C29.904 6.466 28.15 5.5 23.5 5.5L12.5 5.5C6.9 5.5 5.5 6.9 5.5 12.5L5.5 25.5C5.5 30.93 6.816 32.41 12 32.496"/>
+</g>
+<g data-part="front" data-origin="30 29">
+<path d="M42.5 27.025L42.5 22.5C42.5 16.9 41.1 15.5 35.5 15.5L24.5 15.5C18.9 15.5 17.5 16.9 17.5 22.5L17.5 35.5C17.5 41.1 18.9 42.5 24.5 42.5L27.025 42.5"/>
+<path d="M24.5 26L35.5 26"/>
+</g>
+<g data-part="badge" data-origin="37 37">
+<path d="M32 32L42 42"/>
+<path d="M42 32L32 42"/>
+</g>
+</svg>

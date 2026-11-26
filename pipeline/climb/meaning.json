@@ -1762,6 +1762,108 @@
       "failed",
       "cancel",
       "clear clipboard"
+    ],
+    "contract": [
+      "agreement",
+      "signature",
+      "sign",
+      "document",
+      "legal"
+    ],
+    "copy-check": [
+      "copied",
+      "copy done",
+      "duplicated",
+      "copy confirmed"
+    ],
+    "copy-minus": [
+      "remove copy",
+      "copy remove",
+      "remove duplicate"
+    ],
+    "copy-off": [
+      "copy slash",
+      "copy disabled",
+      "no copy"
+    ],
+    "copy-plus": [
+      "copy add",
+      "duplicate",
+      "add copy",
+      "clone"
+    ],
+    "copy-x": [
+      "remove copy",
+      "delete copy",
+      "copy remove",
+      "cancel copy",
+      "delete copies"
+    ],
+    "csv": [
+      "spreadsheet",
+      "table",
+      "data",
+      "sheet",
+      "export"
+    ],
+    "file-ai": [
+      "file ai",
+      "ai document",
+      "generated file",
+      "smart document"
+    ],
+    "file-alert": [
+      "file warning",
+      "file error",
+      "document alert",
+      "document warning"
+    ],
+    "file-archive": [
+      "zip file",
+      "archive file",
+      "compressed file",
+      "file zip"
+    ],
+    "file-arrow-down": [
+      "file download",
+      "download file",
+      "document download"
+    ],
+    "file-arrow-up": [
+      "file upload",
+      "upload file",
+      "document upload"
+    ],
+    "file-audio": [
+      "audio file",
+      "music file",
+      "sound file",
+      "file music"
+    ],
+    "file-check": [
+      "document check",
+      "file approved",
+      "file verified",
+      "file done",
+      "approved document"
+    ],
+    "file-cloud": [
+      "cloud file",
+      "cloud document",
+      "file online"
+    ],
+    "file-corner-check": [
+      "document check badge",
+      "file checked",
+      "file verified badge",
+      "approved document",
+      "file verified"
+    ],
+    "file-css": [
+      "css file",
+      "stylesheet file",
+      "css",
+      "file code braces"
     ]
   }
 }

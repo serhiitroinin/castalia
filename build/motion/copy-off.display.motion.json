@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "icon": "copy-off",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "back": {
+      "origin": [
+        17.933,
+        18.998
+      ],
+      "pathLength": 44.798
+    },
+    "front": {
+      "origin": [
+        30,
+        29
+      ],
+      "pathLength": 83.373
+    },
+    "off": {
+      "origin": [
+        21.37,
+        21.37
+      ],
+      "pathLength": 45.594
+    }
+  },
+  "recipes": [
+    {
+      "name": "off",
+      "trigger": "state",
+      "stagger": 90,
+      "tracks": [
+        {
+          "part": "off",
+          "property": "draw",
+          "duration": "lg",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

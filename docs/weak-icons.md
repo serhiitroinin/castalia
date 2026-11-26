@@ -19,3 +19,4 @@ Icons that shipped without passing the naming test (at least 2 of 3 judges right
 | keyframe-align-center | 0/3 (both rounds) | sparkle / crosshair, then keyframes / link | an animation-editor alignment action; diamonds on a guide read as keyframes or a chain |
 | keyframe-align-vertical | 0/3 (both rounds) | vertical slider / commit, then keyframes / chain link | as keyframe-align-center |
 | book-open-text | 0/3 (round 1) | open book / reading mode | judges named the object right; the text lines only set it apart from book-open when the two are seen together |
+| file-css | 0/3 (round 1) | code file (all three) | braces are CSS syntax, but telling CSS from other code needs the letters, which the brief rules out; file-code must use angle brackets so the two stay apart |

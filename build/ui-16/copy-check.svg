@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="back" data-origin="8.25 9.375">
+<path d="M13.875 2.888C13.347 2.697 12.65 2.625 11.738 2.625L6.125 2.625C3.325 2.625 2.625 3.36 2.625 6.3L2.625 12.922C2.625 14.745 2.916 15.687 3.875 16.125"/>
+</g>
+<g data-part="front" data-origin="15 14.625">
+<path d="M21.375 12.223L21.375 11.408C21.375 8.582 20.645 7.875 17.723 7.875L12.257 7.875C9.351 7.875 8.625 8.582 8.625 11.408L8.625 17.985C8.625 20.371 9.241 21.245 11.608 21.375"/>
+</g>
+<g data-part="badge" data-origin="18.5 18.5">
+<path d="M22.125 16.875L18.304 20.125C17.63 20.826 17.285 20.835 16.577 20.161L15.375 19.096"/>
+</g>
+</svg>
