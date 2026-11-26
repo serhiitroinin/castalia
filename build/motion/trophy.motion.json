@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "icon": "trophy",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "trophy": {
+      "origin": [
+        12,
+        20.75
+      ],
+      "pathLength": 81.002
+    }
+  },
+  "recipes": [
+    {
+      "name": "swing",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "trophy",
+          "property": "rotate",
+          "duration": "md",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 0.3,
+              "value": -8
+            },
+            {
+              "at": 0.65,
+              "value": 4
+            },
+            {
+              "at": 1,
+              "value": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

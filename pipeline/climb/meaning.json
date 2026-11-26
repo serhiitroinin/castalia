@@ -1549,6 +1549,66 @@
       "approve",
       "upvote",
       "good"
+    ],
+    "circle-x": [
+      "close",
+      "cancel",
+      "dismiss",
+      "clear",
+      "x circle"
+    ],
+    "explicit": [
+      "explicit content",
+      "mature",
+      "adult",
+      "parental advisory",
+      "e"
+    ],
+    "podium": [
+      "winners",
+      "ranking",
+      "leaderboard",
+      "first place",
+      "stand"
+    ],
+    "radio-button": [
+      "radio",
+      "option",
+      "selected",
+      "radio on"
+    ],
+    "siren": [
+      "alarm",
+      "emergency",
+      "beacon",
+      "alert",
+      "police light"
+    ],
+    "toggle-left": [
+      "toggle off",
+      "switch off",
+      "switch",
+      "off"
+    ],
+    "toggle-right": [
+      "toggle on",
+      "switch on",
+      "switch",
+      "on"
+    ],
+    "trophy": [
+      "cup",
+      "award",
+      "winner",
+      "prize",
+      "champion"
+    ],
+    "vibrate": [
+      "vibration",
+      "haptic",
+      "buzz",
+      "silent mode",
+      "phone vibrate"
     ]
   }
 }

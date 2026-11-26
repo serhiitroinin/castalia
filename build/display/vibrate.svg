@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="phone" data-origin="24 24">
+<path d="M23.3 6.5L24.7 6.5C29.74 6.5 31 7.9 31 13.5L31 34.5C31 40.1 29.74 41.5 24.7 41.5L23.3 41.5C18.26 41.5 17 40.1 17 34.5L17 13.5C17 7.9 18.26 6.5 23.3 6.5Z"/>
+<circle cx="24" cy="35" r="1.25" fill="currentColor" stroke="none"/>
+</g>
+<g data-part="buzz" data-origin="24 24">
+<path d="M12 15L5.5 19.5L12 24L5.5 28.5L12 33"/>
+<path d="M36 15L42.5 19.5L36 24L42.5 28.5L36 33"/>
+</g>
+</svg>

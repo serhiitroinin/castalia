@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "icon": "siren",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "lamp": {
+      "origin": [
+        24,
+        25.75
+      ],
+      "pathLength": 52.236
+    },
+    "base": {
+      "origin": [
+        24,
+        38
+      ],
+      "pathLength": 79.042
+    },
+    "rays": {
+      "origin": [
+        24,
+        8.25
+      ],
+      "pathLength": 11.485
+    }
+  },
+  "recipes": [
+    {
+      "name": "flash",
+      "trigger": "loop",
+      "stagger": 150,
+      "tracks": [
+        {
+          "part": "rays",
+          "property": "opacity",
+          "duration": "xl",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 1
+            },
+            {
+              "at": 0.5,
+              "value": 0.35
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

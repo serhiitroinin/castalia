@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="phone" data-origin="12 12">
+<path d="M11.663 3.375L12.337 3.375C14.768 3.375 15.375 4.075 15.375 6.875L15.375 17.125C15.375 19.925 14.768 20.625 12.337 20.625L11.663 20.625C9.232 20.625 8.625 19.925 8.625 17.125L8.625 6.875C8.625 4.075 9.232 3.375 11.663 3.375Z"/>
+</g>
+<g data-part="buzz" data-origin="12 12">
+<path d="M4.125 8.625L2.625 12L4.125 15.375"/>
+<path d="M19.875 8.625L21.375 12L19.875 15.375"/>
+</g>
+</svg>

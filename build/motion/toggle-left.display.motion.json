@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "icon": "toggle-left",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "track": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 101.398
+    },
+    "knob": {
+      "origin": [
+        17.5,
+        24
+      ],
+      "pathLength": 50.265
+    }
+  },
+  "recipes": [
+    {
+      "name": "slide",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "knob",
+          "property": "translate",
+          "duration": "md",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": [
+                0,
+                0
+              ]
+            },
+            {
+              "at": 0.45,
+              "value": [
+                1,
+                0
+              ]
+            },
+            {
+              "at": 1,
+              "value": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

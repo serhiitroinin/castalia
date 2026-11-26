@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="track" data-origin="12 12.375">
+<path d="M8.625 6.375L15.255 6.375C18.635 6.375 21.375 9.061 21.375 12.375C21.375 15.689 18.635 18.375 15.255 18.375L8.625 18.375C5.311 18.375 2.625 15.689 2.625 12.375C2.625 9.061 5.311 6.375 8.625 6.375Z"/>
+</g>
+<g data-part="knob" data-origin="8.75 12">
+<circle cx="8.625" cy="12.375" r="2.5" fill="currentColor" stroke="none"/>
+</g>
+</svg>
