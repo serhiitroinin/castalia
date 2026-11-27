@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="thermometer" data-origin="12 12">
+<path d="M9.25 5.75C9.25 4.093 10.593 2.75 12.25 2.75C13.907 2.75 15.25 4.093 15.25 5.75L15.25 14.12C16.225 15.383 16.585 17.281 15.993 18.778C15.467 20.274 13.97 21.25 12.25 21.25C10.53 21.25 8.925 20.274 8.136 18.778C7.415 17.281 7.787 15.383 9.25 14.12L9.25 5.75Z"/>
+<path d="M12.25 10.75L12.25 17.25"/>
+</g>
+</svg>

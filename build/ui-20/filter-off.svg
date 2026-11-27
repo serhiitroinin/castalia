@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="funnel" data-origin="12 12">
+<path d="M8.7 3.9L18.8 3.9C20.463 3.9 20.721 4.228 19.526 5.539L15.608 11.1M9.9 14.7L9.9 19.157C9.9 20.391 10.215 20.7 11.475 20.7L12.525 20.7C13.785 20.7 14.1 20.391 14.1 19.157L14.1 18.815"/>
+</g>
+<g data-part="off" data-origin="12 12">
+<path d="M2.7 2.7L21.3 21.3"/>
+</g>
+</svg>

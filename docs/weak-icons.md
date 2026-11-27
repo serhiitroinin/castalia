@@ -95,4 +95,39 @@ Icons that shipped without passing the naming test (at least 2 of 3 judges right
 | hourglass-off | 2 | timer off, no timer, no timer | judges name sibling concept timer-off (collision); slash also runs the other way from the -off family |
 | import | 1 | download, download, download | convention collision: an arrow into a tray is the download glyph; no import metaphor separates them at 16px |
 | progress | 1 | loading, loading, loading | convention collision with loader: a partial ring reads as a spinner |
-| shield-half | 1 | shield, shield, security | parent collision: the half fill reads as shading on shield |
+| shield-half | 1 | shield, shield, security | parent collision: judges read the shield and ignored the half; redrawn as the conventional split shield because the hatched fill failed the build gap check |
+| layout-list | 1 | bulleted list, list, list | collision with list: rows in a frame read as the list glyph |
+| layout-template | 1 | dashboard layout, layout, layout | parent collision with layout |
+| panels-top-left | 1 | header with columns, layout, layout | parent collision with layout |
+| table-cells-split | 1 | header and footer, layout, layout | collision with layout and table: a single split cell is too small a cue |
+| table-cells-merge | 1 | merged cells, table, layout | collision with table: only one judge saw the merge |
+| margin | 1 | select item, select area, select | collision with select: a dashed box is the selection glyph |
+| dock | 1 | minimize, minimize, bottom panel | collision with minimize: a bar at the bottom edge is the minimize glyph |
+| square-text | 1 | text box, document, notes | collision with notes |
+| label-important | 2 | warning label, alert tag, important label | the exclamation mark reads as warning before importance; tag plus ! has no unambiguous reading |
+| flare | 1 | sparkles, sparkles, sparkle | convention collision with sparkles: a four-point glint is the sparkle glyph |
+| chart-column | 1 | bar chart, bar chart, bar chart | sibling collision with chart-bar: vertical bars are called a bar chart by most readers |
+| chart-gantt | 1 | gantt chart, bar chart, horizontal bar chart | sibling collision with chart-bar-horizontal: staggered bars on axes read as bars first |
+| chart-radar | 2 | wireframe cube, gem, spider web | a hexagon web with crossing axes reads as a solid shape first; the radar metaphor needs a label |
+| frame | 2 | grid, hashtag, hashtag | crossing corner edges are the design-tool frame mark, but out of context they read as a hash sign |
+| grid-off | 2 | hide grid, no map, slice tool | one judge got it; a slashed ruled board is ambiguous at small sizes |
+| grid-x | 2 | remove table, close window, delete table | a 2x2 board reads as a table or window, so the x reads as delete or close |
+| bring-to-front | 2 | overlapping windows, copy, focus | stacked squares read as copy or windows; layer order needs a label |
+| haze | 1 | sunset, sunrise, sunrise | parent collision with sunrise/sunset: a half sun over lines is the horizon convention |
+| sun-dim | 1 | sun, sun, brightness | parent collision with sun: a sun with dotted rays still reads as sun first |
+| wave-sine | 1 | sine wave, wave, wave | sibling collision with waves: a single sine is called a wave |
+| waves-horizontal | 1 | water waves, water waves, waves | sibling collision with waves: stacked wavy lines read as waves |
+| hand-grab | 1 | open hand, waving hand, grab | sibling collision with hand and hand-waving: hand poses blur together without motion |
+| hand-waving | 1 | waving hand, raised hand, grab | sibling collision with hand and hand-grab |
+| man | 1 | person, person, person | parent collision with user/person: a standing figure reads as a generic person |
+| quiz | 1 | help, help, quiz | parent collision with help: the question mark dominates the card |
+| shield-keyhole | 1 | security, security, security | parent collision with shield: any shield reads as security |
+| square-user | 1 | profile picture, user profile, profile | sibling collision with user-circle: framed bust reads as profile |
+| swipe-down | 1 | tap, swipe down, tap | parent collision with pointer: a glove hand reads as tap |
+| tsunami | 1 | ocean wave, ocean wave, wave | sibling collision with waves: a breaking wave reads as wave first |
+| user-circle | 1 | profile picture, profile, profile | sibling collision with square-user and user-round: all read as profile |
+| user-round | 1 | user profile, user, profile | parent collision with user: rounded variant is the same concept to readers |
+| user-round-x | 1 | remove user, remove user, remove user | sibling collision with user-minus and user-x |
+| user-scan | 1 | face scan, face scan, face scan | sibling collision with scan-face/face-id |
+| user-standing | 1 | accessibility, person, accessibility | sibling collision with accessibility: a full-body figure reads as the a11y figure |
+| user-x | 1 | remove user, remove user, remove user | sibling collision with user-minus: x and minus both read as remove |

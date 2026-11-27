@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-app-window-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M7.875 4.875L7.875 9.375" stroke="#000"/></mask></defs>
+<g data-part="frame" data-origin="12.375 12.375">
+<path d="M8.36 4.875L16.117 4.875C20.042 4.875 21.375 5.875 21.375 9.708L21.375 14.5C21.375 18.542 20.042 19.875 16.117 19.875L8.36 19.875C4.042 19.875 3.375 18.542 3.375 14.5L3.375 9.708C3.375 5.875 4.042 4.875 8.36 4.875ZM4.125 10.125L19.875 10.125L19.875 14.875C19.875 17.675 19.196 18.375 16.481 18.375L7.996 18.375C4.903 18.375 4.125 17.675 4.125 14.875L4.125 10.125Z" fill="currentColor" fill-rule="evenodd" stroke="none" mask="url(#castalia-app-window-16-solid-knock)"/>
+<path d="M8.36 4.875L16.117 4.875C20.042 4.875 21.375 5.875 21.375 9.708L21.375 14.5C21.375 18.542 20.042 19.875 16.117 19.875L8.36 19.875C4.042 19.875 3.375 18.542 3.375 14.5L3.375 9.708C3.375 5.875 4.042 4.875 8.36 4.875Z" mask="url(#castalia-app-window-16-solid-knock)"/>
+</g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="lens" data-origin="10.75 10.75">
+<path d="M10.8 2.7C15.341 2.7 18.9 6.192 18.9 10.5C18.9 15.443 15.341 18.9 10.8 18.9C6.35 18.9 2.7 15.443 2.7 10.5C2.7 6.192 6.35 2.7 10.8 2.7Z"/>
+<path d="M17.1 17.1L20.1 20.1"/>
+</g>
+<g data-part="mark" data-origin="10.75 10.75">
+<path d="M6.9 10.5L14.7 10.5"/>
+</g>
+</svg>

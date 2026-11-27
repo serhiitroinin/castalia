@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="sun" data-origin="19 19">
+<path d="M20.5 13.709A5.5 5.5 0 0 0 19 13.5A5.5 5.5 0 0 0 13.552 19.757A5.5 5.5 0 0 0 20.5 24.291"/>
+<path d="M11.575 26.425L9.808 28.192M6 19L8.5 19M9.808 9.808L11.575 11.575M19 6L19 8.5"/>
+</g>
+<g data-part="thermometer" data-origin="31.5 24">
+<path d="M25.5 11.25A6 6 0 0 1 37.5 11.25L37.5 28.23A8.5 8.5 0 0 1 31.5 42.751A8.5 8.5 0 0 1 25.5 28.23L25.5 11.25Z"/>
+<path d="M31.5 21.25L31.5 34.25"/>
+</g>
+</svg>

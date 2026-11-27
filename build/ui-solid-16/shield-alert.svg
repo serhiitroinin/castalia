@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-shield-alert-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M12.375 7.875L12.375 12.375" stroke="#000"/><circle cx="12.375" cy="15.375" r="1.125" fill="#000" stroke="none"/></mask></defs>
+<g data-part="shield" data-origin="12 11.75">
+<path d="M12.375 2.625C13.865 2.625 15.168 4.875 17.263 4.875C18.753 4.875 19.125 5.278 19.125 6.892L19.125 11.4C19.125 16.292 16.099 19.646 12.375 21.375C8.237 19.646 4.875 16.292 4.875 11.4L4.875 6.892C4.875 5.278 5.289 4.875 6.944 4.875C9.272 4.875 10.72 2.625 12.375 2.625Z" fill="currentColor" mask="url(#castalia-shield-alert-16-solid-knock)"/>
+</g>
+</svg>

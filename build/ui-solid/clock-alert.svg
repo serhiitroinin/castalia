@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-clock-alert-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M11.25 6.251L11.25 9.792C11.25 10.81 11.439 11.192 12.194 11.702L13.75 12.75" stroke="#000"/></mask></defs>
+<g data-part="face" data-origin="11 11">
+<path d="M17.25 16.662C15.197 18.682 12.432 19.607 9.773 19.125C6.955 18.642 4.576 16.817 3.443 14.267C2.322 11.826 2.579 8.716 4.147 6.254C5.719 4.067 8.389 2.75 11.25 2.75C13.293 2.75 15.526 3.615 17.202 5.145C18.593 6.729 19.367 9.05 19.244 11.433L18.973 11.536L18.712 11.673L18.465 11.843L18.235 12.043L18.023 12.273L17.833 12.527L17.666 12.798L17.525 13.053L17.411 13.323L17.326 13.605L17.273 13.897L17.251 14.195L17.25 14.511L17.25 14.802L17.25 15.067L17.25 15.312L17.25 15.538L17.25 15.751L17.25 15.95L17.25 16.14L17.25 16.321L17.25 16.494L17.25 16.662Z" fill="currentColor" mask="url(#castalia-clock-alert-solid-knock)"/>
+</g>
+<g data-part="badge" data-origin="20 17.5">
+<path d="M20.25 14.25L20.25 17.75"/>
+<circle cx="20.25" cy="20.75" r="0.75" fill="currentColor" stroke="none"/>
+</g>
+</svg>

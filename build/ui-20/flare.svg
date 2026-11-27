@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="glint" data-origin="9.25 9.25">
+<path d="M9.38 3.3C10.056 6.677 12.083 8.704 15.3 9.38C12.083 10.056 10.056 12.083 9.38 15.3C8.704 12.083 6.677 10.056 3.3 9.38C6.677 8.704 8.704 6.677 9.38 3.3Z"/>
+</g>
+<g data-part="ghosts" data-origin="17.25 17.25">
+<circle cx="14.7" cy="14.7" r="0.9" fill="currentColor" stroke="none"/>
+<path d="M18.3 15.9C19.625 15.9 20.7 16.975 20.7 18.3C20.7 19.625 19.625 20.7 18.3 20.7C16.975 20.7 15.9 19.625 15.9 18.3C15.9 16.975 16.975 15.9 18.3 15.9Z"/>
+</g>
+</svg>

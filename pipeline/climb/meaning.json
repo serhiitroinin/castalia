@@ -42,6 +42,30 @@
     ],
     "lifebuoy": [
       "life-buoy"
+    ],
+    "panel-left": [
+      "layout-left"
+    ],
+    "panel-right": [
+      "layout-right"
+    ],
+    "square-split-horizontal": [
+      "layout-column"
+    ],
+    "square-split-vertical": [
+      "layout-row"
+    ],
+    "chart-trend": [
+      "chart-line"
+    ],
+    "gender-female": [
+      "venus"
+    ],
+    "gender-male": [
+      "mars"
+    ],
+    "eyeglasses": [
+      "glasses"
     ]
   },
   "accept": {
@@ -743,7 +767,8 @@
       "two columns",
       "divide",
       "split view",
-      "split"
+      "split",
+      "column split"
     ],
     "square-split-vertical": [
       "rows",
@@ -751,7 +776,8 @@
       "two rows",
       "divide",
       "split view",
-      "split"
+      "split",
+      "row split"
     ],
     "step-back": [
       "previous frame",
@@ -2482,7 +2508,10 @@
       "left sidebar",
       "toggle sidebar",
       "side panel",
-      "layout sidebar"
+      "layout sidebar",
+      "left column",
+      "sidebar layout",
+      "left pane"
     ],
     "panel-open-left": [
       "open sidebar",
@@ -2502,7 +2531,10 @@
       "right panel",
       "inspector",
       "side panel",
-      "toggle sidebar"
+      "toggle sidebar",
+      "right column",
+      "right pane",
+      "right sidebar layout"
     ],
     "panel-top-open": [
       "open top panel",
@@ -5022,8 +5054,9 @@
     "bring-to-front": [
       "bring forward",
       "move to front",
-      "raise layer",
-      "arrange front"
+      "layer order",
+      "arrange",
+      "z-index"
     ],
     "checks": [
       "double check",
@@ -5038,10 +5071,9 @@
       "vertical split"
     ],
     "container": [
-      "shipping container",
-      "cargo container",
       "freight",
-      "docker"
+      "shipping",
+      "supply chain"
     ],
     "dock": [
       "taskbar",
@@ -5063,18 +5095,19 @@
     ],
     "frame": [
       "figma frame",
-      "canvas frame"
+      "picture frame",
+      "canvas"
     ],
     "grid-off": [
       "hide grid",
-      "no grid",
-      "grid disabled",
-      "snap off"
+      "disable grid",
+      "grid disabled"
     ],
     "grid-x": [
-      "remove tile",
-      "delete tile",
-      "grid remove"
+      "grid xmark",
+      "grid remove",
+      "grid delete",
+      "remove block"
     ],
     "import": [
       "import file",
@@ -5083,16 +5116,13 @@
     "label-important": [
       "important label",
       "important tag",
-      "priority label"
+      "priority label",
+      "priority tag",
+      "important marker"
     ],
     "layers": [
       "layer stack",
       "z-order"
-    ],
-    "layout-column": [
-      "two columns",
-      "column split",
-      "split columns"
     ],
     "layout-grid": [
       "grid view",
@@ -5100,25 +5130,10 @@
       "apps grid",
       "gallery view"
     ],
-    "layout-left": [
-      "left column",
-      "sidebar layout",
-      "left pane"
-    ],
     "layout-list": [
       "list view",
       "list layout",
       "item list"
-    ],
-    "layout-right": [
-      "right column",
-      "right pane",
-      "right sidebar layout"
-    ],
-    "layout-row": [
-      "two rows",
-      "row split",
-      "split rows"
     ],
     "layout-template": [
       "page template",
@@ -5158,11 +5173,10 @@
       "plus/minus"
     ],
     "pointer": [
-      "hand pointer",
-      "pointing hand",
+      "click",
       "hand cursor",
       "link cursor",
-      "click hand"
+      "hand pointer"
     ],
     "progress": [
       "in progress",
@@ -5184,8 +5198,7 @@
       "horizontal split"
     ],
     "section": [
-      "page section",
-      "content block",
+      "legal",
       "html section"
     ],
     "shield-half": [
@@ -5202,7 +5215,9 @@
     "square-alert": [
       "alert square",
       "warning square",
-      "error box"
+      "error box",
+      "warning",
+      "alert"
     ],
     "square-f": [
       "f key",
@@ -5214,17 +5229,21 @@
     "square-minus": [
       "minus square",
       "subtract box",
-      "collapse box"
+      "collapse box",
+      "remove"
     ],
     "square-off": [
       "square slash",
       "box off",
-      "no box"
+      "no box",
+      "disable",
+      "blocked"
     ],
     "square-plus": [
       "plus square",
       "add box",
-      "new box"
+      "new box",
+      "add"
     ],
     "square-text": [
       "text box",
@@ -5234,18 +5253,21 @@
     "square-x": [
       "x square",
       "close box",
-      "remove box"
+      "remove box",
+      "close"
     ],
     "stack-star": [
-      "starred stack",
       "favorite collection",
-      "starred items",
-      "featured collection"
+      "featured collection",
+      "favorite items",
+      "featured items",
+      "favorites"
     ],
     "table-cells-merge": [
       "merge cells",
       "combine cells",
-      "join cells"
+      "join cells",
+      "merged cells"
     ],
     "table-cells-split": [
       "split cells",
@@ -5261,6 +5283,589 @@
       "vip badge",
       "vip pass",
       "vip access"
+    ],
+    "cloud-alert": [
+      "cloud warning",
+      "sync error",
+      "cloud issue"
+    ],
+    "cloud-check": [
+      "cloud done",
+      "synced",
+      "cloud saved",
+      "backed up",
+      "cloud ok"
+    ],
+    "cloud-drizzle": [
+      "drizzle",
+      "light rain",
+      "weather drizzle"
+    ],
+    "cloud-fog": [
+      "fog",
+      "foggy",
+      "weather fog"
+    ],
+    "cloud-hail": [
+      "hail",
+      "hailstorm",
+      "sleet",
+      "weather hail"
+    ],
+    "cloud-lightning": [
+      "storm",
+      "thunderstorm",
+      "thunder",
+      "cloud bolt",
+      "weather storm"
+    ],
+    "cloud-moon": [
+      "partly cloudy night",
+      "night cloudy",
+      "moon cloud",
+      "weather night"
+    ],
+    "cloud-off": [
+      "cloud slash",
+      "offline",
+      "no cloud",
+      "disconnected"
+    ],
+    "cloud-plus": [
+      "cloud add",
+      "add to cloud",
+      "new cloud"
+    ],
+    "cloud-rain": [
+      "rain",
+      "rainy",
+      "weather rain"
+    ],
+    "cloud-settings": [
+      "cloud cog",
+      "cloud gear",
+      "cloud config"
+    ],
+    "cloud-snow": [
+      "snow",
+      "snowy",
+      "weather snow",
+      "snowfall"
+    ],
+    "cloud-sun": [
+      "partly cloudy",
+      "partly sunny",
+      "sun cloud",
+      "weather partly cloudy"
+    ],
+    "cloud-sync": [
+      "cloud refresh",
+      "syncing",
+      "cloud sync arrows"
+    ],
+    "cloud-x": [
+      "cloud remove",
+      "cloud failed",
+      "cloud close",
+      "cloud error"
+    ],
+    "cloud": [
+      "cloud storage"
+    ],
+    "cloudy": [
+      "clouds",
+      "overcast",
+      "weather cloudy"
+    ],
+    "droplet": [
+      "drop",
+      "water drop",
+      "water",
+      "liquid"
+    ],
+    "droplets": [
+      "drops",
+      "water drops",
+      "moisture"
+    ],
+    "flare": [
+      "lens flare",
+      "glare",
+      "glint"
+    ],
+    "activity": [
+      "pulse",
+      "heartbeat",
+      "vitals",
+      "ekg",
+      "ecg"
+    ],
+    "chart-area": [
+      "area chart",
+      "area graph",
+      "filled line chart",
+      "stacked area"
+    ],
+    "chart-bar-horizontal": [
+      "horizontal bar chart",
+      "bar chart horizontal",
+      "ranking chart",
+      "horizontal bars"
+    ],
+    "chart-bar-stacked": [
+      "stacked bar chart",
+      "stacked column chart",
+      "stacked bars",
+      "segmented bars"
+    ],
+    "chart-bar": [
+      "bar chart",
+      "bar graph"
+    ],
+    "chart-bubble": [
+      "bubble chart",
+      "bubble graph"
+    ],
+    "chart-column": [
+      "column chart",
+      "column graph",
+      "vertical bar chart",
+      "histogram"
+    ],
+    "chart-donut": [
+      "donut chart",
+      "doughnut chart",
+      "ring chart",
+      "donut"
+    ],
+    "chart-gantt": [
+      "gantt chart",
+      "gantt",
+      "project timeline",
+      "task timeline"
+    ],
+    "chart-no-axes-column": [
+      "column chart",
+      "bar chart"
+    ],
+    "chart-pie": [
+      "pie chart",
+      "pie graph",
+      "pie",
+      "exploded pie"
+    ],
+    "chart-radar": [
+      "radar chart",
+      "spider chart",
+      "web chart",
+      "star chart",
+      "radar",
+      "skill chart"
+    ],
+    "chart-scatter": [
+      "scatter plot",
+      "scatter chart",
+      "scatter graph",
+      "dot plot"
+    ],
+    "chart-trend": [
+      "line chart",
+      "line graph",
+      "trend chart",
+      "time series"
+    ],
+    "gauge": [
+      "speedometer",
+      "dashboard gauge",
+      "meter",
+      "dial"
+    ],
+    "kanban": [
+      "kanban board",
+      "task board",
+      "scrum board"
+    ],
+    "presentation": [
+      "whiteboard",
+      "easel",
+      "slides"
+    ],
+    "trending-down": [
+      "downtrend",
+      "decline",
+      "falling",
+      "decrease"
+    ],
+    "trending-up-down": [
+      "volatility",
+      "fluctuation",
+      "ups and downs",
+      "mixed trend"
+    ],
+    "trending-up": [
+      "uptrend",
+      "growth",
+      "rising",
+      "increase"
+    ],
+    "flood": [
+      "flooding",
+      "high water",
+      "inundation",
+      "flood risk"
+    ],
+    "haze": [
+      "hazy",
+      "smog",
+      "dust haze"
+    ],
+    "mist": [
+      "fog",
+      "misty",
+      "foggy",
+      "vapour"
+    ],
+    "moon": [
+      "dark mode",
+      "night",
+      "crescent",
+      "night mode"
+    ],
+    "rainbow": [
+      "spectrum"
+    ],
+    "snowflake": [
+      "snow",
+      "winter",
+      "frost",
+      "freeze",
+      "cold"
+    ],
+    "sun-dim": [
+      "brightness low",
+      "dim",
+      "low brightness"
+    ],
+    "sun-moon": [
+      "day night",
+      "theme toggle",
+      "appearance",
+      "auto theme",
+      "day and night"
+    ],
+    "sun": [
+      "light mode",
+      "sunny"
+    ],
+    "thermometer-sun": [
+      "hot",
+      "high temperature",
+      "warm",
+      "hot temperature",
+      "hot weather"
+    ],
+    "thermometer": [
+      "temperature",
+      "degrees"
+    ],
+    "tornado": [
+      "twister",
+      "cyclone",
+      "whirlwind"
+    ],
+    "umbrella-off": [
+      "no umbrella",
+      "uninsured",
+      "unprotected"
+    ],
+    "umbrella": [
+      "rain protection",
+      "insurance",
+      "parasol"
+    ],
+    "wave-sine": [
+      "sine",
+      "sine wave",
+      "oscillation",
+      "waveform"
+    ],
+    "waves-horizontal": [
+      "ripples"
+    ],
+    "waves": [
+      "sea",
+      "ocean",
+      "surf"
+    ],
+    "wind": [
+      "breeze",
+      "gust",
+      "windy",
+      "air"
+    ],
+    "zap-off": [
+      "no power",
+      "flash off",
+      "lightning off"
+    ],
+    "zap": [
+      "lightning",
+      "bolt",
+      "flash",
+      "electric"
+    ],
+    "accessibility": [
+      "a11y",
+      "accessible",
+      "universal access",
+      "disability"
+    ],
+    "baby": [
+      "infant",
+      "child",
+      "toddler",
+      "newborn",
+      "kid"
+    ],
+    "building-complex": [
+      "buildings",
+      "office",
+      "company",
+      "business",
+      "organization"
+    ],
+    "candle": [
+      "candlelight",
+      "memorial"
+    ],
+    "eyeglasses": [
+      "spectacles",
+      "reading glasses"
+    ],
+    "female": [
+      "girl",
+      "female user"
+    ],
+    "frown": [
+      "sad",
+      "unhappy",
+      "sad face",
+      "dislike"
+    ],
+    "hand-coins": [
+      "pay",
+      "payment",
+      "salary",
+      "money"
+    ],
+    "hand-fist": [
+      "fist",
+      "punch",
+      "solidarity"
+    ],
+    "hand-grab": [
+      "grab",
+      "hold"
+    ],
+    "hand-heart": [
+      "charity",
+      "care",
+      "volunteer",
+      "kindness"
+    ],
+    "hand-sanitizer": [
+      "sanitizer",
+      "disinfectant",
+      "hand gel",
+      "soap pump"
+    ],
+    "hand-waving": [
+      "wave",
+      "hello",
+      "hi",
+      "goodbye",
+      "greeting"
+    ],
+    "hand": [
+      "palm",
+      "raised hand",
+      "high five"
+    ],
+    "id-card": [
+      "identity card",
+      "id",
+      "identification",
+      "membership card"
+    ],
+    "male": [
+      "boy",
+      "male user"
+    ],
+    "man": [
+      "figure",
+      "men"
+    ],
+    "person-running": [
+      "runner",
+      "jogging",
+      "exercise"
+    ],
+    "quiz": [
+      "test",
+      "exam",
+      "questionnaire",
+      "trivia",
+      "assessment"
+    ],
+    "shield-keyhole": [
+      "privacy",
+      "secure access",
+      "protection"
+    ],
+    "shield-user": [
+      "guard",
+      "protected user",
+      "account security",
+      "user protection"
+    ],
+    "smile": [
+      "happy"
+    ],
+    "swipe-down": [
+      "scroll down",
+      "drag down",
+      "pull down"
+    ],
+    "swipe-left": [
+      "swipe back",
+      "slide left",
+      "gesture left",
+      "drag left"
+    ],
+    "swipe-right": [
+      "swipe forward",
+      "slide right",
+      "gesture right",
+      "drag right"
+    ],
+    "swipe-up": [
+      "slide up",
+      "gesture up",
+      "drag up",
+      "scroll up"
+    ],
+    "tsunami": [
+      "tidal wave",
+      "breaking wave",
+      "surge"
+    ],
+    "user-alert": [
+      "account warning",
+      "person alert",
+      "user warning"
+    ],
+    "user-check": [
+      "verified user",
+      "approve user",
+      "person check",
+      "user verified"
+    ],
+    "user-circle": [
+      "account circle",
+      "profile picture",
+      "person circle"
+    ],
+    "user-edit": [
+      "edit profile",
+      "edit user",
+      "person edit",
+      "edit account"
+    ],
+    "user-heart": [
+      "favourite person",
+      "follower",
+      "person heart",
+      "user favourite",
+      "favorite contact"
+    ],
+    "user-help": [
+      "user question",
+      "person help",
+      "account help",
+      "unknown user"
+    ],
+    "user-key": [
+      "user access",
+      "person key",
+      "account key",
+      "credentials"
+    ],
+    "user-lock": [
+      "private account",
+      "locked user",
+      "person lock"
+    ],
+    "user-minus": [
+      "person minus",
+      "unfollow",
+      "remove user"
+    ],
+    "user-off": [
+      "disabled user",
+      "person off",
+      "blocked user",
+      "user disabled"
+    ],
+    "user-plus": [
+      "add user",
+      "invite",
+      "person add",
+      "add person",
+      "follow"
+    ],
+    "user-scan": [
+      "scan person",
+      "identity scan",
+      "face recognition"
+    ],
+    "user-search": [
+      "find user",
+      "search people",
+      "person search",
+      "find person"
+    ],
+    "user-settings": [
+      "account settings",
+      "user preferences",
+      "person settings",
+      "profile settings"
+    ],
+    "user-standing": [
+      "person standing",
+      "stick figure"
+    ],
+    "user-star": [
+      "favourite user",
+      "featured user",
+      "person star",
+      "favorite user"
+    ],
+    "users": [
+      "group",
+      "team",
+      "people",
+      "members"
+    ],
+    "woman": [
+      "lady",
+      "restroom woman",
+      "women"
+    ],
+    "gender-female": [
+      "female symbol"
+    ],
+    "gender-male": [
+      "male symbol"
     ]
   }
 }

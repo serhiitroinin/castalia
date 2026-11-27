@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="lid" data-origin="12 12">
+<path d="M3.3 8.7C5.187 11.45 8.289 12.9 12.3 12.9C15.91 12.9 18.813 11.45 20.7 8.7"/>
+</g>
+<g data-part="lashes" data-origin="12 14">
+<path d="M6.3 11.7L5.7 14.699"/>
+<path d="M17.7 11.7L18.3 14.699"/>
+<path d="M12.3 12.9L12.3 15.9"/>
+</g>
+</svg>

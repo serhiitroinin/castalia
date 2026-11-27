@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="axes" data-origin="24.5 22.5">
+<path d="M6 4L6 34C6 39.6 7.4 41 13 41L43 41"/>
+</g>
+<g data-part="trace" data-origin="28.5 20">
+<path d="M42 8L32.219 22.672C30.444 25.334 29.393 25.479 26.963 23.397L26.037 22.603C23.607 20.521 22.556 20.666 20.781 23.328L15 32"/>
+</g>
+</svg>

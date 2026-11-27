@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-zap-off-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M3.375 3.375L20.625 20.651" stroke="#000" stroke-width="4.5"/></mask></defs>
+<g data-part="bolt" data-origin="12 12">
+<path d="M14.765 3.563C15.452 2.413 15.528 2.47 15.148 3.854L12.95 9.009C12.569 9.902 12.706 10.125 13.637 10.125L18.337 10.125C19.271 10.125 19.35 10.29 18.725 10.951L10.616 19.822C9.583 20.977 9.423 20.889 9.82 19.399L11.207 14.233C11.445 13.347 11.272 13.125 10.342 13.125L5.642 13.125C4.71 13.125 4.648 12.976 5.337 12.378L14.765 3.563Z" fill="currentColor" mask="url(#castalia-zap-off-16-solid-knock)"/>
+</g>
+<g data-part="off" data-origin="12 12.013">
+<path d="M3.375 3.375L20.625 20.651"/>
+</g>
+</svg>

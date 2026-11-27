@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="cloud" data-origin="12 8.25">
+<path d="M3.669 13.582C2.801 11.754 3.492 9.591 5.252 8.577C5.838 8.239 6.257 7.679 6.41 7.028C7.002 4.514 9.407 2.725 12.24 2.7C14.726 2.673 16.955 4.419 17.647 6.92C17.834 7.593 18.327 8.16 19.002 8.481C20.069 8.986 20.852 9.879 21.159 10.938C21.455 11.998 21.266 13.13 20.611 14.065"/>
+</g>
+<g data-part="fall" data-origin="12 17.1">
+<path d="M7.5 12.9L7.5 14.154"/>
+<path d="M7.5 17.7L7.5 18.9"/>
+<path d="M12.3 15.3L12.3 16.5"/>
+<path d="M12.3 20.1L12.3 21.3"/>
+<path d="M16.5 12.9L16.5 14.154"/>
+<path d="M16.5 17.7L16.5 18.9"/>
+</g>
+</svg>

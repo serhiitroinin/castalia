@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="glass" data-origin="24 24">
+<path d="M14.5 5.5L33.5 5.5L33.5 9.9C33.5 12.78 33.056 14.166 31.281 16.828L27.831 22.003C26.766 23.601 26.766 24.399 27.831 25.997L31.281 31.172C33.056 33.834 33.5 35.22 33.5 38.1L33.5 42.5L14.5 42.5L14.5 38.1C14.5 35.22 14.944 33.834 16.719 31.172L20.169 25.997C21.234 24.399 21.234 23.601 20.169 22.003L16.719 16.828C14.944 14.166 14.5 12.78 14.5 9.9L14.5 5.5Z"/>
+</g>
+<g data-part="bars" data-origin="24 24">
+<path d="M10 5.5L38 5.5"/>
+<path d="M10 42.5L38 42.5"/>
+</g>
+<g data-part="sand" data-origin="24 38.75">
+<path d="M14.5 40.5C20.833 35.833 27.167 35.833 33.5 40.5"/>
+</g>
+</svg>

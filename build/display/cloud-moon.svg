@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="moon" data-origin="17 18.5">
+<path d="M18.206 22.387A9 9 0 0 1 19.4 7.764A11 11 0 0 0 6.889 22.831A11 11 0 0 0 13.681 28.986"/>
+</g>
+<g data-part="cloud" data-origin="29 30.7">
+<path d="M21.876 42.326A6 6 0 0 1 18.84 31.15A3.75 3.75 0 0 0 20.596 28.758A8.626 8.626 0 0 1 37.364 28.592A3.75 3.75 0 0 0 39.27 31.002A6 6 0 0 1 36.5 42.326L21.876 42.326Z"/>
+</g>
+</svg>

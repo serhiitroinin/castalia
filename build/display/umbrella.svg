@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="canopy" data-origin="24 4">
+<path d="M5.5 22.5A18.5 18.5 0 0 1 42.5 22.5A8.856 8.856 0 0 0 30.166 22.5A8.856 8.856 0 0 0 17.834 22.5A8.856 8.856 0 0 0 5.5 22.5Z"/>
+<path d="M20.765 10.426A12.5 12.5 0 0 0 14.424 14.465"/>
+</g>
+<g data-part="handle" data-origin="24 22.5">
+<path d="M24 20L24 38.75A4 4 0 0 1 16 38.75"/>
+</g>
+</svg>

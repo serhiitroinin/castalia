@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-lock-open-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M12.25 14.75L12.25 17.25" stroke="#000"/></mask></defs>
+<g data-part="shackle" data-origin="8.5 11">
+<path d="M15.75 7.129L15.75 6.356C15.75 4.364 14.183 2.75 12.25 2.75C10.317 2.75 8.75 4.364 8.75 6.356L8.75 11.25"/>
+</g>
+<g data-part="body" data-origin="12 16.125">
+<path d="M8.75 11.25L15.75 11.25C19.75 11.25 20.75 12.111 20.75 15.708L20.75 16.847C20.75 20.382 19.75 21.25 15.75 21.25L8.75 21.25C4.75 21.25 3.75 20.382 3.75 16.847L3.75 15.708C3.75 12.111 4.75 11.25 8.75 11.25Z" fill="currentColor" mask="url(#castalia-lock-open-solid-knock)"/>
+</g>
+</svg>

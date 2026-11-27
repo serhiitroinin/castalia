@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="bow" data-origin="15 31">
+<path d="M12.5 21.5L17.5 21.5C23.1 21.5 24.5 22.9 24.5 28.5L24.5 33.5C24.5 39.1 23.1 40.5 17.5 40.5L12.5 40.5C6.9 40.5 5.5 39.1 5.5 33.5L5.5 28.5C5.5 22.9 6.9 21.5 12.5 21.5Z"/>
+<circle cx="15" cy="31" r="1.25" fill="currentColor" stroke="none"/>
+</g>
+<g data-part="blade" data-origin="15 31">
+<path d="M43.607 12.374L41.143 9.75C39.829 8.35 39.15 8.329 37.75 9.643L22.63 23.837"/>
+<path d="M34.032 13.133L37.112 16.414"/>
+</g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="axes" data-origin="24.5 22.5">
+<path d="M6 4L6 34C6 39.6 7.4 41 13 41L43 41"/>
+</g>
+<g data-part="area" data-origin="28.5 41">
+<path d="M15 41L15 36C15 32.8 15.444 31.334 17.219 28.672L20.781 23.328C22.556 20.666 23.607 20.521 26.037 22.603L26.963 23.397C29.393 25.479 30.444 25.334 32.219 22.672L39.781 11.328C41.556 8.666 42 8.8 42 12L42 41L15 41Z"/>
+</g>
+</svg>

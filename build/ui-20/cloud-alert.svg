@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="cloud" data-origin="12 12">
+<path d="M18.9 11.255C18.555 10.689 18.062 10.228 17.475 9.922C16.899 9.622 16.479 9.089 16.321 8.458C15.73 6.112 13.614 4.476 11.201 4.5C8.787 4.524 6.704 6.202 6.16 8.559C6.02 9.17 5.635 9.695 5.096 10.012C3.681 10.844 3 12.524 3.427 14.111C3.857 15.556 5.294 16.5 6.935 16.5L15.797 16.5C16.018 16.5 16.237 16.483 16.454 16.449"/>
+</g>
+<g data-part="badge" data-origin="20 17.75">
+<path d="M20.1 14.7L20.1 18.3"/>
+<circle cx="20.1" cy="21.3" r="0.9" fill="currentColor" stroke="none"/>
+</g>
+</svg>

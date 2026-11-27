@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="moon" data-origin="20 27">
+<path d="M31.786 34.082A13.75 13.75 0 0 1 7.362 32.417A13.75 13.75 0 0 1 23 13.582A11.25 11.25 0 0 0 31.786 34.082Z"/>
+</g>
+<g data-part="sun" data-origin="32.5 15.5">
+<circle cx="32.5" cy="15.5" r="4.5"/>
+<path d="M42 15.5L44 15.5M39.218 22.218L40.632 23.632M32.5 25L32.5 27M25.782 22.218L24.368 23.632M24.368 7.368L25.782 8.782M32.5 4L32.5 6M40.632 7.368L39.218 8.782"/>
+</g>
+</svg>

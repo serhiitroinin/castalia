@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="lens" data-origin="22 22">
+<circle cx="22" cy="22" r="14"/>
+<path d="M32.399 32.399L41 41"/>
+</g>
+<g data-part="mark" data-origin="22 22">
+<path d="M28 17.6L21.614 24.624C20.323 26.045 19.661 26.061 18.303 24.703L16 22.4"/>
+</g>
+</svg>

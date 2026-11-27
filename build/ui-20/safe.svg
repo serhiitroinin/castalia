@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="body" data-origin="12 12">
+<path d="M7.4 3.3L16.26 3.3C20.355 3.3 21.3 4.096 21.3 7.279L21.3 13.753C21.3 17.391 20.355 18.3 16.26 18.3L7.4 18.3C4.11 18.3 3.3 17.391 3.3 13.753L3.3 7.279C3.3 4.096 4.11 3.3 7.4 3.3Z"/>
+<path d="M6.9 18.3L6.9 21.3M17.1 18.3L17.1 21.3"/>
+</g>
+<g data-part="dial" data-origin="10 10.75">
+<path d="M9.9 7.5C11.557 7.5 12.9 9.254 12.9 10.8C12.9 12.346 11.557 13.5 9.9 13.5C8.243 13.5 6.9 12.346 6.9 10.8C6.9 9.254 8.243 7.5 9.9 7.5Z"/>
+</g>
+<g data-part="handle" data-origin="16.75 10.75">
+<path d="M16.5 8.7L16.5 12.9"/>
+</g>
+</svg>

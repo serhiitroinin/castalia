@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-lifebuoy-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M14.1 14.1L18.9 18.9" stroke="#000"/><path d="M9.9 14.1L5.1 18.9" stroke="#000"/><path d="M5.1 5.1L9.9 9.9" stroke="#000"/><path d="M18.9 5.1L14.1 9.9" stroke="#000"/></mask></defs>
+<g data-part="ring" data-origin="12 12">
+<path d="M12 2.7C16.969 2.7 21.3 7.031 21.3 12C21.3 16.969 16.969 21.3 12 21.3C7.031 21.3 2.7 16.969 2.7 12C2.7 7.031 7.031 2.7 12 2.7ZM12 6.9C14.675 6.9 17.1 9.325 17.1 12C17.1 14.675 14.675 17.1 12 17.1C9.325 17.1 6.9 14.675 6.9 12C6.9 9.325 9.325 6.9 12 6.9Z" fill="currentColor" fill-rule="evenodd" stroke="none" mask="url(#castalia-lifebuoy-20-solid-knock)"/>
+<path d="M12 2.7C16.969 2.7 21.3 7.031 21.3 12C21.3 16.969 16.969 21.3 12 21.3C7.031 21.3 2.7 16.969 2.7 12C2.7 7.031 7.031 2.7 12 2.7Z" mask="url(#castalia-lifebuoy-20-solid-knock)"/>
+</g>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-clock-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M12.3 6.9L12.3 10.617C12.3 11.554 12.506 11.906 13.328 12.375L15.3 13.5" stroke="#000"/></mask></defs>
+<g data-part="face" data-origin="12 12">
+<path d="M12.3 2.7C17.27 2.7 21.3 6.879 21.3 11.789C21.3 16.975 17.27 21.3 12.3 21.3C6.998 21.3 2.7 16.975 2.7 11.789C2.7 6.879 6.998 2.7 12.3 2.7Z" fill="currentColor" mask="url(#castalia-clock-20-solid-knock)"/>
+</g>
+</svg>

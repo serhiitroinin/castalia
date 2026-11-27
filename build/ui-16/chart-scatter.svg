@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="axes" data-origin="12.375 11.25">
+<path d="M3.375 1.875L3.375 17.125C3.375 19.925 4.021 20.625 6.606 20.625L21.375 20.625"/>
+</g>
+<g data-part="points" data-origin="15 9.75">
+<circle cx="9.375" cy="14.625" r="1.125" fill="currentColor" stroke="none"/>
+<circle cx="12.375" cy="10.125" r="1.125" fill="currentColor" stroke="none"/>
+<circle cx="15.375" cy="13.875" r="1.125" fill="currentColor" stroke="none"/>
+<circle cx="16.875" cy="7.125" r="1.125" fill="currentColor" stroke="none"/>
+<circle cx="20.625" cy="10.125" r="1.125" fill="currentColor" stroke="none"/>
+<circle cx="20.625" cy="4.875" r="1.125" fill="currentColor" stroke="none"/>
+</g>
+</svg>

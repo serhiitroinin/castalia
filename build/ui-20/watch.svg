@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="face" data-origin="12 12">
+<path d="M12.3 4.5C16.124 4.5 19.5 7.723 19.5 12.3C19.5 16.411 16.124 19.5 12.3 19.5C7.882 19.5 4.5 16.411 4.5 12.3C4.5 7.723 7.882 4.5 12.3 4.5Z"/>
+</g>
+<g data-part="hands" data-origin="12 12">
+<path d="M12.3 8.1L12.3 10.919C12.3 12.024 12.462 12.408 13.11 12.84L14.1 13.5"/>
+</g>
+<g data-part="straps" data-origin="12 12">
+<path d="M7.5 6.3L8.673 4.65C9.441 3.57 10.06 3.3 11.767 3.3L12.707 3.3C14.008 3.3 14.59 3.57 15.346 4.65L16.5 6.3"/>
+<path d="M7.5 18.3L8.673 19.4C9.441 20.43 10.06 20.7 11.767 20.7L12.707 20.7C14.008 20.7 14.59 20.43 15.346 19.4L16.5 18.3"/>
+</g>
+<g data-part="crown" data-origin="20.4 12.3">
+<path d="M19.5 12.3L21.3 12.3"/>
+</g>
+</svg>

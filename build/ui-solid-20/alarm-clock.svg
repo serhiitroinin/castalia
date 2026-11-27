@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-alarm-clock-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M12.3 8.7L12.3 11.859C12.3 12.887 12.498 13.273 13.291 13.787L14.7 14.699" stroke="#000"/></mask></defs>
+<g data-part="face" data-origin="12 13">
+<path d="M12.3 5.1C16.352 5.1 20.1 8.474 20.1 13.144C20.1 17.491 16.352 21.3 12.3 21.3C7.679 21.3 3.9 17.491 3.9 13.144C3.9 8.474 7.679 5.1 12.3 5.1Z" fill="currentColor" mask="url(#castalia-alarm-clock-20-solid-knock)"/>
+<path d="M16.5 19.5L17.7 21.9"/>
+<path d="M7.5 19.5L6.3 21.9"/>
+</g>
+<g data-part="bells" data-origin="12 13">
+<path d="M5.7 3.3C4.243 4.221 3.021 5.443 2.1 6.9"/>
+<path d="M18.3 3.3C19.757 4.221 20.979 5.443 21.9 6.9"/>
+</g>
+</svg>

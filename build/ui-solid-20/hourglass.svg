@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-hourglass-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M11.1 18.3C11.7 17.444 12.3 17.444 12.9 18.3" stroke="#000"/></mask></defs>
+<g data-part="glass" data-origin="12 12">
+<path d="M7.5 2.7L16.5 2.7L16.5 4.953C16.5 6.427 16.317 7.153 15.584 8.581L14.291 11.1C13.851 11.957 13.851 12.385 14.291 13.242L15.584 15.761C16.317 17.189 16.5 17.868 16.5 19.171L16.5 21.3L7.5 21.3L7.5 19.171C7.5 17.868 7.683 17.189 8.416 15.761L9.709 13.242C10.149 12.385 10.149 11.957 9.709 11.1L8.416 8.581C7.683 7.153 7.5 6.427 7.5 4.953L7.5 2.7Z" fill="currentColor" mask="url(#castalia-hourglass-20-solid-knock)"/>
+</g>
+<g data-part="bars" data-origin="12 12">
+<path d="M5.1 2.7L18.9 2.7"/>
+<path d="M5.1 21.3L18.9 21.3"/>
+</g>
+</svg>

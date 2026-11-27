@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="face" data-origin="12 13.25">
+<path d="M10.25 5.98C10.902 5.827 11.575 5.75 12.25 5.75C14.658 5.75 16.659 6.735 18.136 8.417C19.614 10.251 20.148 12.832 19.489 15.25M5.278 9.25C3.543 12.396 4.068 16.238 6.627 18.581C9.195 21.112 13 21.707 15.75 19.812"/>
+</g>
+<g data-part="crown" data-origin="15.503 4.25">
+<path d="M9.75 2.75L14.75 2.75M12.25 2.75L12.25 5.75"/>
+<path d="M21.257 3.75L20.25 5.249"/>
+</g>
+<g data-part="off" data-origin="11.997 12">
+<path d="M2.75 2.75L21.244 21.25"/>
+</g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="face" data-origin="11 11">
+<path d="M19.25 10.663C19.103 6.003 15.634 2.75 11.25 2.75C8.859 2.75 6.578 3.672 4.967 5.289C3.356 6.994 2.57 9.445 2.786 11.907C3.008 14.297 4.222 16.31 6.131 17.641C8.04 18.985 10.467 19.539 12.632 19.11"/>
+</g>
+<g data-part="hands" data-origin="11 11">
+<path d="M11.25 6.251L11.25 9.816C11.25 10.841 11.439 10.969 12.194 10.457L13.75 9.402"/>
+</g>
+<g data-part="badge" data-origin="18.5 17.625">
+<path d="M18.75 13.75L18.75 21.25"/>
+<path d="M15.75 18.75L18.75 21.75L21.75 18.75"/>
+</g>
+</svg>

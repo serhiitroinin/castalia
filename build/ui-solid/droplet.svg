@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-droplet-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M9.25 15.75C9.512 16.726 10.274 17.488 11.25 17.75" stroke="#000"/></mask></defs>
+<g data-part="drop" data-origin="12 12">
+<path d="M7.063 11.872L11.26 4.401C11.75 3.535 12.239 3.535 12.729 4.401L16.944 11.872C18.011 13.745 18.032 16.049 16.997 17.817C15.973 19.63 14.064 20.75 11.995 20.75C9.949 20.75 8.041 19.63 7.009 17.817C5.968 16.049 5.989 13.745 7.063 11.872Z" fill="currentColor" mask="url(#castalia-droplet-solid-knock)"/>
+</g>
+</svg>

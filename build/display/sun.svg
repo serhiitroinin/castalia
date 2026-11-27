@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="disc" data-origin="24 24">
+<circle cx="24" cy="24" r="9"/>
+</g>
+<g data-part="rays" data-origin="24 24">
+<path d="M38 24L41.5 24M33.899 33.899L36.374 36.374M24 38L24 41.5M14.101 33.899L11.626 36.374M6.5 24L10 24M11.626 11.626L14.101 14.101M24 6.5L24 10M36.374 11.626L33.899 14.101"/>
+</g>
+</svg>
