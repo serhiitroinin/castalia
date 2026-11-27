@@ -9,28 +9,28 @@
         12.25,
         12.25
       ],
-      "pathLength": 49.945
+      "pathLength": 49.941
     },
     "ridge": {
       "origin": [
         12.5,
         14.75
       ],
-      "pathLength": 14.027
+      "pathLength": 13.614
     },
     "sun": {
       "origin": [
-        8.5,
-        8.5
+        8.75,
+        8.75
       ],
-      "pathLength": 3.001
+      "pathLength": 12.719
     },
-    "slash": {
+    "off": {
       "origin": [
-        12.25,
-        12.25
+        12,
+        12
       ],
-      "pathLength": 26.87
+      "pathLength": 16.164
     }
   },
   "recipes": [
@@ -40,7 +40,7 @@
       "stagger": 90,
       "tracks": [
         {
-          "part": "slash",
+          "part": "off",
           "property": "draw",
           "duration": "lg",
           "easing": "ease.out",

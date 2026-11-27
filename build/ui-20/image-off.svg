@@ -1,11 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="frame" data-origin="12.035 11.998">
-<path d="M8.713 2.751L16.119 2.751C20.223 2.751 21.249 3.777 21.249 7.881L21.249 15.3M2.822 8.7L2.822 16.059C2.822 20.13 4.077 21.244 7.942 21.244L15.3 21.244"/>
+<g data-part="frame" data-origin="12.3 12.3">
+<path d="M8.713 3.3L16.126 3.3C20.265 3.3 21.3 4.2 21.3 7.901L21.3 15.3M3.3 8.7L3.3 16.059C3.3 20.164 4.534 21.3 7.908 21.3L15.3 21.3"/>
 </g>
-<g data-part="ridge" data-origin="5.994 16.5">
-<path d="M8.687 14.7L3.3 18.3"/>
+<g data-part="ridge" data-origin="6.293 16.5">
+<path d="M8.687 14.7L3.9 18.3"/>
 </g>
-<g data-part="slash" data-origin="12 12">
-<path d="M2.65 2.65L21.35 21.35"/>
+<g data-part="sun" data-origin="8.4 8.4">
+<path d="M8.413 6.9C9.237 6.9 9.9 7.572 9.9 8.402C9.9 9.23 9.237 9.9 8.413 9.9C7.577 9.9 6.9 9.23 6.9 8.402C6.9 7.572 7.577 6.9 8.413 6.9Z"/>
+</g>
+<g data-part="off" data-origin="11.8 11.8">
+<path d="M2.7 2.7L4.906 4.906M11.694 11.694L20.9 20.9"/>
 </g>
 </svg>

@@ -12,7 +12,7 @@
 <path d="M5.75 18.25C5.75 19.631 6.869 20.75 8.25 20.75L12.75 20.75"/>
 <circle cx="12.75" cy="20.75" r="1.5" fill="currentColor" stroke="none"/>
 </g>
-<g data-part="off" data-origin="12.25 12">
-<path d="M2.75 2.75L21.75 21.25"/>
+<g data-part="off" data-origin="12 12">
+<path d="M2.75 2.75L21.25 21.25"/>
 </g>
 </svg>

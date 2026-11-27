@@ -1,6 +1,6 @@
 import { defineIcon, line, part } from '@castalia/dsl';
 import { drawOn } from './_motion.ts';
-import { clearOf } from './camera.ts';
+import { clearOf } from './_cut.ts';
 import { figure, type Place } from './user-plus.ts';
 
 /** user.ts's person at 0.9, half a unit below centre: the slash runs on past it at both ends. */

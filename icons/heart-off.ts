@@ -1,4 +1,5 @@
-import { defineIcon, elementGeometry, geometry as G, line, part, path, type Vec } from '@castalia/dsl';
+import { defineIcon, elementGeometry, geometry as G, part, path, type Vec } from '@castalia/dsl';
+import { offSlash } from './_cut.ts';
 import { drawOn } from './_motion.ts';
 import { heartOutline } from './heart-plus.ts';
 
@@ -20,8 +21,6 @@ export default defineIcon({
   solid: true,
   parts: (ctx) => {
     const { grid, stroke, solid, p, s } = ctx;
-    const a = grid.padding + stroke / 2;
-    const b = grid.viewBox - a;
     const gap = Math.max(grid.badge.gap, stroke);
     const off = (q: Vec): number => Math.abs(q[0] - q[1]) / Math.SQRT2;
     const near = (q: Vec): boolean => off(q) < gap + stroke + s(CLEAR_EXTRA);
@@ -32,8 +31,8 @@ export default defineIcon({
       : [path(G.subpathsToD(pieces))];
     return {
       heart: part(heart, { origin: p(12, 12) }),
-      slash: part([line([a, a], [b, b])]),
+      off: part([offSlash(ctx)]),
     };
   },
-  motion: { recipes: [drawOn(['slash'], 'state', 'off')] },
+  motion: { recipes: [drawOn(['off'], 'state', 'off')] },
 });

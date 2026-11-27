@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
-<defs><mask id="castalia-user-off-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M3.375 3.375L20.625 21.375" stroke="#000" stroke-width="4.5"/></mask></defs>
+<defs><mask id="castalia-user-off-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M3.375 3.375L21.125 21.125" stroke="#000" stroke-width="4.5"/></mask></defs>
 <g data-part="person" data-origin="12 12.5">
 <path d="M12.375 4.125C14.446 4.125 16.125 5.804 16.125 7.875C16.125 9.946 14.446 11.625 12.375 11.625C10.304 11.625 8.625 9.946 8.625 7.875C8.625 5.804 10.304 4.125 12.375 4.125Z" fill="currentColor" mask="url(#castalia-user-off-16-solid-knock)"/>
 <path d="M5.625 20.625C5.625 16.725 8.59 14.625 12.375 14.625C16.151 14.625 18.375 16.725 18.375 20.625L5.625 20.625Z" fill="currentColor" mask="url(#castalia-user-off-16-solid-knock)"/>
 </g>
-<g data-part="off" data-origin="12 12.375">
-<path d="M3.375 3.375L20.625 21.375"/>
+<g data-part="off" data-origin="12.25 12.25">
+<path d="M3.375 3.375L21.125 21.125"/>
 </g>
 </svg>

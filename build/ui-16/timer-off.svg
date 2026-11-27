@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="face" data-origin="12 13.25">
-<path d="M12.417 6.375C16.126 6.427 19.069 9.147 19.125 13.125M5.141 10.875C4.368 13.767 5.111 16.557 6.852 18.462C8.592 20.366 11.677 21.714 13.875 20.333"/>
+<path d="M12.417 6.375C16.126 6.427 19.069 9.147 19.125 13.125M5.141 10.875C4.41 13.767 5.111 16.557 6.852 18.462C8.592 20.366 11.677 21.09 13.875 20.333"/>
 </g>
 <g data-part="crown" data-origin="12 4.125">
 <path d="M9.375 2.625L14.625 2.625M12.308 2.625L12.308 5.625"/>
 </g>
-<g data-part="off" data-origin="12 12.375">
-<path d="M3.375 3.375L20.625 21.375"/>
+<g data-part="off" data-origin="12.25 12.25">
+<path d="M3.375 3.375L21.125 21.125"/>
 </g>
 </svg>

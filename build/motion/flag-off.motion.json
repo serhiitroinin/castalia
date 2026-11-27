@@ -7,23 +7,23 @@
     "pole": {
       "origin": [
         5.75,
-        15
+        15.5
       ],
-      "pathLength": 12.5
+      "pathLength": 11.5
     },
     "cloth": {
       "origin": [
         5.5,
         4.75
       ],
-      "pathLength": 34.77
+      "pathLength": 31.063
     },
     "off": {
       "origin": [
         12,
-        12.25
+        12
       ],
-      "pathLength": 26.519
+      "pathLength": 26.163
     }
   },
   "recipes": [

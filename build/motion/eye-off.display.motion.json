@@ -9,21 +9,21 @@
         24,
         24
       ],
-      "pathLength": 78.278
+      "pathLength": 78.28
     },
     "iris": {
       "origin": [
         24,
         24
       ],
-      "pathLength": 30.575
+      "pathLength": 40.841
     },
-    "slash": {
+    "off": {
       "origin": [
         24,
         24
       ],
-      "pathLength": 53.033
+      "pathLength": 30.233
     }
   },
   "recipes": [
@@ -33,7 +33,7 @@
       "stagger": 90,
       "tracks": [
         {
-          "part": "slash",
+          "part": "off",
           "property": "draw",
           "duration": "lg",
           "easing": "ease.out",

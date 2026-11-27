@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="rune" data-origin="12 12">
-<path d="M12.3 17.1L12.3 20.163C12.3 21.432 12.551 21.547 13.554 20.769L15.3 19.388M12.3 7.94L12.3 3.841C12.3 2.568 12.551 2.453 13.554 3.233L17.694 6.52C18.487 7.157 18.49 7.48 17.712 8.133L14.853 10.5M9.9 14.7L6.9 16.5"/>
+<path d="M12.3 17.1L12.3 20.176C12.3 21.465 12.533 21.579 13.467 20.794L14.7 19.726M12.3 7.928L12.3 3.812C12.3 2.535 12.533 2.421 13.467 3.2L17.663 6.502C18.485 7.142 18.488 7.466 17.681 8.122L14.676 10.5M9.9 14.7L6.9 16.5"/>
 </g>
-<g data-part="off" data-origin="12 12">
-<path d="M2.7 2.667L21.3 21.333"/>
+<g data-part="off" data-origin="11.8 11.8">
+<path d="M2.7 2.7L20.9 20.9"/>
 </g>
 </svg>

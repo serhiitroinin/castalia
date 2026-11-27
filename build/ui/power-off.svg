@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="ring" data-origin="11.994 13.751">
-<path d="M17.25 6.25C19.976 8.555 21.212 12.367 19.723 15.75M4.752 8.75C2.74 12.063 3.54 16.14 6.24 18.773C8.887 21.407 12.953 22.011 16.25 20.253"/>
+<g data-part="ring" data-origin="12.003 13.751">
+<path d="M17.25 6.25C19.976 8.555 20.975 12.367 19.723 15.75M4.752 8.75C2.989 12.063 3.593 16.14 6.24 18.773C8.887 21.407 12.953 22.011 16.25 20.253"/>
 </g>
 <g data-part="bar" data-origin="12.25 5.25">
 <path d="M12.25 2.75L12.25 7.75"/>
 </g>
 <g data-part="off" data-origin="12 12">
-<path d="M2.75 2.75L21.25 21.251"/>
+<path d="M2.75 2.75L21.25 21.25"/>
 </g>
 </svg>

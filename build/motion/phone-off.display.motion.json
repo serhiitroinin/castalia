@@ -6,17 +6,17 @@
   "parts": {
     "handset": {
       "origin": [
-        24,
-        24
+        22,
+        22
       ],
-      "pathLength": 122.082
+      "pathLength": 119.391
     },
     "off": {
       "origin": [
         24,
         24
       ],
-      "pathLength": 53.033
+      "pathLength": 34.917
     }
   },
   "recipes": [

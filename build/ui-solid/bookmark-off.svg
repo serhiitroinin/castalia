@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-<defs><mask id="castalia-bookmark-off-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M2.75 2.75L13.25 13.25" stroke="#000" stroke-width="3"/></mask></defs>
+<defs><mask id="castalia-bookmark-off-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M2.75 2.75L13.17 13.17" stroke="#000" stroke-width="3"/></mask></defs>
 <g data-part="bookmark" data-origin="12 12">
-<path d="M9.657 2.75L14.62 2.75C18.324 2.75 19.25 3.657 19.25 7.285L19.25 19.736C19.25 20.921 19.011 21.031 18.057 20.276L13.637 16.798C12.408 15.798 11.802 15.798 10.592 16.798L6.385 20.276C5.477 21.031 5.25 20.921 5.25 19.736L5.25 7.285C5.25 3.657 6.131 2.75 9.657 2.75Z" fill="currentColor" mask="url(#castalia-bookmark-off-solid-knock)"/>
+<path d="M9.75 2.75L14.75 2.75C18.35 2.75 19.25 3.649 19.25 7.243L19.25 19.723C19.25 20.921 19.018 21.031 18.091 20.27L13.795 16.747C12.559 15.733 11.941 15.733 10.705 16.747L6.409 20.27C5.482 21.031 5.25 20.921 5.25 19.723L5.25 7.243C5.25 3.649 6.15 2.75 9.75 2.75Z" fill="currentColor" mask="url(#castalia-bookmark-off-solid-knock)"/>
 </g>
-<g data-part="off" data-origin="8 8">
-<path d="M2.75 2.75L13.25 13.25"/>
+<g data-part="off" data-origin="7.96 7.96">
+<path d="M2.75 2.75L13.17 13.17"/>
 </g>
 </svg>

@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
-<defs><mask id="castalia-mail-off-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M2.625 10.125L8.926 13.011C11.385 14.183 12.615 14.183 15.074 13.011L21.375 10.125" stroke="#000"/><path d="M3.375 3.375L20.625 20.625" stroke="#000" stroke-width="4.5"/></mask></defs>
+<defs><mask id="castalia-mail-off-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M2.625 10.125L8.879 13.011C11.376 14.183 12.624 14.183 15.121 13.011L21.375 10.125" stroke="#000"/><path d="M3.375 3.375L21.125 21.125" stroke="#000" stroke-width="4.5"/></mask></defs>
 <g data-part="envelope" data-origin="12 12">
-<path d="M7.627 4.875L16.373 4.875C20.261 4.875 21.375 5.925 21.375 10.125L21.375 13.977C21.375 18.095 20.261 19.125 16.373 19.125L7.627 19.125C3.739 19.125 2.625 18.095 2.625 13.977L2.625 10.125C2.625 5.925 3.739 4.875 7.627 4.875Z" fill="currentColor" mask="url(#castalia-mail-off-16-solid-knock)"/>
+<path d="M7.559 4.875L16.441 4.875C20.388 4.875 21.375 5.925 21.375 10.125L21.375 13.977C21.375 18.095 20.388 19.125 16.441 19.125L7.559 19.125C3.612 19.125 2.625 18.095 2.625 13.977L2.625 10.125C2.625 5.925 3.612 4.875 7.559 4.875Z" fill="currentColor" mask="url(#castalia-mail-off-16-solid-knock)"/>
 </g>
-<g data-part="off" data-origin="12 12">
-<path d="M3.375 3.375L20.625 20.625"/>
+<g data-part="off" data-origin="12.25 12.25">
+<path d="M3.375 3.375L21.125 21.125"/>
 </g>
 </svg>

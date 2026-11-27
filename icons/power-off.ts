@@ -1,5 +1,5 @@
 import { defineIcon, elementGeometry, geometry as G, line, part, path, type Ctx, type Element } from '@castalia/dsl';
-import { clearOf } from './camera.ts';
+import { clearOf } from './_cut.ts';
 import { powerBar, powerRing } from './power.ts';
 
 /** `els` cut back round `guard` with the badge gap, scraps shorter than a stroke dropped (as mouse-off). */

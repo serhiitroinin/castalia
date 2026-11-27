@@ -6,24 +6,24 @@
   "parts": {
     "glass": {
       "origin": [
-        15,
+        12,
         12
       ],
-      "pathLength": 35.981
+      "pathLength": 35.558
     },
     "bars": {
       "origin": [
-        15.25,
+        12.25,
         12
       ],
-      "pathLength": 23
+      "pathLength": 24.5
     },
     "sand": {
       "origin": [
-        15,
-        18.96
+        10.75,
+        18.983
       ],
-      "pathLength": 10.166
+      "pathLength": 7.336
     },
     "off": {
       "origin": [

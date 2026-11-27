@@ -6,7 +6,7 @@
 <path d="M14.5 26L33.5 26"/>
 <path d="M19.5 32.5L28.5 32.5"/>
 </g>
-<g data-part="slash" data-origin="24 24">
-<path d="M5.25 5.25L18.6 18.6M35.335 35.335L42.75 42.75"/>
+<g data-part="off" data-origin="24 24">
+<path d="M5.25 5.25L21.1 21.1M33.329 33.329L42.75 42.75"/>
 </g>
 </svg>

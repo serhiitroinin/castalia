@@ -9,7 +9,7 @@
         12,
         12
       ],
-      "pathLength": 45.704
+      "pathLength": 46.212
     },
     "rows": {
       "origin": [
@@ -18,12 +18,12 @@
       ],
       "pathLength": 14
     },
-    "slash": {
+    "off": {
       "origin": [
         12,
         12
       ],
-      "pathLength": 12.728
+      "pathLength": 16.092
     }
   },
   "recipes": [
@@ -33,7 +33,7 @@
       "stagger": 90,
       "tracks": [
         {
-          "part": "slash",
+          "part": "off",
           "property": "draw",
           "duration": "lg",
           "easing": "ease.out",

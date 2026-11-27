@@ -1,6 +1,6 @@
 import { arc, defineIcon, line, part, type Element } from '@castalia/dsl';
 import { drawOn } from './_motion.ts';
-import { clearOf } from './camera.ts';
+import { clearOf } from './_cut.ts';
 import { dropShape } from './droplet.ts';
 
 /** droplet's drop (UI units): bulb centre, bulb radius, tip. */

@@ -1,6 +1,6 @@
 import { defineIcon, line, part } from '@castalia/dsl';
 import { drawOn } from './_motion.ts';
-import { clearOf } from './camera.ts';
+import { clearOf } from './_cut.ts';
 import { SHIELD_MARK_Y, shieldOutline } from './shield.ts';
 
 /**

@@ -1,7 +1,7 @@
 import { defineIcon, line, part } from '@castalia/dsl';
 import { drawOn } from './_motion.ts';
-import { clearOf } from './camera.ts';
-import { calHeader, calPage, calRings, dropScraps } from './calendar-check.ts';
+import { clearOf, dropScraps } from './_cut.ts';
+import { calHeader, calPage, calRings } from './calendar-check.ts';
 
 /**
  * Calendar-off: the calendar (no dates) crossed by the `off` slash (the line of `badge('off')`, as bell-off). Outline:

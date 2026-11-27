@@ -7,7 +7,7 @@
 <path d="M24 35L24 42.5"/>
 <path d="M16 42.5L32 42.5"/>
 </g>
-<g data-part="slash" data-origin="24 24">
+<g data-part="off" data-origin="24 24">
 <path d="M31.245 31.245L42.75 42.75"/>
 <path d="M5.25 5.25L10.256 10.256"/>
 </g>

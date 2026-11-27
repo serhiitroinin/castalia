@@ -1,5 +1,5 @@
 import { defineIcon, line, part } from '@castalia/dsl';
-import { clearOf } from './camera.ts';
+import { clearOf } from './_cut.ts';
 import { funnel } from './filter-plus.ts';
 
 /**

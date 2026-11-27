@@ -1,6 +1,6 @@
 import { defineIcon, elementGeometry, geometry as G, line, part, path, type Ctx, type Element } from '@castalia/dsl';
 import { drawOn } from './_motion.ts';
-import { clearOf } from './camera.ts';
+import { clearOf } from './_cut.ts';
 import { placed } from './pencil-off.ts';
 
 const q = (v: number) => Math.round(v * 1e4) / 1e4;

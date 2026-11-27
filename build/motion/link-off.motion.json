@@ -6,17 +6,17 @@
   "parts": {
     "upper": {
       "origin": [
-        16.085,
-        7.915
+        16.006,
+        7.994
       ],
-      "pathLength": 19.921
+      "pathLength": 19.545
     },
     "lower": {
       "origin": [
-        7.915,
-        16.085
+        7.994,
+        16.006
       ],
-      "pathLength": 19.921
+      "pathLength": 19.545
     },
     "off": {
       "origin": [

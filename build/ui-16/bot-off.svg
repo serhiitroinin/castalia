@@ -2,16 +2,16 @@
 <g data-part="head" data-origin="12 20.5">
 <path d="M13.125 7.875L15.142 7.875C18.912 7.875 19.847 8.859 19.847 12.746L19.847 14.568M5.13 10.125C4.947 10.797 4.875 11.657 4.875 12.746L4.875 16.604C4.875 19.821 5.775 20.625 9.375 20.625L15.142 20.625C15.22 20.625 15.298 20.625 15.375 20.624"/>
 <path d="M2.625 14.625L4.875 14.625"/>
-<path d="M19.89 14.625L22.125 14.625"/>
+<path d="M19.902 14.625L22.125 14.625"/>
 </g>
 <g data-part="antenna" data-origin="12 8">
 <path d="M12.375 4.125L12.375 6.375"/>
-<circle cx="12.375" cy="4.125" r="1.938" fill="currentColor" stroke="none"/>
+<circle cx="12.375" cy="4.124" r="1.938" fill="currentColor" stroke="none"/>
 </g>
 <g data-part="face" data-origin="12 13">
 <path d="M9.375 14.731L9.375 15.375"/>
 </g>
-<g data-part="off" data-origin="12 12.375">
-<path d="M3.375 3.375L20.625 21.375"/>
+<g data-part="off" data-origin="12.25 12.25">
+<path d="M3.375 3.375L21.125 21.125"/>
 </g>
 </svg>

@@ -1,6 +1,6 @@
 import { defineIcon, elementGeometry, geometry as G, line, parsePath, part, path, type Ctx, type Element, type ElementOptions, type Vec } from '@castalia/dsl';
 import { drawOn } from './_motion.ts';
-import { clearOf } from './camera.ts';
+import { clearOf } from './_cut.ts';
 
 /** pencil.ts's drawing (it exports none), upright and pointing left: body with round end and point, two bands. */
 export const PENCIL_BODY = 'M7.4 8.84H18.04a3.16 3.16 0 0 1 0 6.32H7.4L2.69 12.69a.8.8 0 0 1 0-1.38Z';

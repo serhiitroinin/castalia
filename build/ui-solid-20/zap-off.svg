@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-<defs><mask id="castalia-zap-off-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M2.7 2.714L21.3 21.3" stroke="#000" stroke-width="3.6"/></mask></defs>
+<defs><mask id="castalia-zap-off-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M2.7 2.7L20.9 20.9" stroke="#000" stroke-width="3.6"/></mask></defs>
 <g data-part="bolt" data-origin="12 12">
-<path d="M14.91 3.143C15.633 2.475 15.714 2.532 15.314 3.443L13 8.751C12.599 9.67 12.744 9.9 13.723 9.9L18.671 9.9C19.652 9.9 19.735 10.065 19.079 10.726L10.543 19.887C9.455 21.402 9.288 21.313 9.706 19.446L11.165 14.056C11.416 13.131 11.234 12.9 10.255 12.9L5.307 12.9C4.327 12.9 4.263 12.751 4.987 12.153L14.91 3.143Z" fill="currentColor" mask="url(#castalia-zap-off-20-solid-knock)"/>
+<path d="M14.91 3.156C15.633 2.488 15.714 2.545 15.314 3.455L13 8.753C12.599 9.671 12.744 9.9 13.723 9.9L18.671 9.9C19.647 9.9 19.727 10.065 19.079 10.726L10.543 19.887C9.455 21.078 9.288 20.989 9.706 19.446L11.165 14.056C11.416 13.131 11.234 12.9 10.255 12.9L5.307 12.9C4.331 12.9 4.268 12.751 4.987 12.153L14.91 3.156Z" fill="currentColor" mask="url(#castalia-zap-off-20-solid-knock)"/>
 </g>
-<g data-part="off" data-origin="12 12.007">
-<path d="M2.7 2.714L21.3 21.3"/>
+<g data-part="off" data-origin="11.8 11.8">
+<path d="M2.7 2.7L20.9 20.9"/>
 </g>
 </svg>

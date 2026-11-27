@@ -1,5 +1,5 @@
 import { defineIcon, elementGeometry, geometry as G, line, part, path, type Ctx, type Element } from '@castalia/dsl';
-import { clearOf } from './camera.ts';
+import { clearOf } from './_cut.ts';
 import { mouseParts } from './mouse.ts';
 
 /** `els` cut back round `guard` with `gap`, scraps shorter than a stroke dropped (as wifi-off). */

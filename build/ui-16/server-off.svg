@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="housing" data-origin="12 12">
-<path d="M7.875 2.625L17.013 2.625C20.184 2.625 21.375 3.854 21.375 7.142L21.375 16.125M2.625 7.875L2.625 16.985C2.625 20.162 3.816 21.375 7.125 21.375L16.125 21.375"/>
+<path d="M7.875 2.625L17.013 2.625C20.52 2.625 21.375 3.516 21.375 7.08L21.375 16.125M2.625 7.875L2.625 16.997C2.625 20.499 3.48 21.375 7.125 21.375L16.125 21.375"/>
 <path d="M2.625 12.375L6.375 12.375M17.625 12.375L21.375 12.375"/>
 </g>
 <g data-part="lights" data-origin="7.125 16.875">
 <circle cx="7.125" cy="16.875" r="1.125" fill="currentColor" stroke="none"/>
 </g>
-<g data-part="off" data-origin="12 12">
-<path d="M3.375 3.375L20.625 20.625"/>
+<g data-part="off" data-origin="12.25 12.25">
+<path d="M3.375 3.375L21.125 21.125"/>
 </g>
 </svg>

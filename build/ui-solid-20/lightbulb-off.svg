@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-<defs><mask id="castalia-lightbulb-off-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M2.7 3.3L21.3 21.3" stroke="#000" stroke-width="3.6"/></mask></defs>
+<defs><mask id="castalia-lightbulb-off-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M2.7 2.7L20.9 20.9" stroke="#000" stroke-width="3.6"/></mask></defs>
 <g data-part="bulb" data-origin="12 11.1">
-<path d="M9.3 15.9L9.3 14.842C9.3 13.592 5.7 12.437 5.7 9.408C5.7 5.955 8.319 2.7 12 2.7C15.681 2.7 18.3 5.955 18.3 9.408C18.3 12.437 14.7 13.592 14.7 14.842L14.7 15.9L9.3 15.9Z" fill="currentColor" mask="url(#castalia-lightbulb-off-20-solid-knock)"/>
+<path d="M9.3 15.9L9.3 14.804C9.3 13.509 5.7 12.314 5.7 9.175C5.7 5.599 8.319 2.7 12 2.7C15.681 2.7 18.3 5.599 18.3 9.175C18.3 12.314 14.7 13.509 14.7 14.804L14.7 15.9L9.3 15.9Z" fill="currentColor" mask="url(#castalia-lightbulb-off-20-solid-knock)"/>
 <path d="M9.3 15.9L9.3 17.88C9.3 19.176 9.732 19.5 11.46 19.5L12.54 19.5C14.268 19.5 14.7 19.176 14.7 17.88L14.7 15.9"/>
 </g>
-<g data-part="off" data-origin="12 12.3">
-<path d="M2.7 3.3L21.3 21.3"/>
+<g data-part="off" data-origin="11.8 11.8">
+<path d="M2.7 2.7L20.9 20.9"/>
 </g>
 </svg>

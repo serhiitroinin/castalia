@@ -1,6 +1,6 @@
 import { defineIcon, line, part, type Element } from '@castalia/dsl';
 import { drawOn } from './_motion.ts';
-import { clearOf } from './camera.ts';
+import { clearOf } from './_cut.ts';
 import { STAR_C, starShape } from './star.ts';
 
 /**

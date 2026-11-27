@@ -1,5 +1,5 @@
 import { defineIcon, elementGeometry, geometry as G, line, part, path, type Ctx, type Element } from '@castalia/dsl';
-import { clearOf } from './camera.ts';
+import { clearOf } from './_cut.ts';
 import { routerAntennas, routerBox, routerDots } from './router.ts';
 
 /** `els` cut back round `guard` with the badge gap, scraps shorter than two strokes dropped (as mouse-off). */

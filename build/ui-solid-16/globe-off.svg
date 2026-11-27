@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
-<defs><mask id="castalia-globe-off-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M12 3.375C14.278 3.375 16.125 7.404 16.125 12.375C16.125 16.932 14.278 20.625 12 20.625C9.722 20.625 7.876 16.932 7.875 12.375C7.875 7.404 9.722 3.375 12 3.375Z" stroke="#000"/><path d="M3.375 12.375L20.625 12.375" stroke="#000"/><path d="M3.375 3.375L20.625 20.625" stroke="#000" stroke-width="4.5"/></mask></defs>
+<defs><mask id="castalia-globe-off-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M12 3.375C14.278 3.375 16.125 7.404 16.125 12.375C16.125 16.932 14.278 20.625 12 20.625C9.722 20.625 7.876 16.932 7.875 12.375C7.875 7.404 9.722 3.375 12 3.375Z" stroke="#000"/><path d="M3.375 12.375L20.625 12.375" stroke="#000"/><path d="M3.375 3.375L21.125 21.125" stroke="#000" stroke-width="4.5"/></mask></defs>
 <g data-part="ring" data-origin="12 12">
 <path d="M12 3.375C16.894 3.375 20.625 7.404 20.625 12.375C20.625 16.931 16.894 20.625 12 20.625C7.106 20.625 3.375 16.931 3.375 12.375C3.375 7.404 7.106 3.375 12 3.375Z" fill="currentColor" mask="url(#castalia-globe-off-16-solid-knock)"/>
 </g>
-<g data-part="off" data-origin="12 12">
-<path d="M3.375 3.375L20.625 20.625"/>
+<g data-part="off" data-origin="12.25 12.25">
+<path d="M3.375 3.375L21.125 21.125"/>
 </g>
 </svg>

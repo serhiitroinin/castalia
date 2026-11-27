@@ -1,7 +1,7 @@
 import { defineIcon, line, part, path, type Element } from '@castalia/dsl';
 import { drawOn } from './_motion.ts';
 import { beerElements } from './beer.ts';
-import { clearOf } from './camera.ts';
+import { clearOf } from './_cut.ts';
 import { is16 } from './server.ts';
 
 /**

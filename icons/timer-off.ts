@@ -1,7 +1,7 @@
 import { defineIcon, line, part, type Element } from '@castalia/dsl';
 import { drawOn } from './_motion.ts';
-import { clearOf } from './camera.ts';
-import { dropScraps } from './calendar-check.ts';
+import { clearOf } from './_cut.ts';
+import { dropScraps } from './_cut.ts';
 import { timerParts } from './timer.ts';
 
 /**

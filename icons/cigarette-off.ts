@@ -1,6 +1,6 @@
 import { defineIcon, line, part, polyline } from '@castalia/dsl';
 import { drawOn } from './_motion.ts';
-import { clearOf } from './camera.ts';
+import { clearOf } from './_cut.ts';
 import { STICK, smokeWisps } from './cigarette.ts';
 
 /**

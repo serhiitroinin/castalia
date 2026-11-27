@@ -1,38 +1,40 @@
-import { defineIcon, line, part, polyline } from '@castalia/dsl';
-import { POINTER } from './mouse-pointer.ts';
+import { defineIcon, part, path, roundedRect, transformPath, type Ctx, type Element } from '@castalia/dsl';
+import { cutBase, offSlash } from './_cut.ts';
 
-/** The cursor's tip (UI units, on the slash) and its scale. */
-const TIP = 7;
-const F = 0.8;
+/*
+ * pointer.ts's hand (it exports none; copied verbatim: handD, HAND_16, cuff). If pointer.ts starts exporting
+ * its hand, import it from there instead.
+ */
+const is16 = ({ stroke, s }: Ctx): boolean => stroke / s(1) > 2;
+const handD = (w: number): string =>
+  `M8.25 14.6V4.875a1.875 1.875 0 0 1 3.75 0V11a1.5 1.5 0 0 1 3 0V11.75a1.5 1.5 0 0 1 3 0V12.75a1.5 1.5 0 0 1 3 0V${w - 2.5}` +
+  `a2.5 2.5 0 0 1 -2.5 2.5H${+(4.174 + w - 15.826).toFixed(3)}L4.174 15.826a1.875 1.875 0 0 1 2.652 -2.652Z`;
+const HAND_16 =
+  'M8 13.6V5.25a2.25 2.25 0 0 1 4.5 0V12a3.375 3.375 0 0 1 6.75 0V14.25' +
+  'a2.5 2.5 0 0 1 -2.5 2.5H7.25L4.41 13.91a2.25 2.25 0 0 1 3.18 -3.18Z';
+function cuff(ctx: Ctx): { x: number; y: number; w: number; h: number; r: number } {
+  if (is16(ctx)) return { x: 8, y: 16.75, w: 9, h: 4.5, r: 1.5 };
+  const h = (2 * ctx.stroke) / ctx.s(1) + 0.25;
+  return { x: 8.25, y: 21.25 - h, w: 10, h, r: 1.2 };
+}
+function hand(ctx: Ctx): Element[] {
+  const { s, p } = ctx;
+  const { x, y, w, h, r } = cuff(ctx);
+  return [path(transformPath(is16(ctx) ? HAND_16 : handD(y), { scale: s(1) })), roundedRect(...p(x, y), s(w), s(h), s(r))];
+}
 
 /**
- * Pointer-off: mouse-pointer's arrow with the house `off` slash (full diagonal, as mouse-off) laid along its long
- * diagonal edge, so the slash becomes that edge and runs on past tip and wing. The cursor keeps every other stroke
- * whole and closed against the slash: left edge, foot, notch, wing and tail (mouse-pointer's POINTER numbers, at 0.8,
- * the wing set on the 45° slash). The set's slash can't cross this cursor without cutting it to scraps (it runs
- * parallel to the diagonal edge), so it takes the edge's place instead. No solid.
+ * Pointer-off: pointer's hand cursor (the link glove, not mouse-pointer's arrow) crossed by the `off` slash
+ * (full TLBR diagonal, the line of `badge('off')`). The hand and cuff are cut back around the slash with the
+ * badge gap (bell-off), crumbs dropped. No solid.
  */
 export default defineIcon({
   id: 'pointer-off',
   tier: 'standard',
-  tags: ['cursor off', 'no pointer', 'disabled', 'mouse', 'arrow', 'slash'],
-  category: 'design',
-  parts: (ctx) => {
-    const { grid, stroke, p, s } = ctx;
-    const a = grid.padding + stroke / 2;
-    const b = grid.viewBox - a;
-    const slash = line([a, a], [b, b]);
-    const { wing, notch, foot, tail, reachJoint } = POINTER;
-    const w = (wing[0] + wing[1]) / 2;
-    const q = (x: number, y: number) => p(TIP + x * F, TIP + y * F);
-    const head = polyline([
-      // The wing stops just short of the slash's centreline so its cap stays inside the slash's ink.
-      [...q(w - 0.5, w), 0],
-      [...q(notch[0], notch[1]), s(reachJoint)],
-      [...q(0, foot), s(reachJoint)],
-      [...q(0, 0), 0],
-    ]);
-    const t = line(q(notch[0], notch[1]), q(notch[0] + tail[0], notch[1] + tail[1]));
-    return { cursor: part([head, t], { origin: p(TIP, TIP) }), off: part([slash]) };
-  },
+  tags: ['cursor off', 'no pointer', 'disabled', 'hand', 'link', 'mouse', 'slash'],
+  category: 'actions',
+  parts: (ctx) => ({
+    hand: part(cutBase(ctx, hand(ctx)), { origin: ctx.p(10, 3.5) }),
+    off: part([offSlash(ctx)]),
+  }),
 });

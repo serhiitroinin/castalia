@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
-<defs><mask id="castalia-shield-off-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M3.375 3.375L20.625 20.625" stroke="#000" stroke-width="4.5"/></mask></defs>
+<defs><mask id="castalia-shield-off-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M3.375 3.375L21.125 21.125" stroke="#000" stroke-width="4.5"/></mask></defs>
 <g data-part="shield" data-origin="12 11.75">
-<path d="M12 2.625C13.572 2.625 14.948 4.875 17.159 4.875C18.732 4.875 19.125 5.272 19.125 6.859L19.125 11.324C19.125 16.185 15.931 19.36 12 21.375C8.069 19.36 4.875 16.185 4.875 11.324L4.875 6.859C4.875 5.272 5.268 4.875 6.841 4.875C9.052 4.875 10.428 2.625 12 2.625Z" fill="currentColor" mask="url(#castalia-shield-off-16-solid-knock)"/>
+<path d="M12 2.625C13.572 2.625 14.948 4.875 17.159 4.875C18.732 4.875 19.125 5.281 19.125 6.906L19.125 11.475C19.125 16.45 15.931 19.7 12 21.375C8.069 19.7 4.875 16.45 4.875 11.475L4.875 6.906C4.875 5.281 5.268 4.875 6.841 4.875C9.052 4.875 10.428 2.625 12 2.625Z" fill="currentColor" mask="url(#castalia-shield-off-16-solid-knock)"/>
 </g>
-<g data-part="off" data-origin="12 12">
-<path d="M3.375 3.375L20.625 20.625"/>
+<g data-part="off" data-origin="12.25 12.25">
+<path d="M3.375 3.375L21.125 21.125"/>
 </g>
 </svg>

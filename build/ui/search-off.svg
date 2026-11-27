@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="lens" data-origin="12.219 12.25">
-<path d="M12.75 4.144C12.028 3.883 11.267 3.75 10.5 3.75C8.322 3.75 6.257 4.821 4.988 6.621C3.706 8.42 3.273 10.699 4.143 12.75M16.911 8.25C17.918 10.687 17.135 13.473 15.486 15.486C13.473 17.135 10.687 17.918 8.25 16.911"/>
-<path d="M15.75 15.75L20.75 20.75"/>
+<g data-part="lens" data-origin="13.5 10.5">
+<path d="M9.25 5.168C10.464 4.249 11.958 3.75 13.489 3.75C16.071 3.75 18.427 5.219 19.564 7.536C20.715 9.854 20.423 12.661 18.834 14.75M6.75 10.75C6.858 14.383 9.617 17.142 13.25 17.25"/>
+<path d="M8.25 15.75L3.75 20.75"/>
 </g>
-<g data-part="off" data-origin="10.5 10.5">
-<path d="M18.25 2.75L2.75 18.25"/>
+<g data-part="off" data-origin="12 12">
+<path d="M2.75 2.75L21.25 21.25"/>
 </g>
 </svg>

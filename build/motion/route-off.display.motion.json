@@ -6,24 +6,24 @@
   "parts": {
     "ends": {
       "origin": [
-        23.2,
-        23.2
+        24.75,
+        24.25
       ],
-      "pathLength": 65.076
+      "pathLength": 78.204
     },
     "way": {
+      "origin": [
+        23.5,
+        26.438
+      ],
+      "pathLength": 25.869
+    },
+    "off": {
       "origin": [
         24,
         24
       ],
-      "pathLength": 86.923
-    },
-    "off": {
-      "origin": [
-        24.83,
-        24.83
-      ],
-      "pathLength": 19.453
+      "pathLength": 53.033
     }
   },
   "recipes": [

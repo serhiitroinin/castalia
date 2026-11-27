@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-<defs><mask id="castalia-star-off-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M3.3 2.7L21.3 21.36" stroke="#000" stroke-width="3.6"/></mask></defs>
+<defs><mask id="castalia-star-off-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M2.7 2.7L20.9 20.9" stroke="#000" stroke-width="3.6"/></mask></defs>
 <g data-part="star" data-origin="12 13.003">
-<path d="M13.175 4.387L14.695 7.533C15.221 8.619 15.646 8.935 16.82 9.109L20.219 9.613C22.171 9.846 22.281 10.186 20.76 11.314L18.301 13.762C17.451 14.608 17.288 15.119 17.489 16.313L18.07 19.77C18.337 21.363 18.054 21.571 16.653 20.821L13.613 19.189C12.563 18.625 12.037 18.625 10.987 19.189L7.947 20.821C6.546 21.571 6.263 21.363 6.53 19.77L7.111 16.313C7.312 15.119 7.149 14.608 6.299 13.762L3.84 11.314C2.319 10.186 2.429 9.846 4.381 9.613L7.78 9.109C8.954 8.935 9.379 8.619 9.905 7.533L11.425 4.387C12.125 2.661 12.475 2.661 13.175 4.387Z" fill="currentColor" mask="url(#castalia-star-off-20-solid-knock)"/>
+<path d="M12.883 4.354L14.417 7.405C14.947 8.459 15.376 8.765 16.561 8.934L19.991 9.423C21.571 9.649 21.681 9.979 20.536 11.073L18.055 13.448C17.197 14.268 17.033 14.763 17.236 15.922L17.822 19.275C18.092 20.822 17.806 21.03 16.393 20.294L13.325 18.711C12.265 18.164 11.735 18.164 10.675 18.711L7.607 20.294C6.194 21.03 5.908 20.822 6.178 19.275L6.764 15.922C6.967 14.763 6.803 14.268 5.945 13.448L3.464 11.073C2.319 9.979 2.429 9.649 4.009 9.423L7.439 8.934C8.624 8.765 9.053 8.459 9.583 7.405L11.117 4.354C11.823 2.941 12.177 2.941 12.883 4.354Z" fill="currentColor" mask="url(#castalia-star-off-20-solid-knock)"/>
 </g>
-<g data-part="off" data-origin="12.3 12.03">
-<path d="M3.3 2.7L21.3 21.36"/>
+<g data-part="off" data-origin="11.8 11.8">
+<path d="M2.7 2.7L20.9 20.9"/>
 </g>
 </svg>

@@ -1,6 +1,6 @@
 import { defineIcon, elementGeometry, geometry as G, line, part, path } from '@castalia/dsl';
 import { drawOn } from './_motion.ts';
-import { clearOf } from './camera.ts';
+import { clearOf } from './_cut.ts';
 import { TORCH, torchParts } from './flashlight.ts';
 
 /**

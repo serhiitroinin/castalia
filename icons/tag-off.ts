@@ -1,5 +1,5 @@
 import { defineIcon, elementGeometry, geometry as G, line, part, path, type Element } from '@castalia/dsl';
-import { clearOf } from './camera.ts';
+import { clearOf } from './_cut.ts';
 import { TAG, TAG_HOME, tagAt, tagElements } from './tag.ts';
 
 /**

@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
-<defs><mask id="castalia-lightbulb-off-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M3.375 3.375L20.625 21.375" stroke="#000" stroke-width="4.5"/></mask></defs>
+<defs><mask id="castalia-lightbulb-off-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M3.375 3.375L21.125 21.125" stroke="#000" stroke-width="4.5"/></mask></defs>
 <g data-part="bulb" data-origin="12 11.625">
-<path d="M9.375 16.125L9.375 15.036C9.375 13.748 5.625 12.56 5.625 9.441C5.625 5.886 8.353 2.625 12 2.625C15.647 2.625 18.375 5.886 18.375 9.441C18.375 12.56 14.625 13.748 14.625 15.036L14.625 16.125L9.375 16.125Z" fill="currentColor" mask="url(#castalia-lightbulb-off-16-solid-knock)"/>
+<path d="M9.375 16.125L9.375 15.004C9.375 13.68 5.625 12.457 5.625 9.248C5.625 5.59 8.353 2.625 12 2.625C15.647 2.625 18.375 5.59 18.375 9.248C18.375 12.457 14.625 13.68 14.625 15.004L14.625 16.125L9.375 16.125Z" fill="currentColor" mask="url(#castalia-lightbulb-off-16-solid-knock)"/>
 <path d="M9.375 16.125L9.375 18.625C9.375 20.225 9.795 20.625 11.475 20.625L12.525 20.625C14.205 20.625 14.625 20.225 14.625 18.625L14.625 16.125"/>
 </g>
-<g data-part="off" data-origin="12 12.375">
-<path d="M3.375 3.375L20.625 21.375"/>
+<g data-part="off" data-origin="12.25 12.25">
+<path d="M3.375 3.375L21.125 21.125"/>
 </g>
 </svg>

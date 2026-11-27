@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
-<defs><mask id="castalia-video-off-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M3.375 3.375L20.625 20.625" stroke="#000" stroke-width="4.5"/></mask></defs>
+<defs><mask id="castalia-video-off-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M3.375 3.375L21.125 21.125" stroke="#000" stroke-width="4.5"/></mask></defs>
 <g data-part="body" data-origin="9 12">
-<path d="M7.457 4.875L10.921 4.875C14.484 4.875 15.375 6.166 15.375 9.638L15.375 14.362C15.375 17.834 14.484 19.125 10.921 19.125L7.457 19.125C3.895 19.125 2.625 17.834 2.625 14.362L2.625 9.638C2.625 6.166 3.895 4.875 7.457 4.875Z" fill="currentColor" mask="url(#castalia-video-off-16-solid-knock)"/>
+<path d="M7.215 4.875L10.785 4.875C14.457 4.875 15.375 6.166 15.375 9.638L15.375 14.362C15.375 17.834 14.457 19.125 10.785 19.125L7.215 19.125C3.543 19.125 2.625 17.834 2.625 14.362L2.625 9.638C2.625 6.166 3.543 4.875 7.215 4.875Z" fill="currentColor" mask="url(#castalia-video-off-16-solid-knock)"/>
 </g>
 <g data-part="lens" data-origin="15.25 12">
-<path d="M15.375 9.166L19.363 6.811C20.684 5.881 21.375 6.166 21.375 7.749L21.375 16.251C21.375 17.834 20.684 18.119 19.363 17.189L15.375 14.834L15.375 9.166Z" fill="currentColor" mask="url(#castalia-video-off-16-solid-knock)"/>
+<path d="M15.375 9.166L19.647 6.811C21.029 5.881 21.375 6.166 21.375 7.749L21.375 16.251C21.375 17.834 21.029 18.119 19.647 17.189L15.375 14.834L15.375 9.166Z" fill="currentColor" mask="url(#castalia-video-off-16-solid-knock)"/>
 </g>
-<g data-part="off" data-origin="12 12">
-<path d="M3.375 3.375L20.625 20.625"/>
+<g data-part="off" data-origin="12.25 12.25">
+<path d="M3.375 3.375L21.125 21.125"/>
 </g>
 </svg>

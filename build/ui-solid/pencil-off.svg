@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
 <defs><mask id="castalia-pencil-off-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M2.75 2.75L21.25 21.25" stroke="#000" stroke-width="3"/></mask></defs>
 <g data-part="pencil" data-origin="12 12">
-<path d="M6.357 13.182L13.865 5.673C15.098 4.41 17.094 4.41 18.326 5.673C19.589 6.905 19.589 8.901 18.326 10.134L10.817 17.643L5.75 19.224C5.476 19.293 5.184 19.216 4.984 19.016C4.784 18.816 4.707 18.524 4.776 18.25L6.357 13.182Z" fill="currentColor" mask="url(#castalia-pencil-off-solid-knock)"/>
+<path d="M6.357 13.182L13.865 5.673C15.098 4.441 17.094 4.441 18.326 5.673C19.558 6.905 19.558 8.901 18.326 10.134L10.817 17.643L5.75 19.224C5.476 19.296 5.184 19.216 4.984 19.016C4.784 18.816 4.704 18.524 4.776 18.25L6.357 13.182Z" fill="currentColor" mask="url(#castalia-pencil-off-solid-knock)"/>
 </g>
 <g data-part="off" data-origin="12 12">
 <path d="M2.75 2.75L21.25 21.25"/>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="box" data-origin="12 16.875">
-<path d="M7.322 12.375L6.399 12.375C3.69 12.375 2.625 13.137 2.625 16.168L2.625 17.695C2.625 20.32 3.69 21.375 6.399 21.375L16.125 21.375M17.625 12.375C20.299 12.385 21.357 13.146 21.375 16.125"/>
+<path d="M7.322 12.375L6.331 12.375C3.366 12.375 2.625 13.137 2.625 16.168L2.625 17.775C2.625 20.655 3.366 21.375 6.331 21.375L16.125 21.375M17.625 12.375C20.604 12.385 21.365 13.146 21.375 16.125"/>
 </g>
 <g data-part="antennas" data-origin="16.875 6.75">
 <path d="M16.875 2.625L16.875 10.875"/>
@@ -9,7 +9,7 @@
 <circle cx="7.125" cy="16.875" r="1.125" fill="currentColor" stroke="none"/>
 <circle cx="11.625" cy="16.875" r="1.125" fill="currentColor" stroke="none"/>
 </g>
-<g data-part="off" data-origin="12 12">
-<path d="M3.375 3.375L20.625 20.625"/>
+<g data-part="off" data-origin="12.25 12.25">
+<path d="M3.375 3.375L21.125 21.125"/>
 </g>
 </svg>

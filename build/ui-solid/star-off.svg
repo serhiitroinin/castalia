@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-<defs><mask id="castalia-star-off-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M2.784 2.75L21.216 21.25" stroke="#000" stroke-width="3"/></mask></defs>
+<defs><mask id="castalia-star-off-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M2.75 2.75L21.25 21.25" stroke="#000" stroke-width="3"/></mask></defs>
 <g data-part="star" data-origin="12 13.003">
-<path d="M12.882 4.31L14.413 7.379C14.942 8.439 15.37 8.747 16.553 8.917L19.977 9.409C21.556 9.635 21.665 9.967 20.522 11.068L18.045 13.456C17.189 14.281 17.025 14.779 17.227 15.944L17.812 19.317C18.081 20.977 17.796 21.311 16.385 20.342L13.323 18.75C12.265 18.199 11.735 18.199 10.677 18.75L7.615 20.342C6.204 21.311 5.919 20.977 6.188 19.317L6.773 15.944C6.975 14.779 6.811 14.281 5.955 13.456L3.478 11.068C2.335 9.967 2.444 9.635 4.023 9.409L7.447 8.917C8.63 8.747 9.058 8.439 9.587 7.379L11.118 4.31C11.824 2.869 12.176 2.869 12.882 4.31Z" fill="currentColor" mask="url(#castalia-star-off-solid-knock)"/>
+<path d="M12.879 4.31L14.404 7.379C14.931 8.439 15.358 8.747 16.536 8.917L19.948 9.409C21.521 9.635 21.631 9.967 20.491 11.068L18.022 13.456C17.169 14.281 17.006 14.779 17.208 15.944L17.79 19.317C18.059 20.872 17.775 21.08 16.369 20.342L13.318 18.75C12.264 18.199 11.736 18.199 10.682 18.75L7.631 20.342C6.225 21.08 5.941 20.872 6.21 19.317L6.792 15.944C6.994 14.779 6.831 14.281 5.978 13.456L3.509 11.068C2.369 9.967 2.479 9.635 4.052 9.409L7.464 8.917C8.642 8.747 9.069 8.439 9.596 7.379L11.121 4.31C11.824 2.891 12.176 2.891 12.879 4.31Z" fill="currentColor" mask="url(#castalia-star-off-solid-knock)"/>
 </g>
 <g data-part="off" data-origin="12 12">
-<path d="M2.784 2.75L21.216 21.25"/>
+<path d="M2.75 2.75L21.25 21.25"/>
 </g>
 </svg>

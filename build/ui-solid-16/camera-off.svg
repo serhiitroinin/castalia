@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
-<defs><mask id="castalia-camera-off-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M12 10.125C13.45 10.125 14.625 11.3 14.625 12.75C14.625 14.2 13.45 15.375 12 15.375C10.55 15.375 9.375 14.2 9.375 12.75C9.375 11.3 10.55 10.125 12 10.125Z" stroke="#000"/><path d="M3.375 3.375L20.625 20.625" stroke="#000" stroke-width="4.5"/></mask></defs>
-<g data-part="body" data-origin="12 12">
-<path d="M5.322 6.375L6.975 6.375C7.915 6.375 8.256 6.214 8.676 5.57L8.963 5.131C9.486 4.326 9.9 4.125 11.045 4.125L12.955 4.125C14.1 4.125 14.514 4.326 15.037 5.131L15.324 5.57C15.744 6.214 16.085 6.375 17.025 6.375L18.678 6.375C20.529 6.375 21.375 7.339 21.375 11.08L21.375 15.375C21.375 18.975 20.111 19.875 16.584 19.875L7.416 19.875C3.889 19.875 2.625 18.975 2.625 15.375L2.625 11.08C2.625 7.339 3.471 6.375 5.322 6.375Z" fill="currentColor" mask="url(#castalia-camera-off-16-solid-knock)"/>
+<defs><mask id="castalia-camera-off-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M12 10.125C13.45 10.125 14.625 11.3 14.625 12.75C14.625 14.2 13.45 15.375 12 15.375C10.55 15.375 9.375 14.2 9.375 12.75C9.375 11.3 10.55 10.125 12 10.125Z" stroke="#000"/><path d="M3.375 3.375L21.125 21.125" stroke="#000" stroke-width="4.5"/></mask></defs>
+<g data-part="body" data-origin="12 11.625">
+<path d="M5.078 6.375L6.831 6.375C7.828 6.375 8.188 6.16 8.634 5.302L8.938 4.717C9.486 3.643 9.9 3.375 11.045 3.375L12.955 3.375C14.1 3.375 14.514 3.643 15.062 4.717L15.366 5.302C15.812 6.16 16.172 6.375 17.169 6.375L18.922 6.375C20.884 6.375 21.375 7.339 21.375 11.08L21.375 15.375C21.375 18.975 20.44 19.875 16.702 19.875L7.298 19.875C3.56 19.875 2.625 18.975 2.625 15.375L2.625 11.08C2.625 7.339 3.116 6.375 5.078 6.375Z" fill="currentColor" mask="url(#castalia-camera-off-16-solid-knock)"/>
 </g>
-<g data-part="off" data-origin="12 12">
-<path d="M3.375 3.375L20.625 20.625"/>
+<g data-part="off" data-origin="12.25 12.25">
+<path d="M3.375 3.375L21.125 21.125"/>
 </g>
 </svg>

@@ -1,7 +1,7 @@
 import { defineIcon, line, part, type Element } from '@castalia/dsl';
 import { drawOn } from './_motion.ts';
 import { bellParts } from './bell.ts';
-import { clearOf } from './camera.ts';
+import { clearOf } from './_cut.ts';
 
 /**
  * Bell-off: the bell crossed by the `off` slash (full diagonal, the line of `badge('off')`). The slash

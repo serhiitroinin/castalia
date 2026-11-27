@@ -1,6 +1,6 @@
-import { defineIcon, elementGeometry, geometry as G, line, part, path, type Element, type Vec } from '@castalia/dsl';
+import { defineIcon, elementGeometry, geometry as G, part, path, type Element, type Vec } from '@castalia/dsl';
 import { drawOn } from './_motion.ts';
-import { clearOf } from './camera.ts';
+import { clearOf, CRUMB, offSlash } from './_cut.ts';
 import { CAPSULE, micParts } from './mic.ts';
 
 /**
@@ -19,9 +19,7 @@ export default defineIcon({
   solid: true,
   parts: (ctx) => {
     const { grid, stroke, p, s } = ctx;
-    const a = grid.padding + stroke / 2;
-    const b = grid.viewBox - a;
-    const full = line([a, a], [b, b]);
+    const full = offSlash(ctx);
     const mic = micParts(ctx);
     // The capsule is a body: the slash is hidden inside it and kept a badge gap clear of its ink.
     const r = s(CAPSULE.w / 2) + stroke + grid.badge.gap * s(1);
@@ -31,7 +29,7 @@ export default defineIcon({
       const iv = G.insideIntervals(sp, nearCapsule);
       return iv.length ? G.removeIntervals(sp, iv) : [sp];
     });
-    const keep = pieces.filter((sp) => G.subpathLength(sp) >= 2 * stroke);
+    const keep = pieces.filter((sp) => G.subpathLength(sp) >= Math.max(s(CRUMB), 2 * stroke));
     const tip = keep.filter((sp) => G.subpathStart(sp)[0] < c0[0]);
     const tail = keep.filter((sp) => G.subpathStart(sp)[0] >= c0[0]);
     const slash = [
@@ -43,8 +41,8 @@ export default defineIcon({
       stand: part(clearOf(ctx, mic.stand.elements as Element[], tail.map((sp) => path(G.subpathsToD([sp])))), {
         origin: mic.stand.origin ?? p(12, 17.5),
       }),
-      slash: part(slash),
+      off: part(slash),
     };
   },
-  motion: { recipes: [drawOn(['slash'], 'state', 'mute')] },
+  motion: { recipes: [drawOn(['off'], 'state', 'mute')] },
 });

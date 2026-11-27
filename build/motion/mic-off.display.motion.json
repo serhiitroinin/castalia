@@ -18,7 +18,7 @@
       ],
       "pathLength": 66.976
     },
-    "slash": {
+    "off": {
       "origin": [
         24,
         24
@@ -33,7 +33,7 @@
       "stagger": 90,
       "tracks": [
         {
-          "part": "slash",
+          "part": "off",
           "property": "draw",
           "duration": "lg",
           "easing": "ease.out",

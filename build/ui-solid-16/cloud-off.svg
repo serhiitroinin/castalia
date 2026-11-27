@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
-<defs><mask id="castalia-cloud-off-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M3.375 3.375L20.625 20.625" stroke="#000" stroke-width="4.5"/></mask></defs>
+<defs><mask id="castalia-cloud-off-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M3.375 3.375L21.125 21.125" stroke="#000" stroke-width="4.5"/></mask></defs>
 <g data-part="cloud" data-origin="12 12">
-<path d="M7.868 19.125C6.105 19.125 4.581 17.739 4.207 15.797C3.192 13.855 4.712 11.883 6.317 11.06C6.678 10.875 6.931 10.496 6.989 10.053C7.378 7.096 9.619 4.899 12.271 4.875C14.922 4.858 17.195 7.006 17.627 9.955C17.694 10.415 17.971 10.8 18.356 10.969C20.035 11.707 21.661 13.687 20.96 15.683C20.345 17.679 18.798 19.125 16.997 19.125L7.868 19.125Z" fill="currentColor" mask="url(#castalia-cloud-off-16-solid-knock)"/>
+<path d="M7.429 19.125C5.52 19.125 3.869 17.739 3.464 15.797C3.064 13.855 4.011 11.883 5.749 11.06C6.14 10.875 6.415 10.496 6.478 10.053C6.899 7.096 9.326 4.899 12.199 4.875C15.071 4.852 17.533 7.006 18.001 9.955C18.073 10.415 18.374 10.8 18.791 10.969C20.609 11.707 21.661 13.687 21.305 15.683C20.944 17.679 19.27 19.125 17.318 19.125L7.429 19.125Z" fill="currentColor" mask="url(#castalia-cloud-off-16-solid-knock)"/>
 </g>
-<g data-part="off" data-origin="12 12">
-<path d="M3.375 3.375L20.625 20.625"/>
+<g data-part="off" data-origin="12.25 12.25">
+<path d="M3.375 3.375L21.125 21.125"/>
 </g>
 </svg>

@@ -7,16 +7,16 @@
     "pole": {
       "origin": [
         11,
-        28.798
+        29.965
       ],
-      "pathLength": 26.404
+      "pathLength": 24.071
     },
     "cloth": {
       "origin": [
         11,
         9.5
       ],
-      "pathLength": 77.474
+      "pathLength": 68.852
     },
     "off": {
       "origin": [

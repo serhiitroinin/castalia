@@ -1,4 +1,4 @@
-import { optical, type PixelSize } from '@castalia/rulebook';
+import { optical, pixelGrid, type PixelSize } from '@castalia/rulebook';
 import { geometry as G, type Segment, type Subpath, type Vec } from '@castalia/dsl';
 import type { WorkElement } from './types.js';
 
@@ -9,13 +9,19 @@ import type { WorkElement } from './types.js';
  *
  * Anchors: horizontal / vertical lines, curve ends whose tangent is axis-aligned, the bounding-box
  * extremes of each subpath, and dot centres. Dots move rigidly so they stay round.
+ *
+ * The `off` slash (a 45° line in a part named `off`, whole or cut into collinear pieces) is pinned: it gives
+ * no anchors and moves rigidly by its own rounding, never by the warp. Warping it moved one end by the
+ * push-apart of an unrelated base anchor (2.75→21.75, slash off 45°) and bent cut pieces off one line.
  */
 export function snapPass(els: WorkElement[], px: PixelSize): { x: Anchor[]; y: Anchor[] } {
   const sc = px / 24;
   const xs: number[] = [];
   const ys: number[] = [];
   const isDot = (e: WorkElement): boolean => e.source.kind === 'dot';
+  const pinned = new Set(els.filter(isOffSlash));
   for (const e of els) {
+    if (pinned.has(e)) continue;
     if (isDot(e)) {
       const c = dotCentre(e);
       xs.push(c[0]);
@@ -29,7 +35,9 @@ export function snapPass(els: WorkElement[], px: PixelSize): { x: Anchor[]; y: A
   const AX = plan(xs, sc);
   const AY = plan(ys, sc);
   const W = (p: Vec): Vec => [warp(p[0], AX), warp(p[1], AY)];
+  pinSlashes([...pinned], px);
   for (const e of els) {
+    if (pinned.has(e)) continue;
     if (isDot(e)) {
       const c = dotCentre(e);
       const d = G.sub(W(c), c);
@@ -55,6 +63,50 @@ function dotCentre(e: WorkElement): Vec {
   if (seg?.type === 'arc') return seg.c;
   if (e.source.kind === 'dot') return e.source.c;
   throw new Error('snap: dot without a centre');
+}
+
+/** A straight 45° stroke (or collinear 45° pieces) in the `off` part: the slash of every -off icon. */
+function isOffSlash(e: WorkElement): boolean {
+  if (e.part !== 'off' || e.source.kind === 'dot' || e.geometry.length === 0 || e.holes.length) return false;
+  return e.geometry.every(
+    (sp) =>
+      !sp.closed &&
+      sp.segments.every((s) => {
+        if (s.type !== 'line') return false;
+        const dx = s.p1[0] - s.p0[0];
+        const dy = s.p1[1] - s.p0[1];
+        return Math.abs(dx) > EPS && Math.abs(Math.abs(dx) - Math.abs(dy)) < 1e-3;
+      }),
+  );
+}
+
+/**
+ * Move each part's pinned slashes rigidly, by the shift that puts the full slash's keyline end on the crisp grid,
+ * so a piece left by a cut sits on the same line the whole slash would (e.g. mic-off's tail at 16). The full slash
+ * runs corner to corner of the live area, from `padding + stroke / 2`. A slash on another 45° line falls back to
+ * whichever of its extremes is nearer the grid (the other may be a cut end).
+ */
+function pinSlashes(els: readonly WorkElement[], px: PixelSize): void {
+  const { step, offset } = optical.snap;
+  const sc = px / 24;
+  const crisp = (v: number): number => (Math.round((v * sc - offset) / step + 1e-9) * step + offset) / sc;
+  const g = pixelGrid(px);
+  const a = g.padding + g.stroke / 2;
+  const onDiagonal = (q: Vec): boolean => Math.abs(q[0] - q[1]) < 1e-3;
+  const onKeyDiagonal = (e: WorkElement): boolean =>
+    e.geometry.every((sp) => sp.segments.every((sg) => sg.type === 'line' && onDiagonal(sg.p0) && onDiagonal(sg.p1)));
+  const nearer = (lo: number, hi: number): number => {
+    const [dl, dh] = [crisp(lo) - lo, crisp(hi) - hi];
+    return Math.abs(dh) < Math.abs(dl) - EPS ? dh : dl;
+  };
+  for (const part of new Set(els.map((e) => e.part))) {
+    const pe = els.filter((e) => e.part === part);
+    const b = G.subpathBounds(pe.flatMap((e) => e.geometry));
+    const d: Vec = pe.every(onKeyDiagonal)
+      ? [crisp(a) - a, crisp(a) - a]
+      : [nearer(b.minX, b.maxX), nearer(b.minY, b.maxY)];
+    for (const e of pe) e.geometry = e.geometry.map((sp) => translate(sp, d));
+  }
 }
 
 function translate(sp: Subpath, d: Vec): Subpath {

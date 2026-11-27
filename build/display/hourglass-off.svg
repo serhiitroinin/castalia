@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="glass" data-origin="30 24">
-<path d="M35.429 5.5L20.5 5.5L20.5 9.9C20.5 12.78 20.944 14.166 22.719 16.828L23.272 17.657M35.358 19.713L33.831 22.003C32.766 23.601 32.766 24.399 33.831 25.997L37.281 31.172C39.056 33.834 39.5 35.22 39.5 38.1L39.5 42.5L20.5 42.5L20.5 38.1C20.5 36.347 20.664 35.148 21.193 33.878"/>
+<g data-part="glass" data-origin="24 24">
+<path d="M14.5 7.57L14.5 5.5L33.5 5.5L33.5 9.9C33.5 12.78 33.056 14.166 31.281 16.828L28.272 21.342M19.728 26.658L16.719 31.172C14.944 33.834 14.5 35.22 14.5 38.1L14.5 42.5L33.5 42.5L33.5 40.43"/>
 </g>
-<g data-part="bars" data-origin="30 24">
-<path d="M16 5.5L35.429 5.5"/>
-<path d="M16 42.5L44 42.5"/>
+<g data-part="bars" data-origin="24 24">
+<path d="M12.429 5.5L38 5.5"/>
+<path d="M10 42.5L35.571 42.5"/>
 </g>
-<g data-part="sand" data-origin="30 38.75">
-<path d="M20.5 40.5C26.833 35.833 33.167 35.833 39.5 40.5"/>
+<g data-part="sand" data-origin="24 38.75">
+<path d="M14.5 40.5C20.833 35.833 27.167 35.833 33.5 40.5"/>
 </g>
 <g data-part="off" data-origin="24 24">
-<path d="M42.75 5.25L5.25 42.75"/>
+<path d="M5.25 5.25L42.75 42.75"/>
 </g>
 </svg>

@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-<defs><mask id="castalia-phone-off-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M3.3 3.3L21.3 21.3" stroke="#000" stroke-width="3.6"/></mask></defs>
-<g data-part="handset" data-origin="12 12">
-<path d="M18.587 18.587C16.211 20.985 14.074 21.9 10.191 21.9L6.551 21.9C3.834 21.9 2.7 20.726 2.7 17.804L2.7 16.761C2.7 15.578 3.426 15.183 4.515 14.768L6.889 13.864C7.978 13.449 8.388 13.602 8.94 14.628L9.258 15.218C9.811 16.244 10.24 16.5 11.404 16.5C13.588 16.5 13.672 16.417 15.044 15.044C16.417 13.672 16.5 13.588 16.5 11.404C16.5 10.24 16.244 9.811 15.218 9.258L14.628 8.94C13.602 8.388 13.449 7.978 13.864 6.889L14.768 4.515C15.183 3.426 15.578 2.7 16.761 2.7L17.804 2.7C20.726 2.7 21.9 3.834 21.9 6.551L21.9 10.191C21.9 14.074 20.985 16.211 18.587 18.587Z" fill="currentColor" mask="url(#castalia-phone-off-20-solid-knock)"/>
+<defs><mask id="castalia-phone-off-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M2.7 2.7L20.9 20.9" stroke="#000" stroke-width="3.6"/></mask></defs>
+<g data-part="handset" data-origin="11 11">
+<path d="M16.468 16.468C14.453 18.5 12.627 18.9 9.311 18.9L6.202 18.9C3.88 18.9 3.3 18.281 3.3 15.805L3.3 14.921C3.3 13.912 3.532 13.575 4.463 13.22L6.49 12.449C7.421 12.094 7.77 12.225 8.242 13.101L8.514 13.604C8.986 14.481 9.352 14.7 10.347 14.7C12.213 14.7 12.284 14.629 13.456 13.456C14.629 12.284 14.7 12.213 14.7 10.347C14.7 9.352 14.481 8.986 13.604 8.514L13.101 8.242C12.225 7.77 12.094 7.421 12.449 6.49L13.22 4.463C13.575 3.532 13.912 3.3 14.921 3.3L15.805 3.3C18.281 3.3 18.9 3.88 18.9 6.202L18.9 9.311C18.9 12.627 18.5 14.453 16.468 16.468Z" fill="currentColor" mask="url(#castalia-phone-off-20-solid-knock)"/>
 </g>
-<g data-part="off" data-origin="12.3 12.3">
-<path d="M3.3 3.3L21.3 21.3"/>
+<g data-part="off" data-origin="11.8 11.8">
+<path d="M2.7 2.7L20.9 20.9"/>
 </g>
 </svg>
