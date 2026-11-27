@@ -1,4 +1,4 @@
-import { mkdirSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, renameSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { compileTarget, emitIcon, targetPx, targets, targetsFor, type Target } from '@castalia/compiler';
 import { lintSet, type Issue } from '@castalia/lint';
@@ -12,15 +12,31 @@ const write = (file: string, data: string | Buffer): void => {
   writeFileSync(file, data);
 };
 
-/** Compile every icon × target into `buildDir`, and lint. */
+/**
+ * Compile every icon × target into `buildDir`, and lint.
+ *
+ * Files are written to a staging dir first and swapped in per target only once
+ * every icon has compiled, so a build that throws or is killed part-way leaves
+ * the previous output in place instead of an empty `build/`.
+ */
 export function buildIcons(icons: readonly LoadedIcon[], buildDir: string): { files: number; issues: Issue[] } {
-  for (const t of [...targets, 'motion']) rmSync(join(buildDir, t), { recursive: true, force: true });
+  const staging = `${buildDir}.staging-${process.pid}`;
+  rmSync(staging, { recursive: true, force: true });
   let files = 0;
-  for (const { def } of icons) {
-    for (const f of emitIcon(def)) {
-      write(join(buildDir, f.path), f.contents);
-      files++;
+  try {
+    for (const { def } of icons) {
+      for (const f of emitIcon(def)) {
+        write(join(staging, f.path), f.contents);
+        files++;
+      }
     }
+    mkdirSync(buildDir, { recursive: true });
+    for (const t of [...targets, 'motion']) {
+      rmSync(join(buildDir, t), { recursive: true, force: true });
+      if (existsSync(join(staging, t))) renameSync(join(staging, t), join(buildDir, t));
+    }
+  } finally {
+    rmSync(staging, { recursive: true, force: true });
   }
   const issues: Issue[] = lintSet(icons.map((i) => i.def));
   return { files, issues };

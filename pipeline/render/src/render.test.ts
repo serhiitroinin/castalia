@@ -73,3 +73,18 @@ describe('sheet', () => {
     expect(png.subarray(1, 4).toString()).toBe('PNG');
   });
 });
+
+describe('buildIcons', () => {
+  it('keeps the previous output when an icon fails to compile', async () => {
+    const { mkdtempSync, mkdirSync, writeFileSync, readFileSync } = await import('node:fs');
+    const { tmpdir } = await import('node:os');
+    const { join } = await import('node:path');
+    const { buildIcons } = await import('./index.js');
+    const dir = join(mkdtempSync(join(tmpdir(), 'castalia-build-')), 'build');
+    mkdirSync(join(dir, 'ui'), { recursive: true });
+    writeFileSync(join(dir, 'ui', 'old.svg'), '<svg/>');
+    const broken = { def: { id: 'broken' } } as unknown as Parameters<typeof buildIcons>[0][number];
+    expect(() => buildIcons([broken], dir)).toThrow();
+    expect(readFileSync(join(dir, 'ui', 'old.svg'), 'utf8')).toBe('<svg/>');
+  });
+});
