@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="pod" data-origin="14.5 7.75">
+<path d="M10.75 8.489C12.25 6.992 13.75 6.992 14.75 7.75C15.75 6.992 17.25 6.992 18.704 8.489C19.203 13.418 15.75 19.086 9.75 20.565C7.25 21.062 4.75 20.565 3.25 19.086C7.75 18.1 10.75 14.65 10.75 8.489Z"/>
+</g>
+<g data-part="stalk" data-origin="14.5 7.75">
+<path d="M17.25 2.75C15.5 3.748 14.75 5.245 14.75 7.75"/>
+</g>
+</svg>

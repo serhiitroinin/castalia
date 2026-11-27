@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="bowl" data-origin="12 21.25">
+<path d="M2.7 12.9L21.3 12.9C21.3 17.736 17.209 21.3 12 21.3C6.791 21.3 2.7 17.736 2.7 12.9Z" fill="currentColor"/>
+</g>
+<g data-part="steam" data-origin="12 5.7">
+<path d="M7.5 2.7C9.6 4.787 5.257 6.874 7.5 8.7"/>
+<path d="M12 2.7C14.4 4.787 9.6 6.874 12 8.7"/>
+<path d="M16.5 2.7C18.743 4.787 14.4 6.874 16.5 8.7"/>
+</g>
+</svg>

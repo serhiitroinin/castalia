@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="carton" data-origin="24 42.5">
+<path d="M7.5 38.5L7.5 21.9C7.5 19.98 7.701 19.064 8.506 17.321L12.494 8.679C13.299 6.936 13.98 6.5 15.9 6.5L32.1 6.5C34.02 6.5 34.701 6.936 35.506 8.679L39.494 17.321C40.299 19.064 40.5 19.98 40.5 21.9L40.5 38.5C40.5 41.7 39.7 42.5 36.5 42.5L11.5 42.5C8.3 42.5 7.5 41.7 7.5 38.5Z"/>
+<path d="M7.5 19.5L40.5 19.5"/>
+<path d="M34.5 6.5L29.506 17.321C28.701 19.064 28.5 19.98 28.5 21.9L28.5 42.5"/>
+</g>
+</svg>

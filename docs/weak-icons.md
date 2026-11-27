@@ -179,3 +179,4 @@ Icons that shipped without passing the naming test (at least 2 of 3 judges right
 | test-tube-diagonal | 1 | test tube, test tube, test tube | tilted tube reads as the base test-tube concept (sibling collision) |
 | door-closed | 1 | closed door, door, door | shut door reads as the base door concept (sibling collision) |
 | circle-equal | 1 | circled equals sign, equals sign, menu | two bars in a ring read as the plain equal glyph or a menu |
+| vegan | 1/3 (round 1) | vegan / sprout / sprout | collision with the existing sprout icon; the leaf mark for vegan is the convention. Shipped after one round |

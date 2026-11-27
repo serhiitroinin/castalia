@@ -7605,6 +7605,111 @@
       "magic",
       "auto fix",
       "enhance"
+    ],
+    "egg-fried": [
+      "fried egg",
+      "sunny side up",
+      "yolk"
+    ],
+    "egg-off": [
+      "no eggs",
+      "egg free",
+      "egg allergy"
+    ],
+    "fish-off": [
+      "no fish",
+      "fish free",
+      "seafood free",
+      "fish allergy"
+    ],
+    "fish": [
+      "seafood",
+      "pescatarian"
+    ],
+    "grape": [
+      "grapes",
+      "vineyard"
+    ],
+    "ice-cream": [
+      "ice cream cone",
+      "gelato",
+      "soft serve"
+    ],
+    "ice-skating": [
+      "ice skate",
+      "skates",
+      "figure skating",
+      "rink",
+      "skating"
+    ],
+    "lollipop": [
+      "sucker"
+    ],
+    "milk-off": [
+      "dairy free",
+      "lactose free",
+      "no milk",
+      "no dairy"
+    ],
+    "milk": [
+      "milk carton",
+      "carton",
+      "dairy"
+    ],
+    "nut": [
+      "acorn",
+      "hazelnut",
+      "nuts"
+    ],
+    "pepper": [
+      "chili",
+      "chilli",
+      "hot pepper",
+      "spicy",
+      "jalapeno"
+    ],
+    "pizza": [
+      "pizza slice",
+      "pepperoni"
+    ],
+    "popcorn": [
+      "movie snack"
+    ],
+    "popsicle": [
+      "ice lolly",
+      "ice pop",
+      "frozen treat"
+    ],
+    "sandwich": [
+      "toast",
+      "deli"
+    ],
+    "soup": [
+      "broth",
+      "stew",
+      "ramen",
+      "hot meal"
+    ],
+    "utensils": [
+      "cutlery",
+      "fork and knife",
+      "silverware",
+      "restaurant"
+    ],
+    "vegan": [
+      "plant based",
+      "vegetarian"
+    ],
+    "wheat-off": [
+      "gluten free",
+      "no gluten",
+      "celiac",
+      "grain free"
+    ],
+    "wheat": [
+      "grain",
+      "cereal",
+      "ear of wheat"
     ]
   }
 }

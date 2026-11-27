@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="pod" data-origin="29 15.5">
+<path d="M21 17C24 14 27 14 29 15.5C31 14 34 14 37 17C38 27 31 38.5 19 41.5C14 42.5 9 41.5 6 38.5C15 36.5 21 29.5 21 17Z"/>
+</g>
+<g data-part="stalk" data-origin="29 15.5">
+<path d="M34 5.5C30.5 7.5 29 10.5 29 15.5"/>
+</g>
+</svg>

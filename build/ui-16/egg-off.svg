@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="egg" data-origin="12 21.25">
+<path d="M10.125 4.809C12.042 3.541 14.106 2.93 15.914 3.715C18.911 4.935 19.575 9.151 18.825 13.125M5.132 10.125C5.045 10.295 4.965 10.464 4.888 10.634C3.094 14.635 4.544 18.85 8.154 20.637C10.416 21.741 12.759 21.561 14.625 20.263"/>
+</g>
+<g data-part="off" data-origin="12.25 12.25">
+<path d="M3.375 3.375L21.125 21.125"/>
+</g>
+</svg>

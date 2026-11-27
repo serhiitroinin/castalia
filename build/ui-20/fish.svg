@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="fish" data-origin="12 12">
+<path d="M7.5 11.797C8.977 8.402 11.192 6.3 14.392 6.3C18.335 6.3 20.806 8.868 21.3 11.797C20.806 14.91 18.335 17.7 14.392 17.7C11.192 17.7 8.977 15.429 7.5 11.797Z"/>
+<path d="M7.5 11.797L3.762 16.726C3.014 17.466 2.515 16.986 2.765 15.948C3.263 13.354 3.263 10.267 2.765 7.935C2.515 7.003 3.014 6.534 3.762 7.236L7.5 11.797Z"/>
+<circle cx="17.1" cy="10.5" r="0.9" fill="currentColor" stroke="none"/>
+</g>
+</svg>

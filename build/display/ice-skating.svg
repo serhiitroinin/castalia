@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="boot" data-origin="24 29">
+<path d="M12.5 5.5L24 5.5L24 17.5C24 19.5 25 20.5 27 21L36.5 23C39 23.5 40.5 25.5 40.5 28L40.5 29L13 29C11.5 29 10.5 28 10.5 26.5L12.5 5.5Z"/>
+<path d="M17.5 12L24 12"/>
+<path d="M17.5 18L24 18"/>
+</g>
+<g data-part="blade" data-origin="24 40.5">
+<path d="M42 36.5C41.5 39 39.5 40.5 37 40.5L7.5 40.5"/>
+<path d="M16 29L16 40.5"/>
+<path d="M34 29L34 40.5"/>
+</g>
+</svg>

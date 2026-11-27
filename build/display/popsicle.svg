@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="bar" data-origin="24 18.75">
+<path d="M22.5 5.5L25.5 5.5C33.5 5.5 35.5 7.5 35.5 15.5L35.5 28C35.5 31.2 34.7 32 31.5 32L16.5 32C13.3 32 12.5 31.2 12.5 28L12.5 15.5C12.5 7.5 14.5 5.5 22.5 5.5Z"/>
+<path d="M19 13.5L19 21"/>
+</g>
+<g data-part="stick" data-origin="24 37.25">
+<path d="M24 32L24 42.5"/>
+</g>
+</svg>

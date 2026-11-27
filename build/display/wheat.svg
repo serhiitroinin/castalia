@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="ear" data-origin="24 42.5">
+<path d="M24 16.5L24 42.5"/>
+<path d="M24 33C17.008 31.892 15.658 30.542 15 24C21.542 24.658 22.892 26.008 24 33Z"/>
+<path d="M24 33C25.108 26.008 26.458 24.658 33 24C32.342 30.542 30.992 31.892 24 33Z"/>
+<path d="M24 23C17.008 21.892 15.658 20.542 15 14C21.542 14.658 22.892 16.008 24 23Z"/>
+<path d="M24 23C25.108 16.008 26.458 14.658 33 14C32.342 20.542 30.992 21.892 24 23Z"/>
+<path d="M24 16.5C19.84 11.55 19.84 9.9 24 5.5C28.16 9.9 28.16 11.55 24 16.5Z"/>
+</g>
+</svg>

@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "icon": "fish-off",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "fish": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 55.241
+    },
+    "off": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 12.439
+    }
+  },
+  "recipes": [
+    {
+      "name": "off",
+      "trigger": "state",
+      "stagger": 90,
+      "tracks": [
+        {
+          "part": "off",
+          "property": "draw",
+          "duration": "lg",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

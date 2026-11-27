@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "icon": "soup",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "bowl": {
+      "origin": [
+        12,
+        21.25
+      ],
+      "pathLength": 45.823
+    },
+    "steam": {
+      "origin": [
+        12,
+        5.75
+      ],
+      "pathLength": 20.093
+    }
+  },
+  "recipes": [
+    {
+      "name": "steam",
+      "trigger": "hover",
+      "stagger": 90,
+      "tracks": [
+        {
+          "part": "steam",
+          "property": "draw",
+          "duration": "lg",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

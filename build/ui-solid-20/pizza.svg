@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-pizza-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M5.1 11.1C6.601 8.87 9.34 7.5 12.3 7.5C15.013 7.5 17.524 8.87 18.9 11.1" stroke="#000"/><circle cx="12.3" cy="12.3" r="0.9" fill="#000" stroke="none"/></mask></defs>
+<g data-part="slice" data-origin="12 11.697">
+<path d="M2.7 7.234C4.82 4.356 8.437 2.7 12.3 2.7C15.841 2.7 19.18 4.356 21.3 7.234L13.249 19.794C12.49 20.994 12.093 20.994 11.265 19.794L2.7 7.234Z" fill="currentColor" mask="url(#castalia-pizza-20-solid-knock)"/>
+</g>
+</svg>

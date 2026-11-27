@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="scoop" data-origin="24 14.25">
+<path d="M11.106 23A13.5 13.5 0 0 1 24 5.5A13.5 13.5 0 0 1 36.894 23L11.106 23Z"/>
+<path d="M22.059 11.756A7.5 7.5 0 0 0 17.203 15.83"/>
+</g>
+<g data-part="cone" data-origin="24 32.031">
+<path d="M14.5 23L22.248 38.904C23.65 41.781 24.35 41.781 25.752 38.904L33.5 23"/>
+</g>
+</svg>
