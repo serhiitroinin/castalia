@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "icon": "globe-x",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "ring": {
+      "origin": [
+        22,
+        22
+      ],
+      "pathLength": 95.538
+    },
+    "grid": {
+      "origin": [
+        22,
+        22
+      ],
+      "pathLength": 112.987
+    },
+    "badge": {
+      "origin": [
+        38.5,
+        38.5
+      ],
+      "pathLength": 23.335
+    }
+  },
+  "recipes": [
+    {
+      "name": "error",
+      "trigger": "state",
+      "stagger": 90,
+      "tracks": [
+        {
+          "part": "badge",
+          "property": "draw",
+          "duration": "lg",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

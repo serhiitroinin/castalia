@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="tower" data-origin="12 21.25">
+<path d="M10.45 10.25L13.55 10.25C14.493 10.25 14.762 10.485 14.938 11.427L16.685 20.124C16.88 21.025 16.68 21.25 15.703 21.25L8.297 21.25C7.32 21.25 7.12 21.025 7.315 20.124L9.062 11.427C9.238 10.485 9.507 10.25 10.45 10.25Z"/>
+<path d="M8.25 15.75L15.75 15.75"/>
+</g>
+<g data-part="lantern" data-origin="12 7.5">
+<path d="M9.75 10.25L9.75 5.75L14.25 5.75L14.25 10.25"/>
+<path d="M9.252 5.009L10.79 3.805C11.758 3.072 12.242 3.072 13.21 3.805L14.748 5.009C15.474 5.602 15.43 5.75 14.531 5.75L9.469 5.75C8.57 5.75 8.526 5.602 9.252 5.009Z"/>
+</g>
+<g data-part="beams" data-origin="12 7.5">
+<path d="M2.75 6.25L5.25 7.25"/>
+<path d="M21.25 6.25L18.75 7.25"/>
+</g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-globe-x-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M11 2.75C13.071 2.75 14.75 6.556 14.75 11.25C14.75 15.668 13.071 19.25 11 19.25C8.929 19.25 7.25 15.668 7.25 11.25C7.25 6.556 8.929 2.75 11 2.75Z" stroke="#000"/><path d="M2.75 11.25L19.25 11.25" stroke="#000"/></mask></defs>
+<g data-part="ring" data-origin="11 11">
+<path d="M14.439 18.503C12.198 19.527 9.605 19.497 7.39 18.423C5.128 17.348 3.493 15.346 2.947 12.978C2.405 10.57 3.004 7.937 4.586 5.928C6.167 3.919 8.529 2.75 11 2.75C13.784 2.75 16.469 4.232 17.995 6.68C19.464 9.128 19.656 12.147 18.503 14.624L18.229 14.511L17.944 14.425L17.652 14.368L17.355 14.342L17.041 14.347L16.722 14.382L16.409 14.448L16.103 14.542L15.81 14.665L15.532 14.816L15.272 14.993L15.033 15.192L14.818 15.415L14.634 15.656L14.48 15.914L14.355 16.185L14.259 16.469L14.192 16.76L14.156 17.056L14.151 17.355L14.178 17.652L14.235 17.945L14.323 18.229L14.439 18.503Z" fill="currentColor" mask="url(#castalia-globe-x-solid-knock)"/>
+</g>
+<g data-part="badge" data-origin="19.25 19.25">
+<path d="M17.249 17.25L21.25 21.25"/>
+<path d="M21.25 17.25L17.249 21.25"/>
+</g>
+</svg>

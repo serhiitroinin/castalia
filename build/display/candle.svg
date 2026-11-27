@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="flame" data-origin="24 18">
+<path d="M20.416 12.222L22.666 7.688C23.555 5.896 24.445 5.896 25.334 7.688L27.584 12.222A4 4 0 0 1 24 17.998A4 4 0 0 1 20.416 12.222Z"/>
+</g>
+<g data-part="wick" data-origin="24 21.25">
+<path d="M24 18L24 24.5"/>
+</g>
+<g data-part="body" data-origin="24 33.5">
+<path d="M20 24.5L28 24.5C31.2 24.5 32 25.3 32 28.5L32 38.5C32 41.7 31.2 42.5 28 42.5L20 42.5C16.8 42.5 16 41.7 16 38.5L16 28.5C16 25.3 16.8 24.5 20 24.5Z"/>
+</g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="person" data-origin="10.75 11.5">
+<path d="M11 3.75C13.071 3.75 14.75 5.429 14.75 7.5C14.75 9.571 13.071 11.25 11 11.25C8.929 11.25 7.25 9.571 7.25 7.5C7.25 5.429 8.929 3.75 11 3.75Z" fill="currentColor"/>
+<path d="M13.753 19.75L4.25 19.75C4.25 16.143 7.49 13.75 11 13.75C13.191 13.75 14.988 14.682 15.75 16.17L15.564 16.235L15.382 16.326L15.205 16.445L15.036 16.59L14.876 16.759L14.716 16.951L14.514 17.165L14.332 17.398L14.173 17.648L14.037 17.914L13.926 18.194L13.842 18.482L13.784 18.778L13.755 19.078L13.753 19.75Z" fill="currentColor"/>
+</g>
+<g data-part="badge" data-origin="19.25 19.25">
+<path d="M16.75 19.25L22.25 19.25"/>
+</g>
+</svg>

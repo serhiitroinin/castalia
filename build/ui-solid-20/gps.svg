@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-gps-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M12.487 7.533L16.285 15.748C16.681 16.604 16.566 16.712 15.729 16.225L13.304 14.883C12.261 14.306 11.739 14.306 10.696 14.883L8.271 16.225C7.434 16.712 7.319 16.604 7.715 15.748L11.513 7.533C11.903 6.657 12.097 6.657 12.487 7.533Z" stroke="#000"/></mask></defs>
+<g data-part="ring" data-origin="12 12">
+<path d="M12 2.7C17.068 2.7 21.3 7.174 21.3 12.001C21.3 16.871 17.068 21.3 12 21.3C6.932 21.3 2.7 16.871 2.7 12.001C2.7 7.174 6.932 2.7 12 2.7Z" fill="currentColor" mask="url(#castalia-gps-20-solid-knock)"/>
+</g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="ring" data-origin="24 24">
+<circle cx="24" cy="24" r="18.75"/>
+</g>
+<g data-part="grid" data-origin="24 24">
+<path d="M24 5.25C28.763 5.25 32.625 13.645 32.625 24C32.625 34.355 28.763 42.75 24 42.75C19.237 42.75 15.375 34.355 15.375 24C15.375 13.645 19.237 5.25 24 5.25Z"/>
+<path d="M5.25 24L42.75 24"/>
+</g>
+</svg>

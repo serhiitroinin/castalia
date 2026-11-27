@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "icon": "flame",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "flame": {
+      "origin": [
+        12,
+        21.25
+      ],
+      "pathLength": 54.884
+    },
+    "tongue": {
+      "origin": [
+        12,
+        18.25
+      ],
+      "pathLength": 18.576
+    }
+  },
+  "recipes": [
+    {
+      "name": "flicker",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "tongue",
+          "property": "rotate",
+          "duration": "md",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 0.3,
+              "value": -8
+            },
+            {
+              "at": 0.65,
+              "value": 4
+            },
+            {
+              "at": 1,
+              "value": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

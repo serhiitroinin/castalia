@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-graduation-cap-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M6.75 10.75L10.944 12.922C11.789 13.389 12.211 13.389 13.056 12.922L17.25 10.75" stroke="#000"/></mask></defs>
+<g data-part="cap" data-origin="12 12">
+<path d="M6.75 10.75L2.75 8.75L12 3.75L21.25 8.75L17.25 10.75L17.25 16.15C13.75 19 10.25 19 6.75 16.15L6.75 10.75Z" fill="currentColor" mask="url(#castalia-graduation-cap-solid-knock)"/>
+</g>
+<g data-part="tassel" data-origin="21.25 8.5">
+<path d="M21.25 8.75L21.25 14.75"/>
+</g>
+</svg>

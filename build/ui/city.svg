@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="skyline" data-origin="12 21.25">
+<path d="M2.75 21.25L2.75 11.41C2.75 10.49 2.979 10.25 3.893 10.25L8.25 10.25L8.25 4.021C8.25 3.004 8.472 2.75 9.358 2.75L13.458 2.75C14.492 2.75 14.75 3.004 14.75 4.021L14.75 7.75L20.006 7.75C21.001 7.75 21.25 7.968 21.25 8.841L21.25 21.25L2.75 21.25Z"/>
+<path d="M8.25 10.25L8.25 21.25"/>
+<path d="M14.75 7.75L14.75 21.25"/>
+</g>
+<g data-part="windows" data-origin="12 12">
+<circle cx="5.25" cy="15.25" r="0.75" fill="currentColor" stroke="none"/>
+<circle cx="11.25" cy="7.25" r="0.75" fill="currentColor" stroke="none"/>
+<circle cx="11.25" cy="11.25" r="0.75" fill="currentColor" stroke="none"/>
+<circle cx="17.75" cy="12.25" r="0.75" fill="currentColor" stroke="none"/>
+</g>
+</svg>

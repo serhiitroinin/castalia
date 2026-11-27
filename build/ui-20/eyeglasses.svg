@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="lenses" data-origin="12.3 14.7">
+<path d="M4.329 11.7L7.843 11.7C9.489 11.7 9.9 12.02 9.9 13.433L9.9 15.567C9.9 17.273 9.489 17.7 7.843 17.7L4.329 17.7C3.18 17.7 2.7 17.273 2.7 15.567L2.7 13.433C2.7 12.02 3.18 11.7 4.329 11.7Z"/>
+<path d="M16.157 11.7L19.757 11.7C21.42 11.7 21.9 12.02 21.9 13.433L21.9 15.567C21.9 17.273 21.42 17.7 19.757 17.7L16.157 17.7C14.511 17.7 14.1 17.273 14.1 15.567L14.1 13.433C14.1 12.02 14.511 11.7 16.157 11.7Z"/>
+</g>
+<g data-part="bridge" data-origin="12 12.02">
+<path d="M9.9 12.9C10.688 10.555 13.313 10.555 14.1 12.9"/>
+</g>
+<g data-part="temples" data-origin="12.3 8.1">
+<path d="M4.5 4.5L3.3 11.7"/>
+<path d="M19.5 4.5L21.3 11.7"/>
+</g>
+</svg>

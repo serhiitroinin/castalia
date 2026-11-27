@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="parasol" data-origin="31.457 41.931">
+<path d="M8.629 26.806A15.5 15.5 0 0 1 37.371 15.194A5.167 5.167 0 0 0 27.79 19.065A5.167 5.167 0 0 0 18.21 22.935A5.167 5.167 0 0 0 8.629 26.806Z"/>
+<path d="M21.065 16.21L31.457 41.931"/>
+</g>
+<g data-part="sand" data-origin="24 40.5">
+<path d="M5.5 40.5C8.516 39.732 11.402 39 14.75 39C18.098 39 20.984 39.732 24 40.5C27.016 41.268 29.902 42 33.25 42C36.598 42 39.484 41.268 42.5 40.5"/>
+</g>
+</svg>

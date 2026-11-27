@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "icon": "smile",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "ring": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 58.154
+    },
+    "mark": {
+      "origin": [
+        12.25,
+        12.75
+      ],
+      "pathLength": 23.568
+    }
+  },
+  "recipes": [
+    {
+      "name": "smile",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "mark",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="cap" data-origin="12 12">
+<path d="M6.9 10.769L2.7 8.7L12 3.3L21.3 8.7L17.1 10.769L17.1 16.14C13.674 19.05 10.326 19.05 6.9 16.14L6.9 10.769Z"/>
+<path d="M8.7 11.7L10.99 13.123C11.798 13.611 12.202 13.611 13.01 13.123L15.3 11.7"/>
+</g>
+<g data-part="tassel" data-origin="21.25 8.5">
+<path d="M21.3 8.7L21.3 14.7"/>
+</g>
+</svg>

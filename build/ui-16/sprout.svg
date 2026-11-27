@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="soil" data-origin="12 21.375">
+<path d="M6.375 21.375L17.625 21.375"/>
+</g>
+<g data-part="stem" data-origin="12.375 16.875">
+<path d="M12.375 12.375L12.375 21.375"/>
+</g>
+<g data-part="left" data-origin="12 12.25">
+<path d="M12.375 12.375C7.659 15.167 4.82 14.295 3.375 8.07C7.995 6.218 11.096 7.033 12.375 12.375Z"/>
+</g>
+<g data-part="right" data-origin="12 12.25">
+<path d="M12.375 12.375C10.637 5.933 14.281 3.614 20.564 3.375C21.158 11.138 18.176 13.714 12.375 12.375Z"/>
+</g>
+</svg>

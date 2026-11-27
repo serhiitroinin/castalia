@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "icon": "droplet-off",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "drop": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 34.077
+    },
+    "off": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 26.163
+    }
+  },
+  "recipes": [
+    {
+      "name": "off",
+      "trigger": "state",
+      "stagger": 90,
+      "tracks": [
+        {
+          "part": "off",
+          "property": "draw",
+          "duration": "lg",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -66,6 +66,24 @@
     ],
     "eyeglasses": [
       "glasses"
+    ],
+    "map-pin-check": [
+      "location-check"
+    ],
+    "map-pin-off": [
+      "location-off"
+    ],
+    "map-pin-plus": [
+      "location-plus"
+    ],
+    "currency-euro": [
+      "euro"
+    ],
+    "luggage": [
+      "suitcase"
+    ],
+    "milestone": [
+      "signpost"
     ]
   },
   "accept": {
@@ -5866,6 +5884,514 @@
     ],
     "gender-male": [
       "male symbol"
+    ],
+    "airplane-landing": [
+      "arrival",
+      "landing",
+      "touchdown",
+      "arrivals",
+      "land",
+      "flight arrival"
+    ],
+    "alien": [
+      "extraterrestrial",
+      "martian",
+      "ufo"
+    ],
+    "backpack": [
+      "rucksack",
+      "knapsack"
+    ],
+    "beach": [
+      "parasol",
+      "beach umbrella",
+      "seaside"
+    ],
+    "binoculars": [
+      "field glasses"
+    ],
+    "bird": [
+      "avian",
+      "songbird"
+    ],
+    "bridge": [
+      "suspension bridge",
+      "crossing",
+      "overpass",
+      "viaduct"
+    ],
+    "cactus": [
+      "cacti",
+      "succulent",
+      "saguaro"
+    ],
+    "campfire": [
+      "bonfire",
+      "camp fire"
+    ],
+    "cannabis": [
+      "marijuana",
+      "weed",
+      "hemp"
+    ],
+    "castle": [
+      "fortress",
+      "fort",
+      "palace"
+    ],
+    "cat": [
+      "kitten",
+      "kitty",
+      "feline"
+    ],
+    "city": [
+      "skyline"
+    ],
+    "clover": [
+      "shamrock",
+      "four-leaf"
+    ],
+    "dog": [
+      "puppy",
+      "canine",
+      "hound",
+      "doggy"
+    ],
+    "droplet-off": [
+      "no water",
+      "water off"
+    ],
+    "elevator": [
+      "lift",
+      "up down"
+    ],
+    "feather": [
+      "quill",
+      "plume"
+    ],
+    "flame": [
+      "fire",
+      "burn",
+      "blaze"
+    ],
+    "flower": [
+      "blossom",
+      "bloom",
+      "floral"
+    ],
+    "footprints": [
+      "footsteps"
+    ],
+    "globe-off": [
+      "world off",
+      "no internet"
+    ],
+    "globe-x": [
+      "world error"
+    ],
+    "globe": [
+      "world",
+      "earth",
+      "planet",
+      "international"
+    ],
+    "graduation-cap": [
+      "mortarboard",
+      "graduate",
+      "academic cap",
+      "graduation"
+    ],
+    "horse": [
+      "pony",
+      "equine",
+      "stallion"
+    ],
+    "hotel": [
+      "motel",
+      "inn",
+      "accommodation"
+    ],
+    "leaf": [
+      "foliage",
+      "eco"
+    ],
+    "lighthouse": [
+      "beacon",
+      "lighthouse beacon"
+    ],
+    "locate-fixed": [
+      "current location",
+      "gps fixed"
+    ],
+    "locate": [
+      "find location"
+    ],
+    "meteor": [
+      "meteorite",
+      "asteroid",
+      "comet",
+      "shooting star"
+    ],
+    "paw-print": [
+      "paw",
+      "pawprint"
+    ],
+    "rabbit": [
+      "bunny",
+      "hare"
+    ],
+    "recycle": [
+      "recycling",
+      "reuse"
+    ],
+    "shovel": [
+      "dig"
+    ],
+    "shrimp": [
+      "prawn",
+      "crustacean",
+      "seafood",
+      "shellfish"
+    ],
+    "snail": [
+      "escargot",
+      "mollusc"
+    ],
+    "sprout": [
+      "seedling"
+    ],
+    "trees": [
+      "forest",
+      "woods",
+      "woodland"
+    ],
+    "map-pin-check": [
+      "location confirmed",
+      "pin check",
+      "confirm location",
+      "verified location"
+    ],
+    "map-pin-off": [
+      "location disabled",
+      "gps off",
+      "no location"
+    ],
+    "ambulance": [
+      "paramedic",
+      "emergency vehicle"
+    ],
+    "apple": [
+      "fruit",
+      "nutrition"
+    ],
+    "bandage": [
+      "plaster",
+      "band aid",
+      "adhesive bandage"
+    ],
+    "bone": [
+      "skeleton",
+      "orthopedic",
+      "fracture"
+    ],
+    "briefcase-medical": [
+      "medical bag",
+      "doctor bag",
+      "doctors bag"
+    ],
+    "cigarette-off": [
+      "no smoking",
+      "non smoking",
+      "smoke free"
+    ],
+    "cigarette": [
+      "smoking",
+      "tobacco"
+    ],
+    "cross-medical": [
+      "medical",
+      "health"
+    ],
+    "dna-off": [
+      "genetics off",
+      "no dna"
+    ],
+    "dna": [
+      "genetics",
+      "gene",
+      "helix",
+      "double helix"
+    ],
+    "dumbbell": [
+      "weights",
+      "weightlifting",
+      "workout"
+    ],
+    "ear-off": [
+      "deaf",
+      "hearing impaired",
+      "hearing off"
+    ],
+    "ear": [
+      "hearing",
+      "listen"
+    ],
+    "first-aid-kit": [
+      "medkit",
+      "medical kit",
+      "first aid"
+    ],
+    "heart-pulse": [
+      "heart rate",
+      "pulse",
+      "vitals",
+      "cardio"
+    ],
+    "hospital": [
+      "medical center",
+      "healthcare"
+    ],
+    "location-share": [
+      "share location",
+      "send location"
+    ],
+    "luggage": [
+      "baggage",
+      "travel bag",
+      "rolling suitcase"
+    ],
+    "lungs": [
+      "breathing",
+      "respiratory"
+    ],
+    "map-minus": [
+      "remove map",
+      "map remove"
+    ],
+    "map-pin-minus": [
+      "remove pin",
+      "pin minus",
+      "remove location"
+    ],
+    "map-pin-plus": [
+      "add pin",
+      "add location",
+      "pin plus"
+    ],
+    "map-pin-search": [
+      "find location",
+      "search location"
+    ],
+    "map-pin-x": [
+      "delete pin",
+      "pin x"
+    ],
+    "map-pin": [
+      "location pin",
+      "marker",
+      "drop pin",
+      "place marker"
+    ],
+    "map-pinned": [
+      "pinned location",
+      "pin on map",
+      "map marker",
+      "map location",
+      "location on map"
+    ],
+    "map-plus": [
+      "add map",
+      "map add"
+    ],
+    "map": [
+      "folded map",
+      "atlas",
+      "road map"
+    ],
+    "microscope": [
+      "laboratory",
+      "lab",
+      "science"
+    ],
+    "milestone": [
+      "waypoint"
+    ],
+    "mountain": [
+      "peak",
+      "mountains",
+      "hill",
+      "summit"
+    ],
+    "navigation-off": [
+      "navigation disabled",
+      "no navigation",
+      "location arrow off"
+    ],
+    "navigation": [
+      "navigate",
+      "location arrow",
+      "gps arrow"
+    ],
+    "non-binary": [
+      "enby",
+      "genderqueer"
+    ],
+    "park": [
+      "public park",
+      "green space",
+      "bench"
+    ],
+    "passport": [
+      "travel document",
+      "visa"
+    ],
+    "picnic-table": [
+      "picnic",
+      "picnic bench"
+    ],
+    "pill-off": [
+      "no medication",
+      "stop medication",
+      "no pills"
+    ],
+    "pill": [
+      "medication",
+      "drug"
+    ],
+    "prescription": [
+      "rx",
+      "pharmacy"
+    ],
+    "salad": [
+      "vegetables",
+      "greens"
+    ],
+    "scale": [
+      "bathroom scale",
+      "weigh",
+      "weighing scale"
+    ],
+    "stethoscope": [
+      "doctor",
+      "checkup",
+      "physician"
+    ],
+    "syringe": [
+      "injection",
+      "vaccine",
+      "needle",
+      "shot"
+    ],
+    "virus": [
+      "germ",
+      "bacteria",
+      "infection",
+      "pathogen"
+    ],
+    "weight": [
+      "kettlebell"
+    ],
+    "wheelchair": [
+      "accessible",
+      "disabled",
+      "mobility"
+    ],
+    "zzz": [
+      "sleep",
+      "snooze",
+      "nap",
+      "sleeping"
+    ],
+    "banknote": [
+      "bill"
+    ],
+    "calculator": [
+      "calculate",
+      "math",
+      "accounting"
+    ],
+    "chart-candlestick": [
+      "candlestick",
+      "trading",
+      "ohlc"
+    ],
+    "circle-dollar": [
+      "dollar coin"
+    ],
+    "coin": [
+      "token",
+      "cent"
+    ],
+    "coins": [
+      "change"
+    ],
+    "credit-card-off": [
+      "card declined",
+      "no card",
+      "card disabled",
+      "no credit card"
+    ],
+    "credit-card": [
+      "card",
+      "debit card"
+    ],
+    "currency-bitcoin": [
+      "bitcoin",
+      "btc",
+      "crypto",
+      "cryptocurrency"
+    ],
+    "currency-euro": [
+      "eur"
+    ],
+    "currency-pound": [
+      "pound",
+      "gbp",
+      "sterling"
+    ],
+    "currency-rupee": [
+      "rupee",
+      "inr"
+    ],
+    "currency-yen": [
+      "yen",
+      "jpy"
+    ],
+    "currency": [
+      "currency sign"
+    ],
+    "dollar": [
+      "usd",
+      "dollar sign"
+    ],
+    "exchange": [
+      "currency exchange",
+      "convert",
+      "swap"
+    ],
+    "landmark": [
+      "bank",
+      "courthouse",
+      "museum",
+      "government",
+      "institution"
+    ],
+    "money-bag": [
+      "moneybag",
+      "sack",
+      "wealth"
+    ],
+    "piggy-bank": [
+      "piggy",
+      "deposit"
+    ],
+    "union": [
+      "set union",
+      "cup"
+    ],
+    "wallet": [
+      "purse",
+      "billfold"
     ]
   }
 }

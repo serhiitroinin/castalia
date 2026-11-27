@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="bottle" data-origin="18 28.5">
+<path d="M11 22L25 22C28.2 22 29 22.8 29 26L29 38.5C29 41.7 28.2 42.5 25 42.5L11 42.5C7.8 42.5 7 41.7 7 38.5L7 26C7 22.8 7.8 22 11 22Z"/>
+<path d="M13.5 22L13.5 14.5L22.5 14.5L22.5 22"/>
+<path d="M14.5 32.5L21.5 32.5"/>
+<path d="M18 29L18 36"/>
+</g>
+<g data-part="pump" data-origin="24.5 10.5">
+<path d="M31 6.5L18 6.5L18 14.5"/>
+</g>
+<g data-part="drop" data-origin="32.5 19.923">
+<path d="M29.352 19.968L31.188 16.198C32.063 14.399 32.937 14.399 33.812 16.198L35.648 19.968A3.5 3.5 0 0 1 32.5 24.998A3.5 3.5 0 0 1 29.352 19.968Z"/>
+</g>
+</svg>

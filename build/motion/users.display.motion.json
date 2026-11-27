@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "icon": "users",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "back": {
+      "origin": [
+        31.5,
+        21.5
+      ],
+      "pathLength": 45.199
+    },
+    "front": {
+      "origin": [
+        18.5,
+        25.5
+      ],
+      "pathLength": 79.409
+    }
+  },
+  "recipes": [
+    {
+      "name": "group",
+      "trigger": "hover",
+      "stagger": 60,
+      "tracks": [
+        {
+          "part": "front",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        },
+        {
+          "part": "back",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

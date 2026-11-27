@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="head" data-origin="12 13.5">
+<path d="M12.3 5.7C16.339 5.7 20.1 9.192 20.1 13.5C20.1 17.76 16.339 21.3 12.3 21.3C7.519 21.3 3.9 17.76 3.9 13.5C3.9 9.192 7.519 5.7 12.3 5.7Z"/>
+</g>
+<g data-part="hair" data-origin="14.1 4.2">
+<path d="M14.775 5.1C15.452 5.1 15.9 4.563 15.9 3.9C15.9 3.237 15.452 2.7 14.775 2.7C13.368 2.7 12.3 3.66 12.3 5.7"/>
+</g>
+<g data-part="face" data-origin="12 14.85">
+<circle cx="8.7" cy="13.5" r="0.9" fill="currentColor" stroke="none"/>
+<circle cx="15.3" cy="13.5" r="0.9" fill="currentColor" stroke="none"/>
+<path d="M9.9 15.9C10.496 16.661 11.374 17.1 12.3 17.1C12.994 17.1 13.653 16.661 14.1 15.9"/>
+</g>
+</svg>

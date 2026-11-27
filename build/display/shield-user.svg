@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="shield" data-origin="24 23.5">
+<path d="M24 5.5C27.2 5.5 30 10 34.5 10C37.7 10 38.5 10.8 38.5 14L38.5 23C38.5 32.8 32 39.2 24 42.5C16 39.2 9.5 32.8 9.5 23L9.5 14C9.5 10.8 10.3 10 13.5 10C18 10 20.8 5.5 24 5.5Z"/>
+</g>
+<g data-part="person" data-origin="24 23.5">
+<circle cx="24" cy="17.5" r="5"/>
+<path d="M14.91 36.5C14.91 31.325 18.937 27.5 24 27.5C29.063 27.5 33.09 31.325 33.09 36.5"/>
+</g>
+</svg>

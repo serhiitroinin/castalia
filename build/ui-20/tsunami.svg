@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="wave" data-origin="12.3 10.5">
+<path d="M16.832 7.5C15.614 7.5 14.7 8.409 14.7 9.622C14.7 11.138 15.817 12.3 17.492 12.3C19.574 12.3 21.3 10.633 21.3 8.258C21.3 5.505 19.269 3.3 16.223 3.3C12.618 3.3 9.942 6.975 9.248 11.542C8.653 15.129 6.869 17.7 3.3 17.7"/>
+</g>
+<g data-part="sea" data-origin="12.3 20.4">
+<path d="M3.3 21.3C5.53 21.3 6.522 19.5 8.504 19.5C10.487 19.5 11.23 21.3 12.965 21.3C14.7 21.3 15.715 19.5 17.746 19.5C19.777 19.5 20.031 21.3 21.3 21.3"/>
+</g>
+</svg>

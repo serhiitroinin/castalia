@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="skyline" data-origin="12 21.25">
+<path d="M2.625 21.375L2.625 11.325C2.625 10.365 2.865 10.125 3.825 10.125L7.875 10.125L7.875 3.825C7.875 2.865 8.124 2.625 9.121 2.625L13.379 2.625C14.376 2.625 14.625 2.865 14.625 3.825L14.625 7.125L20.175 7.125C21.135 7.125 21.375 7.387 21.375 8.434L21.375 21.375L2.625 21.375Z"/>
+<path d="M7.875 10.125L7.875 21.375"/>
+<path d="M14.625 7.125L14.625 21.375"/>
+</g>
+</svg>

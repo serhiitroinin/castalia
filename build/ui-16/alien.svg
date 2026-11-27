@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="head" data-origin="12.375 14.25">
+<path d="M12 7.125C16.875 7.125 20.625 10.203 20.625 13.694C20.625 17.375 15.375 21.375 12 21.375C8.625 21.375 4.125 17.375 4.125 13.694C4.125 10.203 7.875 7.125 12 7.125Z"/>
+</g>
+<g data-part="antennae" data-origin="12 7">
+<path d="M7.875 4.125L9.375 7.875"/>
+<path d="M16.875 4.125L14.625 7.875"/>
+<circle cx="7.125" cy="3.375" r="1.125" fill="currentColor" stroke="none"/>
+<circle cx="17.625" cy="3.375" r="1.125" fill="currentColor" stroke="none"/>
+</g>
+<g data-part="eyes" data-origin="12 14.625">
+<circle cx="8.625" cy="14.625" r="1.125" fill="currentColor" stroke="none"/>
+<circle cx="15.375" cy="14.625" r="1.125" fill="currentColor" stroke="none"/>
+</g>
+</svg>

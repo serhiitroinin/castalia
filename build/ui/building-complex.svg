@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="buildings" data-origin="12.25 12">
+<path d="M4.75 21.25L4.75 4.75C4.75 3.15 5.15 2.75 6.75 2.75L11.25 2.75C12.85 2.75 13.25 3.15 13.25 4.75L13.25 21.25"/>
+<path d="M13.25 9.75L17.596 9.75C19.319 9.75 19.75 10.15 19.75 11.75L19.75 21.25"/>
+<path d="M2.75 21.25L21.75 21.25"/>
+</g>
+<g data-part="windows" data-origin="12 13.875">
+<circle cx="7.75" cy="7.25" r="0.75" fill="currentColor" stroke="none"/>
+<circle cx="10.25" cy="7.25" r="0.75" fill="currentColor" stroke="none"/>
+<circle cx="7.75" cy="11.25" r="0.75" fill="currentColor" stroke="none"/>
+<circle cx="10.25" cy="11.25" r="0.75" fill="currentColor" stroke="none"/>
+<circle cx="16.25" cy="14.25" r="0.75" fill="currentColor" stroke="none"/>
+<path d="M8.75 18.25L8.75 21.25"/>
+</g>
+</svg>

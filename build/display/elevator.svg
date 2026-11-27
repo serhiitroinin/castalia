@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="doors" data-origin="17.25 24">
+<path d="M9.5 6L25 6C28.2 6 29 6.8 29 10L29 39.6C29 41.52 28.52 42 26.6 42L7.9 42C5.98 42 5.5 41.52 5.5 39.6L5.5 10C5.5 6.8 6.3 6 9.5 6Z"/>
+<path d="M17.25 6L17.25 42"/>
+</g>
+<g data-part="buttons" data-origin="38.5 24">
+<path d="M39.912 16.441L42.5 20L34.5 20L37.088 16.441C38.218 14.888 38.782 14.888 39.912 16.441Z"/>
+<path d="M39.912 31.559C38.782 33.112 38.218 33.112 37.088 31.559L34.5 28L42.5 28L39.912 31.559Z"/>
+</g>
+</svg>

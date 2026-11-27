@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="ring" data-origin="12 12">
+<path d="M8.7 3.465C9.344 2.96 10.665 2.7 12 2.7C15.265 2.7 18.307 4.242 19.899 6.798C21.501 9.532 21.768 13.242 20.571 15.9M3.531 8.1C1.957 12.019 2.71 16.017 5.585 18.654C8.563 21.29 12.242 22.043 15.9 20.538"/>
+</g>
+<g data-part="grid" data-origin="12 12">
+<path d="M9.3 4.57C10.048 3.397 10.984 2.7 12 2.7C14.369 2.7 16.365 6.488 16.5 11.7M8.1 12.9C8.235 17.513 9.631 21.303 12 21.303C13.016 21.303 13.952 20.605 14.7 19.432"/>
+<path d="M2.697 12.3L7.5 12.3M17.1 12.3L21.301 12.3"/>
+</g>
+<g data-part="off" data-origin="11.999 12.002">
+<path d="M2.697 2.7L21.301 21.303"/>
+</g>
+</svg>

@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "icon": "user-plus",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "person": {
+      "origin": [
+        10.75,
+        11.5
+      ],
+      "pathLength": 39.347
+    },
+    "badge": {
+      "origin": [
+        19.25,
+        19.25
+      ],
+      "pathLength": 11
+    }
+  },
+  "recipes": [
+    {
+      "name": "add",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "badge",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

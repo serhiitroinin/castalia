@@ -131,3 +131,13 @@ Icons that shipped without passing the naming test (at least 2 of 3 judges right
 | user-scan | 1 | face scan, face scan, face scan | sibling collision with scan-face/face-id |
 | user-standing | 1 | accessibility, person, accessibility | sibling collision with accessibility: a full-body figure reads as the a11y figure |
 | user-x | 1 | remove user, remove user, remove user | sibling collision with user-minus: x and minus both read as remove |
+| globe-x | 1 | no internet, no internet, no internet | sibling collision with globe-off: an x on the globe reads as offline |
+| gps | 1 | navigation arrow, navigation, navigation | concept collision with navigation: the heading arrow is the navigation glyph |
+| locate | 1 | crosshair, target, location off | concept collision with crosshair/target |
+| locate-fixed | 1 | target, target, my location | concept collision with target: the filled centre reads as a target |
+| droplet-half | 1 | water drop, water drop, contrast | sibling collision with droplet and contrast: the half fill is lost at small size |
+| elevator | 2 | sort columns, sort column, elevator | the door split plus up/down triangles still reads as a sort control |
+| briefcase-medical | 1 | first aid kit, first aid kit, first aid kit | sibling collision with first-aid-kit: a handled case with a cross is the first-aid-kit glyph |
+| map-pin-x | 1 | remove location, remove location, remove location | sibling collision with map-pin-minus: x and minus both read as remove (as user-x) |
+| union | 2 | goggles, link, merge | merged two-ring shape reads as goggles or chain link at small size; set-union is abstract without the ∪ glyph, which also failed in round 1 |
+| non-binary | 2 | diamond ring, non-binary symbol, engagement ring | ring with a stem up to an asterisk reads as a solitaire ring; the symbol itself is low-familiarity |

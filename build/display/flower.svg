@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="bloom" data-origin="24 27.53">
+<path d="M18.104 9.386A6 6 0 0 1 29.896 9.386A6 6 0 0 1 33.54 20.6A6 6 0 0 1 24 27.53A6 6 0 0 1 14.46 20.6A6 6 0 0 1 18.104 9.386Z"/>
+<circle cx="24" cy="17.5" r="3.5"/>
+</g>
+<g data-part="stem" data-origin="31 35.015">
+<path d="M24 27.53L24 42.5"/>
+<path d="M24 41C24.668 33.132 29.176 30.556 38 33C35.624 41.844 31.116 44.42 24 41Z"/>
+</g>
+</svg>

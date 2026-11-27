@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="bag" data-origin="12 21.25">
+<path d="M9.3 7.5L14.7 7.5C18.06 7.5 18.9 8.349 18.9 11.743L18.9 19.243C18.9 20.889 18.527 21.3 17.033 21.3L6.967 21.3C5.473 21.3 5.1 20.889 5.1 19.243L5.1 11.743C5.1 8.349 5.94 7.5 9.3 7.5Z"/>
+<path d="M9.3 7.5L9.3 4.833C9.3 3.127 9.732 2.7 11.46 2.7L12.54 2.7C14.268 2.7 14.7 3.127 14.7 4.833L14.7 7.5"/>
+</g>
+<g data-part="pocket" data-origin="12 21.25">
+<path d="M9.3 21.3L9.3 16.157C9.3 14.511 9.732 14.1 11.46 14.1L12.54 14.1C14.268 14.1 14.7 14.511 14.7 16.157L14.7 21.3"/>
+</g>
+</svg>

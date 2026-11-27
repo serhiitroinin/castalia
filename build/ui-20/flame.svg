@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="flame" data-origin="12 21.25">
+<path d="M12.736 2.7C12.982 6.3 18.9 8.871 18.9 14.633C18.9 18.3 15.75 21.3 12 21.3C8.25 21.3 5.1 18.3 5.1 14.633C5.1 11.944 6.15 9.9 7.987 8.357C8.25 9.9 9.037 10.929 10.036 11.443C9.791 7.843 10.773 4.757 12.736 2.7Z"/>
+</g>
+<g data-part="tongue" data-origin="12 18.25">
+<path d="M12.982 11.7C14.209 13.167 14.7 14.633 14.7 15.856C14.7 17.322 13.473 18.3 12 18.3C10.527 18.3 9.3 17.322 9.3 15.856C9.3 14.144 10.527 12.922 12.982 11.7Z"/>
+</g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-feather-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M16.875 7.125L7.875 16.876" stroke="#000"/></mask></defs>
+<g data-part="feather" data-origin="4.222 19.778">
+<path d="M7.875 16.875C6.435 13.875 7.565 9.937 10.644 6.811C13.586 4.15 17.037 3.799 19.783 4.307C20.128 6.811 19.621 9.937 17.683 12.188L14.452 12L14.798 15C12.722 16.875 10.125 17.877 7.875 16.875Z" fill="currentColor" mask="url(#castalia-feather-16-solid-knock)"/>
+<path d="M7.875 16.876L4.125 19.875"/>
+</g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="person" data-origin="17 29">
+<circle cx="17" cy="21.5" r="6"/>
+<path d="M5 42.5C5 36.75 10.316 32.5 17 32.5C23.684 32.5 29 36.75 29 42.5"/>
+</g>
+<g data-part="sign" data-origin="35.75 12.75">
+<circle cx="34.5" cy="14.5" r="5.5"/>
+<path d="M39 9L38.389 10.611"/>
+<path d="M42.5 5.5L42.5 12.5L35.5 5.5L42.5 5.5Z"/>
+</g>
+</svg>

@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "icon": "paw-print",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "pad": {
+      "origin": [
+        12,
+        16.75
+      ],
+      "pathLength": 34.019
+    },
+    "outer-left": {
+      "origin": [
+        4.25,
+        11.25
+      ],
+      "pathLength": 13.298
+    },
+    "inner-left": {
+      "origin": [
+        8.5,
+        5.75
+      ],
+      "pathLength": 11.795
+    },
+    "inner-right": {
+      "origin": [
+        15.5,
+        5.75
+      ],
+      "pathLength": 12.568
+    },
+    "outer-right": {
+      "origin": [
+        19.75,
+        11.25
+      ],
+      "pathLength": 11.714
+    }
+  },
+  "recipes": [
+    {
+      "name": "press",
+      "trigger": "hover",
+      "stagger": 60,
+      "tracks": [
+        {
+          "part": "outer-left",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        },
+        {
+          "part": "inner-left",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        },
+        {
+          "part": "inner-right",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        },
+        {
+          "part": "outer-right",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

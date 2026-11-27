@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-flame-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M13 11.75C14.25 13.194 14.75 14.639 14.75 15.843C14.75 17.287 13.5 18.25 12 18.25C10.5 18.25 9.25 17.287 9.25 15.843C9.25 14.157 10.5 12.954 13 11.75Z" stroke="#000"/></mask></defs>
+<g data-part="flame" data-origin="12 21.25">
+<path d="M12.75 2.75C13 6.35 18.75 8.921 18.75 14.639C18.75 18.25 15.75 21.25 12 21.25C8.25 21.25 5.25 18.25 5.25 14.639C5.25 11.991 6.25 9.95 8 8.407C8.25 9.95 9 10.979 10 11.493C9.75 7.893 10.75 4.807 12.75 2.75Z" fill="currentColor" mask="url(#castalia-flame-solid-knock)"/>
+</g>
+</svg>

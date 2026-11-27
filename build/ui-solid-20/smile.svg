@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-smile-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M8.7 8.1L8.7 9.9" stroke="#000"/><path d="M15.3 8.1L15.3 9.9" stroke="#000"/><path d="M8.1 12.9L15.9 12.9C15.9 15.22 14.083 17.1 12 17.1C9.917 17.1 8.1 15.22 8.1 12.9Z" stroke="#000"/></mask></defs>
+<g data-part="ring" data-origin="12 12">
+<path d="M12 2.7C16.986 2.7 21.3 7.014 21.3 11.977C21.3 17.126 16.986 21.3 12 21.3C7.014 21.3 2.7 17.126 2.7 11.977C2.7 7.014 7.014 2.7 12 2.7Z" fill="currentColor" mask="url(#castalia-smile-20-solid-knock)"/>
+</g>
+</svg>

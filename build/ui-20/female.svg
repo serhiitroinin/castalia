@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="person" data-origin="8.7 14.1">
+<path d="M8.7 6.9C10.357 6.9 11.7 7.907 11.7 9.5C11.7 11.173 10.357 12.9 8.7 12.9C7.043 12.9 5.7 11.173 5.7 9.5C5.7 7.907 7.043 6.9 8.7 6.9Z"/>
+<path d="M2.7 21.3C2.7 18.54 5.358 16.5 8.7 16.5C12.042 16.5 14.7 18.54 14.7 21.3"/>
+</g>
+<g data-part="sign" data-origin="17.4 8.1">
+<path d="M17.1 2.7C18.923 2.7 20.1 4.026 20.1 5.662C20.1 7.177 18.923 8.1 17.1 8.1C15.733 8.1 14.7 7.177 14.7 5.662C14.7 4.026 15.733 2.7 17.1 2.7Z"/>
+<path d="M17.1 8.1L17.1 13.5"/>
+<path d="M15.3 11.1L19.5 11.1"/>
+</g>
+</svg>

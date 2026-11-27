@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="pad" data-origin="12 16.75">
+<path d="M12 12.3C14.288 12.3 15.6 14.245 17.175 15.983C19.37 17.721 19.176 21.3 15.338 21.3C14.025 21.3 13.25 20.7 12 20.7C10.75 20.7 10.125 21.3 9.188 21.3C5.914 21.3 5.642 17.721 7.875 15.983C9 14.245 9.938 12.3 12 12.3Z" fill="currentColor"/>
+</g>
+<g data-part="outer-left" data-origin="4.25 11.25">
+<path d="M4.28 9.3C5.483 9.3 6.9 10.195 6.9 11.3C6.9 12.425 5.483 13.5 4.28 13.5C3.076 13.5 2.1 12.425 2.1 11.3C2.1 10.195 3.076 9.3 4.28 9.3Z" fill="currentColor"/>
+</g>
+<g data-part="inner-left" data-origin="8.5 5.75">
+<path d="M9 3.9C9.828 3.9 10.5 4.706 10.5 5.7C10.5 6.694 9.828 7.5 9 7.5C8.172 7.5 7.5 6.694 7.5 5.7C7.5 4.706 8.172 3.9 9 3.9Z" fill="currentColor"/>
+</g>
+<g data-part="inner-right" data-origin="15.5 5.75">
+<path d="M15.6 3.9C16.76 3.9 17.7 4.706 17.7 5.7C17.7 6.694 16.76 7.5 15.6 7.5C14.44 7.5 13.5 6.694 13.5 5.7C13.5 4.706 14.44 3.9 15.6 3.9Z" fill="currentColor"/>
+</g>
+<g data-part="outer-right" data-origin="19.75 11.25">
+<path d="M20.343 9.3C21.203 9.3 21.9 10.195 21.9 11.3C21.9 12.425 21.203 13.5 20.343 13.5C19.483 13.5 18.3 12.425 18.3 11.3C18.3 10.195 19.483 9.3 20.343 9.3Z" fill="currentColor"/>
+</g>
+</svg>

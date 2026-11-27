@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-flower-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><circle cx="12.375" cy="8.625" r="1.125" fill="#000" stroke="none"/></mask></defs>
+<g data-part="bloom" data-origin="12 13.765">
+<path d="M9.23 4.413C9.515 2.941 10.836 1.875 12.375 1.875C13.743 1.875 14.917 2.941 15.171 4.413C16.527 4.222 17.815 5.116 18.238 6.54C18.71 7.964 18.098 9.523 16.898 10.248C17.483 11.613 17.105 13.243 15.998 14.099C14.892 14.905 13.37 14.801 12.375 13.875C11.255 14.801 9.543 14.905 8.299 14.099C7.054 13.243 6.629 11.613 7.286 10.248C5.937 9.523 5.324 7.964 5.779 6.54C6.255 5.116 7.704 4.222 9.23 4.413Z" fill="currentColor" mask="url(#castalia-flower-16-solid-knock)"/>
+</g>
+<g data-part="stem" data-origin="15.75 17.632">
+<path d="M12.375 13.875L12.375 21.39"/>
+<path d="M12.375 20.629C12.692 16.642 14.829 15.334 19.125 16.575C17.887 21.057 15.749 22.35 12.375 20.629Z" fill="currentColor" mask="url(#castalia-flower-16-solid-knock)"/>
+</g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-sprout-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M7.25 10.25L12.25 12.25" stroke="#000"/><path d="M16.75 7.287L12.25 12.25" stroke="#000"/></mask></defs>
+<g data-part="soil" data-origin="12.25 21.25">
+<path d="M6.75 21.25L17.75 21.25"/>
+</g>
+<g data-part="stem" data-origin="12.25 16.75">
+<path d="M12.25 12.25L12.25 21.25"/>
+</g>
+<g data-part="left" data-origin="12 12.25">
+<path d="M12.25 12.25C7.952 15.042 4.936 14.17 3.25 8.208C8.274 6.381 11.244 7.135 12.25 12.25Z" fill="currentColor" mask="url(#castalia-sprout-solid-knock)"/>
+</g>
+<g data-part="right" data-origin="12 12.25">
+<path d="M12.25 12.25C10.804 6.117 14.117 3.971 20.689 3.75C21.283 11.205 18.301 13.536 12.25 12.25Z" fill="currentColor" mask="url(#castalia-sprout-solid-knock)"/>
+</g>
+</svg>

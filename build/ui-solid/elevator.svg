@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-elevator-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M8.25 3.25L8.25 21.25" stroke="#000"/></mask></defs>
+<g data-part="doors" data-origin="8.375 12">
+<path d="M4.706 3.25L12.117 3.25C13.823 3.25 14.25 3.638 14.25 5.19L14.25 19.956C14.25 20.991 13.994 21.25 12.97 21.25L3.923 21.25C2.985 21.25 2.75 20.991 2.75 19.956L2.75 5.19C2.75 3.638 3.141 3.25 4.706 3.25Z" fill="currentColor" mask="url(#castalia-elevator-solid-knock)"/>
+</g>
+<g data-part="buttons" data-origin="19.25 12">
+<path d="M19.956 8.367L21.25 10.25L17.25 10.25L18.544 8.367C19.109 7.562 19.391 7.562 19.956 8.367Z" fill="currentColor" mask="url(#castalia-elevator-solid-knock)"/>
+<path d="M19.956 15.757C19.391 16.459 19.109 16.459 18.544 15.757L17.25 14.25L21.25 14.25L19.956 15.757Z" fill="currentColor" mask="url(#castalia-elevator-solid-knock)"/>
+</g>
+</svg>
