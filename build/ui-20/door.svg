@@ -1,7 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="door" data-origin="12 12">
-<path d="M5.7 21.3L5.7 9.082C5.7 5.557 8.494 2.7 11.94 2.7C15.424 2.7 18.3 5.557 18.3 9.082L18.3 21.3"/>
+<path d="M5.7 21.3L5.7 4.275C5.7 3.015 5.97 2.7 7.05 2.7L16.95 2.7C18.03 2.7 18.3 3.015 18.3 4.275L18.3 21.3"/>
 <path d="M2.7 21.3L21.3 21.3"/>
-<circle cx="14.1" cy="13.5" r="1.17" fill="currentColor" stroke="none"/>
+<path d="M10.816 6.9L12.837 6.9C14.049 6.9 14.7 7.196 14.7 8.382L14.7 9.618C14.7 10.804 14.049 11.1 12.837 11.1L10.816 11.1C9.603 11.1 9.3 10.804 9.3 9.618L9.3 8.382C9.3 7.196 9.603 6.9 10.816 6.9Z"/>
+<circle cx="14.1" cy="14.7" r="1.17" fill="currentColor" stroke="none"/>
 </g>
 </svg>

@@ -1,5 +1,5 @@
 import { defineIcon, dot, line, path, transformPath, type Ctx, type Element } from '@castalia/dsl';
-import { listRows } from './list-plus.ts';
+import { cornerRows } from './_rows.ts';
 
 /**
  * A small eighth note for the corner (UI units): a filled head (r 1.75) at (16, 19.5), its stem rising flush
@@ -16,11 +16,11 @@ function smallNote(ctx: Ctx): Element[] {
   return [dot(p(hx, hy), s(r)), line(p(sx, hy), p(sx, top)), path(transformPath(flag, { scale: s(1) }))];
 }
 
-/** List-music: list-plus's rows with a small eighth note in the corner. No solid. */
+/** List-music: the list family's three rows (list-plus's) with a small eighth note in the corner. No solid. */
 export default defineIcon({
   id: 'list-music',
   tier: 'lean',
   tags: ['playlist', 'queue', 'songs', 'tracks', 'music', 'list'],
   category: 'text-editing',
-  parts: (ctx) => listRows(ctx, smallNote(ctx)),
+  parts: (ctx) => cornerRows(ctx, smallNote(ctx)),
 });

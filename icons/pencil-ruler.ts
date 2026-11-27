@@ -1,6 +1,6 @@
 import { defineIcon, elementGeometry, geometry as G, part, path, type Ctx, type Element } from '@castalia/dsl';
 import { clearOf } from './camera.ts';
-import { placed } from './pencil-off.ts';
+import { PENCIL, pencilBand, pencilBody, placed } from './pencil.ts';
 
 const q = (v: number) => Math.round(v * 1e4) / 1e4;
 
@@ -30,12 +30,15 @@ function ticks({ stroke, s }: Ctx): string[] {
 }
 
 /**
- * A long pencil in pencil.ts's shape (UI units, upright and pointing left), turned 45° the other way so it runs bottom
- * left to top right: a body 6 across (y 9–15) with a round end (centre x 21.5), a sharpened point from x 3.2 to a soft
- * tip at x -1.3, and the band where the point is sharpened. It runs 26 long so both ends clear the ruler.
+ * A long pencil: pencil.ts's pencil (UI units, upright and pointing left; same width, point and round end) slid 4
+ * toward the point and stretched 7.26 at the round end, so it runs about 25.5 long and both ends clear the ruler:
+ * the sharpened point bottom left (shoulders at x 3.4), the round end top right (centre x 21.3), both inside the
+ * live area at every size. The shoulder band
+ * marks where the point is sharpened.
  */
-const PENCIL = 'M3.2 9H21.5A3 3 0 0 1 21.5 15H3.2L-1.3 12.69A.8.8 0 0 1 -1.3 11.31Z';
-const POINT_BAND = 'M3.2 9V15';
+const SHIFT = 3.4 - PENCIL.shoulder;
+const PENCIL_LONG = pencilBody({ shift: SHIFT, stretch: 21.3 - (PENCIL.end + SHIFT) });
+const POINT_BAND = pencilBand(PENCIL.shoulder + SHIFT);
 
 /**
  * Pencil-ruler: the two drafting tools crossed in an X. The ruler lies on top, whole, its row of ticks on the upper
@@ -51,7 +54,7 @@ export default defineIcon({
     const { grid, stroke, p } = ctx;
     const turn = { rotate: 45 };
     const ruler = placed(ctx, RULER, turn);
-    const pencil = [placed(ctx, PENCIL), placed(ctx, POINT_BAND)];
+    const pencil = [placed(ctx, PENCIL_LONG), placed(ctx, POINT_BAND)];
     const kept = clearOf(ctx, pencil, [ruler, placed(ctx, MIDLINE, turn)]).flatMap((el): Element[] => {
       if (el.kind !== 'path') return [el];
       const sps = elementGeometry(el, grid).filter((sp) => G.subpathLength(sp) >= 2 * stroke);

@@ -3,7 +3,7 @@
 <circle cx="24" cy="24" r="18.75"/>
 </g>
 <g data-part="mark" data-origin="24 24">
-<path d="M16 19L32 19"/>
-<path d="M16 29L32 29"/>
+<path d="M16 20.267L32 20.267"/>
+<path d="M16 27.733L32 27.733"/>
 </g>
 </svg>

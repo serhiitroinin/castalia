@@ -1,6 +1,7 @@
 import { defineIcon, geometry as G, part, path, type Ctx, type Vec } from '@castalia/dsl';
 import { wiggle } from './_motion.ts';
 import { frameRect, ridge, sun, trim } from './image.ts';
+import { PENCIL } from './pencil.ts';
 
 /**
  * The pencil of `icons/pencil.ts` (drawn pointing left about 12 12, turned -45°) at K, square-edit's
@@ -9,8 +10,11 @@ import { frameRect, ridge, sun, trim } from './image.ts';
  */
 const K = 0.76;
 const C: Vec = [19.1, 15.9];
-/** pencil.ts in its own upright frame, shortened: shoulders at 7.4, round end from 12.5, point at 2.2, half width 3.16. */
-const BODY = { shoulder: 7.4, cap: 12.5, end: 15.66, point: 2.2, half: 3.16, band: 7.4 };
+/**
+ * pencil.ts's pencil (`PENCIL`) in its own upright frame, shortened to a stub: same shoulders, width, point and
+ * shoulder band, the round end brought in from 18.04 to 12.5. `point` is where the axis guard starts (at the tip).
+ */
+const BODY = { shoulder: PENCIL.shoulder, cap: 12.5, end: 12.5 + PENCIL.half, point: 2.2, half: PENCIL.half, band: PENCIL.bands[0] };
 
 /** Pencil-local (pointing left, about 12 12) to grid UI units. */
 const place = (u: number, v: number): Vec => {
@@ -29,7 +33,7 @@ function axisDist({ p }: Ctx, q: Vec): number {
 }
 
 /**
- * Picture being edited: the image frame, ridge and sun, with a small pencil (pencil.ts at 0.72, as in square-edit) laid
+ * Picture being edited: the image frame, ridge and sun, with a small pencil (pencil.ts at 0.76, shortened to a stub) laid
  * across the bottom-right corner. Frame and ridge stop one ink gap clear of the pencil. The pencil's
  * band ships from 20px.
  */
@@ -46,10 +50,10 @@ export default defineIcon({
     const P = (u: number, v: number): string => p(...place(u, v)).map(f).join(' ');
     const { shoulder, cap, half, band } = BODY;
     const R = f(s(K * half));
-    const r = f(s(K * 0.8));
+    const r = f(s(K * PENCIL.tipR));
     const body =
       `M${P(shoulder, 12 - half)}L${P(cap, 12 - half)}A${R} ${R} 0 0 1 ${P(cap, 12 + half)}` +
-      `L${P(shoulder, 12 + half)}L${P(2.69, 12.69)}A${r} ${r} 0 0 1 ${P(2.69, 11.31)}Z`;
+      `L${P(shoulder, 12 + half)}L${P(PENCIL.tip, 12 + PENCIL.tipHalf)}A${r} ${r} 0 0 1 ${P(PENCIL.tip, 12 - PENCIL.tipHalf)}Z`;
     return {
       frame: part(trim(ctx, frameRect(ctx, false), near)),
       ridge: part(ridge(ctx).flatMap((el) => trim(ctx, el, near))),

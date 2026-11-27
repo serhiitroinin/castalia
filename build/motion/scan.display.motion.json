@@ -10,6 +10,13 @@
         24
       ],
       "pathLength": 96.749
+    },
+    "line": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 20
     }
   },
   "recipes": [

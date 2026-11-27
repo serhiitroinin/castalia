@@ -1,13 +1,13 @@
 import { defineIcon, dot, part, path, transformPath, type Ctx, type Element } from '@castalia/dsl';
+import { ROWS } from './_rows.ts';
 import { scaledCheck } from './check.ts';
 
 /**
- * The list family's rows (UI units, centrelines): three rows 7 apart (y 5, 12, 19), each a marker in the left
- * column and an item line to x 20.75 (playlist's right edge), starting a stroke-and-a-half (16px) clear of
- * the marker. A row without a marker runs its line full width from 3.25. The 7 pitch leaves room for a small
- * stroked digit or check per row.
+ * The list family's rows (`_rows.ts`'s ROWS): three rows 7 apart (y 5, 12, 19), each a marker in the left column and
+ * an item line to x 20.75, starting a stroke-and-a-half (16px) clear of the marker. A row without a marker runs its
+ * line full width from 3.25. The 7 pitch leaves room for a small stroked digit or check per row.
  */
-export const LIST = { ys: [5, 12, 19], x0: 3.25, x1: 20.75 } as const;
+export const LIST = ROWS;
 
 /** Row markers: a dash (the plain list), a bullet dot, the row's number, a check, or none (full-width line). */
 export type ListMarker = 'dash' | 'dot' | 'number' | 'check' | 'none';

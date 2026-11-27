@@ -1,8 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="rows" data-origin="24 25">
+<g data-part="rows" data-origin="24 24">
 <path d="M6.5 10L41.5 10"/>
-<path d="M11.5 20L36.5 20"/>
-<path d="M16.5 30L31.5 30"/>
-<path d="M21.5 40L26.5 40"/>
+<path d="M13.5 24L34.5 24"/>
+<path d="M20.5 38L27.5 38"/>
 </g>
 </svg>

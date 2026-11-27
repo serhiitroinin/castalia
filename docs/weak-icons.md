@@ -6,7 +6,7 @@ Icons that shipped without passing the naming test (at least 2 of 3 judges right
 | --- | --- | --- | --- |
 | arrows-ground-up | 1/3 (both rounds) | this side up / upload / move all up | the packing mark ("this way up") is the convention; "upload" is the nearest common icon |
 | move-up-right | 1/3 (round 1) | up right / trending up | a plain diagonal arrow; concept tags are only direction words. A stopper bar was tried and read as "resize" |
-| repeat-off | 1/3 (both rounds) | repeat off / shuffle / swap | the loop reads as repeat; the slash competes with the crossing arrows of shuffle |
+| repeat-off | 1/3 (both rounds) | repeat off / shuffle / swap | the loop reads as repeat; the slash competes with the crossing arrows of shuffle; audit redraw: 1/3 — repeat off / no swap / sync off |
 | step-into | 0/3 | move to point / turn down / download | the debugger metaphor (arrow into a dot) has no meaning out of context |
 | step-out | 0/3 | turn right / redirect / upload | as step-into |
 | transition-left | 0/3 | card stack / sidebar / next slide | judges read "slide" but not "transition"; the direction they gave is the reverse |
@@ -39,7 +39,7 @@ Icons that shipped without passing the naming test (at least 2 of 3 judges right
 | square | 1/3 (round 1) | checkbox / stop / square | a bare rounded square is also an empty checkbox or a stop button; the primitive has no detail to add. Shipped after one round |
 | wifi-low | 0/3 (both rounds) | wifi (all three, both rounds) | a low-signal wifi is the wifi mark with outer arcs dimmed or missing; out of context judges name the mark, not its level. Needs a context test beside full-strength wifi |
 | circle-dashed | 1/3 (round 1) | loading / dashed circle / loading | a dashed ring reads as a spinner, and loader is its own concept; the shape is a primitive meant for "draft" or "pending" states and needs its context. Shipped after one round |
-| square-dashed-top | 0/3 (round 1) | scan area / select area / selection | an open-topped dashed square reads as a selection marquee, which square-dashed now owns; the "dashed top edge" distinction only shows beside its sibling. Shipped after one round |
+| square-dashed-top | 0/3 (round 1) | scan area / select area / selection | an open-topped dashed square reads as a selection marquee, which square-dashed now owns; the "dashed top edge" distinction only shows beside its sibling. Shipped after one round; audit redraw (three dashes): 0/3 — selection area / select area / select |
 | square-dot | 0/3 (round 1) | record button (all three) | a dot inside a square is the record-button convention; the primitive has no stronger reading and circle-dot already holds the radio meaning. Shipped after one round |
 | rectangle-vertical | 1/3 (round 1) | phone / phone / rectangle | a bare portrait rounded rectangle is the phone silhouette; the primitive has no feature to set it apart, and smartphone owns that reading. Shipped after one round |
 | rectangle-circle | 0/3 (round 1) | camera (all three) | a frame with a centred circle is the camera/lens convention; the primitive needs a shapes context to read as geometry. Shipped after one round |
@@ -70,13 +70,13 @@ Icons that shipped without passing the naming test (at least 2 of 3 judges right
 | border-vertical | 1 | vertical divider ×2, vertical inner border | convention collision with separator-vertical |
 | letter-b | 1 | bold ×3 | convention collision with bold: a lone B is the bold button everywhere |
 | blocks | 1 | grid view ×2, apps | convention collision with layout-grid: four squares read as a grid even with one lifted |
-| network-off | 1 | unlink items, broken link, unlink | convention collision with link-off; the slash removes the links at 16px |
+| network-off | 1 | unlink items, broken link, unlink | convention collision with link-off; the slash removes the links at 16px; audit redraw: 1/3 — codex disconnect nodes; muse share; opus disconnected |
 | component | 2 | app grid / diamond grid / components | four diamonds read as a grid of apps; only one judge named components |
 | seo | 2 | analytics / data search / search analytics | magnifier over bars reads as search analytics, which is too broad to accept as seo |
 | list-filter | 1 | filter / filter / filter | convention collision: rows tapering into a funnel are read as the sibling concept filter |
 | list-search | 1 | search text / search text / search list | convention collision with text-search; list rows and text lines look alike at 24px |
 | list-video | 1 | play list / play playlist / play queue | convention collision with playlist |
-| quote-message | 1 | quote message / quote / quote | convention collision with quote; one judge named it exactly |
+| quote-message | 1 | quote message / quote / quote | convention collision with quote; one judge named it exactly; audit redraw (round bubble): 1/3 first, 3/3 any guess — quote message / quote / quote |
 | circle-letter-h | 1 | helipad / hospital / hospital | convention collision with hospital; the ringed H is correct, the meaning lives in context |
 | circle-letter-v | 1 | vegan / vegan sign / verified | convention collision with vegan; the ringed V is correct |
 | input-search | 1 | find text / search comments / search text | convention collision with text-search |
@@ -92,15 +92,15 @@ Icons that shipped without passing the naming test (at least 2 of 3 judges right
 | vault | 2 | safe, valve, vault | round door with wheel still splits between safe and valve; best of two rounds kept |
 | clock-arrow-up | 2 | increase time, upload history, upload history | clock + arrow reads as history upload; no drawing separated "time later" from upload in two rounds |
 | clock-arrow-down | 2 | decrease time, download history, download history | mirror of clock-arrow-up, same reading |
-| hourglass-off | 2 | timer off, no timer, no timer | judges name sibling concept timer-off (collision); slash also runs the other way from the -off family |
+| hourglass-off | 2 | timer off, no timer, no timer | judges name sibling concept timer-off (collision); slash also runs the other way from the -off family; audit redraw (consistent -off slash): 0/3 — codex timer off; muse no timer; opus timer off |
 | import | 1 | download, download, download | convention collision: an arrow into a tray is the download glyph; no import metaphor separates them at 16px |
 | progress | 1 | loading, loading, loading | convention collision with loader: a partial ring reads as a spinner |
 | shield-half | 1 | shield, shield, security | parent collision: judges read the shield and ignored the half; redrawn as the conventional split shield because the hatched fill failed the build gap check |
 | layout-list | 1 | bulleted list, list, list | collision with list: rows in a frame read as the list glyph |
 | layout-template | 1 | dashboard layout, layout, layout | parent collision with layout |
 | panels-top-left | 1 | header with columns, layout, layout | parent collision with layout |
-| table-cells-split | 1 | header and footer, layout, layout | collision with layout and table: a single split cell is too small a cue |
-| table-cells-merge | 1 | merged cells, table, layout | collision with table: only one judge saw the merge |
+| table-cells-split | 1 | header and footer, layout, layout | collision with layout and table: a single split cell is too small a cue; audit tried arrow-out redraws (0/3: split view / split column); this drawing kept |
+| table-cells-merge | 1 | merged cells, table, layout | collision with table: only one judge saw the merge; audit tried arrow-in-table redraws (0/3: collapse panels / merge columns); this drawing kept |
 | margin | 1 | select item, select area, select | collision with select: a dashed box is the selection glyph |
 | dock | 1 | minimize, minimize, bottom panel | collision with minimize: a bar at the bottom edge is the minimize glyph |
 | square-text | 1 | text box, document, notes | collision with notes |
@@ -110,8 +110,8 @@ Icons that shipped without passing the naming test (at least 2 of 3 judges right
 | chart-gantt | 1 | gantt chart, bar chart, horizontal bar chart | sibling collision with chart-bar-horizontal: staggered bars on axes read as bars first |
 | chart-radar | 2 | wireframe cube, gem, spider web | a hexagon web with crossing axes reads as a solid shape first; the radar metaphor needs a label |
 | frame | 2 | grid, hashtag, hashtag | crossing corner edges are the design-tool frame mark, but out of context they read as a hash sign |
-| grid-off | 2 | hide grid, no map, slice tool | one judge got it; a slashed ruled board is ambiguous at small sizes |
-| grid-x | 2 | remove table, close window, delete table | a 2x2 board reads as a table or window, so the x reads as delete or close |
+| grid-off | 2 | hide grid, no map, slice tool | one judge got it; a slashed ruled board is ambiguous at small sizes; audit tried a small board and a pinwheel-cut grid (0/3 both: crop off / not allowed); this drawing kept |
+| grid-x | 2 | remove table, close window, delete table | a 2x2 board reads as a table or window, so the x reads as delete or close; audit redraw (layout-grid tiles): 0/3 — remove tile / tic-tac-toe / remove app |
 | bring-to-front | 2 | overlapping windows, copy, focus | stacked squares read as copy or windows; layer order needs a label |
 | haze | 1 | sunset, sunrise, sunrise | parent collision with sunrise/sunset: a half sun over lines is the horizon convention |
 | sun-dim | 1 | sun, sun, brightness | parent collision with sun: a sun with dotted rays still reads as sun first |
@@ -143,7 +143,7 @@ Icons that shipped without passing the naming test (at least 2 of 3 judges right
 | non-binary | 2 | diamond ring, non-binary symbol, engagement ring | ring with a stem up to an asterisk reads as a solitaire ring; the symbol itself is low-familiarity |
 | subway | 1 | subway, train, train | concept collision with train / train-front (transport-1): a metro front under an arch is the train-front glyph |
 | gem | 1 | diamond, diamond, diamond | concept collision with diamond: a faceted brilliant cut is what everyone calls a diamond |
-| route-off | 2 | route, map route | mirrored winding route with short slash; judges read the route but not the off state |
+| route-off | 2 | route, map route | mirrored winding route with short slash; judges read the route but not the off state; audit redraw: 1/3 — route off / no location / location off |
 | crosshair | 1 | crosshair, target, target | concept collision with target (gaming-1): ring with hairs reads as a target to most |
 | ease-in-control-point | 1 | ease in, line graph, curve editing | sibling collision: first guess is the plain ease-in curve; the handle knob is too small to change the name |
 | ease-out-control-point | 1 | ease out, curve tool, bezier curve | sibling collision with ease-out, same as ease-in-control-point |
@@ -168,7 +168,7 @@ Icons that shipped without passing the naming test (at least 2 of 3 judges right
 | ticket-off | 1 | no coupon, shuffle off, no tickets | sibling collision: the slash reads as "off" but the ticket reads as a coupon |
 | warehouse | 1 | garage, warehouse, garage | concept collision with garage: a curved-roof shed with a roller door is the garage glyph |
 | mask | 2 | camera, camera, record | solid tile with a round hole reads as a camera body; layer mask has no shared pictogram outside design tools |
-| pointer-off | 2 | hide cursor, mouse cursor, cursor | judges read the meaning (hide cursor) but the slash is lost against the arrow's own diagonal |
+| pointer-off | 2 | hide cursor, mouse cursor, cursor | judges read the meaning (hide cursor) but the slash is lost against the arrow's own diagonal; audit redraw on the pointer hand: 0/3 — disable touch / no smoking / gesture off |
 | slice | 2 | split shape, blocked, split | split-and-offset square reads as split; slice as a design-tool term has no settled glyph |
 | swatch-book | 2 | color swatches, mobile phone, eraser | fanned strips read as swatches to one judge and as single slabs to the others at 16 |
 | vector | 2 | curve tool, drone, pen tool | pen-tool path reads as the tool, not the vector object |
@@ -179,4 +179,5 @@ Icons that shipped without passing the naming test (at least 2 of 3 judges right
 | test-tube-diagonal | 1 | test tube, test tube, test tube | tilted tube reads as the base test-tube concept (sibling collision) |
 | door-closed | 1 | closed door, door, door | shut door reads as the base door concept (sibling collision) |
 | circle-equal | 1 | circled equals sign, equals sign, menu | two bars in a ring read as the plain equal glyph or a menu |
+| folder-off | 1/3 (both rounds; 3/3 any guess) | hidden folder / no folder / folder off | every judge named folder off somewhere in its guesses; "hidden folder" wins the first guess. Audit redraw: a whole folder with the full slash |
 | vegan | 1/3 (round 1) | vegan / sprout / sprout | collision with the existing sprout icon; the leaf mark for vegan is the convention. Shipped after one round |

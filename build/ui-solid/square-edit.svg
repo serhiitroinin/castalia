@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-<defs><mask id="castalia-square-edit-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M15.25 5.25L18.25 8.75" stroke="#000"/></mask></defs>
+<defs><mask id="castalia-square-edit-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M11.25 9.25L14.25 12.75" stroke="#000"/><path d="M15.25 5.25L18.25 8.75" stroke="#000"/></mask></defs>
 <g data-part="box" data-origin="11.75 12.75">
-<path d="M11.691 4.75L9.117 7.119C8.438 7.857 8.269 8.303 8.273 9.287L8.295 14.214C8.3 15.452 8.601 15.763 9.801 15.768L14.713 15.79C15.633 15.794 16.015 15.62 16.648 14.92L19.75 12.032L19.75 16.785C19.75 19.957 18.469 20.75 14.652 20.75L8.749 20.75C4.75 20.75 3.75 19.718 3.75 15.591L3.75 9.625C3.75 5.371 4.468 4.75 7.338 4.75L11.691 4.75Z" fill="currentColor" mask="url(#castalia-square-edit-solid-knock)"/>
+<path d="M11.542 4.75L9.116 7.119C8.437 7.857 8.269 8.303 8.273 9.124L8.294 14.214C8.299 15.452 8.6 15.763 9.8 15.768L14.501 15.79C15.633 15.794 16.015 15.62 16.648 14.92L19.75 12.101L19.75 16.785C19.75 19.957 18.469 20.75 14.416 20.75L8.748 20.75C4.75 20.75 3.75 19.718 3.75 15.591L3.75 9.425C3.75 5.372 4.467 4.75 7.337 4.75L11.542 4.75Z" fill="currentColor" mask="url(#castalia-square-edit-solid-knock)"/>
 </g>
 <g data-part="pencil" data-origin="15.111 8.606">
-<path d="M11.385 9.467L16.618 4.04C17.449 3.026 18.972 3.037 19.895 4.068C20.463 4.932 20.474 6.183 19.907 7.154L14.533 12.615L10.956 13.731C10.763 13.784 10.557 13.726 10.415 13.585C10.274 13.443 10.217 13.237 10.269 13.044L11.385 9.467Z" fill="currentColor" mask="url(#castalia-square-edit-solid-knock)"/>
+<path d="M11.25 9.25L16.618 4.054C17.445 3.028 18.99 3.028 19.903 4.054C20.472 4.925 20.472 6.189 19.903 7.156L14.25 12.75L10.872 13.734C10.701 13.784 10.52 13.728 10.395 13.604C10.271 13.479 10.217 13.298 10.266 13.127L11.25 9.25Z" fill="currentColor" mask="url(#castalia-square-edit-solid-knock)"/>
 </g>
 </svg>

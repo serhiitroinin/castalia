@@ -1,24 +1,15 @@
-import { defineIcon, line, part, type Ctx } from '@castalia/dsl';
+import { defineIcon, part } from '@castalia/dsl';
+import { cornerRows } from './_rows.ts';
 import { playTriangle } from './play.ts';
 
 /**
- * The list: a full row at y 5.75, then two short rows at y 11.75 and 17.75 ending at x 9, leaving the
- * bottom-right slot (x 13.75–21.5, y 9.75–19.75) for a mark. Rows 6 apart; the short rows end two strokes (16px) before the mark.
+ * Playlist's mark slot (UI units): centred between the lower two rows (y 12 and 19) and a quarter in from the right
+ * edge, where playlist's triangle and playlist-plus's plus sit. Larger than the list-* corner badge, so a playlist
+ * reads as a list led by its media mark, not a list with a modifier.
  */
-export const ROWS = { left: 3.25, right: 20.75, short: 9, ys: [5.75, 11.75, 17.75] } as const;
-/** Centre of the mark slot. */
-export const SLOT = { x: 17.5, y: 14.75 } as const;
+export const SLOT = { x: 17.25, y: 15.5 } as const;
 
-export function playlistRows({ p }: Ctx) {
-  const [a, b, c] = ROWS.ys;
-  return part([
-    line(p(ROWS.left, a), p(ROWS.right, a)),
-    line(p(ROWS.left, b), p(ROWS.short, b)),
-    line(p(ROWS.left, c), p(ROWS.short, c)),
-  ]);
-}
-
-/** Playlist: three list rows with the soft play triangle (10 across) beside the short ones. Solid: triangle filled. */
+/** Playlist: the list family's three rows, the lower two cut short around the soft play triangle (10 across). Solid: triangle filled. */
 export default defineIcon({
   id: 'playlist',
   tier: 'standard',
@@ -28,9 +19,7 @@ export default defineIcon({
   parts: (ctx) => {
     const k = 10 / 14;
     const base = 13.75;
-    return {
-      rows: playlistRows(ctx),
-      play: part([playTriangle(ctx, base, SLOT.y, k, 1, { fill: true })]),
-    };
+    const { rows, mark } = cornerRows(ctx, [playTriangle(ctx, base, SLOT.y, k, 1, { fill: true })]);
+    return { rows, play: mark };
   },
 });

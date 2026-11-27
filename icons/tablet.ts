@@ -5,9 +5,9 @@ import { TABLET, tabletBody } from './device-tablet.ts';
 const strokeK = ({ stroke, s }: Ctx): number => stroke / s(1);
 
 /**
- * device-tablet's body (same squircle, same reach) with the modern front camera in place of the home dot: a dot
- * on the centre line two strokes below the top edge, mirroring device-tablet's home dot about the middle.
- * Solid: the body fills and the camera cuts out.
+ * device-tablet's squircle stood upright (device-tablet lies landscape), with the modern front camera in place of
+ * the home dot: a dot on the centre line two strokes below the top edge. Solid: the body fills and the camera
+ * cuts out.
  */
 export const tabletCameraY = (ctx: Ctx): number => TABLET.t + 2 * strokeK(ctx);
 

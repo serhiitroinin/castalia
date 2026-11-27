@@ -4,8 +4,6 @@
 <path d="M28 5L28 12.6A4.4 4.4 0 0 0 32.4 17L40 17"/>
 </g>
 <g data-part="mark" data-origin="24 31">
-<path d="M13 38L25.1 38"/>
-<path d="M13 32L35 32"/>
-<path d="M13 26L35 26"/>
+<path d="M14 25L19 37L24 27.5L29 37L34 25"/>
 </g>
 </svg>

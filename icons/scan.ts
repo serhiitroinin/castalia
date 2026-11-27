@@ -63,14 +63,19 @@ export function framed(ctx: Ctx, els: readonly Element[], k: number, from: Vec =
 }
 
 /**
- * Scan: four viewfinder brackets (long soft corners, arms 6.5, elbow reach 4.5) with nothing inside: the frame every scan-* fills.
- * No solid: it frames a scene. Motion: the brackets pop on hover.
+ * Scan: four viewfinder brackets (long soft corners, arms 6.5, elbow reach 4.5) with a short scan line across the
+ * middle (7–17, inside the frame), so it reads as scanning rather than maximize's bare corners. scan-bar's beam runs
+ * edge to edge instead. Every scan-* fills the bare brackets (`scanCorners`). No solid: it frames a scene. Motion:
+ * the brackets pop on hover.
  */
 export default defineIcon({
   id: 'scan',
   tier: 'standard',
   tags: ['scanner', 'frame', 'viewfinder', 'capture', 'corners', 'focus'],
   category: 'security',
-  parts: (ctx) => ({ corners: cornersPart(ctx) }),
+  parts: (ctx) => ({
+    corners: cornersPart(ctx),
+    line: part([line(ctx.p(7, 12), ctx.p(17, 12))], { origin: ctx.p(12, 12) }),
+  }),
   motion: { recipes: [pop(['corners'], 'hover', 'scan')] },
 });

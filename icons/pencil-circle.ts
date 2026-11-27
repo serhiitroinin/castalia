@@ -1,6 +1,6 @@
 import { circle, defineIcon, elementGeometry, geometry as G, part, path, type Element } from '@castalia/dsl';
 import { clearOf } from './camera.ts';
-import { pencilAt } from './pencil-off.ts';
+import { pencilAt } from './pencil.ts';
 
 /** Pencil scale against pencil.ts, and its shift along its own axis toward the top right (UI units). */
 const K = 0.76;

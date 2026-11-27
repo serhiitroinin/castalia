@@ -1,18 +1,17 @@
-import { defineIcon, part, polyline } from '@castalia/dsl';
-import { markArm } from './circle-plus.ts';
+import { circle, defineIcon, dot, part, polyline } from '@castalia/dsl';
 import { rotateArc } from './rotate-cw.ts';
 
 /**
- * Hands as one bent stroke from 12 o'clock through the centre to about 4 o'clock (UI units).
- * The long hand is circle-plus's mark arm (4) at 20 and 24; at 16 it shortens to 3 so its tip keeps a
- * full stroke of gap to the head's inner wing.
+ * The small clock inside the arrow (UI units, about 12 12): ring radius 4, hands one bent stroke from 12 o'clock
+ * to about 4 o'clock. At 16 the hands, which would fill so small a ring, give way to a centre dot, and the ring keeps
+ * radius 4: any smaller and the dot merges with it.
  */
-const hands = (k: number) => {
-  const up = k > 2 ? 3 : markArm;
-  return { up, out: [3, 1.75] as const };
-};
+const clock = (k: number) => (k > 2 ? { r: 4, up: 0, out: [0, 0] as const } : { r: 4, up: 2.25, out: [1.5, 1] as const });
 
-/** rotate-ccw's arc as a clock face with two hands: history, restore an earlier version. No solid. */
+/**
+ * Rotate-ccw-clock: rotate-ccw's arc at full size around a small clock face (its own ring, hands inside; a centre dot at 16), so it reads
+ * as "turn back to an earlier time" and stays apart from `history`, whose clock face is the arc itself. No solid.
+ */
 export default defineIcon({
   id: 'rotate-ccw-clock',
   tier: 'lean',
@@ -20,12 +19,16 @@ export default defineIcon({
   category: 'arrows',
   parts: (ctx) => {
     const { p, s, stroke } = ctx;
-    const h = hands(stroke / s(1));
+    const c = clock(stroke / s(1));
     return {
       arrow: part(rotateArc(ctx, -1), { origin: p(12, 12) }),
-      hands: part([polyline([p(12, 12 - h.up), [...p(12, 12), s(1.2)], p(12 + h.out[0], 12 + h.out[1])])], {
-        origin: p(12, 12),
-      }),
+      hands: part(
+        [
+          circle(p(12, 12), s(c.r)),
+          c.up ? polyline([p(12, 12 - c.up), [...p(12, 12), ctx.r.detail], p(12 + c.out[0], 12 + c.out[1])]) : dot(p(12, 12)),
+        ],
+        { origin: p(12, 12) },
+      ),
     };
   },
 });

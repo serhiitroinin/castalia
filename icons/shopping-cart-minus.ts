@@ -2,7 +2,7 @@ import { defineIcon } from '@castalia/dsl';
 import { badgedShoppingCart } from './shopping-cart-plus.ts';
 
 /**
- * Shopping-cart-minus: shopping-cart-plus with mail-open's minus for the plus (top right), the basket cut back
+ * Shopping-cart-minus: shopping-cart-plus with the shared corner minus for the plus (top right), the basket cut back
  * around it with the badge gap. No solid.
  */
 export default defineIcon({

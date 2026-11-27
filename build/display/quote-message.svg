@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="bubble" data-origin="24 23.906">
-<path d="M15.5 5.5L32.5 5.5C40.5 5.5 42.5 7.5 42.5 15.5L42.5 25.5C42.5 33.5 40.5 35.5 32.5 35.5L29 35.5C27.667 35.5 26.412 35.815 25.237 36.444L15.116 41.867C13.705 42.622 13.546 42.415 14.638 41.246L18.635 36.962C19.545 35.987 19.333 35.5 18 35.5L15.5 35.5C7.5 35.5 5.5 33.5 5.5 25.5L5.5 15.5C5.5 7.5 7.5 5.5 15.5 5.5Z"/>
+<g data-part="bubble" data-origin="25.005 23.669">
+<path d="M9.085 40.172L10.587 34.191C10.912 32.897 10.725 31.684 10.026 30.549A17 17 0 0 1 35.583 9.196A17 17 0 0 1 20.526 38.901C19.263 38.475 18.017 38.519 16.787 39.034L10.714 41.574C9.238 42.191 8.695 41.724 9.085 40.172Z"/>
 </g>
-<g data-part="mark" data-origin="23.5 21.125">
-<circle cx="17.5" cy="24.063" r="3.5" fill="currentColor" stroke="none"/>
-<circle cx="29.5" cy="24.063" r="3.5" fill="currentColor" stroke="none"/>
-<path d="M20.625 14.688C16.25 15.313 15.25 18.438 15.25 24.063M32.625 14.688C28.25 15.313 27.25 18.438 27.25 24.063"/>
+<g data-part="mark" data-origin="24.5 23.125">
+<circle cx="18.5" cy="26.063" r="3.5" fill="currentColor" stroke="none"/>
+<circle cx="30.5" cy="26.063" r="3.5" fill="currentColor" stroke="none"/>
+<path d="M21.625 16.688C17.25 17.313 16.25 20.438 16.25 26.063M33.625 16.688C29.25 17.313 28.25 20.438 28.25 26.063"/>
 </g>
 </svg>
