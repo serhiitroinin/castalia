@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "icon": "map-minus",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "map": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 164.991
+    },
+    "badge": {
+      "origin": [
+        38.5,
+        38.5
+      ],
+      "pathLength": 11
+    }
+  },
+  "recipes": [
+    {
+      "name": "minus",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "badge",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

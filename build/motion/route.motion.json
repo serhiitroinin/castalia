@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "icon": "route",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "ends": {
+      "origin": [
+        12.5,
+        12.25
+      ],
+      "pathLength": 38.741
+    },
+    "way": {
+      "origin": [
+        11.75,
+        12
+      ],
+      "pathLength": 33.909
+    }
+  },
+  "recipes": [
+    {
+      "name": "draw",
+      "trigger": "reveal",
+      "stagger": 90,
+      "tracks": [
+        {
+          "part": "way",
+          "property": "draw",
+          "duration": "lg",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

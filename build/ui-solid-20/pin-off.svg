@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-pin-off-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M2.7 3.3L21.3 21.3" stroke="#000" stroke-width="3.6"/></mask></defs>
+<g data-part="pin" data-origin="12 21.25">
+<path d="M9.936 2.7L14.449 2.7C15.596 2.7 15.83 3.439 15.621 4.575L14.949 8.23C14.74 9.366 14.868 9.874 15.59 10.771L17.846 13.578C18.598 14.476 18.48 14.7 17.315 14.7L6.783 14.7C5.52 14.7 5.402 14.476 6.199 13.578L8.681 10.771C9.475 9.874 9.616 9.366 9.386 8.23L8.647 4.575C8.417 3.439 8.675 2.7 9.936 2.7Z" fill="currentColor" mask="url(#castalia-pin-off-20-solid-knock)"/>
+<path d="M12.3 14.7L12.3 21.9"/>
+</g>
+<g data-part="off" data-origin="12 12.3">
+<path d="M2.7 3.3L21.3 21.3"/>
+</g>
+</svg>

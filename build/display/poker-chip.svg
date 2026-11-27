@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="chip" data-origin="24 24">
+<circle cx="24" cy="24" r="18.75"/>
+<circle cx="24" cy="24" r="10.5"/>
+<path d="M34.5 24L42.75 24M31.425 31.425L37.258 37.258M24 34.5L24 42.75M16.575 31.425L10.742 37.258M5.25 24L13.5 24M10.742 10.742L16.575 16.575M24 5.25L24 13.5M37.258 10.742L31.425 16.575"/>
+</g>
+</svg>

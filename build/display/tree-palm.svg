@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="trunk" data-origin="23 30.75">
+<path d="M25 19C22.667 23.667 21.333 31.5 21 42.5"/>
+</g>
+<g data-part="fronds" data-origin="25 17">
+<path d="M25 17C26.168 20.746 13.66 22.926 5.5 25.5C10.542 15.774 23.052 13.594 25 17Z"/>
+<path d="M25 17C27.21 13.762 38.792 16.636 42.5 26.5C35.07 23.49 23.49 20.618 25 17Z"/>
+<path d="M25 17C22.496 20.01 14.938 12.976 10.5 7C19.366 6.554 26.924 13.59 25 17Z"/>
+<path d="M25 17C23.152 13.548 30.74 6.784 39.5 7.5C35.016 13.308 27.428 20.072 25 17Z"/>
+</g>
+</svg>

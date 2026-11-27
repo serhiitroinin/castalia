@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="sword" data-origin="11.552 12.45">
+<path d="M7.5 13.6L15.797 5.594C16.436 4.905 16.815 4.671 17.69 4.425L19.199 4C20.074 3.756 20.244 3.928 20.007 4.87L19.612 6.496C19.384 7.438 19.167 7.846 18.527 8.534L10.74 16.5"/>
+<path d="M6.3 12.3L12.3 17.7"/>
+<path d="M8.7 15.3L5.7 18.3"/>
+<circle cx="4.5" cy="19.5" r="1.5" fill="currentColor" stroke="none"/>
+</g>
+</svg>

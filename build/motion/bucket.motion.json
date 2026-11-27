@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "icon": "bucket",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "bucket": {
+      "origin": [
+        12,
+        21
+      ],
+      "pathLength": 72.084
+    }
+  },
+  "recipes": [
+    {
+      "name": "nudge",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "bucket",
+          "property": "translate",
+          "duration": "md",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": [
+                0,
+                0
+              ]
+            },
+            {
+              "at": 0.45,
+              "value": [
+                0,
+                -1
+              ]
+            },
+            {
+              "at": 1,
+              "value": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

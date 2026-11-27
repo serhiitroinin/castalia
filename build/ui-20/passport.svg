@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="book" data-origin="12 12">
+<path d="M6.74 2.7L14.625 2.7C18.348 2.7 19.5 3.639 19.5 7.396L19.5 16.604C19.5 20.361 18.348 21.3 14.625 21.3L6.74 21.3C4.948 21.3 4.5 20.883 4.5 19.213L4.5 4.787C4.5 3.117 4.948 2.7 6.74 2.7Z"/>
+<path d="M8.7 2.7L8.7 21.3"/>
+</g>
+<g data-part="emblem" data-origin="13.875 12">
+<path d="M13.8 8.7C15.623 8.7 17.1 10.312 17.1 12.3C17.1 13.957 15.623 15.3 13.8 15.3C11.977 15.3 10.5 13.957 10.5 12.3C10.5 10.312 11.977 8.7 13.8 8.7Z"/>
+<path d="M10.5 12.3L17.1 12.3"/>
+</g>
+</svg>

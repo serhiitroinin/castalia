@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="board" data-origin="12.375 12.375">
+<path d="M8.375 3.375L16.375 3.375C20.375 3.375 21.375 4.375 21.375 8.375L21.375 16.375C21.375 20.375 20.375 21.375 16.375 21.375L8.375 21.375C4.375 21.375 3.375 20.375 3.375 16.375L3.375 8.375C3.375 4.375 4.375 3.375 8.375 3.375Z"/>
+<path d="M12.375 3.375L12.375 21.375M3.375 12.375L21.375 12.375"/>
+<circle cx="7.875" cy="7.875" r="1.25" fill="currentColor" stroke="none"/>
+<circle cx="16.875" cy="16.875" r="1.25" fill="currentColor" stroke="none"/>
+</g>
+</svg>

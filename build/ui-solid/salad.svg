@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-salad-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M2.25 12.25L22.25 12.25" stroke="#000"/></mask></defs>
+<g data-part="bowl" data-origin="12.25 16.5">
+<path d="M2.75 12.25L21.25 12.25C21.25 17.25 17.5 20.75 12.216 20.75C6.923 20.75 2.75 17.25 2.75 12.25Z" fill="currentColor" mask="url(#castalia-salad-solid-knock)"/>
+</g>
+<g data-part="leaf" data-origin="8.5 12">
+<path d="M8.656 12.25C4.378 9.33 4.257 7.885 5.19 3.75C9.681 5.764 9.792 7.141 8.656 12.25Z" fill="currentColor" mask="url(#castalia-salad-solid-knock)"/>
+</g>
+<g data-part="tomato" data-origin="16.75 12">
+<path d="M13.75 12.25C13.75 10.317 15.205 8.75 17 8.75C18.795 8.75 20.25 10.317 20.25 12.25L13.75 12.25Z" fill="currentColor" mask="url(#castalia-salad-solid-knock)"/>
+</g>
+</svg>

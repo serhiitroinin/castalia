@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "icon": "map-pin",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "pin": {
+      "origin": [
+        24,
+        42.5
+      ],
+      "pathLength": 131.275
+    }
+  },
+  "recipes": [
+    {
+      "name": "nudge",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "pin",
+          "property": "translate",
+          "duration": "md",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": [
+                0,
+                0
+              ]
+            },
+            {
+              "at": 0.45,
+              "value": [
+                0,
+                -1
+              ]
+            },
+            {
+              "at": 1,
+              "value": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

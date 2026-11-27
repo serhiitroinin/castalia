@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="bowl" data-origin="12 16.5">
+<path d="M2.625 12.375L21.375 12.375C21.375 17.228 17.337 20.625 12.341 20.625C7.048 20.625 2.625 17.228 2.625 12.375Z"/>
+</g>
+<g data-part="leaf" data-origin="8.5 12">
+<path d="M8.781 12.375C4.456 9.247 4.321 7.717 5.315 3.375C9.806 5.49 9.917 6.936 8.781 12.375Z"/>
+</g>
+<g data-part="tomato" data-origin="16.75 12">
+<path d="M13.875 12.375C13.875 10.304 15.218 8.625 16.875 8.625C18.532 8.625 19.875 10.304 19.875 12.375L13.875 12.375Z"/>
+</g>
+</svg>

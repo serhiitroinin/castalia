@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "icon": "flashlight-off",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "torch": {
+      "origin": [
+        24,
+        42.5
+      ],
+      "pathLength": 83.86
+    },
+    "off": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 26.905
+    }
+  },
+  "recipes": [
+    {
+      "name": "off",
+      "trigger": "state",
+      "stagger": 90,
+      "tracks": [
+        {
+          "part": "off",
+          "property": "draw",
+          "duration": "lg",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

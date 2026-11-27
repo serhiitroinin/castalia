@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="building" data-origin="12 12">
+<path d="M4.125 21.375L4.125 4.625C4.125 3.025 4.525 2.625 6.125 2.625L18.161 2.625C19.532 2.625 19.875 3.025 19.875 4.625L19.875 21.375"/>
+<path d="M2.625 21.375L21.375 21.375"/>
+<path d="M9.375 21.375L9.375 18.77C9.375 17.254 10.275 16.875 11.875 16.875L12.875 16.875C14.475 16.875 15.375 17.254 15.375 18.77L15.375 21.375"/>
+</g>
+<g data-part="cross" data-origin="12 9.5">
+<path d="M10.125 9.375L14.625 9.375"/>
+<path d="M12.375 7.125L12.375 11.625"/>
+</g>
+</svg>

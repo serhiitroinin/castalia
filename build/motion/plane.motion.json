@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "icon": "plane",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "plane": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 73.193
+    }
+  },
+  "recipes": [
+    {
+      "name": "nudge",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "plane",
+          "property": "translate",
+          "duration": "md",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": [
+                0,
+                0
+              ]
+            },
+            {
+              "at": 0.45,
+              "value": [
+                0.7071067811865476,
+                -0.7071067811865476
+              ]
+            },
+            {
+              "at": 1,
+              "value": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

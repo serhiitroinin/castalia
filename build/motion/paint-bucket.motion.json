@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "icon": "paint-bucket",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "pail": {
+      "origin": [
+        10,
+        11
+      ],
+      "pathLength": 57.383
+    },
+    "drop": {
+      "origin": [
+        19,
+        16
+      ],
+      "pathLength": 15.093
+    }
+  },
+  "recipes": [
+    {
+      "name": "nudge",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "drop",
+          "property": "translate",
+          "duration": "md",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": [
+                0,
+                0
+              ]
+            },
+            {
+              "at": 0.45,
+              "value": [
+                0,
+                1
+              ]
+            },
+            {
+              "at": 1,
+              "value": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="pin" data-origin="12 21.25">
+<path d="M12 21.3C9.354 19.92 5.1 14.975 5.1 9.9C5.1 6.043 8.025 2.7 12 2.7C15.975 2.7 18.9 6.043 18.9 9.9C18.9 14.975 14.646 19.92 12 21.3ZM12 7.5C13.491 7.5 14.7 8.575 14.7 9.9C14.7 11.225 13.491 12.3 12 12.3C10.509 12.3 9.3 11.225 9.3 9.9C9.3 8.575 10.509 7.5 12 7.5Z" fill="currentColor" fill-rule="evenodd" stroke="none"/>
+<path d="M12 21.3C9.354 19.92 5.1 14.975 5.1 9.9C5.1 6.043 8.025 2.7 12 2.7C15.975 2.7 18.9 6.043 18.9 9.9C18.9 14.975 14.646 19.92 12 21.3Z"/>
+</g>
+</svg>

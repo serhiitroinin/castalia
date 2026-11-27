@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "icon": "hammer",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "hammer": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 102.59
+    }
+  },
+  "recipes": [
+    {
+      "name": "wiggle",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "hammer",
+          "property": "rotate",
+          "duration": "md",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 0.3,
+              "value": -8
+            },
+            {
+              "at": 0.65,
+              "value": 4
+            },
+            {
+              "at": 1,
+              "value": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

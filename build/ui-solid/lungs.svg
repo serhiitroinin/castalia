@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-lungs-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M9.75 9.25L6.75 12.25" stroke="#000"/><path d="M14.25 9.25L17.25 12.25" stroke="#000"/></mask></defs>
+<g data-part="left" data-origin="6.234 12.998">
+<path d="M9.75 7.583L9.75 19.061C9.75 20.52 8.75 21.25 7.5 21.25C5.51 21.25 3.773 20.764 3.029 19.791C2.531 19.061 2.781 17.601 2.781 15.655C2.781 10.75 4.765 5.272 7.75 4.78C9 4.527 9.75 5.765 9.75 7.583Z" fill="currentColor" mask="url(#castalia-lungs-solid-knock)"/>
+</g>
+<g data-part="right" data-origin="17.766 12.998">
+<path d="M14.25 7.583C14.25 5.765 15 4.527 16.25 4.78C19.234 5.272 21.219 10.75 21.219 15.655C21.219 17.601 21.469 19.061 20.971 19.791C20.227 20.764 18.49 21.25 16.5 21.25C15.25 21.25 14.25 20.52 14.25 19.061L14.25 7.583Z" fill="currentColor" mask="url(#castalia-lungs-solid-knock)"/>
+</g>
+<g data-part="airway" data-origin="12 6">
+<path d="M12.25 2.75L12.25 6.75"/>
+<path d="M12.25 6.75L9.75 9.25"/>
+<path d="M12.25 6.75L14.25 9.25"/>
+</g>
+</svg>

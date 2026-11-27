@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-wallet-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M2.7 8.1L21.3 8.1" stroke="#000"/><path d="M21.3 11.7L17.22 11.7C15.684 11.7 15.3 12.1 15.3 13.7L15.3 14.5C15.3 16.1 15.684 16.5 17.22 16.5L21.3 16.5" stroke="#000"/></mask></defs>
+<g data-part="body" data-origin="12 12">
+<path d="M7.329 3.9L16.98 3.9C20.436 3.9 21.3 4.845 21.3 8.6L21.3 15.6C21.3 19.2 20.436 20.1 16.98 20.1L7.329 20.1C3.626 20.1 2.7 19.2 2.7 15.6L2.7 8.6C2.7 4.845 3.626 3.9 7.329 3.9Z" fill="currentColor" mask="url(#castalia-wallet-20-solid-knock)"/>
+</g>
+</svg>

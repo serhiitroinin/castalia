@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="binaural" data-origin="9 8.25">
+<path d="M4.875 3.375L4.875 8.375C4.875 10.722 6.554 13.125 8.625 13.125C11.11 13.125 13.125 10.722 13.125 8.375L13.125 3.375"/>
+</g>
+<g data-part="tube" data-origin="13.875 16.5">
+<path d="M19.125 12.375L19.125 15.786C19.125 18.459 16.886 20.625 13.929 20.625C10.995 20.625 8.625 18.459 8.625 15.786L8.625 13.125"/>
+</g>
+<g data-part="chest" data-origin="18.75 10.25">
+<path d="M19.125 7.875C20.368 7.875 21.375 8.882 21.375 10.125C21.375 11.368 20.368 12.375 19.125 12.375C17.882 12.375 16.875 11.368 16.875 10.125C16.875 8.882 17.882 7.875 19.125 7.875Z"/>
+</g>
+</svg>

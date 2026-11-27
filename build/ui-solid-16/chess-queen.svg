@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="piece" data-origin="12.375 13.157">
+<path d="M9.375 13.875L6.848 7.474C6.47 6.516 6.552 6.452 7.26 7.157L8.49 8.381C9.198 9.086 9.535 9.044 10.174 8.178L11.576 6.274C12.215 5.495 12.495 5.495 12.974 6.274L14.026 8.178C14.505 9.044 14.802 9.086 15.51 8.381L16.74 7.157C17.448 6.452 17.53 6.516 17.152 7.474L14.625 13.875C14.625 16.668 19.125 16.901 19.125 19.461C19.125 20.392 18.825 20.625 17.625 20.625L6.375 20.625C5.775 20.625 5.625 20.392 5.625 19.461C5.625 16.901 9.375 16.668 9.375 13.875Z" fill="currentColor"/>
+<path d="M7.125 13.875L16.875 13.875"/>
+</g>
+<g data-part="balls" data-origin="12 4.5">
+<circle cx="17.625" cy="4.875" r="1.35" fill="currentColor" stroke="none"/>
+<circle cx="12.375" cy="4.125" r="1.35" fill="currentColor" stroke="none"/>
+<circle cx="6.375" cy="4.875" r="1.35" fill="currentColor" stroke="none"/>
+</g>
+</svg>

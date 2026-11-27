@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "icon": "spray-can",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "can": {
+      "origin": [
+        9.5,
+        12.5
+      ],
+      "pathLength": 68.085
+    },
+    "mist": {
+      "origin": [
+        19,
+        6
+      ],
+      "pathLength": 14.137
+    }
+  },
+  "recipes": [
+    {
+      "name": "pulse",
+      "trigger": "loop",
+      "stagger": 150,
+      "tracks": [
+        {
+          "part": "mist",
+          "property": "opacity",
+          "duration": "xl",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 1
+            },
+            {
+              "at": 0.5,
+              "value": 0.35
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

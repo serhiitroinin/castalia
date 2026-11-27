@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="coin" data-origin="12 12">
+<path d="M12 2.7C17.209 2.7 21.3 6.791 21.3 12C21.3 17.209 17.209 21.3 12 21.3C6.791 21.3 2.7 17.209 2.7 12C2.7 6.791 6.791 2.7 12 2.7Z"/>
+<path d="M12 6.3C15.148 6.3 17.7 8.852 17.7 12C17.7 15.148 15.148 17.7 12 17.7C8.852 17.7 6.3 15.148 6.3 12C6.3 8.852 8.852 6.3 12 6.3Z"/>
+</g>
+</svg>

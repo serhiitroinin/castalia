@@ -6392,6 +6392,242 @@
     "wallet": [
       "purse",
       "billfold"
+    ],
+    "pin-off": [
+      "unpin",
+      "unpinned"
+    ],
+    "pin": [
+      "pushpin",
+      "thumbtack",
+      "drawing pin"
+    ],
+    "plane": [
+      "airplane",
+      "aeroplane",
+      "aircraft",
+      "flight",
+      "jet"
+    ],
+    "police-car": [
+      "police",
+      "patrol car",
+      "cop car",
+      "squad car"
+    ],
+    "road": [
+      "street",
+      "highway",
+      "lane"
+    ],
+    "route-off": [
+      "no route",
+      "route unavailable"
+    ],
+    "route": [
+      "directions",
+      "path",
+      "itinerary"
+    ],
+    "satellite": [
+      "orbiter"
+    ],
+    "stairs": [
+      "staircase",
+      "stairway"
+    ],
+    "subway": [
+      "underground",
+      "tube",
+      "underground train"
+    ],
+    "taxi": [
+      "cab",
+      "taxicab"
+    ],
+    "tent": [
+      "camping",
+      "campsite"
+    ],
+    "theater": [
+      "theatre",
+      "drama",
+      "comedy tragedy masks",
+      "performing arts"
+    ],
+    "time-zone": [
+      "timezone",
+      "world clock",
+      "world time"
+    ],
+    "tree-palm": [
+      "palm tree",
+      "palm",
+      "coconut tree"
+    ],
+    "tree-pine": [
+      "pine tree",
+      "pine",
+      "conifer",
+      "fir",
+      "evergreen"
+    ],
+    "tree": [
+      "deciduous tree",
+      "broadleaf tree"
+    ],
+    "baseball": [
+      "mlb"
+    ],
+    "bomb": [
+      "explosive",
+      "dynamite",
+      "explosion",
+      "grenade"
+    ],
+    "boxing-glove": [
+      "boxing",
+      "boxing gloves",
+      "punch"
+    ],
+    "checkerboard": [
+      "checkers",
+      "draughts",
+      "chessboard",
+      "checkered"
+    ],
+    "chess-bishop": [
+      "bishop"
+    ],
+    "chess-king": [
+      "king",
+      "checkmate"
+    ],
+    "chess-knight": [
+      "knight"
+    ],
+    "chess-pawn": [
+      "pawn"
+    ],
+    "chess-queen": [
+      "queen"
+    ],
+    "chess-rook": [
+      "rook",
+      "tower"
+    ],
+    "club": [
+      "clubs",
+      "card suit"
+    ],
+    "crown": [
+      "royal",
+      "monarch",
+      "premium"
+    ],
+    "dice": [
+      "die",
+      "dice roll"
+    ],
+    "gem": [
+      "gemstone",
+      "jewel",
+      "ruby",
+      "crystal"
+    ],
+    "ghost": [
+      "spirit",
+      "phantom",
+      "spooky",
+      "boo"
+    ],
+    "playing-cards": [
+      "card game",
+      "deck",
+      "poker"
+    ],
+    "poker-chip": [
+      "chip",
+      "casino",
+      "gambling",
+      "bet"
+    ],
+    "skull": [
+      "death",
+      "poison",
+      "skeleton"
+    ],
+    "strategy": [
+      "tactics",
+      "playbook",
+      "game plan"
+    ],
+    "sword": [
+      "blade"
+    ],
+    "swords": [
+      "crossed swords",
+      "battle",
+      "fight",
+      "combat",
+      "duel"
+    ],
+    "target": [
+      "bullseye",
+      "archery",
+      "aim",
+      "dartboard"
+    ],
+    "axe": [
+      "hatchet",
+      "chop"
+    ],
+    "broom": [
+      "sweep"
+    ],
+    "bucket": [
+      "pail"
+    ],
+    "flashlight-off": [
+      "torch off"
+    ],
+    "flashlight": [
+      "torch"
+    ],
+    "gavel": [
+      "judge",
+      "law",
+      "court",
+      "auction",
+      "mallet"
+    ],
+    "hammer": [
+      "construction"
+    ],
+    "paint-bucket": [
+      "fill",
+      "bucket fill",
+      "paint fill",
+      "flood fill"
+    ],
+    "spray-can": [
+      "aerosol",
+      "spray",
+      "spray paint",
+      "graffiti"
+    ],
+    "stamp": [
+      "rubber stamp",
+      "seal"
+    ],
+    "toolbox": [
+      "toolkit",
+      "tool kit",
+      "tools"
+    ],
+    "wrench": [
+      "spanner",
+      "repair"
     ]
   }
 }

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="board" data-origin="12.299 8.4">
+<path d="M5.886 4.5L15.12 4.5C16.326 4.5 16.853 4.694 17.754 5.472L20.024 7.428C20.924 8.206 20.924 8.594 20.024 9.372L17.754 11.328C16.853 12.106 16.326 12.3 15.12 12.3L5.886 12.3C4.297 12.3 3.9 11.91 3.9 10.35L3.9 6.45C3.9 4.89 4.297 4.5 5.886 4.5Z"/>
+</g>
+<g data-part="post" data-origin="11.1 16.8">
+<path d="M11.1 12.3L11.1 21.3"/>
+</g>
+</svg>

@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "icon": "heart-pulse",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "heart": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 46.21
+    },
+    "pulse": {
+      "origin": [
+        12,
+        11.486
+      ],
+      "pathLength": 27.014
+    }
+  },
+  "recipes": [
+    {
+      "name": "draw",
+      "trigger": "loop",
+      "stagger": 90,
+      "tracks": [
+        {
+          "part": "pulse",
+          "property": "draw",
+          "duration": "lg",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

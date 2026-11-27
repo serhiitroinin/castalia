@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="pin" data-origin="11 9.5">
+<path d="M15.6 15.824C16.767 13.87 17.7 11.56 17.7 9.3C17.7 5.625 14.746 2.7 11.1 2.7C7.425 2.7 4.5 5.625 4.5 9.3C4.5 14.387 8.749 19.356 11.1 20.7C11.659 20.382 12.331 19.869 13.032 19.193"/>
+<path d="M11.1 6.9C12.425 6.9 13.5 7.975 13.5 9.3C13.5 10.625 12.425 11.7 11.1 11.7C9.775 11.7 8.7 10.625 8.7 9.3C8.7 7.975 9.775 6.9 11.1 6.9Z"/>
+</g>
+<g data-part="badge" data-origin="19.25 19.25">
+<path d="M16.5 19.5L21.9 19.5"/>
+</g>
+</svg>

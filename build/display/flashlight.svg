@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="torch" data-origin="24 42.5">
+<path d="M16.4 18L31.6 18C33.52 18 34 18.36 34 19.8L34 20.2C34 21.64 33.734 22.399 32.669 23.997L31.331 26.003C30.266 27.601 30 28.48 30 30.4L30 39.5C30 41.9 29.4 42.5 27 42.5L21 42.5C18.6 42.5 18 41.9 18 39.5L18 30.4C18 28.48 17.734 27.601 16.669 26.003L15.331 23.997C14.266 22.399 14 21.64 14 20.2L14 19.8C14 18.36 14.48 18 16.4 18Z"/>
+<path d="M24 33L24 37"/>
+</g>
+<g data-part="beam" data-origin="24 18">
+<path d="M24 5.5L24 12"/>
+<path d="M10.5 6L14.5 12"/>
+<path d="M37.5 6L33.5 12"/>
+</g>
+</svg>

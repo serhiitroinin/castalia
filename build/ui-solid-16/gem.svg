@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-gem-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M2.625 9.375L21.375 9.375" stroke="#000"/><path d="M7.875 4.125L9.375 9.375L12.375 4.125L15.375 9.375L16.875 4.125" stroke="#000"/></mask></defs>
+<g data-part="stone" data-origin="12.01 12.375">
+<path d="M9.075 4.125L15.675 4.125C16.635 4.125 17.011 4.303 17.555 5.015L20.206 8.485C20.984 9.197 21.015 9.563 20.259 10.315L13.303 19.919C12.561 20.86 12.189 20.86 11.447 19.919L3.814 10.315C2.985 9.563 3.016 9.197 3.878 8.485L7.059 5.015C7.712 4.303 8.115 4.125 9.075 4.125Z" fill="currentColor" mask="url(#castalia-gem-16-solid-knock)"/>
+</g>
+</svg>

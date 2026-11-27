@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "icon": "flashlight",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "torch": {
+      "origin": [
+        12,
+        21.25
+      ],
+      "pathLength": 41.338
+    },
+    "beam": {
+      "origin": [
+        12,
+        9
+      ],
+      "pathLength": 11.011
+    }
+  },
+  "recipes": [
+    {
+      "name": "on",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "beam",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

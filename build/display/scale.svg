@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="platform" data-origin="24 24">
+<path d="M17 7L31 7C39 7 41 9 41 17L41 31C41 39 39 41 31 41L17 41C9 41 7 39 7 31L7 17C7 9 9 7 17 7Z"/>
+</g>
+<g data-part="dial" data-origin="24 16.461">
+<path d="M15.543 19.422A9 9 0 0 1 32.457 19.422"/>
+</g>
+<g data-part="needle" data-origin="24 22.5">
+<path d="M26.113 17.968L24 22.5"/>
+</g>
+</svg>

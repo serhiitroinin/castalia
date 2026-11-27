@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="crown" data-origin="12 11.752">
+<path d="M3.75 17.75L3.75 8.141C3.75 7.153 3.915 7.09 4.574 7.826L7.304 10.888C7.964 11.641 8.237 11.602 8.668 10.692L11.711 4.416C12.142 3.534 12.352 3.534 12.758 4.416L15.621 10.692C16.027 11.602 16.284 11.641 16.905 10.888L19.474 7.826C20.095 7.09 20.25 7.153 20.25 8.141L20.25 17.75C20.25 19.35 19.862 19.75 18.311 19.75L5.811 19.75C4.162 19.75 3.75 19.35 3.75 17.75Z"/>
+</g>
+<g data-part="band" data-origin="12 15.25">
+<path d="M3.75 15.25L20.25 15.25"/>
+</g>
+<g data-part="jewel" data-origin="12.25 10.25">
+<circle cx="12.25" cy="10.25" r="1.25" fill="currentColor" stroke="none"/>
+</g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="wheel" data-origin="9 15.5">
+<path d="M8.961 10.875C11.675 10.875 13.875 13.062 13.875 15.761C13.875 18.459 11.675 20.625 8.961 20.625C6.293 20.625 4.875 18.459 4.875 15.761C4.875 13.062 6.293 10.875 8.961 10.875Z"/>
+</g>
+<g data-part="frame" data-origin="12.25 12.25">
+<path d="M4.125 2.625L5.625 2.625C6.225 2.625 6.375 2.906 6.375 4.031L6.375 4.969C6.375 6.094 6.685 6.375 7.927 6.375L14.586 6.375C15.722 6.375 16.06 6.687 16.275 7.935L18.375 19.875"/>
+<circle cx="18.375" cy="19.875" r="2" fill="currentColor" stroke="none"/>
+</g>
+</svg>

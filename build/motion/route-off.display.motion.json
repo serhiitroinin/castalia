@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "icon": "route-off",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "ends": {
+      "origin": [
+        23.2,
+        23.2
+      ],
+      "pathLength": 65.076
+    },
+    "way": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 86.923
+    },
+    "off": {
+      "origin": [
+        24.83,
+        24.83
+      ],
+      "pathLength": 19.453
+    }
+  },
+  "recipes": [
+    {
+      "name": "off",
+      "trigger": "state",
+      "stagger": 90,
+      "tracks": [
+        {
+          "part": "off",
+          "property": "draw",
+          "duration": "lg",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

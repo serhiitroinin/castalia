@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-pill-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M8.625 8.625L15.375 15.375" stroke="#000"/></mask></defs>
+<g data-part="pill" data-origin="12 12">
+<path d="M4.765 12.965L12.965 4.765C14.479 2.958 17.303 2.974 19.195 4.805C21.026 6.697 21.042 9.521 19.235 11.035L11.035 19.235C9.521 21.042 6.697 21.026 4.805 19.195C2.974 17.303 2.958 14.479 4.765 12.965Z" fill="currentColor" mask="url(#castalia-pill-16-solid-knock)"/>
+</g>
+</svg>

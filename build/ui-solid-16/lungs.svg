@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="left" data-origin="5.611 13.113">
+<path d="M9.375 7.637L9.375 19.127C9.375 20.626 8.308 21.375 6.975 21.375C4.842 21.375 2.975 20.875 2.175 19.876C1.656 19.127 1.908 17.628 1.908 15.63C1.908 10.635 4.041 5.39 7.242 4.89C8.575 4.609 9.375 5.889 9.375 7.637Z" fill="currentColor"/>
+</g>
+<g data-part="right" data-origin="18.767 13.113">
+<path d="M15.375 7.637C15.375 5.889 16.095 4.609 17.295 4.89C20.175 5.39 22.095 10.635 22.095 15.63C22.095 17.628 22.344 19.127 21.855 19.876C21.135 20.875 19.455 21.375 17.535 21.375C16.335 21.375 15.375 20.626 15.375 19.127L15.375 7.637Z" fill="currentColor"/>
+</g>
+<g data-part="airway" data-origin="12.375 3.757">
+<path d="M12.375 2.625L12.375 4.89"/>
+</g>
+</svg>

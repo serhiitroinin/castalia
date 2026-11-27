@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="pin" data-origin="24 42.5">
+<path d="M19.5 5.5L28.5 5.5C30.9 5.5 31.391 6.09 30.954 8.45L29.546 16.05C29.109 18.41 29.378 19.466 30.888 21.332L35.612 27.168C37.122 29.034 36.9 29.5 34.5 29.5L13.5 29.5C11.1 29.5 10.878 29.034 12.388 27.168L17.112 21.332C18.622 19.466 18.891 18.41 18.454 16.05L17.046 8.45C16.609 6.09 17.1 5.5 19.5 5.5Z"/>
+<path d="M24 29.5L24 42.5"/>
+</g>
+</svg>

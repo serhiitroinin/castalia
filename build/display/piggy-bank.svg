@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="body" data-origin="24.75 22.893">
+<path d="M36.266 19.864L40 19.864C41.667 19.864 42.5 20.697 42.5 22.364L42.5 26.636C42.5 28.303 41.667 29.136 40 29.136L36.266 29.136A15 15 0 0 1 7 24.5A15 15 0 0 1 36.266 19.864Z"/>
+<path d="M19.395 9.728L18.078 7.403C17.216 5.881 16.748 5.908 15.738 7.541L12.358 13.009"/>
+<circle cx="29.5" cy="22" r="1.25" fill="currentColor" stroke="none"/>
+</g>
+<g data-part="legs" data-origin="22 39.883">
+<path d="M15 37.766L15 42"/>
+<path d="M29 37.766L29 42"/>
+</g>
+<g data-part="slot" data-origin="24 16.5">
+<path d="M21 16.5L27 16.5"/>
+</g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="body" data-origin="24 22.25">
+<path d="M9.5 36.5L7.3 36.5C5.86 36.5 5.5 35.7 5.5 32.5L5.5 12C5.5 8.8 6.3 8 9.5 8L26 8C28.4 8 29 8.6 29 11L29 16.1C29 18.02 29.48 18.5 31.4 18.5L32.3 18.5C34.46 18.5 35.424 18.924 37.121 20.621L40.379 23.879C42.076 25.576 42.5 26.6 42.5 29L42.5 34.1C42.5 36.02 42.095 36.5 40.475 36.5L38 36.5"/>
+<path d="M18.5 36.5L29 36.5"/>
+</g>
+<g data-part="wheels" data-origin="23.75 36.5">
+<circle cx="14" cy="36.5" r="4.5"/>
+<circle cx="33.5" cy="36.5" r="4.5"/>
+</g>
+<g data-part="cross" data-origin="17 20.5">
+<path d="M11 20.5L23 20.5"/>
+<path d="M17 14.5L17 26.5"/>
+</g>
+</svg>

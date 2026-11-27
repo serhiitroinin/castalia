@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="bandage" data-origin="24 24">
+<path d="M5.615 29.657L29.657 5.615A4 4 0 0 1 35.314 5.615L42.385 12.686A4 4 0 0 1 42.385 18.343L18.343 42.385A4 4 0 0 1 12.686 42.385L5.615 35.314A4 4 0 0 1 5.615 29.657Z"/>
+<path d="M12.333 23.646L24.354 35.667"/>
+<path d="M23.646 12.333L35.667 24.354"/>
+<circle cx="19.757" cy="24" r="1.25" fill="currentColor" stroke="none"/>
+<circle cx="24" cy="19.757" r="1.25" fill="currentColor" stroke="none"/>
+<circle cx="24" cy="28.243" r="1.25" fill="currentColor" stroke="none"/>
+<circle cx="28.243" cy="24" r="1.25" fill="currentColor" stroke="none"/>
+</g>
+</svg>

@@ -141,3 +141,6 @@ Icons that shipped without passing the naming test (at least 2 of 3 judges right
 | map-pin-x | 1 | remove location, remove location, remove location | sibling collision with map-pin-minus: x and minus both read as remove (as user-x) |
 | union | 2 | goggles, link, merge | merged two-ring shape reads as goggles or chain link at small size; set-union is abstract without the ∪ glyph, which also failed in round 1 |
 | non-binary | 2 | diamond ring, non-binary symbol, engagement ring | ring with a stem up to an asterisk reads as a solitaire ring; the symbol itself is low-familiarity |
+| subway | 1 | subway, train, train | concept collision with train / train-front (transport-1): a metro front under an arch is the train-front glyph |
+| gem | 1 | diamond, diamond, diamond | concept collision with diamond: a faceted brilliant cut is what everyone calls a diamond |
+| route-off | 2 | route, map route | mirrored winding route with short slash; judges read the route but not the off state |

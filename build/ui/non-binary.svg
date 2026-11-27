@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="ring" data-origin="12 16">
+<path d="M12.25 10.75C14.837 10.75 17.25 13.101 17.25 16C17.25 18.899 14.837 21.25 12.25 21.25C9.163 21.25 6.75 18.899 6.75 16C6.75 13.101 9.163 10.75 12.25 10.75Z"/>
+</g>
+<g data-part="stem" data-origin="12.25 7">
+<path d="M12.25 3.25L12.25 10.75"/>
+</g>
+<g data-part="star" data-origin="12 6.25">
+<path d="M9.25 4.75L14.75 7.75"/>
+<path d="M14.75 4.75L9.25 7.75"/>
+</g>
+</svg>

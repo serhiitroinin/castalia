@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="globe" data-origin="19.5 19.5">
+<path d="M33.206 16.647A14 14 0 0 0 19.5 5.5A14 14 0 0 0 16.647 33.206M31.676 26.409A14 14 0 0 1 26.409 31.676"/>
+<path d="M25.896 17.861C25.523 10.901 22.802 5.5 19.5 5.5C15.943 5.5 13.06 11.768 13.06 19.5C13.06 24.964 14.5 29.697 16.6 32.004"/>
+<path d="M5.5 19.5L23.006 19.5"/>
+</g>
+<g data-part="clock" data-origin="32 32">
+<circle cx="32" cy="32" r="10.5"/>
+<path d="M32 26L32 29.6C32 31.52 32.327 32.189 33.637 32.945L35.637 34.1"/>
+</g>
+</svg>

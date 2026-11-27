@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="card" data-origin="24 24">
+<path d="M16.43 9.5L35.5 9.5C41.1 9.5 42.5 10.9 42.5 16.5L42.5 31.5C42.5 33.027 42.396 34.242 42.131 35.201M5.869 12.799C5.604 13.758 5.5 14.973 5.5 16.5L5.5 31.5C5.5 37.1 6.9 38.5 12.5 38.5L31.57 38.5"/>
+<path d="M5.5 18.5L11.571 18.5M25.429 18.5L42.5 18.5"/>
+<path d="M13 29.5L20 29.5"/>
+</g>
+<g data-part="off" data-origin="24 24">
+<path d="M5.25 5.25L42.75 42.75"/>
+</g>
+</svg>

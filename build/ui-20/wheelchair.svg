@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="wheel" data-origin="9 15.5">
+<path d="M9.3 10.5C11.62 10.5 13.5 12.649 13.5 15.3C13.5 18.055 11.62 20.1 9.3 20.1C6.201 20.1 4.5 18.055 4.5 15.3C4.5 12.649 6.201 10.5 9.3 10.5Z"/>
+<circle cx="9.3" cy="15.3" r="0.9" fill="currentColor" stroke="none"/>
+</g>
+<g data-part="frame" data-origin="12.1 12.1">
+<path d="M3.9 2.7L5.4 2.7C6.12 2.7 6.3 2.97 6.3 4.05L6.3 4.95C6.3 6.03 6.66 6.3 8.1 6.3L14.258 6.3C15.471 6.3 15.831 6.591 16.06 7.756L18.3 19.5"/>
+<circle cx="18.3" cy="19.5" r="2" fill="currentColor" stroke="none"/>
+</g>
+</svg>

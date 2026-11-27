@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-credit-card-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M2.75 9.25L21.25 9.25" stroke="#000"/><path d="M6.75 14.75L10.25 14.75" stroke="#000"/></mask></defs>
+<g data-part="card" data-origin="12 12">
+<path d="M6.483 4.75L17.828 4.75C20.566 4.75 21.25 5.45 21.25 8.25L21.25 15.75C21.25 18.55 20.566 19.25 17.828 19.25L6.483 19.25C3.497 19.25 2.75 18.55 2.75 15.75L2.75 8.25C2.75 5.45 3.497 4.75 6.483 4.75Z" fill="currentColor" mask="url(#castalia-credit-card-solid-knock)"/>
+</g>
+</svg>

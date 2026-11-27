@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="roof" data-origin="12.03 5.999">
+<path d="M4.004 8.001L10.676 4C12.035 3.164 12.715 3.164 14.074 4L20.205 8.001C21.031 8.5 20.97 8.625 20.073 8.625L4.202 8.625C3.03 8.625 2.969 8.5 4.004 8.001Z" fill="currentColor"/>
+</g>
+<g data-part="columns" data-origin="12.375 15">
+<path d="M5.625 8.625L5.625 21.375"/>
+<path d="M10.125 8.625L10.125 21.375"/>
+<path d="M14.625 8.625L14.625 21.375"/>
+<path d="M19.125 8.625L19.125 21.375"/>
+</g>
+<g data-part="base" data-origin="12 21.375">
+<path d="M2.625 21.375L21.375 21.375"/>
+</g>
+</svg>

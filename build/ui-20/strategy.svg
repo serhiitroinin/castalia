@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="players" data-origin="11.7 17.4">
+<path d="M5.7 14.7C7.28 14.7 8.7 15.982 8.7 17.4C8.7 18.818 7.28 20.1 5.7 20.1C4.043 20.1 2.7 18.818 2.7 17.4C2.7 15.982 4.043 14.7 5.7 14.7Z"/>
+<path d="M16.5 15.3L20.7 19.5M20.7 15.3L16.5 19.5"/>
+</g>
+<g data-part="play" data-origin="13.5 8.681">
+<path d="M6.3 9.9C5.915 10.296 5.7 10.744 5.7 11.7M9.9 5.125C9.406 5.266 8.938 5.495 8.1 6.3M13.5 5.063C14.29 5.195 15.043 5.403 15.9 5.7M18.3 9.3C18.685 10.156 18.9 10.602 18.9 11.1"/>
+<path d="M15.3 8.7L18.9 12.3L21.3 8.7"/>
+</g>
+</svg>

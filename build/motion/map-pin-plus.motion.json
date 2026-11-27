@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "icon": "map-pin-plus",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "pin": {
+      "origin": [
+        11,
+        9.5
+      ],
+      "pathLength": 59.841
+    },
+    "badge": {
+      "origin": [
+        19.25,
+        19.25
+      ],
+      "pathLength": 11
+    }
+  },
+  "recipes": [
+    {
+      "name": "plus",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "badge",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

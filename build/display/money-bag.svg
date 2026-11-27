@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="bag" data-origin="24 24">
+<path d="M19.5 15L28.5 15C36.5 20 41 26.5 41 32.5C41 38.5 37 42 31 42L17 42C11 42 7 38.5 7 32.5C7 26.5 11.5 20 19.5 15Z"/>
+<path d="M19.5 15L16.87 8.237C16.174 6.447 16.48 6 18.4 6L29.6 6C31.52 6 31.826 6.447 31.13 8.237L28.5 15"/>
+</g>
+<g data-part="sign" data-origin="24 29">
+<path d="M29 21.5C29 21.5 28.2 21.5 25 21.5L23.5 21.5C19.9 21.5 19 22.175 19 24.875L19 25.625C19 28.325 19.9 29 23.5 29L24.5 29C28.1 29 29 29.675 29 32.375L29 33.125C29 35.825 28.1 36.5 24.5 36.5L23 36.5C19.8 36.5 19 36.5 19 36.5L19 36.5"/>
+<path d="M24 20.5L24 37.5"/>
+</g>
+</svg>

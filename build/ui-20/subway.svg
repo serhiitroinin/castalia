@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="tunnel" data-origin="12 12">
+<path d="M2.7 21.3L2.7 11.977C2.7 7.117 6.885 2.7 12 2.7C17.115 2.7 21.3 7.117 21.3 11.977L21.3 21.3"/>
+</g>
+<g data-part="train" data-origin="12 14.4">
+<path d="M10.95 7.5L13.05 7.5C15.74 7.5 16.5 8.153 16.5 10.767L16.5 16.391C16.5 17.438 16.14 17.7 15.1 17.7L8.9 17.7C7.86 17.7 7.5 17.438 7.5 16.391L7.5 10.767C7.5 8.153 8.26 7.5 10.95 7.5Z"/>
+<path d="M7.5 11.7L16.5 11.7"/>
+<circle cx="9.9" cy="15.3" r="0.9" fill="currentColor" stroke="none"/>
+<circle cx="14.1" cy="15.3" r="0.9" fill="currentColor" stroke="none"/>
+<path d="M9.3 17.7L8.1 21.3"/>
+<path d="M14.7 17.7L15.9 21.3"/>
+</g>
+</svg>

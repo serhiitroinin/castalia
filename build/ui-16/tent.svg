@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="tent" data-origin="12.003 11.248">
+<path d="M13.258 4.402L20.288 17.761C20.882 18.852 20.732 19.125 19.554 19.125L4.487 19.125C3.268 19.125 3.118 18.852 3.725 17.761L11.356 4.402C12.171 3.028 12.552 3.028 13.258 4.402Z"/>
+</g>
+<g data-part="door" data-origin="12 18.75">
+<path d="M12.375 19.125L12.375 8.625C12.963 12.825 14.213 16.325 16.125 19.125"/>
+</g>
+</svg>

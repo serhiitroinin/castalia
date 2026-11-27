@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="bucket" data-origin="12 21">
+<path d="M5.325 8.75L18.675 8.75C19.654 8.75 19.858 8.987 19.705 9.935L18.424 17.794C17.973 20.559 17.147 21.25 14.293 21.25L9.707 21.25C6.853 21.25 6.027 20.559 5.576 17.794L4.295 9.935C4.142 8.987 4.346 8.75 5.325 8.75Z"/>
+<path d="M4.251 8.75C4.981 4.973 8.227 2.25 12 2.25C15.773 2.25 19.019 4.973 19.749 8.75"/>
+</g>
+</svg>

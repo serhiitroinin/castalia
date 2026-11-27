@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="back" data-origin="11.625 11.625">
+<path d="M4.125 4.125L16.875 16.875"/>
+<path d="M19.125 14.625L14.625 19.125"/>
+</g>
+<g data-part="front" data-origin="12.375 11.625">
+<path d="M19.875 4.125L7.125 16.875"/>
+<path d="M4.875 14.625L9.375 19.125"/>
+<path d="M6.375 17.625L4.875 19.125"/>
+</g>
+</svg>

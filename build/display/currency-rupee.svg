@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="sign" data-origin="24 24">
+<path d="M13 9L35 9"/>
+<path d="M13 18L35 18"/>
+<path d="M24 9A9 9 0 0 1 24 27L13 27L33 39"/>
+</g>
+</svg>

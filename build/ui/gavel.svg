@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="gavel" data-origin="12 12">
+<path d="M13.07 3.338C15.538 4.223 19.277 7.962 20.162 10.615C20.495 11.155 20.217 11.531 19.885 11.952L17.863 14.203C17.413 14.701 17.001 14.883 16.363 14.618C13.853 13.292 10.208 9.916 8.882 7.137C8.617 6.499 8.799 6.087 9.297 5.637L11.548 3.615C11.969 3.283 12.373 3.116 13.07 3.338Z"/>
+<path d="M14.75 4.25L10.25 9.25M19.25 8.75L14.25 13.25"/>
+<path d="M12.25 11.25L3.25 20.25"/>
+</g>
+<g data-part="block" data-origin="17.5 21.25">
+<path d="M13.75 21.25L21.25 21.25"/>
+</g>
+</svg>

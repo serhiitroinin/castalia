@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "icon": "dna",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "strands": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 80.011
+    },
+    "rungs-top": {
+      "origin": [
+        24,
+        14.5
+      ],
+      "pathLength": 30.161
+    },
+    "rungs-bottom": {
+      "origin": [
+        24,
+        33.5
+      ],
+      "pathLength": 30.161
+    }
+  },
+  "recipes": [
+    {
+      "name": "pulse",
+      "trigger": "loop",
+      "stagger": 150,
+      "tracks": [
+        {
+          "part": "rungs-top",
+          "property": "opacity",
+          "duration": "xl",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 1
+            },
+            {
+              "at": 0.5,
+              "value": 0.35
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        },
+        {
+          "part": "rungs-bottom",
+          "property": "opacity",
+          "duration": "xl",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 1
+            },
+            {
+              "at": 0.5,
+              "value": 0.35
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

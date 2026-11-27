@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="pill" data-origin="12 12">
+<path d="M4.706 12.985L12.985 4.706C14.53 2.958 17.444 2.974 19.255 4.745C21.026 6.556 21.042 9.47 19.294 11.015L11.015 19.294C9.47 21.042 6.556 21.026 4.745 19.255C2.974 17.444 2.958 14.53 4.706 12.985Z"/>
+<path d="M9.375 9.375L14.625 14.625"/>
+</g>
+</svg>
