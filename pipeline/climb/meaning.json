@@ -2614,6 +2614,501 @@
       "power",
       "charge",
       "battery level"
+    ],
+    "keyboard-off": [
+      "keyboard disabled",
+      "no keyboard",
+      "typing off"
+    ],
+    "keyboard": [
+      "typing",
+      "keys",
+      "input",
+      "keyboard input"
+    ],
+    "monitor-play": [
+      "play video",
+      "screen video",
+      "video player",
+      "stream"
+    ],
+    "monitor-speaker": [
+      "computer audio",
+      "speakers",
+      "desktop speaker",
+      "pc sound",
+      "computer speaker"
+    ],
+    "monitor": [
+      "computer",
+      "display",
+      "desktop",
+      "screen",
+      "pc"
+    ],
+    "server-off": [
+      "server down",
+      "offline",
+      "outage",
+      "no server"
+    ],
+    "server-settings": [
+      "server config",
+      "server cog",
+      "server preferences",
+      "server admin"
+    ],
+    "server": [
+      "rack",
+      "hosting",
+      "database server",
+      "backend"
+    ],
+    "bluetooth-connected": [
+      "paired",
+      "linked",
+      "bt connected"
+    ],
+    "bluetooth-off": [
+      "bluetooth disabled",
+      "unpaired",
+      "bt off"
+    ],
+    "bluetooth-searching": [
+      "pairing",
+      "scanning",
+      "discovering",
+      "bt search",
+      "bluetooth scan",
+      "find devices",
+      "bluetooth search",
+      "find bluetooth devices",
+      "search bluetooth"
+    ],
+    "bluetooth": [
+      "wireless",
+      "pairing",
+      "bt"
+    ],
+    "mouse-off": [
+      "mouse disabled",
+      "no mouse",
+      "mouse disconnected"
+    ],
+    "mouse-pointer-click": [
+      "click",
+      "cursor click",
+      "press",
+      "tap"
+    ],
+    "mouse-pointer": [
+      "cursor",
+      "arrow cursor",
+      "pointer"
+    ],
+    "mouse": [
+      "computer mouse",
+      "peripheral",
+      "input device"
+    ],
+    "hard-drive": [
+      "disk drive",
+      "disk",
+      "storage",
+      "drive",
+      "hdd",
+      "hard disk"
+    ],
+    "hard-hat": [
+      "helmet",
+      "construction",
+      "safety",
+      "builder"
+    ],
+    "wifi-alert": [
+      "wifi warning",
+      "wifi error"
+    ],
+    "wifi-lock": [
+      "secure wifi",
+      "wifi password",
+      "locked wifi",
+      "password-protected wi-fi",
+      "password-protected wifi",
+      "secured wifi"
+    ],
+    "wifi-low": [
+      "weak wifi",
+      "wifi weak",
+      "low signal",
+      "weak wi-fi",
+      "weak signal"
+    ],
+    "wifi-off": [
+      "no wifi",
+      "wifi slash",
+      "offline"
+    ],
+    "wifi-settings": [
+      "wifi cog",
+      "wifi gear",
+      "network settings"
+    ],
+    "wifi": [
+      "wireless",
+      "wi-fi",
+      "signal"
+    ],
+    "plug-zap": [
+      "charging",
+      "charger",
+      "electric",
+      "power plug"
+    ],
+    "plug": [
+      "power plug",
+      "electric plug",
+      "connect",
+      "plugin",
+      "outlet"
+    ],
+    "power-off": [
+      "powered off",
+      "shut down",
+      "unpowered",
+      "no power"
+    ],
+    "power": [
+      "power button",
+      "shut down",
+      "turn off",
+      "on off",
+      "standby"
+    ],
+    "router-off": [
+      "router offline",
+      "modem off",
+      "no internet",
+      "network off"
+    ],
+    "router": [
+      "modem",
+      "wifi router",
+      "access point",
+      "network"
+    ],
+    "screen-off-share": [
+      "stop sharing",
+      "stop presenting",
+      "screen share off",
+      "stop screen share"
+    ],
+    "screen-share": [
+      "share screen",
+      "present",
+      "screen sharing",
+      "cast screen"
+    ],
+    "antenna": [
+      "aerial",
+      "broadcast",
+      "signal",
+      "transmitter",
+      "radio tower"
+    ],
+    "cable": [
+      "cord",
+      "plug",
+      "wire",
+      "connector",
+      "charger"
+    ],
+    "card-sim": [
+      "sim",
+      "sim card"
+    ],
+    "cast": [
+      "chromecast",
+      "screencast",
+      "stream to tv",
+      "mirror screen"
+    ],
+    "cpu": [
+      "chip",
+      "processor",
+      "microchip"
+    ],
+    "device-tablet": [
+      "tablet",
+      "ipad"
+    ],
+    "devices": [
+      "multi-device",
+      "responsive",
+      "cross-platform",
+      "computer and phone",
+      "computer and smartphone",
+      "multiple devices"
+    ],
+    "dual-screen": [
+      "dual monitor",
+      "two monitors",
+      "multi-monitor",
+      "second screen",
+      "extend display",
+      "multiple displays",
+      "dual monitors",
+      "multiple monitors"
+    ],
+    "earbuds": [
+      "earphones",
+      "airpods",
+      "wireless earbuds",
+      "in-ear"
+    ],
+    "gamepad": [
+      "game controller",
+      "controller",
+      "games",
+      "gaming"
+    ],
+    "gpu": [
+      "graphics card",
+      "video card",
+      "graphics"
+    ],
+    "hdmi-port": [
+      "hdmi",
+      "video port",
+      "display port"
+    ],
+    "joystick": [
+      "arcade",
+      "arcade stick",
+      "game controller"
+    ],
+    "laptop": [
+      "notebook",
+      "macbook",
+      "notebook computer"
+    ],
+    "nfc": [
+      "contactless",
+      "tap to pay",
+      "tap",
+      "near field"
+    ],
+    "outlet": [
+      "socket",
+      "power outlet",
+      "wall socket",
+      "power socket"
+    ],
+    "printer": [
+      "print",
+      "print document"
+    ],
+    "projector": [
+      "presentation",
+      "beamer",
+      "projection"
+    ],
+    "radar": [
+      "scan",
+      "sonar",
+      "detect"
+    ],
+    "remote-control": [
+      "remote",
+      "tv remote",
+      "controller"
+    ],
+    "sd-card": [
+      "memory card",
+      "microsd",
+      "storage card"
+    ],
+    "signal": [
+      "cellular",
+      "reception",
+      "signal strength",
+      "bars"
+    ],
+    "smartphone": [
+      "phone",
+      "mobile",
+      "cell phone",
+      "device"
+    ],
+    "solar-panel": [
+      "solar",
+      "solar energy",
+      "renewable energy"
+    ],
+    "triangle-down": [
+      "expand",
+      "dropdown",
+      "drop down",
+      "caret down"
+    ],
+    "triangle-left": [
+      "back",
+      "previous",
+      "caret left"
+    ],
+    "triangle-dashed": [
+      "dashed triangle",
+      "triangle selection",
+      "dotted triangle"
+    ],
+    "circle-dashed": [
+      "dashed circle",
+      "pending",
+      "draft",
+      "placeholder",
+      "dotted circle"
+    ],
+    "diamond-alert": [
+      "warning",
+      "alert",
+      "caution",
+      "danger",
+      "exclamation"
+    ],
+    "diamond-plus": [
+      "add",
+      "add keyframe",
+      "keyframe",
+      "new",
+      "create"
+    ],
+    "diamond": [
+      "rhombus",
+      "lozenge",
+      "gem"
+    ],
+    "dot": [
+      "point",
+      "period",
+      "bullet",
+      "middot",
+      "full stop"
+    ],
+    "square-dashed-top": [
+      "top border",
+      "border top",
+      "dashed box"
+    ],
+    "square-dashed": [
+      "selection",
+      "marquee",
+      "dashed box",
+      "placeholder",
+      "dotted square",
+      "select area",
+      "selection area"
+    ],
+    "square-dot": [
+      "modified",
+      "changed",
+      "square record",
+      "selected"
+    ],
+    "tablet": [
+      "ipad",
+      "slate",
+      "touchscreen"
+    ],
+    "usb": [
+      "usb port",
+      "usb drive",
+      "connector"
+    ],
+    "boxes": [
+      "packages",
+      "parcels",
+      "stack",
+      "inventory",
+      "cubes"
+    ],
+    "circle-half": [
+      "half circle",
+      "contrast",
+      "split",
+      "theme"
+    ],
+    "circle-plus-minus": [
+      "plus minus",
+      "add subtract",
+      "toggle",
+      "plus/minus",
+      "plus or minus"
+    ],
+    "circle-small": [
+      "small circle",
+      "bullet",
+      "dot"
+    ],
+    "circle": [
+      "round",
+      "radio",
+      "unchecked",
+      "ring"
+    ],
+    "rectangle-circle": [
+      "button",
+      "key",
+      "round button"
+    ],
+    "rectangle-vertical": [
+      "portrait",
+      "vertical rectangle",
+      "upright rectangle"
+    ],
+    "rectangle": [
+      "landscape",
+      "box",
+      "frame"
+    ],
+    "circles": [
+      "group",
+      "cluster",
+      "dots"
+    ],
+    "cone": [
+      "3d cone"
+    ],
+    "cube": [
+      "box",
+      "3d",
+      "block"
+    ],
+    "cylinder": [
+      "can",
+      "tube"
+    ],
+    "hexagon": [
+      "six sided",
+      "honeycomb"
+    ],
+    "oval": [
+      "ellipse"
+    ],
+    "pentagon": [
+      "five sided"
+    ],
+    "perspective": [
+      "skew",
+      "distort",
+      "3d plane"
+    ],
+    "pyramid": [
+      "tetrahedron"
+    ],
+    "sphere": [
+      "ball",
+      "orb",
+      "3d"
     ]
   }
 }

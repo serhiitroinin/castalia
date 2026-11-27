@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-keyboard-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><circle cx="6.3" cy="8.1" r="0.9" fill="#000" stroke="none"/><circle cx="9.9" cy="8.1" r="0.9" fill="#000" stroke="none"/><circle cx="14.1" cy="8.1" r="0.9" fill="#000" stroke="none"/><circle cx="17.7" cy="8.1" r="0.9" fill="#000" stroke="none"/><circle cx="8.101" cy="12.3" r="0.9" fill="#000" stroke="none"/><circle cx="12.3" cy="12.3" r="0.9" fill="#000" stroke="none"/><circle cx="15.899" cy="12.3" r="0.9" fill="#000" stroke="none"/><path d="M8.7 15.9L15.3 15.9" stroke="#000"/></mask></defs>
+<g data-part="case" data-origin="12 12">
+<path d="M7.036 4.5L16.964 4.5C20.436 4.5 21.3 5.364 21.3 8.94L21.3 15.18C21.3 18.636 20.436 19.5 16.964 19.5L7.036 19.5C3.564 19.5 2.7 18.636 2.7 15.18L2.7 8.94C2.7 5.364 3.564 4.5 7.036 4.5Z" fill="currentColor" mask="url(#castalia-keyboard-20-solid-knock)"/>
+</g>
+</svg>

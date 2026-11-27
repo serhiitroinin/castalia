@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-mouse-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M6.3 9.9L17.7 9.9" stroke="#000"/><path d="M12.3 2.7L12.3 9.9" stroke="#000"/></mask></defs>
+<g data-part="body" data-origin="12.001 12">
+<path d="M11.816 2.7L12.736 2.7C15.872 2.7 16.799 3.682 17.368 7.612L18.718 16.288C19.321 20.298 18.43 21.3 14.478 21.3L9.88 21.3C5.57 21.3 4.679 20.298 5.282 16.288L6.669 7.612C7.301 3.682 8.331 2.7 11.816 2.7Z" fill="currentColor" mask="url(#castalia-mouse-20-solid-knock)"/>
+</g>
+</svg>

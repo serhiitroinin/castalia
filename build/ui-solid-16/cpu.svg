@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-cpu-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M10.875 9.375L13.125 9.375C14.325 9.375 14.625 9.675 14.625 10.875L14.625 13.125C14.625 14.325 14.325 14.625 13.125 14.625L10.875 14.625C9.675 14.625 9.375 14.325 9.375 13.125L9.375 10.875C9.375 9.675 9.675 9.375 10.875 9.375Z" stroke="#000"/></mask></defs>
+<g data-part="pins" data-origin="12 12">
+<path d="M9.375 2.625L9.375 4.875M19.125 9.375L21.375 9.375M9.375 19.125L9.375 21.375M2.625 9.375L4.875 9.375M14.625 2.625L14.625 4.875M19.125 14.625L21.375 14.625M14.625 19.125L14.625 21.375M2.625 14.625L4.875 14.625"/>
+</g>
+<g data-part="die" data-origin="12 12">
+<path d="M8.375 4.875L15.625 4.875C18.425 4.875 19.125 5.575 19.125 8.375L19.125 15.625C19.125 18.425 18.425 19.125 15.625 19.125L8.375 19.125C5.575 19.125 4.875 18.425 4.875 15.625L4.875 8.375C4.875 5.575 5.575 4.875 8.375 4.875Z" fill="currentColor" mask="url(#castalia-cpu-16-solid-knock)"/>
+</g>
+</svg>

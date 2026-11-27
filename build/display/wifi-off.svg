@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="dot" data-origin="24 36">
+<circle cx="24" cy="36" r="1.25" fill="currentColor" stroke="none"/>
+</g>
+<g data-part="wifi" data-origin="24 36">
+<path d="M23.236 28.539A7.5 7.5 0 0 0 18.255 31.179"/>
+<path d="M17.284 22.587A15 15 0 0 0 12.509 26.358M26.515 21.212A15 15 0 0 1 35.491 26.358"/>
+<path d="M11.795 17.098A22.5 22.5 0 0 0 6.764 21.537M19.299 13.996A22.5 22.5 0 0 1 41.236 21.537"/>
+</g>
+<g data-part="off" data-origin="24 24">
+<path d="M5.25 5.25L42.75 42.75"/>
+</g>
+</svg>

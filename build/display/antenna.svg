@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="mast" data-origin="24 28.5">
+<circle cx="24" cy="18" r="3.5"/>
+<path d="M24 21.5L24 42.5"/>
+<path d="M17 42.5L31 42.5"/>
+</g>
+<g data-part="waves" data-origin="24 18">
+<path d="M16.34 11.572A10 10 0 0 0 16.34 24.428"/>
+<path d="M31.66 11.572A10 10 0 0 1 31.66 24.428"/>
+<path d="M11.743 7.715A16 16 0 0 0 11.743 28.285"/>
+<path d="M36.257 7.715A16 16 0 0 1 36.257 28.285"/>
+</g>
+</svg>

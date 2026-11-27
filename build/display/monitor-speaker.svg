@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="monitor" data-origin="22.16 24.25">
+<path d="M38.819 10.102C37.78 7.327 35.381 6.5 30.5 6.5L14.5 6.5C7.3 6.5 5.5 8.3 5.5 15.5L5.5 23C5.5 30.2 7.3 32 14.5 32L23.6 32"/>
+<path d="M22.5 32L22.5 42"/>
+<path d="M16.5 42L28.5 42"/>
+</g>
+<g data-part="speaker" data-origin="35.5 25.5">
+<path d="M32.5 15L38.5 15C41.7 15 42.5 15.8 42.5 19L42.5 32C42.5 35.2 41.7 36 38.5 36L32.5 36C29.3 36 28.5 35.2 28.5 32L28.5 19C28.5 15.8 29.3 15 32.5 15Z"/>
+<circle cx="35.5" cy="29" r="3"/>
+<circle cx="35.5" cy="20.5" r="1.25" fill="currentColor" stroke="none"/>
+</g>
+</svg>

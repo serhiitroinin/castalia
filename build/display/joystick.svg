@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="stick" data-origin="24 29">
+<circle cx="24" cy="12" r="6.5"/>
+<path d="M24 18.5L24 29"/>
+</g>
+<g data-part="base" data-origin="24 35.75">
+<path d="M16 29L32 29C35.2 29 36.278 29.75 37.389 32.751L39.611 38.749C40.722 41.75 40.2 42.5 37 42.5L11 42.5C7.8 42.5 7.278 41.75 8.389 38.749L10.611 32.751C11.722 29.75 12.8 29 16 29Z"/>
+</g>
+<g data-part="button" data-origin="32.5 35.75">
+<circle cx="32.5" cy="35.75" r="1.25" fill="currentColor" stroke="none"/>
+</g>
+</svg>

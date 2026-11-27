@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="prongs" data-origin="12.25 4.5">
+<path d="M8.25 2.75L8.25 6.25"/>
+<path d="M16.25 2.75L16.25 6.25"/>
+</g>
+<g data-part="body" data-origin="12.25 12">
+<path d="M7.25 6.25L17.25 6.25C18.85 6.25 19.25 6.686 19.25 8.432L19.25 9.388C19.25 11.278 18.935 12.313 17.675 14.563L16.727 16.164C15.934 17.433 15.318 17.75 13.668 17.75L10.536 17.75C9.05 17.75 8.521 17.433 7.773 16.164L6.825 14.563C5.565 12.313 5.25 11.278 5.25 9.388L5.25 8.432C5.25 6.686 5.65 6.25 7.25 6.25Z"/>
+</g>
+<g data-part="cord" data-origin="12.25 19.5">
+<path d="M12.25 17.75L12.25 21.25"/>
+</g>
+<g data-part="bolt" data-origin="12 12">
+<path d="M12.486 9.25L10.745 11.513C10.149 12.303 10.239 12.47 11.325 12.351L13.015 12.149C13.931 12.03 13.99 12.157 13.283 12.786L10.25 15.25"/>
+</g>
+</svg>

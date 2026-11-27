@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-wifi-lock-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M9.25 15.25C9.25 14.214 10.034 13.25 11 13.25C11.966 13.25 12.75 14.214 12.75 15.25" stroke="#000"/><path d="M5.25 15.25C5.25 11.894 7.936 9.25 11 9.25C14.199 9.25 16.75 11.894 16.75 15.25" stroke="#000"/><path d="M2.25 11.25C3.73 7.837 7.249 5.75 11 5.75C14.957 5.75 18.27 7.837 19.75 11.25" stroke="#000"/></mask></defs>
+<g data-part="wifi" data-origin="11 15">
+<path d="M11 15.25L2.25 7.751C4.393 5.32 7.703 3.75 11 3.75C14.456 3.75 17.607 5.32 19.75 7.751L11 15.25Z" fill="currentColor" mask="url(#castalia-wifi-lock-solid-knock)"/>
+</g>
+<g data-part="badge" data-origin="18 18">
+<path d="M16.65 17.25L19.632 17.25C20.95 17.25 21.25 17.532 21.25 18.662L21.25 19.838C21.25 20.968 20.95 21.25 19.632 21.25L16.65 21.25C15.55 21.25 15.25 20.968 15.25 19.838L15.25 18.662C15.25 17.532 15.55 17.25 16.65 17.25Z"/>
+<path d="M16.25 17.25L16.25 15.75C16.25 14.645 17.021 13.75 18.128 13.75C19.235 13.75 20.25 14.645 20.25 15.75L20.25 17.25"/>
+</g>
+</svg>

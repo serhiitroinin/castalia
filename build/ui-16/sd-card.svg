@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="card" data-origin="12 12">
+<path d="M11.125 2.625L14.625 2.625C18.225 2.625 19.125 3.525 19.125 7.125L19.125 16.746C19.125 20.449 18.225 21.375 14.625 21.375L9.17 21.375C5.734 21.375 4.875 20.449 4.875 16.746L4.875 9.125C4.875 7.525 5.145 6.842 6.225 5.711L7.821 4.039C8.9 2.908 9.552 2.625 11.125 2.625Z"/>
+</g>
+<g data-part="contacts" data-origin="12.375 10.125">
+<path d="M10.125 7.875L10.125 12.375"/>
+<path d="M14.625 7.875L14.625 12.375"/>
+</g>
+</svg>

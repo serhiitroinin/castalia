@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="case" data-origin="24 24">
+<path d="M15 4L33 4C38.6 4 40 5.4 40 11L40 37C40 42.6 38.6 44 33 44L15 44C9.4 44 8 42.6 8 37L8 11C8 5.4 9.4 4 15 4Z"/>
+</g>
+<g data-part="platter" data-origin="24 19.5">
+<circle cx="24" cy="19.5" r="10.5"/>
+<circle cx="24" cy="19.5" r="1.25" fill="currentColor" stroke="none"/>
+</g>
+<g data-part="screws" data-origin="15 37">
+<circle cx="15" cy="37" r="1.25" fill="currentColor" stroke="none"/>
+</g>
+<g data-part="arm" data-origin="32.5 37">
+<path d="M26 24L32.5 37"/>
+<circle cx="32.5" cy="37" r="1.25" fill="currentColor" stroke="none"/>
+</g>
+</svg>

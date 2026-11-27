@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-wifi-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M9.9 18.3C9.9 16.975 10.84 15.9 12 15.9C13.16 15.9 14.1 16.975 14.1 18.3" stroke="#000"/><path d="M6.3 18.3C6.3 14.679 8.718 12.3 12 12.3C15.282 12.3 17.7 14.679 17.7 18.3" stroke="#000"/><path d="M3.3 14.1C4.78 10.847 8.099 8.7 12 8.7C15.901 8.7 19.22 10.847 20.7 14.1" stroke="#000"/></mask></defs>
+<g data-part="wifi" data-origin="12 18">
+<path d="M12 18.3L3.3 10.758C5.443 8.313 8.508 6.9 12 6.9C15.492 6.9 18.557 8.313 20.7 10.758L12 18.3Z" fill="currentColor" mask="url(#castalia-wifi-20-solid-knock)"/>
+</g>
+</svg>

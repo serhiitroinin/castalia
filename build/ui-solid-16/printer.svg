@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-printer-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M7.125 12.375L16.875 12.375" stroke="#000"/></mask></defs>
+<g data-part="paper" data-origin="12 5.25">
+<path d="M7.125 7.875L7.125 4.725C7.125 3.045 7.536 2.625 9.178 2.625L14.822 2.625C16.464 2.625 16.875 3.045 16.875 4.725L16.875 7.875"/>
+</g>
+<g data-part="body" data-origin="12 12.375">
+<path d="M6.125 7.875L17.875 7.875C20.675 7.875 21.375 8.575 21.375 11.375L21.375 13.375C21.375 16.175 20.675 16.875 17.875 16.875L6.125 16.875C3.325 16.875 2.625 16.175 2.625 13.375L2.625 11.375C2.625 8.575 3.325 7.875 6.125 7.875Z" fill="currentColor" mask="url(#castalia-printer-16-solid-knock)"/>
+</g>
+<g data-part="sheet" data-origin="12 19.125">
+<path d="M7.125 16.875L7.125 19.375C7.125 20.975 7.536 21.375 9.178 21.375L14.822 21.375C16.464 21.375 16.875 20.975 16.875 19.375L16.875 16.875"/>
+</g>
+</svg>

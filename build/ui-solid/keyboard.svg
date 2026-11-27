@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-keyboard-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><circle cx="6.75" cy="8.25" r="0.75" fill="#000" stroke="none"/><circle cx="10.25" cy="8.25" r="0.75" fill="#000" stroke="none"/><circle cx="13.75" cy="8.25" r="0.75" fill="#000" stroke="none"/><circle cx="17.75" cy="8.25" r="0.75" fill="#000" stroke="none"/><circle cx="8.251" cy="12.25" r="0.75" fill="#000" stroke="none"/><circle cx="12.25" cy="12.25" r="0.75" fill="#000" stroke="none"/><circle cx="16.249" cy="12.25" r="0.75" fill="#000" stroke="none"/><path d="M8.75 15.75L15.75 15.75" stroke="#000"/></mask></defs>
+<g data-part="case" data-origin="12 12.25">
+<path d="M7.364 4.75L17.136 4.75C20.41 4.75 21.25 5.59 21.25 9.05L21.25 15.05C21.25 18.79 20.41 19.75 17.136 19.75L7.364 19.75C3.71 19.75 2.75 18.79 2.75 15.05L2.75 9.05C2.75 5.59 3.71 4.75 7.364 4.75Z" fill="currentColor" mask="url(#castalia-keyboard-solid-knock)"/>
+</g>
+</svg>

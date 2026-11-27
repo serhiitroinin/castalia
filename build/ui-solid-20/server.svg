@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-server-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M12.9 6.3L17.7 6.3" stroke="#000"/><path d="M12.9 17.7L17.7 17.7" stroke="#000"/><circle cx="6.3" cy="6.3" r="0.9" fill="#000" stroke="none"/><circle cx="6.3" cy="17.7" r="0.9" fill="#000" stroke="none"/></mask></defs>
+<g data-part="housing" data-origin="12 12">
+<path d="M6.06 2.7L17.94 2.7C20.628 2.7 21.3 3.348 21.3 5.94L21.3 6.66C21.3 9.252 20.628 9.9 17.94 9.9L6.06 9.9C3.372 9.9 2.7 9.252 2.7 6.66L2.7 5.94C2.7 3.348 3.372 2.7 6.06 2.7Z" fill="currentColor" mask="url(#castalia-server-20-solid-knock)"/>
+<path d="M6.06 14.1L17.94 14.1C20.628 14.1 21.3 14.748 21.3 17.34L21.3 18.06C21.3 20.652 20.628 21.3 17.94 21.3L6.06 21.3C3.372 21.3 2.7 20.652 2.7 18.06L2.7 17.34C2.7 14.748 3.372 14.1 6.06 14.1Z" fill="currentColor" mask="url(#castalia-server-20-solid-knock)"/>
+</g>
+</svg>

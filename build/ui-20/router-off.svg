@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="box" data-origin="12.3 17.4">
+<path d="M8.234 12.9L6.432 12.9C3.814 12.9 2.7 13.557 2.7 16.187L2.7 17.868C2.7 20.737 3.814 21.9 6.432 21.9L16.557 21.9M17.7 12.9L18.025 12.9C20.762 12.9 21.9 13.557 21.9 16.187L21.9 16.5"/>
+</g>
+<g data-part="antennas" data-origin="16.461 7.2">
+<path d="M16.461 2.7L16.461 11.7"/>
+</g>
+<g data-part="lights" data-origin="9.9 17.1">
+<circle cx="6.9" cy="17.1" r="0.9" fill="currentColor" stroke="none"/>
+<circle cx="9.9" cy="17.1" r="0.9" fill="currentColor" stroke="none"/>
+<circle cx="12.9" cy="17.1" r="0.9" fill="currentColor" stroke="none"/>
+</g>
+<g data-part="off" data-origin="12.3 12.3">
+<path d="M3.3 3.3L21.3 21.3"/>
+</g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="window" data-origin="24 23.5">
+<path d="M8.25 18L11 18L11 10C11 7.6 11.6 7 14 7L20 7C22.4 7 23 7.6 23 10L23 18L38 18C41.2 18 42 18.8 42 22L42 31C42 38.2 40.2 40 33 40L15 40C7.8 40 6 38.2 6 31L6 22C6 18.8 6.45 18 8.25 18Z"/>
+</g>
+<g data-part="tab" data-origin="34.5 14">
+<path d="M29 18L29 13C29 10.6 29.6 10 32 10L37 10C39.4 10 40 10.6 40 13L40 18"/>
+</g>
+</svg>

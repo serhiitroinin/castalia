@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="head" data-origin="17 15.5">
+<path d="M19.168 17.574L33.666 31.441C35.053 32.768 34.92 33.1 33 33.1L28.2 33.1C26.28 33.1 25.429 33.404 23.943 34.62L18.857 38.78C17.371 39.996 17 39.82 17 37.9L17 18.5C17 16.1 17.434 15.915 19.168 17.574Z"/>
+</g>
+<g data-part="tail" data-origin="17 15.5">
+<path d="M25.8 33.1L30.6 43.5"/>
+</g>
+<g data-part="rays" data-origin="17 15.5">
+<path d="M6.5 15.5L11 15.5"/>
+<path d="M9.575 8.075L12.757 11.257"/>
+<path d="M17 5L17 9.5"/>
+</g>
+</svg>

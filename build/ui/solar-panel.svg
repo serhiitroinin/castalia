@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="panel" data-origin="12.017 9">
+<path d="M7.25 4.25L19.488 4.25C20.711 4.25 20.993 4.637 20.633 6.269L19.497 11.9C19.07 13.363 18.543 13.75 16.839 13.75L4.96 13.75C3.309 13.75 3.007 13.363 3.425 11.9L4.952 6.269C5.294 4.637 5.716 4.25 7.25 4.25Z"/>
+<path d="M4.75 9.25L19.75 9.25"/>
+<path d="M9.25 4.75L6.75 13.25"/>
+<path d="M13.25 4.75L11.248 13.25"/>
+<path d="M17.25 4.75L14.75 13.25"/>
+</g>
+<g data-part="stand" data-origin="10.75 17.5">
+<path d="M10.75 13.75L10.75 21.25"/>
+<path d="M7.25 21.25L14.25 21.25"/>
+</g>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="mast" data-origin="12.25 14.25">
+<path d="M12.25 7.25C13.078 7.25 13.75 8.034 13.75 9C13.75 9.966 13.078 10.75 12.25 10.75C11.145 10.75 10.25 9.966 10.25 9C10.25 8.034 11.145 7.25 12.25 7.25Z"/>
+<path d="M12.25 10.75L12.25 21.25"/>
+<path d="M8.75 21.25L15.75 21.25"/>
+</g>
+<g data-part="waves" data-origin="12 9">
+<path d="M8.25 5.75C6.731 7.645 6.731 10.355 8.25 12.25"/>
+<path d="M16.25 5.75C17.596 7.645 17.596 10.355 16.25 12.25"/>
+<path d="M5.75 3.75C3.626 6.821 3.626 11.179 5.75 14.25"/>
+<path d="M18.25 3.75C20.874 6.821 20.874 11.179 18.25 14.25"/>
+</g>
+</svg>

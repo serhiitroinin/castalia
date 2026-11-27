@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="monitor" data-origin="10.75 12.25">
+<path d="M18.75 8.75L18.75 7.75C18.75 4.15 17.85 3.25 14.151 3.25L7.25 3.25C3.65 3.25 2.75 4.15 2.75 7.75L2.75 10.25C2.75 13.85 3.65 14.75 7.25 14.75L12.58 14.75"/>
+<path d="M10.75 14.75L10.75 21.25"/>
+<path d="M7.25 21.25L12.75 21.25"/>
+</g>
+<g data-part="phone" data-origin="18.5 16.75">
+<path d="M17.75 11.75L19.25 11.75C20.85 11.75 21.25 12.15 21.25 13.75L21.25 19.43C21.25 21.094 20.85 21.75 19.25 21.75L17.75 21.75C16.15 21.75 15.75 21.094 15.75 19.43L15.75 13.75C15.75 12.15 16.15 11.75 17.75 11.75Z"/>
+</g>
+</svg>

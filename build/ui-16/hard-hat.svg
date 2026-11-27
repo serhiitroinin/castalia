@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="dome" data-origin="12 12.375">
+<path d="M4.125 18.375C4.125 9.653 7.398 6.375 12.375 6.375C17.011 6.375 19.875 9.653 19.875 18.375"/>
+</g>
+<g data-part="ridge" data-origin="12.375 9.375">
+<path d="M10.125 7.125L10.125 11.625"/>
+<path d="M14.625 7.125L14.625 11.625"/>
+</g>
+<g data-part="brim" data-origin="12 18.375">
+<path d="M2.625 18.375L21.375 18.375"/>
+</g>
+</svg>

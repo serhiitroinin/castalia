@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-gamepad-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M6.3 10.5L9.9 10.5" stroke="#000"/><path d="M8.1 8.7L8.1 12.3" stroke="#000"/><circle cx="15.3" cy="11.7" r="0.9" fill="#000" stroke="none"/><circle cx="18.3" cy="9.3" r="0.9" fill="#000" stroke="none"/></mask></defs>
+<g data-part="body" data-origin="12.007 12.3">
+<path d="M8.55 5.7L15.573 5.7C19.182 5.7 19.97 6.596 20.236 10.085L20.647 15.315C20.891 18.183 20.508 18.9 18.921 18.9L18.027 18.9C16.282 18.9 15.674 18.576 15.004 17.28L14.824 16.92C14.176 15.624 13.644 15.3 12.163 15.3L11.751 15.3C10.27 15.3 9.758 15.624 9.191 16.92L9.034 17.28C8.467 18.576 7.965 18.9 6.525 18.9L5.523 18.9C3.539 18.9 3.109 18.183 3.367 15.315L3.88 10.085C4.213 6.596 5.198 5.7 8.55 5.7Z" fill="currentColor" mask="url(#castalia-gamepad-20-solid-knock)"/>
+</g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="prongs" data-origin="15.375 4.875">
+<path d="M13.125 2.625L13.125 7.125"/>
+<path d="M17.625 2.625L17.625 7.125"/>
+</g>
+<g data-part="body" data-origin="15.75 10.125">
+<path d="M12.675 7.125L18.225 7.125C20.145 7.125 20.625 7.525 20.625 9.125L20.625 11.125C20.625 12.725 20.145 13.125 18.225 13.125L12.675 13.125C11.235 13.125 10.875 12.725 10.875 11.125L10.875 9.125C10.875 7.525 11.235 7.125 12.675 7.125Z"/>
+</g>
+<g data-part="cord" data-origin="9 16.5">
+<path d="M15.375 13.125L15.375 15.875C15.375 19.375 13.375 20.375 11.1 18.375C8.039 15.875 4.945 16.125 2.625 19.875"/>
+</g>
+</svg>

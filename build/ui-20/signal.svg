@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="bar-low" data-origin="4.5 18">
+<path d="M4.5 15.3L4.5 20.7"/>
+</g>
+<g data-part="bar-mid" data-origin="9.3 15.9">
+<path d="M9.3 11.1L9.3 20.7"/>
+</g>
+<g data-part="bar-high" data-origin="14.7 13.8">
+<path d="M14.7 6.9L14.7 20.7"/>
+</g>
+<g data-part="bar-full" data-origin="19.5 11.7">
+<path d="M19.5 2.7L19.5 20.7"/>
+</g>
+</svg>

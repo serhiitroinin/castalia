@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="dot" data-origin="12 19.25">
+<circle cx="12.375" cy="19.125" r="1.125" fill="currentColor" stroke="none"/>
+</g>
+<g data-part="wave-inner" data-origin="12 19.25">
+<path d="M9.375 16.125C11.032 14.042 13.718 14.042 15.375 16.125"/>
+</g>
+<g data-part="ghost" data-origin="12 19.25">
+<path d="M5.625 12.375L5.625 12.375M8.662 10.875L8.662 10.875M12.375 10.125L12.375 10.125M16.088 10.875L16.088 10.875M18.375 12.375L18.375 12.375M2.625 9.375L2.625 9.375M4.875 7.125L4.875 7.125M8.615 6.375L8.615 6.375M12.375 5.625L12.375 5.625M16.132 6.375L16.132 6.375M19.125 7.125L19.125 7.125M21.375 9.375L21.375 9.375"/>
+</g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="pins" data-origin="24 24">
+<path d="M18 5.5L18 9.5M38.5 18L42.5 18M18 38.5L18 42.5M5.5 18L9.5 18M24 5.5L24 9.5M38.5 24L42.5 24M24 38.5L24 42.5M5.5 24L9.5 24M30 5.5L30 9.5M38.5 30L42.5 30M30 38.5L30 42.5M5.5 30L9.5 30"/>
+</g>
+<g data-part="die" data-origin="24 24">
+<path d="M16.5 9.5L31.5 9.5C37.1 9.5 38.5 10.9 38.5 16.5L38.5 31.5C38.5 37.1 37.1 38.5 31.5 38.5L16.5 38.5C10.9 38.5 9.5 37.1 9.5 31.5L9.5 16.5C9.5 10.9 10.9 9.5 16.5 9.5Z"/>
+</g>
+<g data-part="core" data-origin="24 24">
+<path d="M22 18L26 18C29.2 18 30 18.8 30 22L30 26C30 29.2 29.2 30 26 30L22 30C18.8 30 18 29.2 18 26L18 22C18 18.8 18.8 18 22 18Z"/>
+</g>
+</svg>

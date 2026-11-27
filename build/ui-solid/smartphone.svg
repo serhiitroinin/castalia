@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-smartphone-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M10.25 18.25L13.75 18.25" stroke="#000"/></mask></defs>
+<g data-part="body" data-origin="12.25 12">
+<path d="M11 2.75L13 2.75C16.79 2.75 17.75 3.65 17.75 7.25L17.75 16.75C17.75 20.35 16.79 21.25 13 21.25L11 21.25C7.59 21.25 6.75 20.35 6.75 16.75L6.75 7.25C6.75 3.65 7.59 2.75 11 2.75Z" fill="currentColor" mask="url(#castalia-smartphone-solid-knock)"/>
+</g>
+</svg>

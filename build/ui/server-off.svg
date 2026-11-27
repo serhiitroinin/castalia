@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="housing" data-origin="12 12">
+<path d="M7.25 2.75L17.951 2.75C20.579 2.75 21.251 3.38 21.251 5.9L21.251 6.581C21.251 9.51 20.579 10.252 17.951 10.252L14.744 10.252M2.75 6.75C2.781 9.413 3.421 10.182 5.75 10.248"/>
+<path d="M9.887 13.748L6.348 13.748C3.421 13.748 2.75 14.49 2.75 17.419L2.75 18.099C2.75 20.62 3.421 21.25 6.348 21.25L17.25 21.25M18.25 13.752C20.579 13.818 21.219 14.587 21.25 17.25"/>
+</g>
+<g data-part="slots" data-origin="15.5 12">
+<path d="M13.25 6.25L17.75 6.25"/>
+<path d="M13.25 17.75L13.75 17.75"/>
+</g>
+<g data-part="lights" data-origin="6.75 17.75">
+<circle cx="6.75" cy="17.75" r="0.75" fill="currentColor" stroke="none"/>
+</g>
+<g data-part="off" data-origin="12 12">
+<path d="M2.75 2.75L21.251 21.25"/>
+</g>
+</svg>

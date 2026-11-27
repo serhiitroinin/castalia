@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="body" data-origin="24 24">
+<path d="M23.1 5.5L24.9 5.5C31.38 5.5 33.294 7.478 34.47 15.391L37.03 32.609C38.206 40.522 36.5 42.5 28.5 42.5L19.5 42.5C11.5 42.5 9.794 40.522 10.97 32.609L13.53 15.391C14.706 7.478 16.62 5.5 23.1 5.5Z"/>
+</g>
+<g data-part="buttons" data-origin="24 20">
+<path d="M12.845 20L35.155 20"/>
+<path d="M24 5.5L24 20"/>
+</g>
+</svg>
