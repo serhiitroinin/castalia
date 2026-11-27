@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { defineIcon, line, type PartsInput } from '@castalia/dsl';
 import { compileIcon, compileTarget } from '@castalia/compiler';
+import { goldenIds } from '@castalia/rulebook';
 import * as samples from '../../../icons/index.ts';
 import { inkCoverage, inkDensity } from './density.js';
 
@@ -25,7 +26,8 @@ describe('ink density', () => {
   });
 
   it('is quiet for the golden set and flags a busy outlier', () => {
-    const golden = Object.values(samples).filter((d) => d.id !== 'probe');
+    // The golden set is the curated reference list, not every shipped sample: new icons must not shift its medians.
+    const golden = Object.values(samples).filter((d) => (goldenIds as readonly string[]).includes(d.id));
     const entries = golden.map((d) => ({ id: d.id, compiled: compileTarget(d, 'ui') }));
     const ids = entries.map((e) => e.id);
     // Lean glyphs (check, plus, chevron) are light by nature; for them the density warning is advisory.
