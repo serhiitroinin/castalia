@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="desk" data-origin="12 7.128">
+<path d="M3.787 7.875L19.922 3.503C21.084 3.196 21.375 3.424 21.375 4.711L21.375 9.267C21.375 10.553 21.075 10.875 19.875 10.875L3.825 10.875C2.865 10.875 2.625 10.634 2.625 9.669L2.625 9.401C2.625 8.436 2.857 8.131 3.787 7.875Z"/>
+</g>
+<g data-part="stand" data-origin="12 16.125">
+<path d="M9.375 10.875L8.625 21.375"/>
+<path d="M14.625 10.875L15.375 21.375"/>
+<path d="M4.875 21.375L19.125 21.375"/>
+</g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="band" data-origin="12 7">
+<path d="M5.7 11.1C5.7 6.264 8.473 2.7 11.833 2.7C15.489 2.7 18.3 6.264 18.3 11.1"/>
+</g>
+<g data-part="left-cup" data-origin="5.5 14.5">
+<path d="M5.22 11.1L6.18 11.1C7.716 11.1 8.1 11.511 8.1 13.157L8.1 16.243C8.1 17.889 7.716 18.3 6.18 18.3L5.22 18.3C3.684 18.3 3.3 17.889 3.3 16.243L3.3 13.157C3.3 11.511 3.684 11.1 5.22 11.1Z"/>
+</g>
+<g data-part="right-cup" data-origin="18.5 14.5">
+<path d="M17.82 11.1L18.9 11.1C20.82 11.1 21.3 11.511 21.3 13.157L21.3 16.243C21.3 17.889 20.82 18.3 18.9 18.3L17.82 18.3C16.284 18.3 15.9 17.889 15.9 16.243L15.9 13.157C15.9 11.511 16.284 11.1 17.82 11.1Z"/>
+</g>
+<g data-part="boom" data-origin="5.5 18">
+<path d="M5.7 18.3C5.7 19.625 6.775 20.7 8.1 20.7L12.3 20.7"/>
+<circle cx="12.3" cy="20.7" r="1.5" fill="currentColor" stroke="none"/>
+</g>
+</svg>

@@ -3702,6 +3702,517 @@
       "virgo",
       "maiden",
       "virgo sign"
+    ],
+    "database-alert": [
+      "database warning",
+      "database error"
+    ],
+    "database-backup": [
+      "restore database",
+      "database restore",
+      "database history"
+    ],
+    "database-check": [
+      "database verified",
+      "database synced"
+    ],
+    "database-export": [
+      "export data",
+      "data export",
+      "database dump"
+    ],
+    "database-off": [
+      "database offline",
+      "database disabled"
+    ],
+    "database-plus": [
+      "add database",
+      "new database",
+      "create database"
+    ],
+    "database-search": [
+      "query database",
+      "search database",
+      "database query"
+    ],
+    "database-settings": [
+      "database config",
+      "database configuration"
+    ],
+    "database-x": [
+      "delete database",
+      "remove database",
+      "database error"
+    ],
+    "database-zap": [
+      "database cache",
+      "fast database",
+      "database lightning"
+    ],
+    "database": [
+      "db",
+      "storage",
+      "data store"
+    ],
+    "peace": [
+      "peace sign",
+      "pacifism",
+      "no war"
+    ],
+    "send-to-back": [
+      "send backward",
+      "move to back",
+      "arrange",
+      "lower layer",
+      "layer order",
+      "to back"
+    ],
+    "spiral": [
+      "swirl",
+      "vortex",
+      "hypnosis",
+      "whirl"
+    ],
+    "sticker": [
+      "decal",
+      "peel",
+      "label",
+      "sticker pack"
+    ],
+    "yin-yang": [
+      "yin yang",
+      "balance",
+      "harmony",
+      "taijitu"
+    ],
+    "api": [
+      "integration",
+      "endpoint",
+      "connect",
+      "interface",
+      "connection"
+    ],
+    "binary": [
+      "bits",
+      "binary code",
+      "zeros and ones"
+    ],
+    "braces": [
+      "curly braces",
+      "json",
+      "object"
+    ],
+    "brackets": [
+      "square brackets",
+      "array"
+    ],
+    "bug": [
+      "debug",
+      "issue",
+      "defect",
+      "beetle"
+    ],
+    "code-circle": [
+      "source code",
+      "developer",
+      "code button"
+    ],
+    "code-xml": [
+      "markup",
+      "html",
+      "xml",
+      "tag"
+    ],
+    "code": [
+      "source code",
+      "developer",
+      "programming"
+    ],
+    "css": [
+      "stylesheet",
+      "styles",
+      "style",
+      "css3"
+    ],
+    "file-code": [
+      "source file",
+      "script",
+      "code file"
+    ],
+    "function": [
+      "fx",
+      "formula"
+    ],
+    "git-branch": [
+      "branching",
+      "new branch",
+      "feature branch"
+    ],
+    "git-commit-horizontal": [
+      "commit point",
+      "revision",
+      "changeset",
+      "commit"
+    ],
+    "git-commit": [
+      "commit point",
+      "revision",
+      "changeset",
+      "commit"
+    ],
+    "git-compare-arrows": [
+      "diff",
+      "difference",
+      "compare branches",
+      "compare"
+    ],
+    "git-compare": [
+      "diff",
+      "difference",
+      "compare branches",
+      "compare"
+    ],
+    "git-fork": [
+      "copy repository",
+      "forked",
+      "fork"
+    ],
+    "git-merge": [
+      "combine branches",
+      "join",
+      "merging",
+      "merge"
+    ],
+    "git-pull-request-closed": [
+      "closed pr",
+      "rejected pr",
+      "declined pr",
+      "closed pull request"
+    ],
+    "git-pull-request-draft": [
+      "draft pr",
+      "wip",
+      "work in progress pr",
+      "draft pull request"
+    ],
+    "git-pull-request": [
+      "merge request",
+      "pr",
+      "pull"
+    ],
+    "hash": [
+      "hashtag",
+      "number",
+      "pound",
+      "channel"
+    ],
+    "logs": [
+      "log",
+      "console output",
+      "activity log",
+      "history"
+    ],
+    "option": [
+      "alt",
+      "option key",
+      "alt key",
+      "modifier"
+    ],
+    "radical": [
+      "square root",
+      "root",
+      "sqrt"
+    ],
+    "regex": [
+      "regular expression",
+      "regexp",
+      "pattern",
+      "match"
+    ],
+    "square-code": [
+      "code",
+      "source code",
+      "embed",
+      "snippet"
+    ],
+    "square-terminal": [
+      "terminal",
+      "console",
+      "shell",
+      "command line",
+      "prompt"
+    ],
+    "terminal": [
+      "console",
+      "shell",
+      "command line",
+      "cli",
+      "prompt"
+    ],
+    "variable": [
+      "parameter",
+      "var",
+      "formula variable"
+    ],
+    "webhook-off": [
+      "webhook disabled",
+      "disable webhook",
+      "callback off"
+    ],
+    "webhook": [
+      "callback",
+      "integration",
+      "hook"
+    ],
+    "align-bottom": [
+      "vertical align bottom",
+      "flush bottom",
+      "bottom align",
+      "align to bottom",
+      "align text bottom"
+    ],
+    "align-center-horizontal": [
+      "align vertical center",
+      "center vertically",
+      "align middle"
+    ],
+    "align-center-vertical": [
+      "align horizontal center",
+      "center horizontally"
+    ],
+    "align-center": [
+      "text align center",
+      "center text",
+      "center align"
+    ],
+    "align-end-horizontal": [
+      "align items end",
+      "align to bottom edge",
+      "align bottom",
+      "bottom align"
+    ],
+    "align-end-vertical": [
+      "align items end",
+      "align to right edge"
+    ],
+    "align-horizontal-space-around": [
+      "space around",
+      "distribute horizontally",
+      "space evenly",
+      "even spacing"
+    ],
+    "align-horizontal-space-between": [
+      "space between",
+      "distribute horizontally",
+      "justify between"
+    ],
+    "align-justify": [
+      "text align justify",
+      "justify",
+      "justified",
+      "justify text"
+    ],
+    "align-left": [
+      "text align left",
+      "left align",
+      "flush left",
+      "align text left"
+    ],
+    "align-right": [
+      "text align right",
+      "right align",
+      "flush right",
+      "align text right"
+    ],
+    "align-start-horizontal": [
+      "align items start",
+      "align to top edge"
+    ],
+    "align-start-vertical": [
+      "align items start",
+      "align to left edge"
+    ],
+    "align-top": [
+      "vertical align top",
+      "flush top",
+      "top align",
+      "align to top",
+      "align text top"
+    ],
+    "align-vertical-space-around": [
+      "space around",
+      "distribute vertically",
+      "space evenly",
+      "even spacing"
+    ],
+    "align-vertical-space-between": [
+      "space between",
+      "distribute vertically",
+      "justify between"
+    ],
+    "asterisk": [
+      "star",
+      "required",
+      "wildcard"
+    ],
+    "baseline": [
+      "text baseline",
+      "text color",
+      "font color"
+    ],
+    "bold": [
+      "strong",
+      "bold text"
+    ],
+    "border-all": [
+      "all borders",
+      "grid",
+      "table borders"
+    ],
+    "border-bottom": [
+      "bottom border"
+    ],
+    "border-horizontal": [
+      "horizontal border",
+      "inside horizontal border"
+    ],
+    "border-inner": [
+      "inside borders",
+      "inner borders"
+    ],
+    "border-left": [
+      "left border"
+    ],
+    "border-outer": [
+      "outside borders",
+      "outline",
+      "box border"
+    ],
+    "border-right": [
+      "right border"
+    ],
+    "border-style": [
+      "line style",
+      "stroke style",
+      "dash style"
+    ],
+    "border-top": [
+      "top border"
+    ],
+    "border-vertical": [
+      "vertical border",
+      "inside vertical border"
+    ],
+    "heading": [
+      "title",
+      "header",
+      "h"
+    ],
+    "italic": [
+      "italics",
+      "emphasis",
+      "slant"
+    ],
+    "letter-b": [
+      "b",
+      "capital b"
+    ],
+    "blocks": [
+      "building blocks",
+      "modules",
+      "bricks",
+      "pieces",
+      "stack blocks"
+    ],
+    "column-insert-left": [
+      "add column left",
+      "insert column before",
+      "new column",
+      "table column add",
+      "add column",
+      "add left column",
+      "insert column left"
+    ],
+    "column-insert-right": [
+      "add column right",
+      "insert column after",
+      "new column",
+      "table column add",
+      "add column",
+      "add right column",
+      "insert column right"
+    ],
+    "combine": [
+      "merge",
+      "join",
+      "unite",
+      "consolidate",
+      "union"
+    ],
+    "component": [
+      "ui component",
+      "widget",
+      "design component",
+      "reusable component"
+    ],
+    "form": [
+      "input form",
+      "fields",
+      "text fields",
+      "sign up form",
+      "text field"
+    ],
+    "javascript": [
+      "js",
+      "js file",
+      "script file",
+      "ecmascript"
+    ],
+    "network-off": [
+      "offline",
+      "disconnected",
+      "no network",
+      "lan off",
+      "connection lost"
+    ],
+    "network": [
+      "lan",
+      "topology",
+      "nodes",
+      "connected devices",
+      "infrastructure"
+    ],
+    "php": [
+      "php file",
+      "php script",
+      "server script"
+    ],
+    "pipeline": [
+      "ci",
+      "ci cd",
+      "build pipeline",
+      "stages",
+      "deployment pipeline",
+      "pipe"
+    ],
+    "puzzle": [
+      "jigsaw",
+      "puzzle piece",
+      "plugin",
+      "extension",
+      "add-on"
+    ],
+    "seo": [
+      "search ranking",
+      "search optimization",
+      "keyword ranking"
+    ],
+    "workflow": [
+      "flow",
+      "process",
+      "automation",
+      "flowchart",
+      "steps"
     ]
   }
 }

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="source" data-origin="12 12">
+<circle cx="12.375" cy="12.375" r="1.5" fill="currentColor" stroke="none"/>
+</g>
+<g data-part="wave-inner" data-origin="12 12">
+<path d="M8.625 8.625C6.699 10.696 6.699 13.718 8.625 15.375"/>
+<path d="M15.375 8.625C17.301 10.696 17.301 13.718 15.375 15.375"/>
+</g>
+<g data-part="wave-outer" data-origin="12 12">
+<path d="M5.625 5.625C1.698 9.185 1.698 14.927 5.625 18.375"/>
+<path d="M18.375 5.625C22.302 9.185 22.302 14.927 18.375 18.375"/>
+</g>
+</svg>

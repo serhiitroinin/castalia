@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="card" data-origin="24 24">
+<path d="M15.5 9.5L32.5 9.5C40.5 9.5 42.5 11.5 42.5 19.5L42.5 28.5C42.5 36.5 40.5 38.5 32.5 38.5L15.5 38.5C7.5 38.5 5.5 36.5 5.5 28.5L5.5 19.5C5.5 11.5 7.5 9.5 15.5 9.5Z"/>
+</g>
+<g data-part="person" data-origin="17.5 28">
+<circle cx="17.5" cy="21.5" r="4"/>
+<path d="M10.5 38.047C10.5 33.7 13.65 30.5 17.5 30.5C21.35 30.5 24.5 33.7 24.5 38.5"/>
+</g>
+<g data-part="text" data-origin="32 24.5">
+<path d="M26.5 21.5L37.5 21.5"/>
+<path d="M26.5 27.5L33.1 27.5"/>
+</g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="source" data-origin="24 11">
+<circle cx="24" cy="11" r="5"/>
+</g>
+<g data-part="stem" data-origin="24 18.5">
+<path d="M24 16L24 21"/>
+</g>
+<g data-part="forks" data-origin="24 26.5">
+<path d="M24 21C24 27.05 10 25.95 10 32"/>
+<path d="M24 21C24 27.05 38 25.95 38 32"/>
+</g>
+<g data-part="copies" data-origin="24 37">
+<circle cx="10" cy="37" r="5"/>
+<circle cx="38" cy="37" r="5"/>
+</g>
+</svg>

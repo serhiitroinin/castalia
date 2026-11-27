@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="source" data-origin="5.7 18.3">
+<circle cx="5.7" cy="18.3" r="2" fill="currentColor" stroke="none"/>
+</g>
+<g data-part="waves" data-origin="4.25 19.75">
+<path d="M4.5 11.7C8.663 11.7 12.3 15.337 12.3 19.5"/>
+<path d="M4.5 4.5C12.838 4.5 19.5 11.162 19.5 19.5"/>
+</g>
+</svg>

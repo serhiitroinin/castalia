@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="box" data-origin="24 31.5">
+<path d="M16.5 22L11.825 22C8.765 22 8 23.4 8 29L8 34C8 39.6 9.4 41 15 41L33 41C38.6 41 40 39.6 40 34L40 29C40 23.4 39.235 22 36.175 22L31.5 22"/>
+<path d="M13.5 30L34.5 30"/>
+</g>
+<g data-part="ballot" data-origin="24 19">
+<path d="M16.5 30L16.5 12C16.5 8.8 17.3 8 20.5 8L27.5 8C30.7 8 31.5 8.8 31.5 12L31.5 30"/>
+<path d="M28.5 11.7L24.114 16.524C22.823 17.945 22.23 18.03 21.15 16.95L19.5 15.3"/>
+</g>
+</svg>

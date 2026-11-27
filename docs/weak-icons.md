@@ -49,3 +49,25 @@ Icons that shipped without passing the naming test (at least 2 of 3 judges right
 | radius | 2 | dial / refresh / radius | A centre-to-edge spoke in a ring sits close to dial and gauge conventions; round 2 got one exact reading. |
 | message-help | 1 | help / help / help (all right at guess 2–3: ask question, support chat) | The conventional bubble-with-question-mark first reads as the generic help concept; a redraw cannot avoid that without leaving the convention. |
 | share-network | 1 | share ×3 | Convention collision: the three-node graph is the standard share glyph, so every judge names it "share". It still reads as sharing, so the name gap is only with its sibling `share`. |
+| call-missed | 2 | outgoing call ×2, missed call ×1 | A bounce arrow beside a handset reads as call direction first; both orientations read as "outgoing". phone-x already owns the X badge, so there was no clean third metaphor. Revisit in the phone consistency pass. |
+| code-xml | 1 | code ×3 | Convention collision: chevrons with a slash is the standard "code" glyph, so judges name the sibling `code`. Reads as code; only the xml nuance is lost. |
+| code-circle | 1 | code button / code ×2 | Convention collision with `code`: the ring adds little meaning at a glance. Reads as code. |
+| send-to-back | 2 | swap tiles / grid view (r1); copy ×3 (r2) | Two overlapping squares is also the copy glyph; the down arrow (20/24 only) was not enough to override it. Z-order needs context to read. Revisit with a layers family in the consistency pass. |
+| logs | 1 | bulleted list ×3 | convention collision with list-bullets; lucide's logs is the same dash-and-line form |
+| webhook-off | 1 | disconnected link, unlink, webhook off | convention collision with link-off; the slash cuts most of the knot at 16px |
+| css | 2 | water drop, code, color variable | no non-brand mark for CSS reads alone; braces-plus-drop gets halves of the idea (style, code) but not the name |
+| align-start-horizontal | 1 | align top, magnets, align top | convention collision: judges give the right meaning under its synonym align-top |
+| align-start-vertical | 1 | align left, flag, align left | convention collision with align-left (same meaning, text variant) |
+| align-end-vertical | 1 | align right, flag, align right | convention collision with align-right (same meaning, text variant) |
+| git-commit | 2 | vertical slider ×2, git commit | the ring-on-a-line convention (lucide, tabler) is shape-identical to a slider out of context; bigger ring did not help |
+| git-commit-horizontal | 2 | horizontal slider ×2, git commit | same as git-commit |
+| git-compare | 2 | swap items, swap, pull request | the convention's two crossing bent arrows read as swap without the git context |
+| git-compare-arrows | 2 | swap items, swap ×2 | same as git-compare |
+| git-merge | 2 | adjust curve, branch ×2 | merge and branch share rings and a curve; direction does not read at icon size |
+| align-bottom | 2 | align text bottom, middle align, note | only one judge reads the empty top; at 16px the low text lines look centred |
+| border-outer | 1 | dice ×2, outer border | convention collision with dice: the five inner grid dots read as a die face (Material border_outer has the same form) |
+| border-horizontal | 1 | horizontal divider ×2, horizontal inner border | convention collision with separator-horizontal |
+| border-vertical | 1 | vertical divider ×2, vertical inner border | convention collision with separator-vertical |
+| letter-b | 1 | bold ×3 | convention collision with bold: a lone B is the bold button everywhere |
+| blocks | 1 | grid view ×2, apps | convention collision with layout-grid: four squares read as a grid even with one lifted |
+| network-off | 1 | unlink items, broken link, unlink | convention collision with link-off; the slash removes the links at 16px |

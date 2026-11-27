@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-send-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M16.5 7.5L15.3 8.7" stroke="#000"/></mask></defs>
+<g data-part="plane" data-origin="12 12">
+<path d="M19.871 5.032L14.069 19.6C13.49 21.1 13.346 21.073 13.351 19.465L13.371 12.636C13.376 11.025 12.975 10.624 11.364 10.629L4.535 10.649C2.927 10.654 2.9 10.51 4.4 9.931L18.968 4.129C20.142 3.686 20.314 3.858 19.871 5.032Z" fill="currentColor" mask="url(#castalia-send-20-solid-knock)"/>
+</g>
+</svg>

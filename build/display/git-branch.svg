@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="trunk" data-origin="12 24">
+<circle cx="12" cy="11" r="5"/>
+<path d="M12 16L12 32"/>
+<circle cx="12" cy="37" r="5"/>
+</g>
+<g data-part="branch" data-origin="25 22.25">
+<path d="M38 16C38 22.875 12 21.625 12 28.5"/>
+</g>
+<g data-part="tip" data-origin="38 11">
+<circle cx="38" cy="11" r="5"/>
+</g>
+</svg>

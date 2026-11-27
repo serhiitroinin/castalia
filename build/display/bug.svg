@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="antennae" data-origin="24 14">
+<path d="M15 6C17.8 7.2 19.6 10 20.2 13.6M33 6C30.2 7.2 28.4 10 27.8 13.6"/>
+</g>
+<g data-part="head" data-origin="24 15">
+<path d="M18 18A6 6 0 0 1 30 18L18 18Z"/>
+</g>
+<g data-part="body" data-origin="24 30">
+<path d="M22.9 18L25.1 18C33.02 18 35 20 35 28L35 32C35 40 33.02 42 25.1 42L22.9 42C14.98 42 13 40 13 32L13 28C13 20 14.98 18 22.9 18Z"/>
+<path d="M24 18L24 42"/>
+</g>
+<g data-part="legs" data-origin="24 31">
+<path d="M6 21L14.4 25M14.4 37L6 41M42 21L33.6 25M33.6 37L42 41"/>
+<path d="M5.5 31L13.5 31M34.5 31L42.5 31"/>
+</g>
+</svg>

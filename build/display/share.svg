@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="tray" data-origin="24 31.75">
+<path d="M17 21L12.6 21C9.72 21 9 21.8 9 25L9 33.5C9 40.7 10.8 42.5 18 42.5L30 42.5C37.2 42.5 39 40.7 39 33.5L39 25C39 21.8 38.28 21 35.4 21L31 21"/>
+</g>
+<g data-part="arrow" data-origin="24 18">
+<path d="M24 6L24 31"/>
+<path d="M16 13L24 5L32 13"/>
+</g>
+</svg>
