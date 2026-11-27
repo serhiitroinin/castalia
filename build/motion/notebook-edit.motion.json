@@ -7,23 +7,23 @@
     "cover": {
       "origin": [
         13.5,
-        12
+        12.25
       ],
-      "pathLength": 43.476
+      "pathLength": 42.388
     },
     "rings": {
       "origin": [
         5.5,
-        12
+        12.25
       ],
       "pathLength": 13.5
     },
     "badge": {
       "origin": [
-        19.25,
-        16.6
+        17.032,
+        17.032
       ],
-      "pathLength": 29.18
+      "pathLength": 29.666
     }
   },
   "recipes": [

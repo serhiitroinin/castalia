@@ -1,5 +1,6 @@
 import { defineIcon } from '@castalia/dsl';
-import { badgedMail, mailBadgeGlyph } from './mail-open.ts';
+import { BADGE_C, cornerGlyph } from './_badge.ts';
+import { badgedMail } from './mail-open.ts';
 
 /**
  * Mail-plus: mail's envelope with heart-plus's plus (arms 2.75) at the mail badge, body and flap
@@ -11,5 +12,5 @@ export default defineIcon({
   tags: ['email', 'envelope', 'new', 'compose', 'add', 'invite'],
   category: 'communication',
   solid: true,
-  parts: (ctx) => badgedMail(ctx, mailBadgeGlyph(ctx, 'plus')),
+  parts: (ctx) => badgedMail(ctx, cornerGlyph(ctx, 'plus'), BADGE_C),
 });

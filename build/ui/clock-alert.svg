@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="face" data-origin="11 11">
-<path d="M19.243 11.433C19.367 9.05 18.511 6.729 16.955 5.145C15.399 3.615 13.293 2.75 11.25 2.75C8.389 2.75 5.719 4.067 4.147 6.254C2.579 8.716 2.322 11.826 3.443 14.267C4.576 16.817 6.955 18.642 9.773 19.125C12.432 19.607 15.094 18.682 17 16.662"/>
+<path d="M19.177 12.249C19.581 9.744 18.785 7.214 17.217 5.414C15.649 3.721 13.415 2.75 11.25 2.75C8.388 2.75 5.719 4.067 4.146 6.255C2.579 8.716 2.323 11.826 3.443 14.49C4.576 17.066 6.955 18.764 9.773 19.15C12.432 19.658 15.094 18.795 17.001 16.912"/>
 </g>
 <g data-part="hands" data-origin="11 11">
 <path d="M11.25 6.251L11.25 9.792C11.25 10.81 11.439 11.192 12.194 11.702L13.75 12.75"/>
 </g>
-<g data-part="badge" data-origin="20 17.5">
-<path d="M20.25 14.25L20.25 17.75"/>
-<circle cx="20.25" cy="20.75" r="0.75" fill="currentColor" stroke="none"/>
+<g data-part="badge" data-origin="20 18">
+<path d="M20.25 15.25L20.25 18.25"/>
+<circle cx="20.25" cy="21.25" r="0.75" fill="currentColor" stroke="none"/>
 </g>
 </svg>

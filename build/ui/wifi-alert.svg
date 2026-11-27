@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="wifi" data-origin="11.25 18">
-<circle cx="11.25" cy="17.764" r="0.75" fill="currentColor" stroke="none"/>
-<path d="M8.25 15.749C8.994 14.799 10.093 14.25 11.25 14.25C12.407 14.25 13.506 14.799 14.25 15.749"/>
-<path d="M5.75 13.25C6.99 11.841 8.935 10.75 11.25 10.75C13.565 10.75 15.51 11.841 16.75 13.25"/>
-<path d="M19.75 10.748C17.276 8.153 14.433 6.698 11.063 6.75C7.755 6.805 4.94 8.37 2.75 11.25"/>
+<g data-part="wifi" data-origin="11.75 18">
+<circle cx="11.75" cy="18.25" r="0.75" fill="currentColor" stroke="none"/>
+<path d="M8.75 15.75C9.494 14.904 10.593 14.25 11.75 14.25C12.907 14.25 14.006 14.904 14.75 15.75"/>
+<path d="M6.25 13.25C7.49 11.841 9.435 10.75 11.75 10.75C14.065 10.75 16.01 11.841 17.25 13.25"/>
+<path d="M3.25 11.249C5.482 8.319 8.356 6.75 11.75 6.75C15.144 6.75 18.131 8.319 20.75 11.249"/>
 </g>
-<g data-part="badge" data-origin="20 17.25">
-<path d="M20.25 13.75L20.25 17.74"/>
+<g data-part="badge" data-origin="20 18">
+<path d="M20.25 15.25L20.25 18.25"/>
 <circle cx="20.25" cy="21.25" r="0.75" fill="currentColor" stroke="none"/>
 </g>
 </svg>

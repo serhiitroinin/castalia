@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="building" data-origin="11 11.974">
-<path d="M19.25 15.865L19.25 4.75C19.25 3.15 18.819 2.75 17.096 2.75L7.096 2.75C5.619 2.75 5.25 3.15 5.25 4.75L5.25 21.199L8.25 21.199L8.25 18.2C8.25 17.023 8.55 16.75 9.75 16.75L11.25 16.75C12.45 16.75 12.75 17.023 12.75 18.2L12.75 21.199L13.25 21.199"/>
-<path d="M2.75 21.199L13.25 21.199"/>
+<g data-part="building" data-origin="11 12">
+<path d="M19.25 13.564L19.25 4.75C19.25 3.15 18.877 2.75 17.383 2.75L7.096 2.75C5.619 2.75 5.25 3.15 5.25 4.75L5.25 21.25L8.25 21.25L8.25 18.2C8.25 17.04 8.55 16.75 9.739 16.75L11.222 16.75C11.689 16.75 12.017 16.794 12.244 16.919"/>
+<path d="M2.75 21.25L13.75 21.25"/>
 <circle cx="8.75" cy="6.75" r="0.75" fill="currentColor" stroke="none"/>
-<circle cx="15.25" cy="6.75" r="0.75" fill="currentColor" stroke="none"/>
+<circle cx="15.75" cy="6.75" r="0.75" fill="currentColor" stroke="none"/>
 <circle cx="8.75" cy="10.25" r="0.75" fill="currentColor" stroke="none"/>
-<circle cx="15.25" cy="10.25" r="0.75" fill="currentColor" stroke="none"/>
+<circle cx="15.75" cy="10.25" r="0.75" fill="currentColor" stroke="none"/>
 <circle cx="8.75" cy="13.75" r="0.75" fill="currentColor" stroke="none"/>
-<circle cx="15.25" cy="13.75" r="0.75" fill="currentColor" stroke="none"/>
+<circle cx="15.75" cy="13.75" r="0.75" fill="currentColor" stroke="none"/>
 </g>
-<g data-part="badge" data-origin="19.25 19.25">
-<path d="M21.75 17.25L18.773 20.761C18.078 21.471 17.721 21.479 16.99 20.8L15.75 19.649"/>
+<g data-part="badge" data-origin="18 18">
+<path d="M21.25 15.75L18.137 19.227C17.534 19.932 17.225 19.94 16.591 19.265L15.25 18.152"/>
 </g>
 </svg>

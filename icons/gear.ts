@@ -1,9 +1,9 @@
-import { amplitudes, circle, defineIcon, motionCharacters, part, polarPoints, smoothClosed } from '@castalia/dsl';
+import { amplitudes, circle, defineIcon, motionCharacters, part, polarPoints, smoothClosed, type Ctx, type Element } from '@castalia/dsl';
 
 const { precise, playful } = motionCharacters;
 
 /** Six soft teeth: r(θ) = base + depth·tanh(k·cos 6θ) / tanh k, one continuous curve. */
-const teeth =
+export const teeth =
   (base: number, depth: number, k: number) =>
   (theta: number): number =>
     base + (depth * Math.tanh(k * Math.cos(6 * (theta - Math.PI / 2)))) / Math.tanh(k);
@@ -13,8 +13,14 @@ const teeth =
  * 16 (stroke 2.25): a compact wheel with shallower, softer teeth (root 6.8, tips 9) and a hole of
  * r 2.25, so the gap from hub to tooth root (2.3) stays ≥ the stroke and the ink stays light.
  */
-const wheelFor = (stroke: number) =>
+export const wheelFor = (stroke: number) =>
   stroke > 2 ? { r: teeth(7.9, 1.1, 1.6), hub: 2.25 } : { r: teeth(8.1, 1.45, 2.2), hub: 3 };
+
+/** The outline wheel on (12, 12): toothed ring and axle ring, for badged gears (settings-alert, settings-search). */
+export function gearWheel({ p, s, stroke }: Ctx): Element[] {
+  const { r, hub } = wheelFor(stroke / s(1));
+  return [smoothClosed(polarPoints(p(12, 12), (t) => s(r(t)), 96)), circle(p(12, 12), s(hub))];
+}
 
 /**
  * Gear with six rounded teeth and an axle hole. Solid: filled wheel with the hole cut as a disc

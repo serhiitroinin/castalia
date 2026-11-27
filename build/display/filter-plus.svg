@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="funnel" data-origin="24 24">
-<path d="M10 8L38 8C41.2 8 41.509 8.631 39.544 11.157L29.842 23.632C28.368 25.526 28 26.6 28 29L28 38C28 40.4 27.4 41 25 41L23 41C20.6 41 20 40.4 20 38L20 29C20 26.6 19.632 25.526 18.158 23.632L8.456 11.157C6.491 8.631 6.8 8 10 8Z"/>
+<path d="M28 31.417L28 29C28 26.6 28.368 25.526 29.842 23.632L39.544 11.157C41.509 8.631 41.2 8 38 8L10 8C6.8 8 6.491 8.631 8.456 11.157L18.158 23.632C19.632 25.526 20 26.6 20 29L20 38C20 40.4 20.6 41 23 41L25 41C26.271 41 27.037 40.832 27.477 40.317"/>
 </g>
-<g data-part="badge" data-origin="39 38">
-<path d="M34.5 38L43.5 38"/>
-<path d="M39 33.5L39 42.5"/>
+<g data-part="badge" data-origin="36 36">
+<path d="M30 36L42 36"/>
+<path d="M36 30L36 42"/>
 </g>
 </svg>

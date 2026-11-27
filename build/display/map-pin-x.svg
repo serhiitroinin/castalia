@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="pin" data-origin="22 19">
-<path d="M32.112 29.917C33.988 26.594 35.3 22.83 35.3 19A13.3 13.3 0 0 0 8.7 19C8.7 28.832 17.346 38.228 22 40.85C24.05 39.696 26.872 37.229 29.39 33.99"/>
+<path d="M33.573 26.95C34.634 24.424 35.3 21.729 35.3 19A13.3 13.3 0 0 0 8.7 19C8.7 28.832 17.346 38.228 22 40.85C23.752 39.863 26.07 37.917 28.278 35.349"/>
 <circle cx="22" cy="19" r="4.75"/>
 </g>
-<g data-part="badge" data-origin="38.5 38.5">
-<path d="M34.375 34.375L42.625 42.625"/>
-<path d="M42.625 34.375L34.375 42.625"/>
+<g data-part="badge" data-origin="36 36">
+<path d="M31.5 31.5L40.5 40.5"/>
+<path d="M40.5 31.5L31.5 40.5"/>
 </g>
 </svg>

@@ -7,23 +7,23 @@
     "board": {
       "origin": [
         12,
-        13.25
+        13.5
       ],
-      "pathLength": 32.394
+      "pathLength": 31.783
     },
     "clip": {
       "origin": [
         12,
         5.25
       ],
-      "pathLength": 23.198
+      "pathLength": 23.108
     },
     "badge": {
       "origin": [
-        19.25,
-        16.6
+        17.032,
+        17.032
       ],
-      "pathLength": 29.104
+      "pathLength": 28.961
     }
   },
   "recipes": [

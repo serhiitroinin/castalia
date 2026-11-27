@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="board" data-origin="24 26.5">
-<path d="M16.5 10.5L15.5 10.5C9.9 10.5 8.5 11.9 8.5 17.5L8.5 33.5C8.5 40.7 10.3 42.5 17.5 42.5L28.681 42.5M31.5 10.5L32.5 10.5C38.1 10.5 39.5 11.9 39.5 17.5L39.5 27.127"/>
+<path d="M16.5 10.5L15.5 10.5C9.9 10.5 8.5 11.9 8.5 17.5L8.5 33.5C8.5 40.7 10.3 42.5 17.5 42.5L28.529 42.5M31.5 10.5L32.5 10.5C38.1 10.5 39.5 11.9 39.5 17.5L39.5 27.77"/>
 </g>
 <g data-part="clip" data-origin="24 10.5">
 <path d="M19.5 5.5L28.5 5.5C30.9 5.5 31.5 6.1 31.5 8.5L31.5 12.5C31.5 14.9 30.9 15.5 28.5 15.5L19.5 15.5C17.1 15.5 16.5 14.9 16.5 12.5L16.5 8.5C16.5 6.1 17.1 5.5 19.5 5.5Z"/>
 </g>
-<g data-part="badge" data-origin="35.5 35.5">
-<path d="M41.5 31.6L35.114 38.624C33.823 40.045 33.161 40.061 31.803 38.703L29.5 36.4"/>
+<g data-part="badge" data-origin="36 36">
+<path d="M42 32.1L35.614 39.124C34.323 40.545 33.661 40.561 32.303 39.203L30 36.9"/>
 </g>
 <g data-part="lines" data-origin="24 29">
 <path d="M16 22L32 22"/>
 <path d="M16 29L32 29"/>
-<path d="M16 36L24.616 36"/>
+<path d="M16 36L25.183 36"/>
 </g>
 </svg>

@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="house" data-origin="24 24">
-<path d="M40 27.5L40 24C40 20.8 39.407 19.463 37.036 17.314L26.964 8.186C24.593 6.037 23.407 6.037 21.036 8.186L10.964 17.314C8.593 19.463 8 20.8 8 24L8 35C8 40.6 9.4 42 15 42L31.025 42"/>
+<path d="M40 27L40 24C40 20.8 39.407 19.463 37.036 17.314L26.964 8.186C24.593 6.037 23.407 6.037 21.036 8.186L10.964 17.314C8.593 19.463 8 20.8 8 24L8 35C8 40.6 9.4 42 15 42L31 42"/>
 </g>
 <g data-part="badge" data-origin="36 36">
-<path d="M30.5 36L41.5 36"/>
-<path d="M36 30.5L36 41.5"/>
+<path d="M30 36L42 36"/>
+<path d="M36 30L36 42"/>
 </g>
 </svg>

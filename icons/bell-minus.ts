@@ -1,5 +1,6 @@
 import { defineIcon } from '@castalia/dsl';
-import { badgedBell, cornerMark } from './bell-plus.ts';
+import { BADGE_C, cornerGlyph } from './_badge.ts';
+import { badgedBell } from './bell-plus.ts';
 
 /** Bell-minus: bell-plus with only the bar, so the pair swaps one stroke. No solid. */
 export default defineIcon({
@@ -7,5 +8,5 @@ export default defineIcon({
   tier: 'standard',
   tags: ['remove notification', 'reminder', 'alarm', 'unsubscribe', 'fewer alerts', 'minus'],
   category: 'status',
-  parts: (ctx) => badgedBell(ctx, cornerMark(ctx, 'minus')),
+  parts: (ctx) => badgedBell(ctx, cornerGlyph(ctx, 'minus'), BADGE_C),
 });

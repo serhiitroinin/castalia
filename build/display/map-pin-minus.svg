@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="pin" data-origin="22 19">
-<path d="M22 40.85C17.346 38.228 8.7 28.832 8.7 19A13.3 13.3 0 0 1 35.3 19C35.3 28.832 26.656 38.228 22 40.85Z"/>
+<path d="M31.471 31C33.683 27.424 35.3 23.253 35.3 19A13.3 13.3 0 0 0 8.7 19C8.7 28.832 17.346 38.228 22 40.85C23.023 40.274 24.239 39.37 25.513 38.207"/>
 <circle cx="22" cy="19" r="4.75"/>
 </g>
-<g data-part="badge" data-origin="38.5 38.5">
-<path d="M33 38.5L44 38.5"/>
+<g data-part="badge" data-origin="36 36">
+<path d="M30 36L42 36"/>
 </g>
 </svg>

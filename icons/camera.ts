@@ -1,16 +1,4 @@
-import {
-  circle,
-  defineIcon,
-  dot,
-  elementGeometry,
-  geometry as G,
-  part,
-  path,
-  polygon,
-  type Ctx,
-  type Element,
-  type Vec,
-} from '@castalia/dsl';
+import { circle, defineIcon, dot, part, polygon, type Ctx, type Element, type Vec } from '@castalia/dsl';
 import { pop } from './_motion.ts';
 
 /**
@@ -62,42 +50,8 @@ export function cameraParts(ctx: Ctx, { flash = true }: { flash?: boolean } = {}
   };
 }
 
-/**
- * Outline modifiers drawn by hand (larger than the rulebook badge): cut the `base` strokes back wherever
- * they come within the badge gap (1.5) of the `guard` strokes, as the compiler's badge knockout does.
- * `gap` overrides the ink gap (0 trims only where the guard covers). Cut elements become plain paths, so call this for the outline only; solid notches the fill instead.
- */
-export function clearOf(
-  { grid, stroke }: Ctx,
-  base: readonly Element[],
-  guard: readonly Element[],
-  gap: number = grid.badge.gap,
-): Element[] {
-  const samples: { q: Vec; r: number }[] = [];
-  for (const g of guard) {
-    const inkR = g.kind === 'dot' ? (g.r ?? grid.dot) : stroke / 2;
-    if (g.kind === 'dot') {
-      samples.push({ q: g.c, r: inkR });
-      continue;
-    }
-    for (const sp of elementGeometry(g, grid)) {
-      const L = G.subpathLength(sp);
-      const n = Math.max(2, Math.ceil(L / 0.1));
-      for (let i = 0; i <= n; i++) samples.push({ q: G.subpathPointAt(sp, (i / n) * L), r: inkR });
-    }
-  }
-  const reach = gap + stroke / 2;
-  const inside = (q: Vec): boolean => samples.some((m) => G.dist(q, m.q) < m.r + reach);
-  return base.map((el) => {
-    if (el.kind === 'dot') return samples.some((m) => G.dist(el.c, m.q) < m.r + reach + (el.r ?? grid.dot)) ? [] : [el];
-    const sps = elementGeometry(el, grid);
-    const cuts = sps.map((sp) => G.insideIntervals(sp, inside));
-    if (cuts.every((c) => c.length === 0)) return [el];
-    const kept = sps.flatMap((sp, i) => (cuts[i]!.length ? G.removeIntervals(sp, cuts[i]!) : [sp]));
-    const { fill: _f, ...options } = el.options;
-    return kept.length ? [path(G.subpathsToD(kept), options)] : [];
-  }).flat();
-}
+/** Moved to `_cut.ts`; re-exported here for the icons that import it from camera. */
+export { clearOf } from './_cut.ts';
 
 /**
  * Camera: a soft landscape body with a viewfinder hump, a round lens a touch above centre and, from 24px,

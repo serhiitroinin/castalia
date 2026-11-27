@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="body" data-origin="24 4.5">
-<path d="M29.623 7.899A12 12 0 0 0 12 18.5L12 25.3C12 28.3 11 30.3 9 31.5L39 31.5C37 30.3 36 28.3 36 25.3L36 18.5A12 12 0 0 0 35.955 17.466"/>
+<path d="M36 25L36 18.5A12 12 0 0 0 12 18.5L12 25.3C12 28.3 11 30.3 9 31.5L27.821 31.5"/>
 <path d="M24 4.5L24 6.5"/>
 <path d="M21.8 13.4A6.4 6.4 0 0 0 18 19"/>
 </g>
 <g data-part="clapper" data-origin="24 31.5">
 <path d="M20 40.5A4.4 4.4 0 0 0 28 40.5"/>
 </g>
-<g data-part="badge" data-origin="39 9">
-<path d="M34.5 9L43.5 9"/>
-<path d="M39 4.5L39 13.5"/>
+<g data-part="badge" data-origin="36 36">
+<path d="M30 36L42 36"/>
+<path d="M36 30L36 42"/>
 </g>
 </svg>

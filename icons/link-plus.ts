@@ -1,4 +1,5 @@
-import { defineIcon, elementGeometry, geometry as G, line, modifierGlyph, part, path, type Ctx, type Element } from '@castalia/dsl';
+import { defineIcon, elementGeometry, geometry as G, line, part, path, type Ctx, type Element } from '@castalia/dsl';
+import { BADGE_C, badgeGap, cornerGlyph } from './_badge.ts';
 import { clearOf } from './camera.ts';
 import { LINK, linkU, turn45 } from './link.ts';
 
@@ -11,19 +12,19 @@ import { LINK, linkU, turn45 } from './link.ts';
  */
 export function badgedLink(ctx: Ctx, glyph: readonly Element[]) {
   const { p } = ctx;
-  const gap = Math.max(ctx.grid.badge.gap, ctx.stroke);
+  const gap = badgeGap(ctx);
   const chain = [linkU(ctx, -1), line(p(...turn45(0, LINK.bar)), p(...turn45(0, -LINK.bar))), linkU(ctx, 1)];
   return {
     chain: part(clearOf(ctx, chain, glyph, gap), { origin: p(12, 12) }),
-    badge: part([path(G.subpathsToD(glyph.flatMap((g) => elementGeometry(g, ctx.grid))))]),
+    badge: part([path(G.subpathsToD(glyph.flatMap((g) => elementGeometry(g, ctx.grid))))], { origin: p(...BADGE_C) }),
   };
 }
 
-/** Link-plus: the chain with the rulebook plus at the corner badge (18 18, arms 3). No solid. */
+/** Link-plus: the chain with `_badge`'s corner plus (the rulebook badge, 18 18, arms 3). No solid. */
 export default defineIcon({
   id: 'link-plus',
   tier: 'lean',
   tags: ['link', 'chain', 'hyperlink', 'url', 'insert', 'plus'],
   category: 'actions',
-  parts: (ctx) => badgedLink(ctx, modifierGlyph('plus', ctx.grid)),
+  parts: (ctx) => badgedLink(ctx, cornerGlyph(ctx, 'plus')),
 });

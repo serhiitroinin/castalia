@@ -1,7 +1,8 @@
 import { circle, defineIcon, part, path, transformPath, type Ctx, type Element, type Vec } from '@castalia/dsl';
+import { BADGE_C, badgeGap, cornerGlyph } from './_badge.ts';
 import { pop } from './_motion.ts';
 import { n } from './cloud.ts';
-import { cutBack, mailBadgeGlyph, MAIL_BADGE_C } from './mail-open.ts';
+import { cutBack } from './mail-open.ts';
 
 /**
  * The map pin (UI units, centrelines): a round head of radius `R` about `c`, its sides leaving the head's widest
@@ -47,7 +48,7 @@ export function pinElements(ctx: Ctx, place: PinPlace = PIN_HOME, { fill = false
 
 /**
  * Map-pin-check: the map pin (head, round window, soft point; drawn here and shared with map-pin-off) at 0.95,
- * a unit left, with mail-open's corner check; the pin's lower right is cut back around it with the badge gap
+ * a unit left, with `_badge`'s corner check; the pin's lower right is cut back around it with the badge gap
  * (mail-open's `cutBack`). No solid. Motion: the check pops in.
  */
 export default defineIcon({
@@ -56,12 +57,12 @@ export default defineIcon({
   tags: ['map pin', 'place', 'checked in', 'arrived', 'confirmed', 'destination'],
   category: 'maps',
   parts: (ctx) => {
-    const { grid, stroke, p } = ctx;
-    const glyph = mailBadgeGlyph(ctx, 'check');
-    const gap = Math.max(grid.badge.gap, stroke);
+    const { p } = ctx;
+    const glyph = cornerGlyph(ctx, 'check');
+    const gap = badgeGap(ctx);
     return {
       pin: part(cutBack(ctx, pinElements(ctx, PIN_BADGED), glyph, gap), { origin: p(...PIN_BADGED.c) }),
-      badge: part(glyph, { origin: p(...MAIL_BADGE_C) }),
+      badge: part(glyph, { origin: p(...BADGE_C) }),
     };
   },
   motion: { recipes: [pop(['badge'], 'state', 'check')] },

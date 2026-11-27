@@ -1,8 +1,9 @@
 import { defineIcon, line, type Ctx, type Element } from '@castalia/dsl';
 import { knockIf } from './clipboard-check.ts';
-import { copyParts, FRONT_C, sheetArm } from './copy-check.ts';
+import { cornerGlyph } from './_badge.ts';
+import { badgedCopy, FRONT_C, sheetArm } from './copy-check.ts';
 
-/** clipboard-plus's mark on the front sheet (`minus` keeps only the bar). */
+/** clipboard-plus's mark centred on the front sheet (`minus` keeps only the bar). No longer drawn by copy-plus; kept for importers. */
 export function sheetPlus(ctx: Ctx, minus = false): Element[] {
   const { p } = ctx;
   const a = sheetArm(ctx);
@@ -12,8 +13,9 @@ export function sheetPlus(ctx: Ctx, minus = false): Element[] {
 }
 
 /**
- * Copy-plus: copy.ts's two sheets with circle-plus's mark centred on the front sheet (arms 3.25 / 2.65 /
- * 1.75 at 24 / 20 / 16, a stroke clear of the sheet). Solid: the front sheet filled, plus cut out.
+ * Copy-plus: copy.ts's two sheets, text lines kept, with `_badge`'s corner plus (the rulebook badge, as user-plus)
+ * at the front sheet's lower-right corner, the sheet cut back around it (copy-check's `badgedCopy`). Solid: the
+ * front sheet filled and notched.
  */
 export default defineIcon({
   id: 'copy-plus',
@@ -21,5 +23,5 @@ export default defineIcon({
   tags: ['duplicate', 'clone', 'add', 'new', 'create', 'plus'],
   category: 'files',
   solid: true,
-  parts: (ctx) => copyParts(ctx, sheetPlus(ctx)),
+  parts: (ctx) => badgedCopy(ctx, cornerGlyph(ctx, 'plus')),
 });

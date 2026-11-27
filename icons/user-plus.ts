@@ -1,7 +1,8 @@
 import { circle, defineIcon, part, path, type Ctx, type Element, type Vec } from '@castalia/dsl';
 import { pop } from './_motion.ts';
 import { notched } from './clock.ts';
-import { cutBack, mailBadgeGlyph, MAIL_BADGE_C } from './mail-open.ts';
+import { BADGE_C, badgeGap, cornerGlyph } from './_badge.ts';
+import { cutBack } from './mail-open.ts';
 
 /** True at 16px (stroke 2.25 in 24-unit space), where user.ts squares its shoulders. */
 export const is16 = ({ stroke, s }: Ctx): boolean => stroke / s(1) > 2;
@@ -59,7 +60,7 @@ export function figure(ctx: Ctx, place: Place = CENTRED, { fill = false, closed 
 export type FigureFn = (ctx: Ctx, place: Place, options?: { fill?: boolean; closed?: boolean }) => Element[];
 
 /**
- * The person with a corner modifier (`glyph`, drawn bottom right), as mail-open's `badgedMail` and cloud's
+ * The person with a corner modifier (`glyph`, `_badge`'s, drawn bottom right), as mail-open's `badgedMail` and cloud's
  * `badgedCloud`: head and shoulders cut back wherever they come within the badge gap (a stroke at 16, where that
  * is wider) of the glyph's ink, stubs dropped. Solid: head and closed shoulders filled, the shoulders notched along
  * the same clearance line, the glyph drawn as lines in the notch. `draw` swaps the person (user-round's).
@@ -68,12 +69,12 @@ export type FigureFn = (ctx: Ctx, place: Place, options?: { fill?: boolean; clos
 export function badgedUser(
   ctx: Ctx,
   glyph: readonly Element[],
-  origin: Vec = MAIL_BADGE_C,
+  origin: Vec = BADGE_C,
   place: Place = BADGED,
   draw: FigureFn = figure,
 ) {
-  const { grid, stroke, p } = ctx;
-  const gap = Math.max(grid.badge.gap, stroke);
+  const { p } = ctx;
+  const gap = badgeGap(ctx);
   const badge = part([...glyph], { origin: p(...origin) });
   const o = { origin: p(place.c[0], place.c[1]) };
   if (!ctx.solid) return { person: part(cutBack(ctx, draw(ctx, place), glyph, gap), o), badge };
@@ -82,8 +83,8 @@ export function badgedUser(
 }
 
 /**
- * User-plus: user's person (shrunk to 0.9, moved up-left) with the mail badge's plus (heart-plus's, arms 2.75) at
- * the corner, the right shoulder cut back around it with the badge gap. Add a person, invite. Solid: head and
+ * User-plus: user's person (shrunk to 0.9, moved up-left) with `_badge`'s corner plus (the rulebook badge, bottom
+ * right), the right shoulder cut back around it with the badge gap. Add a person, invite. Solid: head and
  * shoulders filled, the shoulders notched along the same line. Motion: the plus pops on hover.
  */
 export default defineIcon({
@@ -92,6 +93,6 @@ export default defineIcon({
   tags: ['person', 'add', 'invite', 'account', 'member', 'follow'],
   category: 'people',
   solid: true,
-  parts: (ctx) => badgedUser(ctx, mailBadgeGlyph(ctx, 'plus')),
+  parts: (ctx) => badgedUser(ctx, cornerGlyph(ctx, 'plus')),
   motion: { recipes: [pop(['badge'], 'hover', 'add')] },
 });

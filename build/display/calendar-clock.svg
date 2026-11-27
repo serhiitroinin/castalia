@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="page" data-origin="24 24">
-<path d="M42 24.242L42 19C42 11 40 9 32 9L16 9C8 9 6 11 6 19L6 32C6 40 8 42 16 42L24.242 42"/>
+<path d="M42 26.781L42 19C42 11 40 9 32 9L16 9C8 9 6 11 6 19L6 32C6 40 8 42 16 42L26.78 42"/>
 <path d="M6 20L42 20"/>
 </g>
 <g data-part="rings" data-origin="24 8.75">
 <path d="M16 5.5L16 12M32 5.5L32 12"/>
 </g>
-<g data-part="badge" data-origin="35.5 35.5">
-<circle cx="35.5" cy="35.5" r="8"/>
-<path d="M35.5 32L35.5 33.925C35.5 35.185 35.77 35.5 36.85 35.5L38.5 35.5"/>
+<g data-part="badge" data-origin="36 36">
+<circle cx="36" cy="36" r="6"/>
+<path d="M36 33L36 34.65C36 35.73 36.225 36 37.125 36L38.5 36"/>
 </g>
 </svg>

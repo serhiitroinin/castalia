@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="wifi" data-origin="12 18.25">
-<circle cx="12.375" cy="18.375" r="1.125" fill="currentColor" stroke="none"/>
-<path d="M8.625 14.625C10.696 13.292 13.718 13.292 15.375 14.625"/>
-<path d="M5.625 11.625C9.106 8.224 14.99 8.224 18.375 11.625"/>
-<path d="M2.625 8.625C7.688 3.533 16.312 3.533 21.375 8.625"/>
+<g data-part="wifi" data-origin="12 17.25">
+<circle cx="12.375" cy="17.625" r="1.125" fill="currentColor" stroke="none"/>
+<path d="M8.625 13.875C10.696 11.987 13.718 11.987 15.375 13.875"/>
+<path d="M5.625 10.875C9.106 7.394 14.99 7.394 18.375 10.875"/>
+<path d="M2.625 7.875C7.688 2.033 16.312 2.033 21.375 7.875"/>
 </g>
-<g data-part="badge" data-origin="20.5 18.25">
-<path d="M20.625 16.125L20.625 17.625"/>
-<circle cx="20.625" cy="20.625" r="1.125" fill="currentColor" stroke="none"/>
+<g data-part="badge" data-origin="20 18">
+<path d="M19.875 15.375L19.875 18.375"/>
+<circle cx="19.875" cy="20.625" r="1.125" fill="currentColor" stroke="none"/>
 </g>
 </svg>

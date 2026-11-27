@@ -1,12 +1,18 @@
 import { defineIcon } from '@castalia/dsl';
-import { listRows } from './list.ts';
+import { cornerGlyph } from './_badge.ts';
+import { drawOn } from './_motion.ts';
+import { cornerRows } from './_rows.ts';
 
-/** List-check: list's rows, two bare full lines and a checked last item. A glyph: no solid. */
+/**
+ * List-check: the list family's three rows with the rulebook check at the corner badge (list-plus's spot), the lower
+ * rows cut short around it: a list marked done. list-checks ticks each row instead. Motion: the check draws on.
+ * No solid.
+ */
 export default defineIcon({
   id: 'list-check',
   tier: 'lean',
-  glyph: true,
   tags: ['checklist', 'task', 'todo', 'done', 'checked', 'item'],
   category: 'text-editing',
-  parts: (ctx) => listRows(ctx, ['none', 'none', 'check']),
+  parts: (ctx) => cornerRows(ctx, cornerGlyph(ctx, 'check')),
+  motion: { recipes: [drawOn(['mark'])] },
 });

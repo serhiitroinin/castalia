@@ -1,15 +1,15 @@
 import { defineIcon } from '@castalia/dsl';
+import { badgeCentre, cornerGlyph } from './_badge.ts';
 import { badgedClock } from './clock.ts';
-import { badgeGlyph } from './heart-plus.ts';
 
 /**
- * Clock-check: the clock with heart-plus's corner check (check.ts's mark at the plus's width) bottom right,
- * ring and hands cut back around it with the badge gap. On time, done, scheduled. No solid.
+ * Clock-check: the clock with `_badge`'s corner check (the rulebook badge, bottom right), cut back around it
+ * with the badge gap. On time, done, scheduled. No solid.
  */
 export default defineIcon({
   id: 'clock-check',
   tier: 'standard',
   tags: ['on time', 'done', 'scheduled', 'confirmed', 'time', 'check'],
   category: 'time',
-  parts: (ctx) => badgedClock(ctx, badgeGlyph(ctx, 'check')),
+  parts: (ctx) => badgedClock(ctx, cornerGlyph(ctx, 'check'), badgeCentre('check')),
 });

@@ -5,7 +5,7 @@
 <circle cx="17.75" cy="39.675" r="2.55"/>
 <circle cx="31.775" cy="39.675" r="2.55"/>
 </g>
-<g data-part="badge" data-origin="38.5 9.5">
-<path d="M33 9.5L44 9.5"/>
+<g data-part="badge" data-origin="36 12">
+<path d="M30 12L42 12"/>
 </g>
 </svg>

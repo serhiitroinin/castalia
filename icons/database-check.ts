@@ -1,11 +1,11 @@
 import { defineIcon } from '@castalia/dsl';
+import { badgeCentre, cornerGlyph } from './_badge.ts';
 import { badgedDatabase } from './database.ts';
-import { mailBadgeGlyph } from './mail-open.ts';
 
 /**
- * Database-check: database's cylinder with the mail badge's check (check.ts's mark at the plus's width) in the
- * lower-right corner, the cylinder cut back around it with the badge gap. Solid: the filled cylinder notched
- * along the same line, the check drawn in the notch.
+ * Database-check: database's cylinder with `_badge`'s corner check (the rulebook badge, bottom right), cut
+ * back around it with the badge gap. Solid: the filled cylinder notched along the same line, the check drawn
+ * in the notch.
  */
 export default defineIcon({
   id: 'database-check',
@@ -13,5 +13,5 @@ export default defineIcon({
   tags: ['storage', 'data', 'db', 'verified', 'synced', 'done'],
   category: 'dev',
   solid: true,
-  parts: (ctx) => badgedDatabase(ctx, mailBadgeGlyph(ctx, 'check')),
+  parts: (ctx) => badgedDatabase(ctx, cornerGlyph(ctx, 'check'), badgeCentre('check')),
 });

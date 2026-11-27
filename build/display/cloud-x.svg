@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="cloud" data-origin="24 24">
-<path d="M37.25 30.284A7.2 7.2 0 0 0 34.822 19.562A4.5 4.5 0 0 1 32.536 16.67A10.35 10.35 0 0 0 12.416 16.87A4.5 4.5 0 0 1 10.308 19.74A7.2 7.2 0 0 0 13.95 33.15L29.527 33.15"/>
+<path d="M38.643 26.858A7.2 7.2 0 0 0 34.822 19.562A4.5 4.5 0 0 1 32.536 16.67A10.35 10.35 0 0 0 12.416 16.87A4.5 4.5 0 0 1 10.308 19.74A7.2 7.2 0 0 0 13.95 33.15L26.78 33.15"/>
 <path d="M21.374 14.998A4.35 4.35 0 0 0 18.298 18.074"/>
 </g>
-<g data-part="badge" data-origin="38.5 38.5">
-<path d="M34.375 34.375L42.625 42.625"/>
-<path d="M42.625 34.375L34.375 42.625"/>
+<g data-part="badge" data-origin="36 36">
+<path d="M31.5 31.5L40.5 40.5"/>
+<path d="M40.5 31.5L31.5 40.5"/>
 </g>
 </svg>

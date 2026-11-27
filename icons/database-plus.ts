@@ -1,11 +1,11 @@
 import { defineIcon } from '@castalia/dsl';
+import { badgeCentre, cornerGlyph } from './_badge.ts';
 import { badgedDatabase } from './database.ts';
-import { mailBadgeGlyph } from './mail-open.ts';
 
 /**
- * Database-plus: database's cylinder with the mail badge's plus (heart-plus's, arms 2.75) in the lower-right
- * corner, the cylinder cut back around it with the badge gap. Solid: the filled cylinder notched along the
- * same line, the plus drawn in the notch.
+ * Database-plus: database's cylinder with `_badge`'s corner plus (the rulebook badge, bottom right), cut back
+ * around it with the badge gap. Solid: the filled cylinder notched along the same line, the plus drawn in the
+ * notch.
  */
 export default defineIcon({
   id: 'database-plus',
@@ -13,5 +13,5 @@ export default defineIcon({
   tags: ['storage', 'data', 'db', 'add', 'create', 'sql'],
   category: 'dev',
   solid: true,
-  parts: (ctx) => badgedDatabase(ctx, mailBadgeGlyph(ctx, 'plus')),
+  parts: (ctx) => badgedDatabase(ctx, cornerGlyph(ctx, 'plus'), badgeCentre('plus')),
 });

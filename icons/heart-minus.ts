@@ -1,5 +1,6 @@
 import { defineIcon } from '@castalia/dsl';
-import { badgedHeart, badgeGlyph } from './heart-plus.ts';
+import { cornerGlyph } from './_badge.ts';
+import { badgedHeart } from './heart-plus.ts';
 
 /**
  * Heart-minus: heart-plus with only the horizontal arm, so the pair swaps one stroke. The heart is cut
@@ -11,5 +12,5 @@ export default defineIcon({
   tags: ['unfavourite', 'unlike', 'love', 'favorite', 'remove', 'minus'],
   category: 'status',
   solid: true,
-  parts: (ctx) => badgedHeart(ctx, badgeGlyph(ctx, 'minus')),
+  parts: (ctx) => badgedHeart(ctx, cornerGlyph(ctx, 'minus')),
 });

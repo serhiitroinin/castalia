@@ -1,15 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="building" data-origin="10.8 11.973">
-<path d="M18.9 14.74L18.9 4.8C18.9 3.12 18.531 2.7 17.054 2.7L7.02 2.7C5.484 2.7 5.1 3.12 5.1 4.8L5.1 21.246L12.3 21.246"/>
-<path d="M2.7 21.246L12.3 21.246"/>
+<g data-part="building" data-origin="10.8 12">
+<path d="M18.9 12.692L18.9 4.8C18.9 3.12 18.58 2.7 17.3 2.7L7.02 2.7C5.484 2.7 5.1 3.12 5.1 4.8L5.1 21.3L12.9 21.3"/>
+<path d="M2.7 21.3L12.9 21.3"/>
 <circle cx="8.7" cy="6.9" r="0.9" fill="currentColor" stroke="none"/>
-<circle cx="15.3" cy="6.9" r="0.9" fill="currentColor" stroke="none"/>
+<circle cx="15.9" cy="6.9" r="0.9" fill="currentColor" stroke="none"/>
 <circle cx="8.7" cy="10.5" r="0.9" fill="currentColor" stroke="none"/>
-<circle cx="15.3" cy="10.5" r="0.9" fill="currentColor" stroke="none"/>
+<circle cx="15.9" cy="10.5" r="0.9" fill="currentColor" stroke="none"/>
 <circle cx="8.7" cy="13.5" r="0.9" fill="currentColor" stroke="none"/>
-<circle cx="15.3" cy="13.5" r="0.9" fill="currentColor" stroke="none"/>
 </g>
-<g data-part="badge" data-origin="19.25 19.25">
-<path d="M21.9 17.1L18.491 20.786C17.895 21.521 17.59 21.529 16.963 20.828L15.9 19.619"/>
+<g data-part="badge" data-origin="18 18">
+<path d="M21.3 15.9L17.946 19.539C17.429 20.246 17.164 20.252 16.621 19.58L15.3 18.387"/>
 </g>
 </svg>

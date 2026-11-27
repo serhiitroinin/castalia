@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
 <g data-part="page" data-origin="12 12">
-<path d="M20.1 12.602L20.1 8.7L14.1 2.7L8.49 2.7C4.818 2.7 3.9 3.7 3.9 7.7L3.9 16.366C3.9 20.441 4.92 21.3 9 21.3L13.038 21.3"/>
+<path d="M20.1 12.489L20.1 8.7L14.1 2.7L8.49 2.7C4.818 2.7 3.9 3.7 3.9 7.7L3.9 16.625C3.9 20.571 4.92 21.3 9 21.3L13.293 21.3"/>
 <path d="M14.1 2.7L14.1 6.5C14.1 7.715 15.282 8.7 16.452 8.7L20.1 8.7"/>
 </g>
 <g data-part="badge" data-origin="18 18">
-<path d="M21.3 15.9L17.995 19.539C17.375 20.246 17.057 20.252 16.405 19.58L15.3 18.387"/>
+<path d="M21.3 15.9L17.995 19.539C17.375 20.223 17.057 20.229 16.405 19.58L15.3 18.387"/>
 </g>
 </svg>

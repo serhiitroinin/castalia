@@ -9,7 +9,7 @@
         24,
         26.5
       ],
-      "pathLength": 67.664
+      "pathLength": 64.32
     },
     "clip": {
       "origin": [
@@ -20,10 +20,10 @@
     },
     "badge": {
       "origin": [
-        38.5,
-        33.2
+        34.063,
+        34.063
       ],
-      "pathLength": 58.897
+      "pathLength": 58.898
     }
   },
   "recipes": [

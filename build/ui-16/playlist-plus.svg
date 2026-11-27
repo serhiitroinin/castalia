@@ -1,11 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
-<g data-part="rows" data-origin="12 11.625">
-<path d="M3.375 5.625L20.625 5.625"/>
-<path d="M3.375 11.625L9.375 11.625"/>
-<path d="M3.375 17.625L9.375 17.625"/>
+<g data-part="rows" data-origin="7.125 12">
+<path d="M3.375 4.875L10.875 4.875M3.375 12.375L10.875 12.375M3.375 19.125L10.875 19.125"/>
 </g>
-<g data-part="plus" data-origin="17.25 15.375">
-<path d="M13.875 15.375L20.625 15.375"/>
-<path d="M17.625 11.625L17.625 19.125"/>
+<g data-part="plus" data-origin="17.875 12.75">
+<path d="M16.875 4.125L16.875 10.125M16.875 4.125C17.208 5.452 20.502 5.452 19.835 8.625M15.375 18.375L21.375 18.375M18.375 15.375L18.375 21.375"/>
+<circle cx="16.125" cy="10.125" r="1.75" fill="currentColor" stroke="none"/>
 </g>
 </svg>

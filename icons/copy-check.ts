@@ -4,7 +4,8 @@ import { clearOf } from './camera.ts';
 import { scaledCheck } from './check.ts';
 import { markArm } from './circle-plus.ts';
 import { knockIf, strokeK } from './clipboard-check.ts';
-import { badgeCheck, FILE_BADGE_C } from './file-check.ts';
+import { BADGE_C, badgeGap, cornerGlyph } from './_badge.ts';
+import { notched } from './clock.ts';
 
 type V = readonly [number, number];
 const lerp = (a: V, b: V, t: number): V => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t];
@@ -110,19 +111,21 @@ export function sheetCheck(ctx: Ctx): Element {
   return polyline([p(...a!), [...p(...b!), s(1.2)], p(...c!)], knockIf(ctx));
 }
 
-/** Corner badge centre (UI units): heart-plus's badge (18.5 18.5), right over the front sheet's lower-right corner. */
-export const COPY_BADGE_C: Vec = [18.5, 18.5];
+/** Corner badge centre (UI units): the rulebook badge (`_badge`'s 18 18), over the front sheet's lower-right corner. */
+export const COPY_BADGE_C: Vec = BADGE_C;
 
 /**
- * copy.ts whole (both sheets, the front one's text lines from 24px) with a corner modifier (`glyph`, drawn
- * bottom right, as badgedFile / badgedBook): the front sheet cut back wherever it comes within the badge gap
- * (a stroke at 16, where that is wider) of the glyph's ink, via camera's `clearOf`. A text line the glyph
- * reaches is shortened from its right end (quarter steps) until it is clear, and dropped under 2 long.
- * The back sheet is out of reach and stays as copy.ts draws it. Outline only.
+ * copy.ts whole (both sheets, the front one's text lines from 24px) with a corner modifier (`glyph`, `_badge`'s,
+ * drawn bottom right, as badgedUser / badgedFile): the front sheet cut back wherever it comes within the badge gap
+ * (a stroke at 16, where that is wider) of the glyph's ink, via camera's `clearOf`. A text line the glyph reaches
+ * is shortened from its right end (quarter steps) until it is clear, and dropped under 2 long. The back sheet is
+ * out of reach and stays as copy.ts draws it. Solid: the front sheet filled and notched along the same clearance
+ * line (clock's `notched`), the text lines cut out, the glyph drawn as lines in the notch. The anchor for every
+ * copy-* modifier.
  */
 export function badgedCopy(ctx: Ctx, glyph: readonly Element[], origin: Vec = COPY_BADGE_C) {
   const { s } = ctx;
-  const gap = Math.max(ctx.grid.badge.gap, ctx.stroke);
+  const gap = badgeGap(ctx);
   const { back } = copyParts(ctx);
   const sheet = roundedRect(...ctx.p(FRONT.x, FRONT.y), s(W), s(H), s(R));
   const lines: Element[] = [];
@@ -134,23 +137,25 @@ export function badgedCopy(ctx: Ctx, glyph: readonly Element[], origin: Vec = CO
     while (x - x0 >= 2 && !clear(at(x))) x -= 0.25;
     if (x - x0 >= 2) lines.push(at(x));
   }
+  const front = ctx.solid ? [notched(ctx, sheet, glyph, origin)] : clearOf(ctx, [sheet], glyph, gap);
   return {
     back,
-    front: part([...clearOf(ctx, [sheet], glyph, gap), ...lines]),
+    front: part([...front, ...lines]),
     badge: part([...glyph], { origin: ctx.p(...origin) }),
   };
 }
 
 /**
- * Copy-check: copy.ts's two sheets, text lines kept, with file-corner-check's check (heart-check's badge
- * width, 6) at the front sheet's lower-right corner, the sheet cut back around it. Exports copy's
- * construction for every copy-*. No solid. Motion: the check draws on.
+ * Copy-check: copy.ts's two sheets, text lines kept, with `_badge`'s corner check (the rulebook badge, as
+ * user-check) at the front sheet's lower-right corner, the sheet cut back around it. Exports copy's construction
+ * for every copy-*. Solid: the front sheet filled and notched. Motion: the check draws on.
  */
 export default defineIcon({
   id: 'copy-check',
   tier: 'standard',
   tags: ['copied', 'duplicate', 'clone', 'done', 'success', 'checkmark'],
   category: 'files',
-  parts: (ctx) => badgedCopy(ctx, [badgeCheck(ctx, COPY_BADGE_C)]),
+  solid: true,
+  parts: (ctx) => badgedCopy(ctx, cornerGlyph(ctx, 'check')),
   motion: { recipes: [drawOn(['badge'])] },
 });

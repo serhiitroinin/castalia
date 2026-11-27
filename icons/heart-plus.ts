@@ -14,6 +14,7 @@ import {
 import { scaledCheck } from './check.ts';
 import { markArm } from './circle-plus.ts';
 import { insideOf } from './image.ts';
+import { BADGE_C, BADGE_R, badgeGap, cornerGlyph } from './_badge.ts';
 
 /** heart's outline at 20 and up (UI units), copied from icons/heart.ts, which does not export it. */
 export const HEART =
@@ -36,12 +37,14 @@ export function heartOutline(ctx: Ctx, options: { fill?: boolean } = {}): Elemen
 export const heartHighlight = (ctx: Ctx): Element =>
   path(transformPath(HEART_HIGHLIGHT, { scale: ctx.s(1) }), { knock: true, min: 24 });
 
-/** Badge centre (UI units): the rulebook badge (18 18) moved half a unit into the corner, so the heart keeps its point. */
+/**
+ * heart-plus's old badge centre and arm (UI units), still used by phone and mail-open's corner glyphs. The heart
+ * family itself now draws the shared badge (`_badge.ts`, centre 18 18, arms 3).
+ */
 export const BADGE: Vec = [18.5, 18.5];
-/** Badge arm: circle-plus's mark (arms 4) cut down to 2.75, as camera-plus. */
 export const BADGE_ARM = markArm - 1.25;
 
-/** The corner modifiers on the heart: circle-plus's mark scaled down, its minus, and the check at the same width. */
+/** The old corner modifiers at `BADGE` (arms 2.75), kept for phone and mail-open. */
 export function badgeGlyph(ctx: Ctx, kind: 'plus' | 'minus' | 'check'): Element[] {
   const { p, s } = ctx;
   const [x, y] = BADGE;
@@ -57,15 +60,15 @@ export function badgeGlyph(ctx: Ctx, kind: 'plus' | 'minus' | 'check'): Element[
 }
 
 /**
- * The heart with a corner modifier. The heart is cut back wherever it comes within the clearance
+ * The heart with a corner modifier centred on `centre` (motion pivot and solid notch centre). The heart is cut back wherever it comes within the clearance
  * (glyph half stroke + gap + heart half stroke; gap = badge gap, or a stroke where wider) of the glyph's
  * centreline, so one long piece remains, point and both lobes intact. Solid: the filled heart is notched
  * along the same clearance line (traced round the glyph from the badge centre), the highlight cut out,
  * and the glyph sits in the notch.
  */
-export function badgedHeart(ctx: Ctx, glyph: readonly Element[]) {
+export function badgedHeart(ctx: Ctx, glyph: readonly Element[], centre: Vec = BADGE_C) {
   const { grid, stroke, solid, p } = ctx;
-  const R = stroke + Math.max(grid.badge.gap, stroke);
+  const R = stroke + badgeGap(ctx);
   const samples: Vec[] = [];
   for (const g of glyph) {
     for (const sp of elementGeometry(g, grid)) {
@@ -82,16 +85,16 @@ export function badgedHeart(ctx: Ctx, glyph: readonly Element[]) {
   if (!solid) {
     return {
       heart: part([path(G.subpathsToD(pieces)), highlight], { origin: p(12, 12) }),
-      badge: part([...glyph]),
+      badge: part([...glyph], { origin: p(...centre) }),
     };
   }
   const open = pieces.reduce((x, y) => (G.subpathLength(y) > G.subpathLength(x) ? y : x));
-  const c = p(...BADGE);
+  const c = p(...centre);
   // The clearance line is star-shaped about the badge centre: find its radius along each ray.
   const rho = (t: number): Vec => {
     const u: Vec = [Math.cos(t), Math.sin(t)];
     let lo = 0;
-    let hi = 4 * R + ctx.s(BADGE_ARM);
+    let hi = 4 * R + ctx.s(BADGE_R);
     for (let k = 0; k < 40; k++) {
       const m = (lo + hi) / 2;
       if (gd(G.add(c, G.mul(u, m))) < R) lo = m;
@@ -120,12 +123,12 @@ export function badgedHeart(ctx: Ctx, glyph: readonly Element[]) {
   d += 'Z';
   return {
     heart: part([path(d, { fill: true }), highlight], { origin: p(12, 12) }),
-    badge: part([...glyph]),
+    badge: part([...glyph], { origin: p(...centre) }),
   };
 }
 
 /**
- * Heart-plus: heart with circle-plus's mark (arms 2.75) at the badge, bottom right. The heart's lower
+ * Heart-plus: heart with the shared corner plus (`_badge.ts`), bottom right. The heart's lower
  * right is cut back around the plus with the badge gap, leaving its point and both lobes. Solid: the
  * filled heart is notched along the same line and the plus sits in the notch.
  */
@@ -135,5 +138,5 @@ export default defineIcon({
   tags: ['add favourite', 'like', 'love', 'favorite', 'save', 'plus'],
   category: 'status',
   solid: true,
-  parts: (ctx) => badgedHeart(ctx, badgeGlyph(ctx, 'plus')),
+  parts: (ctx) => badgedHeart(ctx, cornerGlyph(ctx, 'plus')),
 });
