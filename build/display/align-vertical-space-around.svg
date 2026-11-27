@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="boxes" data-origin="24 24">
+<path d="M12 15.5C12 12.3 12.8 11.5 16 11.5L32 11.5C35.2 11.5 36 12.3 36 15.5L36 16.75C36 19.95 35.2 20.75 32 20.75L16 20.75C12.8 20.75 12 19.95 12 16.75L12 15.5Z"/>
+<path d="M12 31.25C12 28.05 12.8 27.25 16 27.25L32 27.25C35.2 27.25 36 28.05 36 31.25L36 32.5C36 35.7 35.2 36.5 32 36.5L16 36.5C12.8 36.5 12 35.7 12 32.5L12 31.25Z"/>
+</g>
+<g data-part="guide" data-origin="24 24">
+<path d="M5 5L43 5"/>
+<path d="M5 43L43 43"/>
+</g>
+</svg>

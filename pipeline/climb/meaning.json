@@ -24,6 +24,9 @@
     ],
     "arrows-ground-up": [
       "arrows-up-from-line"
+    ],
+    "leading": [
+      "line-height"
     ]
   },
   "accept": {
@@ -4213,6 +4216,511 @@
       "automation",
       "flowchart",
       "steps"
+    ],
+    "circle-letter-h": [
+      "letter h",
+      "h circle",
+      "heading"
+    ],
+    "circle-letter-p": [
+      "letter p",
+      "p circle",
+      "parking"
+    ],
+    "circle-letter-v": [
+      "letter v",
+      "v circle"
+    ],
+    "circle-number": [
+      "number circle",
+      "circled number",
+      "number one",
+      "step",
+      "counter"
+    ],
+    "copyleft": [
+      "copy left",
+      "gpl",
+      "open license",
+      "free license"
+    ],
+    "creative-commons": [
+      "cc",
+      "cc license",
+      "open license",
+      "attribution"
+    ],
+    "eraser": [
+      "erase",
+      "rubber",
+      "wipe",
+      "clear formatting"
+    ],
+    "exclude": [
+      "xor",
+      "exclusion",
+      "difference",
+      "symmetric difference"
+    ],
+    "highlight": [
+      "highlight text",
+      "mark text",
+      "text highlight",
+      "emphasize"
+    ],
+    "highlighter": [
+      "marker",
+      "marker pen",
+      "highlighter pen",
+      "felt tip"
+    ],
+    "indent": [
+      "increase indent",
+      "indent more",
+      "tab"
+    ],
+    "input-search": [
+      "search field",
+      "search box",
+      "search input",
+      "search bar"
+    ],
+    "intersect": [
+      "intersection",
+      "overlap",
+      "common area"
+    ],
+    "letter-spacing": [
+      "tracking",
+      "character spacing",
+      "kerning",
+      "text spacing"
+    ],
+    "list-bullets": [
+      "bulleted list",
+      "bullet list",
+      "unordered list",
+      "bullets"
+    ],
+    "list-check": [
+      "task",
+      "checklist item",
+      "done item",
+      "checklist",
+      "task list"
+    ],
+    "list-checks": [
+      "checklist",
+      "task list",
+      "todo list",
+      "to-do list"
+    ],
+    "list-filter": [
+      "filter list",
+      "sort",
+      "narrow down",
+      "refine",
+      "funnel"
+    ],
+    "list-music": [
+      "playlist",
+      "music list",
+      "songs",
+      "tracks",
+      "queue"
+    ],
+    "list-ordered": [
+      "numbered list",
+      "ordered list",
+      "numbers",
+      "list numbers"
+    ],
+    "list-plus": [
+      "add to list",
+      "new item",
+      "add item",
+      "append",
+      "list add"
+    ],
+    "list-search": [
+      "search list",
+      "find in list",
+      "lookup",
+      "filter items",
+      "search items"
+    ],
+    "list-tree": [
+      "tree view",
+      "hierarchy",
+      "outline",
+      "nested list",
+      "indent",
+      "structure"
+    ],
+    "list-video": [
+      "video playlist",
+      "videos",
+      "video list",
+      "episodes",
+      "watch list"
+    ],
+    "list": [
+      "items",
+      "rows",
+      "unordered list"
+    ],
+    "markdown": [
+      "md",
+      "markup",
+      "readme",
+      "formatting",
+      "rich text"
+    ],
+    "number": [
+      "digit",
+      "one",
+      "numeral",
+      "count",
+      "integer"
+    ],
+    "numbers": [
+      "digits",
+      "numerals",
+      "numeric",
+      "123",
+      "count",
+      "numbering"
+    ],
+    "outdent": [
+      "decrease indent",
+      "unindent",
+      "dedent",
+      "indent less"
+    ],
+    "overline": [
+      "overline text",
+      "overscore",
+      "line above",
+      "top line",
+      "text decoration"
+    ],
+    "paragraph": [
+      "text block",
+      "body text",
+      "indent",
+      "prose",
+      "text"
+    ],
+    "pen-off": [
+      "edit off",
+      "read only",
+      "no editing",
+      "editing disabled",
+      "locked"
+    ],
+    "pen-tool": [
+      "vector",
+      "bezier",
+      "path tool",
+      "anchor",
+      "vector drawing",
+      "pen nib"
+    ],
+    "pencil-circle": [
+      "edit",
+      "write",
+      "compose",
+      "modify",
+      "rename"
+    ],
+    "pencil-off": [
+      "edit off",
+      "read only",
+      "no editing",
+      "editing disabled",
+      "locked",
+      "disable editing"
+    ],
+    "pencil-ruler": [
+      "design",
+      "drafting",
+      "draw",
+      "sketch",
+      "measure",
+      "tools"
+    ],
+    "pilcrow-left": [
+      "right to left",
+      "rtl",
+      "text direction",
+      "paragraph direction",
+      "direction left"
+    ],
+    "pilcrow-right": [
+      "left to right",
+      "ltr",
+      "text direction",
+      "paragraph direction",
+      "direction right"
+    ],
+    "pilcrow": [
+      "paragraph mark",
+      "paragraph sign",
+      "section mark",
+      "formatting marks",
+      "show formatting"
+    ],
+    "quote-message": [
+      "quoted reply",
+      "quote reply",
+      "testimonial",
+      "citation",
+      "quoted message"
+    ],
+    "quote": [
+      "quotation",
+      "blockquote",
+      "citation",
+      "cite",
+      "testimonial"
+    ],
+    "leading": [
+      "line height",
+      "line-height",
+      "leading",
+      "line spacing",
+      "text height"
+    ],
+    "assignment-turned-in": [
+      "submitted",
+      "handed in",
+      "assignment done",
+      "approved"
+    ],
+    "selection-all": [
+      "select all",
+      "marquee",
+      "select everything",
+      "select text",
+      "text selection"
+    ],
+    "separator-horizontal": [
+      "divider",
+      "split",
+      "horizontal rule",
+      "resize rows",
+      "section break"
+    ],
+    "separator-vertical": [
+      "divider",
+      "split",
+      "vertical rule",
+      "resize columns",
+      "column divider"
+    ],
+    "sigma": [
+      "sum",
+      "summation",
+      "total",
+      "formula"
+    ],
+    "signature": [
+      "sign",
+      "autograph",
+      "e-sign",
+      "handwriting"
+    ],
+    "space": [
+      "spacebar",
+      "whitespace",
+      "blank",
+      "space key"
+    ],
+    "square-number": [
+      "number",
+      "numbered",
+      "digit",
+      "step"
+    ],
+    "strikethrough": [
+      "strike",
+      "cross out",
+      "delete text"
+    ],
+    "subscript": [
+      "sub",
+      "lower index",
+      "chemical formula"
+    ],
+    "superscript": [
+      "sup",
+      "exponent",
+      "power",
+      "footnote"
+    ],
+    "task": [
+      "task alt",
+      "done",
+      "complete",
+      "checked",
+      "finished",
+      "completed"
+    ],
+    "text-align-end": [
+      "align right",
+      "right align",
+      "justify right"
+    ],
+    "text-align-start": [
+      "align left",
+      "left align",
+      "justify left"
+    ],
+    "text-color": [
+      "font color",
+      "text colour",
+      "highlight color",
+      "fill color"
+    ],
+    "text-cursor-input": [
+      "input field",
+      "text field",
+      "text box",
+      "form input"
+    ],
+    "text-cursor": [
+      "i-beam",
+      "caret",
+      "cursor",
+      "insertion point",
+      "i beam",
+      "text insert"
+    ],
+    "text-search": [
+      "find in text",
+      "search text",
+      "find",
+      "lookup"
+    ],
+    "text-subscript": [
+      "subscript",
+      "sub",
+      "lower index"
+    ],
+    "text-superscript": [
+      "superscript",
+      "exponent",
+      "sup",
+      "footnote"
+    ],
+    "text-wrap": [
+      "word wrap",
+      "line wrap",
+      "wrap text"
+    ],
+    "text": [
+      "paragraph",
+      "body text",
+      "content",
+      "lines"
+    ],
+    "type": [
+      "font",
+      "typography",
+      "text",
+      "typeface"
+    ],
+    "underline": [
+      "underlined",
+      "underscore"
+    ],
+    "calendar-arrow-down": [
+      "sort by date",
+      "download calendar"
+    ],
+    "calendar-arrow-up": [
+      "sort by date",
+      "upload calendar",
+      "export calendar"
+    ],
+    "calendar-check": [
+      "event confirmed",
+      "booked",
+      "confirm event",
+      "event done"
+    ],
+    "calendar-clock": [
+      "schedule",
+      "appointment time",
+      "scheduled event",
+      "event time",
+      "schedule time"
+    ],
+    "calendar-heart": [
+      "anniversary",
+      "favourite date",
+      "favorite event",
+      "favorite date"
+    ],
+    "calendar-lock": [
+      "private event",
+      "locked calendar",
+      "private calendar"
+    ],
+    "calendar-minus": [
+      "remove event"
+    ],
+    "calendar-off": [
+      "no events",
+      "calendar slash"
+    ],
+    "calendar-plus": [
+      "add event",
+      "new event"
+    ],
+    "calendar-range": [
+      "date range",
+      "period",
+      "date span",
+      "from to"
+    ],
+    "calendar-search": [
+      "find date"
+    ],
+    "calendar-settings": [
+      "calendar cog",
+      "calendar preferences"
+    ],
+    "calendar-star": [
+      "special day",
+      "holiday",
+      "starred event",
+      "important event"
+    ],
+    "calendar-sync": [
+      "recurring event"
+    ],
+    "calendar-user": [
+      "meeting",
+      "attendee",
+      "personal calendar",
+      "calendar user"
+    ],
+    "calendar-x": [
+      "cancel event",
+      "busy"
+    ],
+    "sunrise": [
+      "dawn",
+      "morning"
+    ],
+    "sunset": [
+      "dusk",
+      "evening"
+    ],
+    "timeline": [
+      "history",
+      "milestones"
     ]
   }
 }

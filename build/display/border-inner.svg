@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="grid" data-origin="24 24">
+<path d="M6 24L42 24"/>
+<path d="M24 6L24 42"/>
+<path d="M6 6L6 6M15 6L15 6M33 6L33 6M42 6L42 6M42 15L42 15M42 33L42 33M42 42L42 42M6 42L6 42M15 42L15 42M33 42L33 42M6 15L6 15M6 33L6 33"/>
+</g>
+</svg>

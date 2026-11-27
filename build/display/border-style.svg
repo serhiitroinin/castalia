@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="solid" data-origin="24 11">
+<path d="M6 11L42 11"/>
+</g>
+<g data-part="dashed" data-origin="24 24">
+<path d="M6 24L14.667 24M19.667 24L28.333 24M33.333 24L42 24"/>
+</g>
+<g data-part="dotted" data-origin="24 37">
+<path d="M6 37L6 37M15 37L15 37M24 37L24 37M33 37L33 37M42 37L42 37"/>
+</g>
+</svg>

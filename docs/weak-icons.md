@@ -71,3 +71,15 @@ Icons that shipped without passing the naming test (at least 2 of 3 judges right
 | letter-b | 1 | bold ×3 | convention collision with bold: a lone B is the bold button everywhere |
 | blocks | 1 | grid view ×2, apps | convention collision with layout-grid: four squares read as a grid even with one lifted |
 | network-off | 1 | unlink items, broken link, unlink | convention collision with link-off; the slash removes the links at 16px |
+| component | 2 | app grid / diamond grid / components | four diamonds read as a grid of apps; only one judge named components |
+| seo | 2 | analytics / data search / search analytics | magnifier over bars reads as search analytics, which is too broad to accept as seo |
+| list-filter | 1 | filter / filter / filter | convention collision: rows tapering into a funnel are read as the sibling concept filter |
+| list-search | 1 | search text / search text / search list | convention collision with text-search; list rows and text lines look alike at 24px |
+| list-video | 1 | play list / play playlist / play queue | convention collision with playlist |
+| quote-message | 1 | quote message / quote / quote | convention collision with quote; one judge named it exactly |
+| circle-letter-h | 1 | helipad / hospital / hospital | convention collision with hospital; the ringed H is correct, the meaning lives in context |
+| circle-letter-v | 1 | vegan / vegan sign / verified | convention collision with vegan; the ringed V is correct |
+| input-search | 1 | find text / search comments / search text | convention collision with text-search |
+| text | 1 | justify text / align left / align left | convention collision with align-left; plain text lines are the same picture as left-aligned text |
+| assignment-turned-in | 1 | checklist / edit document / task list | convention collision with list-check's accepted names |
+| highlight | 2 | erase text / edit text / eraser | the fat chisel marker over a text line reads as an eraser; highlighter colour is the real cue and outline icons have none |
