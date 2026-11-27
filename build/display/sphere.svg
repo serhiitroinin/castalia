@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="sphere" data-origin="24 24">
+<circle cx="24" cy="24" r="18.75"/>
+<path d="M5.25 24C5.25 29.178 13.645 33.375 24 33.375C34.355 33.375 42.75 29.178 42.75 24"/>
+<path d="M19.034 13.351A11.75 11.75 0 0 0 12.959 19.981"/>
+</g>
+</svg>

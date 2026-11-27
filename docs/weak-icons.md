@@ -45,3 +45,7 @@ Icons that shipped without passing the naming test (at least 2 of 3 judges right
 | rectangle-circle | 0/3 (round 1) | camera (all three) | a frame with a centred circle is the camera/lens convention; the primitive needs a shapes context to read as geometry. Shipped after one round |
 | circle-small | 0/3 (round 1) | circle / circle / radio button | out of context a smaller ring is just a circle (another concept); the size difference only shows beside circle. Shipped after one round |
 | circle-plus-minus | 1/3 (round 1) | exposure adjustment / zoom in out / plus minus | a plus and minus in a ring read as a control pair (exposure, zoom); the meaning is right, but only one judge named it. Shipped after one round |
+| perspective | 2 | perspective grid / pyramid / ceiling light | A receding-plane drawing has no settled convention; two rounds split between grid, pyramid and lamp. |
+| radius | 2 | dial / refresh / radius | A centre-to-edge spoke in a ring sits close to dial and gauge conventions; round 2 got one exact reading. |
+| message-help | 1 | help / help / help (all right at guess 2–3: ask question, support chat) | The conventional bubble-with-question-mark first reads as the generic help concept; a redraw cannot avoid that without leaving the convention. |
+| share-network | 1 | share ×3 | Convention collision: the three-node graph is the standard share glyph, so every judge names it "share". It still reads as sharing, so the name gap is only with its sibling `share`. |

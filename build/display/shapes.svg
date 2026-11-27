@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="triangle" data-origin="35.2 34.495">
+<path d="M37.179 28.826L42.841 38.774C44.424 41.555 44.02 42.25 40.82 42.25L29.58 42.25C26.38 42.25 25.976 41.555 27.559 38.774L33.221 28.826C34.804 26.045 35.596 26.045 37.179 28.826Z"/>
+</g>
+<g data-part="square" data-origin="13 35">
+<path d="M9.75 27.75L16.25 27.75C19.45 27.75 20.25 28.55 20.25 31.75L20.25 38.25C20.25 41.45 19.45 42.25 16.25 42.25L9.75 42.25C6.55 42.25 5.75 41.45 5.75 38.25L5.75 31.75C5.75 28.55 6.55 27.75 9.75 27.75Z"/>
+</g>
+<g data-part="circle" data-origin="24 13">
+<circle cx="24" cy="13" r="7.75"/>
+</g>
+</svg>

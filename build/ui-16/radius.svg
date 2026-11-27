@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="ring" data-origin="12 12">
+<path d="M12.375 4.875C15.89 4.875 19.125 8.233 19.125 12.375C19.125 15.89 15.89 19.125 12.375 19.125C8.233 19.125 4.875 15.89 4.875 12.375C4.875 8.233 8.233 4.875 12.375 4.875Z"/>
+</g>
+<g data-part="spoke" data-origin="14.875 14.875">
+<path d="M12.375 12.375L16.875 16.875"/>
+<circle cx="12.375" cy="12.375" r="1.875" fill="currentColor" stroke="none"/>
+<circle cx="16.875" cy="16.875" r="2.375" fill="currentColor" stroke="none"/>
+</g>
+</svg>

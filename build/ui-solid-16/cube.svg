@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-cube-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M6.375 7.875L12.375 10.875" stroke="#000"/><path d="M17.625 7.875L12.375 10.875" stroke="#000"/><path d="M12.375 10.875L12.375 18.375" stroke="#000"/></mask></defs>
+<g data-part="cube" data-origin="12 11.994">
+<path d="M13.991 3.862L18.18 5.956C19.536 6.606 19.875 7.131 19.875 8.69L19.875 14.851C19.875 16.469 19.536 17.054 18.18 17.777L13.991 20.088C12.698 20.804 12.006 20.804 10.529 20.088L5.82 17.777C4.464 17.054 4.125 16.469 4.125 14.851L4.125 8.69C4.125 7.131 4.464 6.606 5.82 5.956L10.529 3.862C12.006 3.196 12.698 3.196 13.991 3.862Z" fill="currentColor" mask="url(#castalia-cube-16-solid-knock)"/>
+</g>
+</svg>

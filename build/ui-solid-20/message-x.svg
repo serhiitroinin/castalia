@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-message-x-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M9.3 7.5L15.3 13.5" stroke="#000"/><path d="M15.3 7.5L9.3 13.5" stroke="#000"/></mask></defs>
+<g data-part="bubble" data-origin="12 11.998">
+<path d="M7.98 2.7L16.5 2.7C20.34 2.7 21.3 3.767 21.3 8L21.3 13C21.3 16.767 20.34 17.7 16.5 17.7L14.8 17.7C14.133 17.7 13.506 17.866 12.918 18.199L7.777 21.066C7.032 21.456 6.948 21.353 7.525 20.737L9.618 18.473C10.073 17.958 9.967 17.7 9.3 17.7L7.98 17.7C3.756 17.7 2.7 16.767 2.7 13L2.7 8C2.7 3.767 3.756 2.7 7.98 2.7Z" fill="currentColor" mask="url(#castalia-message-x-20-solid-knock)"/>
+</g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="bubble" data-origin="25 22.5">
+<path d="M9.228 16.157A17 17 0 0 0 10.026 30.549C10.725 31.684 10.912 32.897 10.587 34.191L9.085 40.172C8.695 41.724 9.238 42.191 10.714 41.574L16.787 39.034C18.017 38.519 19.263 38.475 20.526 38.901A17 17 0 0 0 31.343 38.272M15.4 8.47A17 17 0 0 1 39.03 32.1"/>
+</g>
+<g data-part="off" data-origin="24 24">
+<path d="M5.25 5.25L42.75 42.75"/>
+</g>
+</svg>

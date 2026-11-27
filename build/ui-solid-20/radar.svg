@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-radar-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M18.3 5.7L12.3 12.3L9.9 6.786L11.1 6.289L12.9 6.32L14.7 6.9L15.947 7.996M12.3 12.3L11.1 6.289M12.3 12.3L12.9 6.32M12.3 12.3L14.7 6.9" stroke="#000"/><circle cx="8.7" cy="16.5" r="0.9" fill="#000" stroke="none"/></mask></defs>
+<g data-part="scope" data-origin="12 12">
+<path d="M12.3 2.7C16.998 2.7 21.3 6.741 21.3 12.3C21.3 17.044 16.998 21.3 12.3 21.3C6.812 21.3 2.7 17.044 2.7 12.3C2.7 6.741 6.812 2.7 12.3 2.7Z" fill="currentColor" mask="url(#castalia-radar-20-solid-knock)"/>
+</g>
+</svg>

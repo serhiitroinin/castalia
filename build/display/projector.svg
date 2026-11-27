@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="body" data-origin="16 23">
+<path d="M12.5 15.5L14.5 15.5C20.1 15.5 21.5 16.85 21.5 22.25L21.5 23.75C21.5 29.15 20.1 30.5 14.5 30.5L12.5 30.5C6.9 30.5 5.5 29.15 5.5 23.75L5.5 22.25C5.5 16.85 6.9 15.5 12.5 15.5Z"/>
+<path d="M21.5 18.5L24.25 18.5C26.05 18.5 26.5 18.98 26.5 20.9L26.5 25.1C26.5 27.02 26.05 27.5 24.25 27.5L21.5 27.5"/>
+</g>
+<g data-part="feet" data-origin="13.5 33.5">
+<path d="M10 30.5L10 36.5"/>
+<path d="M17 30.5L17 36.5"/>
+</g>
+<g data-part="beam" data-origin="36.243 23">
+<path d="M42.5 9.5L29.986 16.539"/>
+<path d="M29.986 29.461L42.5 36.5"/>
+</g>
+<g data-part="screen" data-origin="42.5 24">
+<path d="M42.5 5.5L42.5 42.5"/>
+</g>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-tablet-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><circle cx="12.375" cy="7.125" r="1.125" fill="#000" stroke="none"/></mask></defs>
+<g data-part="body" data-origin="12 12">
+<path d="M9.448 2.625L15.036 2.625C18.907 2.625 19.875 3.625 19.875 7.634L19.875 16.286C19.875 20.357 18.907 21.375 15.036 21.375L9.448 21.375C5.19 21.375 4.125 20.357 4.125 16.286L4.125 7.634C4.125 3.625 5.19 2.625 9.448 2.625Z" fill="currentColor" mask="url(#castalia-tablet-16-solid-knock)"/>
+</g>
+</svg>

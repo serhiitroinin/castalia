@@ -3100,7 +3100,11 @@
     "perspective": [
       "skew",
       "distort",
-      "3d plane"
+      "3d plane",
+      "vanishing point",
+      "3d view",
+      "depth",
+      "floor grid"
     ],
     "pyramid": [
       "tetrahedron"
@@ -3109,6 +3113,595 @@
       "ball",
       "orb",
       "3d"
+    ],
+    "diameter": [
+      "measure",
+      "width",
+      "circle size"
+    ],
+    "hearts": [
+      "love",
+      "valentine",
+      "romance"
+    ],
+    "infinity": [
+      "infinite",
+      "forever",
+      "unlimited",
+      "endless",
+      "loop"
+    ],
+    "mail-alert": [
+      "mail warning",
+      "mail error",
+      "important email"
+    ],
+    "mail-check": [
+      "mark as read",
+      "delivered",
+      "email sent"
+    ],
+    "mail-help": [
+      "mail question",
+      "email support",
+      "email help",
+      "mail help"
+    ],
+    "mail-lock": [
+      "encrypted mail",
+      "private mail",
+      "secure email"
+    ],
+    "mail-minus": [
+      "remove email"
+    ],
+    "mail-off": [
+      "unsubscribe",
+      "mail disabled",
+      "no email",
+      "disable email",
+      "mail off",
+      "email off"
+    ],
+    "mail-open": [
+      "read mail",
+      "opened mail",
+      "opened email"
+    ],
+    "mail-plus": [
+      "compose",
+      "new email",
+      "add email"
+    ],
+    "mail-search": [
+      "find email",
+      "search mail",
+      "search inbox",
+      "search email"
+    ],
+    "mail-x": [
+      "delete email",
+      "discard email",
+      "cancel email"
+    ],
+    "message-alert": [
+      "chat error",
+      "chat warning",
+      "message error",
+      "failed message",
+      "message exclamation"
+    ],
+    "message-check": [
+      "chat check",
+      "delivered",
+      "read",
+      "message sent",
+      "approved comment"
+    ],
+    "message-circle": [
+      "chat",
+      "comment",
+      "speech bubble",
+      "round chat",
+      "conversation"
+    ],
+    "message-dots": [
+      "typing",
+      "chat typing",
+      "more",
+      "ellipsis",
+      "chat"
+    ],
+    "message-off": [
+      "chat off",
+      "mute chat",
+      "comments off",
+      "chat disabled",
+      "no comments",
+      "disable chat"
+    ],
+    "message-plus": [
+      "add comment",
+      "new message",
+      "new chat",
+      "compose",
+      "chat add"
+    ],
+    "message-square": [
+      "chat",
+      "comment",
+      "speech bubble",
+      "conversation",
+      "feedback"
+    ],
+    "message-text": [
+      "chat text",
+      "comment text",
+      "text message",
+      "chat lines",
+      "sms"
+    ],
+    "message-x": [
+      "chat cancel",
+      "delete chat",
+      "dismiss chat",
+      "message cancel",
+      "clear chat",
+      "delete message",
+      "remove message"
+    ],
+    "message": [
+      "chat",
+      "comment",
+      "speech bubble",
+      "conversation",
+      "reply"
+    ],
+    "radius": [
+      "measure",
+      "circle size"
+    ],
+    "shapes": [
+      "geometry",
+      "categories"
+    ],
+    "spade": [
+      "spades",
+      "card suit"
+    ],
+    "spline": [
+      "curve",
+      "bezier",
+      "path"
+    ],
+    "square-asterisk": [
+      "required",
+      "asterisk",
+      "wildcard"
+    ],
+    "message-ai": [
+      "ai chat",
+      "ai assistant",
+      "chatbot",
+      "ask ai",
+      "assistant"
+    ],
+    "message-circle-alert": [
+      "chat error",
+      "comment warning",
+      "message error",
+      "chat alert",
+      "alert message",
+      "message alert"
+    ],
+    "message-circle-check": [
+      "message read",
+      "message delivered",
+      "chat approved",
+      "comment resolved"
+    ],
+    "message-circle-code": [
+      "code comment",
+      "code snippet",
+      "chat code",
+      "code review",
+      "code message",
+      "message code"
+    ],
+    "message-circle-heart": [
+      "like message",
+      "love message",
+      "chat heart",
+      "react"
+    ],
+    "message-circle-help": [
+      "ask question",
+      "chat help",
+      "message question",
+      "support chat",
+      "faq"
+    ],
+    "message-circle-off": [
+      "comments off",
+      "disable chat",
+      "mute chat",
+      "no messages",
+      "chat disabled"
+    ],
+    "message-circle-plus": [
+      "new message",
+      "new chat",
+      "add comment",
+      "compose"
+    ],
+    "message-circle-x": [
+      "delete message",
+      "close chat",
+      "remove comment",
+      "cancel message"
+    ],
+    "message-forward": [
+      "forward",
+      "forward message",
+      "share message",
+      "pass on"
+    ],
+    "message-heart": [
+      "chat heart",
+      "love message",
+      "like comment",
+      "favourite message",
+      "like a message",
+      "liked message",
+      "like message",
+      "feedback"
+    ],
+    "message-help": [
+      "chat question",
+      "ask question",
+      "support chat",
+      "help chat"
+    ],
+    "message-search": [
+      "search chat",
+      "find message",
+      "search messages",
+      "chat search"
+    ],
+    "message-settings": [
+      "chat settings",
+      "message cog",
+      "chat preferences"
+    ],
+    "message-square-heart": [
+      "chat heart",
+      "love message",
+      "like comment",
+      "like a message",
+      "liked message",
+      "like message",
+      "feedback"
+    ],
+    "message-square-plus": [
+      "new message",
+      "add comment",
+      "new chat",
+      "compose"
+    ],
+    "message-square-quote": [
+      "quote",
+      "chat quote",
+      "testimonial",
+      "blockquote"
+    ],
+    "message-user": [
+      "chat user",
+      "direct message",
+      "contact chat",
+      "person chat",
+      "user message",
+      "message someone",
+      "message user"
+    ],
+    "messages": [
+      "chats",
+      "conversation",
+      "discussion",
+      "forum",
+      "comments"
+    ],
+    "phone-check": [
+      "call accepted",
+      "call answered",
+      "call connected"
+    ],
+    "phone-forwarded": [
+      "call forwarded",
+      "forward call",
+      "transfer call",
+      "redirect call"
+    ],
+    "phone-incoming": [
+      "incoming call",
+      "inbound call",
+      "receive call",
+      "call received"
+    ],
+    "phone-minus": [
+      "remove call",
+      "subtract call"
+    ],
+    "phone-missed": [
+      "missed call",
+      "unanswered call"
+    ],
+    "phone-off": [
+      "call disabled",
+      "no calls",
+      "phone disabled",
+      "calls off",
+      "disable calls"
+    ],
+    "phone-outgoing": [
+      "outgoing call",
+      "outbound call",
+      "place call",
+      "make call"
+    ],
+    "phone-plus": [
+      "add call",
+      "new call",
+      "add contact call"
+    ],
+    "phone-x": [
+      "decline call",
+      "reject call",
+      "cancel call",
+      "call declined"
+    ],
+    "phone": [
+      "call",
+      "telephone",
+      "handset",
+      "dial"
+    ],
+    "browser": [
+      "web browser",
+      "website",
+      "webpage",
+      "app window"
+    ],
+    "call-end": [
+      "hang up",
+      "end call",
+      "decline call",
+      "disconnect"
+    ],
+    "call-missed": [
+      "missed call",
+      "unanswered call"
+    ],
+    "languages": [
+      "translate",
+      "language",
+      "translation",
+      "localization"
+    ],
+    "lectern": [
+      "podium",
+      "pulpit",
+      "speaker stand",
+      "lecture"
+    ],
+    "phone-lock": [
+      "phone locked",
+      "locked call",
+      "secure call",
+      "private call"
+    ],
+    "speech-to-text": [
+      "dictation",
+      "transcribe",
+      "transcription",
+      "voice typing",
+      "transcript",
+      "audio transcript"
+    ],
+    "voice-message": [
+      "voice note",
+      "audio message",
+      "voice chat",
+      "voice comment"
+    ],
+    "voicemail": [
+      "voice message",
+      "answering machine",
+      "voice mail"
+    ],
+    "vote": [
+      "ballot",
+      "ballot box",
+      "poll",
+      "election"
+    ],
+    "at-sign": [
+      "at",
+      "mention",
+      "at symbol",
+      "email",
+      "handle"
+    ],
+    "broadcast": [
+      "live",
+      "on air",
+      "stream",
+      "transmit",
+      "go live"
+    ],
+    "dialpad": [
+      "keypad",
+      "dial",
+      "numpad",
+      "dial pad",
+      "phone keypad"
+    ],
+    "headset-off": [
+      "support offline",
+      "headset disabled",
+      "headset muted",
+      "unavailable"
+    ],
+    "headset": [
+      "support",
+      "customer support",
+      "call center",
+      "help desk",
+      "headset mic"
+    ],
+    "megaphone-off": [
+      "announcements off",
+      "mute announcements",
+      "bullhorn off",
+      "loudspeaker off"
+    ],
+    "megaphone": [
+      "announcement",
+      "bullhorn",
+      "loudspeaker",
+      "announce",
+      "promote"
+    ],
+    "rss": [
+      "feed",
+      "subscribe",
+      "news feed",
+      "web feed"
+    ],
+    "share-network": [
+      "share nodes",
+      "social share",
+      "share android",
+      "share graph"
+    ],
+    "share": [
+      "share sheet",
+      "send",
+      "send to",
+      "ios share"
+    ],
+    "address-book": [
+      "contacts",
+      "phonebook",
+      "directory",
+      "rolodex"
+    ],
+    "contact": [
+      "contact card",
+      "vcard",
+      "business card",
+      "id card"
+    ],
+    "mail-ai": [
+      "ai email",
+      "smart reply",
+      "ai mail",
+      "smart email",
+      "smart inbox"
+    ],
+    "mail-edit": [
+      "compose",
+      "write email",
+      "edit email",
+      "draft"
+    ],
+    "mail-heart": [
+      "love letter",
+      "favourite email",
+      "valentine",
+      "favorite email",
+      "favorite mail",
+      "liked email",
+      "love email"
+    ],
+    "mail-settings": [
+      "email settings",
+      "mail preferences",
+      "mail cog"
+    ],
+    "mailbox": [
+      "postbox",
+      "letterbox",
+      "post box"
+    ],
+    "send-mail": [
+      "send email",
+      "outgoing mail",
+      "mail send"
+    ],
+    "send": [
+      "paper plane",
+      "submit",
+      "send message"
+    ],
+    "zodiac-aquarius": [
+      "aquarius",
+      "water bearer",
+      "aquarius sign"
+    ],
+    "zodiac-aries": [
+      "aries",
+      "ram",
+      "aries sign"
+    ],
+    "zodiac-cancer": [
+      "cancer",
+      "crab",
+      "cancer sign"
+    ],
+    "zodiac-capricorn": [
+      "capricorn",
+      "sea goat",
+      "capricorn sign"
+    ],
+    "zodiac-gemini": [
+      "gemini",
+      "twins",
+      "gemini sign"
+    ],
+    "zodiac-leo": [
+      "leo",
+      "lion",
+      "leo sign"
+    ],
+    "zodiac-libra": [
+      "libra",
+      "scales",
+      "libra sign"
+    ],
+    "zodiac-pisces": [
+      "pisces",
+      "fish",
+      "pisces sign"
+    ],
+    "zodiac-sagittarius": [
+      "sagittarius",
+      "archer",
+      "sagittarius sign"
+    ],
+    "zodiac-scorpio": [
+      "scorpio",
+      "scorpion",
+      "scorpio sign"
+    ],
+    "zodiac-taurus": [
+      "taurus",
+      "bull",
+      "taurus sign"
+    ],
+    "zodiac-virgo": [
+      "virgo",
+      "maiden",
+      "virgo sign"
     ]
   }
 }

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="envelope" data-origin="12 12.378">
+<path d="M14.711 5.449L21.375 10.875L21.375 16.198C21.375 19.74 20.388 20.625 16.441 20.625L7.559 20.625C3.612 20.625 2.625 19.74 2.625 16.198L2.625 10.875L9.289 5.449C11.458 3.691 12.542 3.691 14.711 5.449Z"/>
+</g>
+<g data-part="flap" data-origin="12 12.752">
+<path d="M2.625 10.875L8.879 13.761C11.376 14.919 12.624 14.919 15.121 13.761L21.375 10.875"/>
+</g>
+</svg>

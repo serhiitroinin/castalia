@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="bubble" data-origin="24 23.906">
+<path d="M15.5 5.5L32.5 5.5C40.5 5.5 42.5 7.5 42.5 15.5L42.5 25.5C42.5 33.5 40.5 35.5 32.5 35.5L29 35.5C27.667 35.5 26.412 35.815 25.237 36.444L15.116 41.867C13.705 42.622 13.546 42.415 14.638 41.246L18.635 36.962C19.545 35.987 19.333 35.5 18 35.5L15.5 35.5C7.5 35.5 5.5 33.5 5.5 25.5L5.5 15.5C5.5 7.5 7.5 5.5 15.5 5.5Z"/>
+</g>
+<g data-part="mark" data-origin="24 20">
+<path d="M34 18.5L22.95 18.5C16.808 18.5 13.5 21.825 13.5 28"/>
+<path d="M28 12L34.5 18.5L28 25"/>
+</g>
+</svg>

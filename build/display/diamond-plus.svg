@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="diamond" data-origin="24 24">
+<path d="M30.247 9.735L35.412 16.191C40.409 22.438 40.409 25.562 35.412 31.809L30.247 38.265C25.249 44.512 22.751 44.512 17.753 38.265L12.588 31.809C7.591 25.562 7.591 22.438 12.588 16.191L17.753 9.735C22.751 3.488 25.249 3.488 30.247 9.735Z"/>
+</g>
+<g data-part="mark" data-origin="24 24">
+<path d="M16 24L32 24"/>
+<path d="M24 16L24 32"/>
+</g>
+</svg>

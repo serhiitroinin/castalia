@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-mail-off-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M2.7 9.9L9.172 13.132C11.674 14.382 12.926 14.382 15.428 13.132L21.9 9.9" stroke="#000"/><path d="M3.3 2.7L21.3 21.3" stroke="#000" stroke-width="3.6"/></mask></defs>
+<g data-part="envelope" data-origin="12 12">
+<path d="M7.849 5.1L16.751 5.1C20.707 5.1 21.9 6.06 21.9 9.9L21.9 14.193C21.9 17.959 20.707 18.9 16.751 18.9L7.849 18.9C3.893 18.9 2.7 17.959 2.7 14.193L2.7 9.9C2.7 6.06 3.893 5.1 7.849 5.1Z" fill="currentColor" mask="url(#castalia-mail-off-20-solid-knock)"/>
+</g>
+<g data-part="off" data-origin="12.3 12">
+<path d="M3.3 2.7L21.3 21.3"/>
+</g>
+</svg>

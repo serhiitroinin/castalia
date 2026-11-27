@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-phone-off-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M3.375 3.375L20.625 20.625" stroke="#000" stroke-width="4.5"/></mask></defs>
+<g data-part="handset" data-origin="12 12">
+<path d="M18.589 18.589C16.574 20.559 14.352 21.375 10.314 21.375L6.529 21.375C3.703 21.375 2.625 20.346 2.625 17.946L2.625 17.089C2.625 15.916 3.185 15.505 4.412 15.074L6.88 14.134C8.013 13.703 8.439 13.861 9.013 14.928L9.344 15.542C9.919 16.609 10.365 16.875 11.576 16.875C13.847 16.875 13.934 16.788 15.361 15.361C16.788 13.934 16.875 13.847 16.875 11.576C16.875 10.365 16.609 9.919 15.542 9.344L14.928 9.013C13.861 8.439 13.703 8.013 14.134 6.88L15.074 4.412C15.505 3.185 15.916 2.625 17.089 2.625L17.946 2.625C20.346 2.625 21.375 3.703 21.375 6.529L21.375 10.314C21.375 14.352 20.559 16.574 18.589 18.589Z" fill="currentColor" mask="url(#castalia-phone-off-16-solid-knock)"/>
+</g>
+<g data-part="off" data-origin="12 12">
+<path d="M3.375 3.375L20.625 20.625"/>
+</g>
+</svg>

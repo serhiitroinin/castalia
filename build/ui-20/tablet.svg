@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="body" data-origin="12 12">
+<path d="M9.532 2.7L14.855 2.7C18.571 2.7 19.5 3.7 19.5 7.709L19.5 16.266C19.5 20.293 18.571 21.3 14.855 21.3L9.532 21.3C5.506 21.3 4.5 20.293 4.5 16.266L4.5 7.709C4.5 3.7 5.506 2.7 9.532 2.7Z"/>
+</g>
+<g data-part="camera" data-origin="12.3 6.3">
+<circle cx="12.3" cy="6.3" r="0.9" fill="currentColor" stroke="none"/>
+</g>
+</svg>
