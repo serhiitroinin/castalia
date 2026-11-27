@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="body" data-origin="13.5 15.3">
+<path d="M12.975 9.3L14.025 9.3C16.965 9.3 17.7 9.946 17.7 12.531L17.7 19.213C17.7 20.883 17.28 21.3 15.6 21.3L11.4 21.3C9.72 21.3 9.3 20.883 9.3 19.213L9.3 12.531C9.3 9.946 10.035 9.3 12.975 9.3Z"/>
+</g>
+<g data-part="valve" data-origin="15.9 6.3">
+<path d="M13.5 5.1L13.5 9.3"/>
+<path d="M18.3 3.3L13.5 5.1"/>
+</g>
+<g data-part="hose" data-origin="8.7 10.8">
+<path d="M13.5 6.3C7.336 6.3 3.9 7.3 3.9 15.3"/>
+</g>
+</svg>

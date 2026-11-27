@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="cabinet" data-origin="12 12">
+<path d="M8.063 2.625L16.375 2.625C19.175 2.625 19.875 3.375 19.875 6.375L19.875 17.875C19.875 20.675 19.175 21.375 16.375 21.375L8.063 21.375C4.913 21.375 4.125 20.675 4.125 17.875L4.125 6.375C4.125 3.375 4.913 2.625 8.063 2.625Z"/>
+</g>
+<g data-part="knobs" data-origin="8.625 6.375">
+<circle cx="8.625" cy="6.375" r="1.125" fill="currentColor" stroke="none"/>
+</g>
+<g data-part="door" data-origin="12 13.5">
+<path d="M12.375 10.125C14.032 10.125 15.375 11.636 15.375 13.5C15.375 15.364 14.032 16.875 12.375 16.875C10.718 16.875 9.375 15.364 9.375 13.5C9.375 11.636 10.718 10.125 12.375 10.125Z"/>
+</g>
+</svg>

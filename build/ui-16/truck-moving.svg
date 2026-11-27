@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="truck" data-origin="15.238 12">
+<path d="M10.482 7.875L13.517 7.875C14.403 7.875 14.625 8.027 14.625 8.64L14.625 8.91C14.625 9.882 14.892 10.125 15.961 10.125L18.357 10.125C19.427 10.125 19.867 10.318 20.441 11.091L20.659 11.387C21.232 12.16 21.375 12.6 21.375 13.587L21.375 13.861C21.375 15.071 21.153 15.374 20.267 15.374L10.482 15.374C9.596 15.374 9.375 15.063 9.375 13.829L9.375 8.671C9.375 8.031 9.596 7.875 10.482 7.875Z"/>
+<circle cx="11.625" cy="16.125" r="2.425" fill="currentColor" stroke="none"/>
+<circle cx="19.875" cy="16.125" r="2.425" fill="currentColor" stroke="none"/>
+</g>
+<g data-part="lines" data-origin="3.375 11.25">
+<path d="M1.875 8.625L4.875 8.625"/>
+<path d="M1.875 13.875L4.875 13.875"/>
+</g>
+</svg>

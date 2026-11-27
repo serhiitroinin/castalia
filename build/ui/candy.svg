@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="candy" data-origin="12 12">
+<path d="M12 7.75C14.417 7.75 16.75 9.583 16.75 12C16.75 14.417 14.417 16.75 12 16.75C9.583 16.75 7.75 14.417 7.75 12C7.75 9.583 9.583 7.75 12 7.75Z"/>
+<path d="M9.091 14.962L9.25 20.75C7.1 19.609 4.534 17.328 3.25 14.75L9.091 14.962Z"/>
+<path d="M14.962 9.091L14.75 3.25C17.328 4.534 19.609 7.1 20.75 9.25L14.962 9.091Z"/>
+</g>
+</svg>

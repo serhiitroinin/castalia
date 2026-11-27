@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="loop" data-origin="12 9.6">
+<path d="M2.7 9.567C2.7 6.106 7.105 3.3 12.168 3.3C17.212 3.3 21.3 6.106 21.3 9.567C21.3 13.028 17.212 15.9 12.168 15.9C7.105 15.9 2.7 13.028 2.7 9.567Z"/>
+</g>
+<g data-part="knot" data-origin="6.9 17.01">
+<circle cx="6.9" cy="14.7" r="1.98" fill="currentColor" stroke="none"/>
+<path d="M6.9 14.7C5.786 17.25 8.96 18.6 6.3 21.3"/>
+</g>
+</svg>

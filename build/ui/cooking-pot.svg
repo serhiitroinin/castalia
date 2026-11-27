@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="pot" data-origin="12 15.75">
+<path d="M5.25 10.75L5.25 17.402C5.25 20.08 5.95 20.75 8.75 20.75L15.75 20.75C18.55 20.75 19.25 20.08 19.25 17.402L19.25 10.75"/>
+<path d="M2.75 15.25L5.25 15.25"/>
+<path d="M19.25 15.25L21.25 15.25"/>
+</g>
+<g data-part="lid" data-origin="12 10.5">
+<path d="M4.25 10.75L20.25 10.75"/>
+<path d="M5.75 10.75C6.988 7.99 9.502 6.25 12.25 6.25C14.998 6.25 17.512 7.99 18.75 10.75"/>
+<path d="M12.25 4.25L12.25 6.251"/>
+</g>
+</svg>

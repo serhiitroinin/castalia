@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-beer-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M5.625 9.375L16.125 9.375" stroke="#000"/></mask></defs>
+<g data-part="foam" data-origin="10.875 6">
+<path d="M5.625 9.375C4.018 9.375 3.375 8.375 3.375 7.375C3.375 5.875 4.982 4.875 6.58 4.875C7.057 3.625 8.25 2.625 9.443 2.625C10.636 2.625 11.591 3.625 12.307 4.375C13.023 3.625 13.977 3.375 14.932 3.375C16.768 3.375 18.375 4.625 18.375 6.125C18.375 7.875 17.732 9.375 16.125 9.375L5.625 9.375Z" fill="currentColor" mask="url(#castalia-beer-16-solid-knock)"/>
+</g>
+<g data-part="glass" data-origin="10.875 15.375">
+<path d="M5.625 9.375L16.125 9.375L16.125 17.384C16.125 20.567 15.457 21.375 12.784 21.375L8.966 21.375C6.293 21.375 5.625 20.567 5.625 17.384L5.625 9.375Z" fill="currentColor" mask="url(#castalia-beer-16-solid-knock)"/>
+</g>
+<g data-part="handle" data-origin="18.375 14.25">
+<path d="M16.125 10.875L18.375 10.875C19.602 10.875 20.625 12.08 20.625 13.527L20.625 14.973C20.625 16.42 19.602 17.625 18.375 17.625L16.125 17.625"/>
+</g>
+</svg>

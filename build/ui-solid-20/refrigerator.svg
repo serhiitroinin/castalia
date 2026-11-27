@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-refrigerator-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M5.7 9.3L18.3 9.3" stroke="#000"/><path d="M9.3 5.7L9.3 6.9" stroke="#000"/><path d="M9.3 12.3L9.3 15.9" stroke="#000"/></mask></defs>
+<g data-part="cabinet" data-origin="12 12">
+<path d="M9.2 2.7L14.949 2.7C17.63 2.7 18.3 3.464 18.3 6.42L18.3 17.864C18.3 20.613 17.63 21.3 14.949 21.3L9.2 21.3C6.4 21.3 5.7 20.613 5.7 17.864L5.7 6.42C5.7 3.464 6.4 2.7 9.2 2.7Z" fill="currentColor" mask="url(#castalia-refrigerator-20-solid-knock)"/>
+</g>
+</svg>

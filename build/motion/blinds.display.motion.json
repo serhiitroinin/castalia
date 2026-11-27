@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "icon": "blinds",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "frame": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 125.324
+    },
+    "slats": {
+      "origin": [
+        24,
+        19
+      ],
+      "pathLength": 60
+    },
+    "cord": {
+      "origin": [
+        31,
+        29.125
+      ],
+      "pathLength": 15.854
+    }
+  },
+  "recipes": [
+    {
+      "name": "nudge",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "cord",
+          "property": "translate",
+          "duration": "md",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": [
+                0,
+                0
+              ]
+            },
+            {
+              "at": 0.45,
+              "value": [
+                0,
+                1
+              ]
+            },
+            {
+              "at": 1,
+              "value": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

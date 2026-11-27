@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "icon": "rocking-chair",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "back": {
+      "origin": [
+        11,
+        22.63
+      ],
+      "pathLength": 34.26
+    },
+    "seat": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 60.475
+    },
+    "leg": {
+      "origin": [
+        34,
+        33.38
+      ],
+      "pathLength": 12.76
+    },
+    "rocker": {
+      "origin": [
+        24,
+        42.5
+      ],
+      "pathLength": 38.2
+    }
+  },
+  "recipes": [
+    {
+      "name": "wiggle",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "rocker",
+          "property": "rotate",
+          "duration": "md",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 0.3,
+              "value": -8
+            },
+            {
+              "at": 0.65,
+              "value": 4
+            },
+            {
+              "at": 1,
+              "value": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

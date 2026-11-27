@@ -84,6 +84,27 @@
     ],
     "milestone": [
       "signpost"
+    ],
+    "mouse-pointer": [
+      "cursor"
+    ],
+    "frame": [
+      "artboard"
+    ],
+    "footprints": [
+      "steps"
+    ],
+    "basket": [
+      "shopping-basket"
+    ],
+    "border-style": [
+      "line-style"
+    ],
+    "subway": [
+      "metro"
+    ],
+    "bathtub": [
+      "bath"
     ]
   },
   "accept": {
@@ -6628,6 +6649,502 @@
     "wrench": [
       "spanner",
       "repair"
+    ],
+    "ad": [
+      "advert",
+      "advertisement",
+      "sponsored"
+    ],
+    "angle": [
+      "degrees",
+      "protractor",
+      "measure angle"
+    ],
+    "armchair": [
+      "easy chair",
+      "lounge chair"
+    ],
+    "avocado": [
+      "guacamole"
+    ],
+    "badge-percent": [
+      "discount badge",
+      "sale badge"
+    ],
+    "balcony": [
+      "juliet balcony"
+    ],
+    "banana": [
+      "plantain"
+    ],
+    "barcode": [
+      "upc",
+      "sku",
+      "product code"
+    ],
+    "barrel": [
+      "keg",
+      "cask"
+    ],
+    "basket": [
+      "wicker basket",
+      "groceries"
+    ],
+    "bathtub": [
+      "tub",
+      "bath tub"
+    ],
+    "bean": [
+      "coffee bean",
+      "legume",
+      "kidney bean"
+    ],
+    "bed-double": [
+      "double bed",
+      "queen bed",
+      "king bed"
+    ],
+    "bed-single": [
+      "single bed",
+      "twin bed"
+    ],
+    "bed": [
+      "bedroom",
+      "sleep"
+    ],
+    "beer-off": [
+      "no beer",
+      "alcohol free"
+    ],
+    "beer": [
+      "pint",
+      "ale",
+      "lager",
+      "beer mug",
+      "tankard"
+    ],
+    "bezier-curve": [
+      "bezier",
+      "bezier path"
+    ],
+    "blender": [
+      "mixer"
+    ],
+    "blinds": [
+      "window blind",
+      "venetian blind",
+      "roller blind"
+    ],
+    "blur-off": [
+      "no blur",
+      "unblur",
+      "remove blur"
+    ],
+    "blur": [
+      "gaussian blur",
+      "defocus",
+      "blur effect"
+    ],
+    "border-none": [
+      "no border",
+      "borderless",
+      "remove borders"
+    ],
+    "bounce-left": [
+      "rebound left",
+      "bounce left"
+    ],
+    "bounce-right": [
+      "rebound right",
+      "bounce right"
+    ],
+    "bounding-box": [
+      "bounds",
+      "bbox"
+    ],
+    "bread": [
+      "loaf",
+      "toast"
+    ],
+    "briefcase": [
+      "portfolio",
+      "business"
+    ],
+    "brush": [
+      "paintbrush",
+      "paint brush"
+    ],
+    "bubbles": [
+      "foam",
+      "soap bubbles"
+    ],
+    "cake": [
+      "birthday cake"
+    ],
+    "candy-off": [
+      "no candy",
+      "sugar free"
+    ],
+    "candy": [
+      "bonbon",
+      "toffee",
+      "sweet"
+    ],
+    "cap": [
+      "baseball cap",
+      "hat"
+    ],
+    "cards": [
+      "card stack"
+    ],
+    "carrot": [
+      "vegetable"
+    ],
+    "cart": [
+      "shopping cart",
+      "trolley",
+      "add to cart"
+    ],
+    "chair": [
+      "seat",
+      "dining chair",
+      "side chair"
+    ],
+    "cheese": [
+      "swiss cheese",
+      "cheese wedge"
+    ],
+    "chef-hat": [
+      "toque",
+      "chef"
+    ],
+    "cherry": [
+      "cherries"
+    ],
+    "chocolate": [
+      "chocolate bar",
+      "candy bar",
+      "cocoa"
+    ],
+    "coffee": [
+      "espresso",
+      "cafe",
+      "hot drink"
+    ],
+    "color-filter": [
+      "rgb",
+      "colour filter",
+      "channels"
+    ],
+    "cookie": [
+      "biscuit",
+      "cookies"
+    ],
+    "cooking-pot": [
+      "saucepan",
+      "pot",
+      "stew",
+      "casserole"
+    ],
+    "copyright": [
+      "copyright symbol",
+      "rights"
+    ],
+    "croissant": [
+      "pastry",
+      "viennoiserie"
+    ],
+    "crosshair": [
+      "reticle",
+      "crosshairs"
+    ],
+    "desk": [
+      "writing desk",
+      "office desk",
+      "workstation"
+    ],
+    "dishwasher": [
+      "dish washer",
+      "dishes"
+    ],
+    "drag-drop": [
+      "drag and drop",
+      "dnd"
+    ],
+    "drumstick": [
+      "chicken leg",
+      "chicken",
+      "poultry"
+    ],
+    "ease-in-control-point": [
+      "ease in handle"
+    ],
+    "ease-in-out": [
+      "s curve",
+      "ease in out"
+    ],
+    "ease-in": [
+      "acceleration"
+    ],
+    "ease-out-control-point": [
+      "ease out handle"
+    ],
+    "ease-out": [
+      "deceleration"
+    ],
+    "egg": [
+      "eggs"
+    ],
+    "fan": [
+      "desk fan",
+      "electric fan",
+      "ventilator"
+    ],
+    "fire-extinguisher": [
+      "extinguisher"
+    ],
+    "flip-horizontal": [
+      "mirror horizontally",
+      "mirror"
+    ],
+    "flip-vertical": [
+      "mirror vertically",
+      "flip vertically"
+    ],
+    "flowchart": [
+      "flow diagram",
+      "decision tree"
+    ],
+    "gift-card": [
+      "voucher",
+      "gift voucher"
+    ],
+    "gift": [
+      "present",
+      "gift box"
+    ],
+    "handshake": [
+      "deal",
+      "agreement",
+      "partnership"
+    ],
+    "knife": [
+      "kitchen knife",
+      "chef knife"
+    ],
+    "lamp-floor": [
+      "floor lamp",
+      "standing lamp"
+    ],
+    "lamp": [
+      "table lamp",
+      "desk lamp",
+      "bedside lamp"
+    ],
+    "lasso-select": [
+      "lasso selection"
+    ],
+    "lasso": [
+      "freeform select"
+    ],
+    "mask": [
+      "layer mask",
+      "clipping mask"
+    ],
+    "microwave": [
+      "microwave oven"
+    ],
+    "opacity": [
+      "transparency",
+      "alpha"
+    ],
+    "oven": [
+      "stove",
+      "cooker"
+    ],
+    "paint-roller": [
+      "roller"
+    ],
+    "palette": [
+      "color palette"
+    ],
+    "percent": [
+      "percentage"
+    ],
+    "pipette": [
+      "eyedropper",
+      "color picker"
+    ],
+    "pointer-off": [
+      "cursor off",
+      "hide cursor"
+    ],
+    "polygon": [
+      "polygon tool"
+    ],
+    "qr-code": [
+      "qr",
+      "matrix code"
+    ],
+    "refrigerator": [
+      "fridge",
+      "freezer"
+    ],
+    "registered": [
+      "registered trademark"
+    ],
+    "resize": [
+      "enlarge"
+    ],
+    "rocking-chair": [
+      "rocker",
+      "rocking"
+    ],
+    "ruler": [
+      "measure"
+    ],
+    "savings": [
+      "coin jar",
+      "money jar",
+      "savings jar"
+    ],
+    "scan-qr-code": [
+      "qr scanner",
+      "scan qr"
+    ],
+    "shadow": [
+      "drop shadow",
+      "box shadow"
+    ],
+    "shirt": [
+      "tee",
+      "apparel"
+    ],
+    "shopping-bag-check": [
+      "bag check"
+    ],
+    "shopping-bag-minus": [
+      "bag minus",
+      "remove from bag"
+    ],
+    "shopping-bag-plus": [
+      "bag plus",
+      "add to bag"
+    ],
+    "shopping-bag": [
+      "tote",
+      "bag"
+    ],
+    "shopping-cart-minus": [
+      "cart minus",
+      "remove from cart"
+    ],
+    "shopping-cart-plus": [
+      "cart plus",
+      "add to cart"
+    ],
+    "slice": [
+      "slice tool"
+    ],
+    "sofa": [
+      "couch",
+      "settee",
+      "loveseat"
+    ],
+    "square-half": [
+      "half"
+    ],
+    "stack-plus": [
+      "add layer",
+      "new layer"
+    ],
+    "store": [
+      "shop",
+      "storefront",
+      "shopfront",
+      "retail store"
+    ],
+    "swatch-book": [
+      "swatches",
+      "color swatches"
+    ],
+    "tag-off": [
+      "no tag",
+      "untagged"
+    ],
+    "tag-plus": [
+      "add tag",
+      "tag add",
+      "new tag"
+    ],
+    "tag-x": [
+      "remove tag",
+      "untag",
+      "tag remove",
+      "delete tag"
+    ],
+    "tag": [
+      "price tag",
+      "label",
+      "price label"
+    ],
+    "tags": [
+      "labels",
+      "price tags",
+      "multiple tags"
+    ],
+    "ticket-off": [
+      "no ticket",
+      "ticket slash",
+      "invalid ticket"
+    ],
+    "ticket": [
+      "admission ticket",
+      "pass",
+      "event ticket",
+      "voucher"
+    ],
+    "toilet": [
+      "wc",
+      "restroom",
+      "lavatory",
+      "loo"
+    ],
+    "trademark": [
+      "tm",
+      "trade mark",
+      "trademark symbol"
+    ],
+    "truck-moving": [
+      "moving truck",
+      "truck fast",
+      "fast delivery"
+    ],
+    "truck": [
+      "lorry",
+      "delivery truck",
+      "shipping truck"
+    ],
+    "vector": [
+      "vector path"
+    ],
+    "vignette": [
+      "darken edges"
+    ],
+    "warehouse": [
+      "storehouse",
+      "depot",
+      "storage building",
+      "distribution centre"
+    ],
+    "wash": [
+      "washing",
+      "hand wash",
+      "wash symbol"
+    ],
+    "washing-machine": [
+      "washer",
+      "laundry"
     ]
   }
 }

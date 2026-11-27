@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-chef-hat-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M5.625 16.875L18.375 16.875" stroke="#000"/></mask></defs>
+<g data-part="hat" data-origin="12 12">
+<path d="M6.375 13.305C4.261 12.795 2.625 10.755 2.625 8.715C2.625 6.165 4.807 4.125 7.142 4.125C7.653 4.125 8.165 4.227 8.676 4.38C9.443 3.125 10.722 2.625 12 2.625C13.278 2.625 14.557 3.125 15.324 4.38C15.835 4.227 16.347 4.125 16.858 4.125C19.193 4.125 21.375 6.165 21.375 8.715C21.375 10.755 19.739 12.795 17.625 13.305L17.625 19.875C17.625 21.075 17.318 21.375 16.091 21.375L7.909 21.375C6.682 21.375 6.375 21.075 6.375 19.875L6.375 13.305Z" fill="currentColor" mask="url(#castalia-chef-hat-16-solid-knock)"/>
+</g>
+</svg>

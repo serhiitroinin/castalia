@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="shed" data-origin="12 19.75">
+<path d="M2.75 18.25L2.75 9.516C5.03 6.814 8.421 5.25 12 5.25C15.579 5.25 18.97 6.814 21.25 9.516L21.25 18.25"/>
+<path d="M2.75 18.25L2.75 19.075C2.75 19.615 3.05 19.75 4.25 19.75L19.75 19.75C20.95 19.75 21.25 19.615 21.25 19.075L21.25 18.25"/>
+</g>
+<g data-part="door" data-origin="12 19.75">
+<path d="M7.25 19.75L7.25 11.387C7.25 10.477 7.49 10.25 8.45 10.25L15.55 10.25C16.51 10.25 16.75 10.477 16.75 11.387L16.75 19.75"/>
+<path d="M7.25 13.25L16.75 13.25"/>
+<path d="M7.25 16.75L16.75 16.75"/>
+</g>
+</svg>

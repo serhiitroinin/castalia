@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-cards-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M7.432 6.9L10.342 6.9C11.428 6.9 11.7 7.147 11.7 8.134L11.7 9.266C11.7 10.253 11.428 10.5 10.342 10.5L7.432 10.5C6.526 10.5 6.3 10.253 6.3 9.266L6.3 8.134C6.3 7.147 6.526 6.9 7.432 6.9Z" stroke="#000"/><path d="M6.3 14.1L11.7 14.1" stroke="#000"/><path d="M6.3 17.7L9.3 17.7" stroke="#000"/></mask></defs>
+<g data-part="back" data-origin="20.1 12.3">
+<path d="M18.9 6.3C20.816 6.313 21.3 6.647 21.3 8.186L21.3 16.157C21.3 17.779 20.816 18.281 18.9 18.3"/>
+</g>
+<g data-part="front" data-origin="9 12.3">
+<path d="M5.973 3.3L12.027 3.3C14.645 3.3 15.3 4 15.3 6.7L15.3 17.7C15.3 20.6 14.645 21.3 12.027 21.3L5.973 21.3C3.355 21.3 2.7 20.6 2.7 17.7L2.7 6.7C2.7 4 3.355 3.3 5.973 3.3Z" fill="currentColor" mask="url(#castalia-cards-20-solid-knock)"/>
+</g>
+</svg>

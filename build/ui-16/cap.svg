@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="crown" data-origin="10 16">
+<path d="M2.625 16.125C2.625 10.125 6.375 5.625 10.875 5.625C15.125 5.625 16.875 10.125 16.875 16.125"/>
+<circle cx="10.875" cy="4.125" r="1.25" fill="currentColor" stroke="none"/>
+</g>
+<g data-part="bill" data-origin="17 16">
+<path d="M2.625 16.125L16.875 16.125C18.875 16.125 20.625 17.216 21.375 19.125"/>
+</g>
+</svg>

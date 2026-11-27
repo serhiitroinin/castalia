@@ -144,3 +144,32 @@ Icons that shipped without passing the naming test (at least 2 of 3 judges right
 | subway | 1 | subway, train, train | concept collision with train / train-front (transport-1): a metro front under an arch is the train-front glyph |
 | gem | 1 | diamond, diamond, diamond | concept collision with diamond: a faceted brilliant cut is what everyone calls a diamond |
 | route-off | 2 | route, map route | mirrored winding route with short slash; judges read the route but not the off state |
+| crosshair | 1 | crosshair, target, target | concept collision with target (gaming-1): ring with hairs reads as a target to most |
+| ease-in-control-point | 1 | ease in, line graph, curve editing | sibling collision: first guess is the plain ease-in curve; the handle knob is too small to change the name |
+| ease-out-control-point | 1 | ease out, curve tool, bezier curve | sibling collision with ease-out, same as ease-in-control-point |
+| badge-percent | 1 | discount, discount, discount badge | concept collision with percent / discount: the percent mark carries the meaning, the badge shape does not add a name |
+| candy-off | 1 | no candy, candy, candy | sibling collision: the slash is too light against the wrapped candy at small sizes |
+| bezier-curve | 2 | curve tool, curved path, workflow | S curve between square anchors reads as a generic path; the bezier name needs visible handles that do not survive 16px |
+| blur | 2 | dot pattern, dot grid, dot pattern | dot field reads as a pattern; blur has no settled pictogram across sets |
+| blur-off | 2 | disable dot effect, no dot grid, pattern off | inherits blur's ambiguity; the off state reads but the base does not |
+| border-none | 2 | select area, select area, grid snapping | dashed frame reads as a marquee selection; "no border" is an abstract property |
+| bounce-left | 2 | motion path, dotted path, route | dashed arcs read as a path; bounce needs motion the static glyph cannot show |
+| bounce-right | 2 | motion path, dotted path, route | mirror of bounce-left, same reading |
+| bounding-box | 2 | resize object, resize, group objects | box with handles reads as the resize action it enables |
+| cards | 2 | stacked cards, newspaper, ID badge | content card is too close to document and badge glyphs |
+| color-filter | 2 | overlapping circles, venn diagram, venn diagram | RGB venn is the only known metaphor and judges name the shape |
+| drag-drop | 2 | drag selection, select object, select area | tile with cursor reads as selection; drag and drop needs motion |
+| shadow | 1 | duplicate, duplicate, drop shadow | concept collision with copy / duplicate: an offset second shape is the copy glyph |
+| square-half | 1 | left sidebar, sidebar, sidebar | concept collision with panel-left / sidebar: a half-filled square is the sidebar glyph |
+| savings | 2 | user account, user profile | money box with a coin above reads as a head on a body; at 16 the box and coin become a person glyph |
+| blinds | 1 | refrigerator, fridge, freezer | concept collision with refrigerator (home-1): frame with horizontal slats reads as fridge doors |
+| shopping-bag-check | 1 | purchase complete, shopping bag, order confirmed | judges name the meaning (purchase complete) rather than the id; the badge carries it, the name does not |
+| tag-off | 1 | no tag, unprotected, remove tag | sibling collision with tag-x: slash and x both read as removing the tag |
+| ticket-off | 1 | no coupon, shuffle off, no tickets | sibling collision: the slash reads as "off" but the ticket reads as a coupon |
+| warehouse | 1 | garage, warehouse, garage | concept collision with garage: a curved-roof shed with a roller door is the garage glyph |
+| mask | 2 | camera, camera, record | solid tile with a round hole reads as a camera body; layer mask has no shared pictogram outside design tools |
+| pointer-off | 2 | hide cursor, mouse cursor, cursor | judges read the meaning (hide cursor) but the slash is lost against the arrow's own diagonal |
+| slice | 2 | split shape, blocked, split | split-and-offset square reads as split; slice as a design-tool term has no settled glyph |
+| swatch-book | 2 | color swatches, mobile phone, eraser | fanned strips read as swatches to one judge and as single slabs to the others at 16 |
+| vector | 2 | curve tool, drone, pen tool | pen-tool path reads as the tool, not the vector object |
+| vignette | 2 | oval cutout, eye, ellipse tool | dark corners around an oval read as a cutout or an eye |

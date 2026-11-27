@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-microwave-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M8.312 8.752L12.688 8.752C13.818 8.752 14.1 9.065 14.1 10.317L14.1 13.952C14.1 14.996 13.818 15.257 12.688 15.257L8.312 15.257C7.182 15.257 6.9 14.996 6.9 13.952L6.9 10.317C6.9 9.065 7.182 8.752 8.312 8.752Z" stroke="#000"/><circle cx="17.7" cy="8.645" r="0.9" fill="#000" stroke="none"/><circle cx="17.7" cy="12.3" r="0.9" fill="#000" stroke="none"/><circle cx="17.7" cy="15.355" r="0.9" fill="#000" stroke="none"/></mask></defs>
+<g data-part="cabinet" data-origin="12 12">
+<path d="M6.518 4.5L17.7 4.5C20.58 4.5 21.3 5.274 21.3 8.368L21.3 15.632C21.3 18.726 20.58 19.5 17.7 19.5L6.518 19.5C3.464 19.5 2.7 18.726 2.7 15.632L2.7 8.368C2.7 5.274 3.464 4.5 6.518 4.5Z" fill="currentColor" mask="url(#castalia-microwave-20-solid-knock)"/>
+</g>
+</svg>

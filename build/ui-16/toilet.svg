@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="tank" data-origin="17.625 7.125">
+<path d="M16.625 2.625L18.625 2.625C20.225 2.625 20.625 3.036 20.625 4.682L20.625 9.568C20.625 11.214 20.225 11.625 18.625 11.625L16.625 11.625C15.025 11.625 14.625 11.214 14.625 9.568L14.625 4.682C14.625 3.036 15.025 2.625 16.625 2.625Z"/>
+</g>
+<g data-part="bowl" data-origin="10.875 16.5">
+<path d="M4.125 11.625L17.625 11.625L17.625 21.375L10.125 21.375L10.125 18.375C6.285 18.375 4.125 15.964 4.125 11.625Z"/>
+</g>
+</svg>

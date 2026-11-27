@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "icon": "qr-code",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "finders": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 206.25
+    },
+    "data": {
+      "origin": [
+        35.25,
+        35.25
+      ],
+      "pathLength": 0
+    }
+  },
+  "recipes": [
+    {
+      "name": "scan",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "data",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

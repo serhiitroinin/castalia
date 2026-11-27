@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "icon": "fan",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "blades": {
+      "origin": [
+        12,
+        10.25
+      ],
+      "pathLength": 72.748
+    },
+    "stand": {
+      "origin": [
+        12.25,
+        16.75
+      ],
+      "pathLength": 17
+    }
+  },
+  "recipes": [
+    {
+      "name": "spin",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "blades",
+          "property": "rotate",
+          "duration": "md",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 120
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="cabinet" data-origin="12 12">
+<path d="M7.953 2.625L16.047 2.625C19.109 2.625 19.875 3.325 19.875 6.125L19.875 17.875C19.875 20.675 19.109 21.375 16.047 21.375L7.953 21.375C4.891 21.375 4.125 20.675 4.125 17.875L4.125 6.125C4.125 3.325 4.891 2.625 7.953 2.625Z"/>
+<path d="M4.125 7.125L19.875 7.125"/>
+</g>
+<g data-part="racks" data-origin="12 15">
+<path d="M9.375 13.125L9.375 15.75C9.375 16.65 9.589 16.875 10.443 16.875L13.557 16.875C14.411 16.875 14.625 16.65 14.625 15.75L14.625 13.125"/>
+</g>
+</svg>

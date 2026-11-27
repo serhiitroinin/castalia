@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="crown" data-origin="20 32">
+<path d="M5.5 32C5.5 20 13 11 22 11C30.5 11 34 20 34 32"/>
+<path d="M22 11C26 15 27.5 22 27.5 32"/>
+<circle cx="22" cy="8.5" r="2.5" fill="currentColor" stroke="none"/>
+</g>
+<g data-part="bill" data-origin="34 32">
+<path d="M5.5 32L34 32C38 32 41.5 34 43 37.5"/>
+</g>
+</svg>

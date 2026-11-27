@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="frame" data-origin="12.3 12.3">
+<path d="M3.3 3.3L3.3 3.3M7.5 3.3L7.5 3.3M3.3 7.5L3.3 7.5M12.3 3.3L12.3 3.3M21.3 12.3L21.3 12.3M3.3 12.3L3.3 12.3M16.5 3.3L16.5 3.3M21.3 16.5L21.3 16.5M3.3 16.5L3.3 16.5M21.3 21.3L21.3 21.3"/>
+</g>
+<g data-part="curve" data-origin="12.3 12.3">
+<path d="M21.3 3.3C21.3 3.3 14.791 19.839 3.3 21.3"/>
+</g>
+<g data-part="handle" data-origin="10.2 19.8">
+<path d="M12.907 20.1L3.3 21.3"/>
+<path d="M14.791 17.7C15.84 17.7 17.1 18.658 17.1 19.839C17.1 20.963 15.84 21.9 14.791 21.9C13.743 21.9 12.894 20.963 12.894 19.839C12.894 18.658 13.743 17.7 14.791 17.7Z"/>
+</g>
+</svg>

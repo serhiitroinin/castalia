@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "icon": "pipette",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "dropper": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 56.326
+    }
+  },
+  "recipes": [
+    {
+      "name": "nudge",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "dropper",
+          "property": "translate",
+          "duration": "md",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": [
+                0,
+                0
+              ]
+            },
+            {
+              "at": 0.45,
+              "value": [
+                -1,
+                1
+              ]
+            },
+            {
+              "at": 1,
+              "value": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

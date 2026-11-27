@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="skin" data-origin="12 12">
+<path d="M12 2.7C14.16 2.7 14.947 4.721 15.688 7.247C16.429 9.268 18.9 10.784 18.9 14.7C18.9 18.412 15.935 21.3 12 21.3C8.065 21.3 5.1 18.412 5.1 14.7C5.1 10.784 7.571 9.268 8.312 7.247C9.053 4.721 9.84 2.7 12 2.7Z"/>
+</g>
+<g data-part="pit" data-origin="12 14.7">
+<path d="M12 12.3C13.491 12.3 14.7 13.375 14.7 14.7C14.7 16.025 13.491 17.1 12 17.1C10.509 17.1 9.3 16.025 9.3 14.7C9.3 13.375 10.509 12.3 12 12.3Z"/>
+</g>
+</svg>

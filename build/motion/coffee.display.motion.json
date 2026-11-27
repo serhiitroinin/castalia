@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "icon": "coffee",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "cup": {
+      "origin": [
+        19.75,
+        32
+      ],
+      "pathLength": 81.37
+    },
+    "handle": {
+      "origin": [
+        36.35,
+        30.5
+      ],
+      "pathLength": 25.284
+    },
+    "steam": {
+      "origin": [
+        20,
+        9.25
+      ],
+      "pathLength": 18.194
+    }
+  },
+  "recipes": [
+    {
+      "name": "steam",
+      "trigger": "hover",
+      "stagger": 90,
+      "tracks": [
+        {
+          "part": "steam",
+          "property": "draw",
+          "duration": "lg",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

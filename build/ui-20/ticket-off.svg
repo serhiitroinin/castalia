@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="ticket" data-origin="12 12">
+<path d="M9.9 4.5L19.381 4.5C21.041 4.5 21.9 4.905 21.9 6.527L21.9 8.301C20.358 8.301 19.32 8.786 18.631 9.62C17.942 10.454 17.676 11.639 17.907 12.9M6.41 11.1C6.622 12.361 6.378 13.546 5.747 14.38C5.115 15.214 4.163 15.699 2.7 15.699L2.7 17.473C2.7 19.095 3.538 19.5 5.059 19.5L14.1 19.5"/>
+</g>
+<g data-part="off" data-origin="12.3 12">
+<path d="M3.3 2.7L21.3 21.3"/>
+</g>
+</svg>

@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "icon": "bubbles",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "large": {
+      "origin": [
+        16.5,
+        30.5
+      ],
+      "pathLength": 79.587
+    },
+    "medium": {
+      "origin": [
+        34,
+        12
+      ],
+      "pathLength": 50.615
+    },
+    "small": {
+      "origin": [
+        37.5,
+        35
+      ],
+      "pathLength": 25.133
+    }
+  },
+  "recipes": [
+    {
+      "name": "pop",
+      "trigger": "hover",
+      "stagger": 60,
+      "tracks": [
+        {
+          "part": "large",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        },
+        {
+          "part": "medium",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        },
+        {
+          "part": "small",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

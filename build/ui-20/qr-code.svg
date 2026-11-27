@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="finders" data-origin="12.3 12.3">
+<path d="M4.686 2.7L7.914 2.7C9.503 2.7 9.9 3.097 9.9 4.686L9.9 7.914C9.9 9.503 9.503 9.9 7.914 9.9L4.686 9.9C3.097 9.9 2.7 9.503 2.7 7.914L2.7 4.686C2.7 3.097 3.097 2.7 4.686 2.7Z"/>
+<circle cx="6.3" cy="6.3" r="0.9" fill="currentColor" stroke="none"/>
+<path d="M16.256 2.7L19.433 2.7C21.14 2.7 21.9 3.097 21.9 4.686L21.9 7.914C21.9 9.503 21.14 9.9 19.433 9.9L16.256 9.9C14.833 9.9 14.1 9.503 14.1 7.914L14.1 4.686C14.1 3.097 14.833 2.7 16.256 2.7Z"/>
+<circle cx="17.7" cy="6.3" r="0.9" fill="currentColor" stroke="none"/>
+<path d="M4.686 14.1L7.914 14.1C9.503 14.1 9.9 14.833 9.9 16.256L9.9 19.433C9.9 21.14 9.503 21.9 7.914 21.9L4.686 21.9C3.097 21.9 2.7 21.14 2.7 19.433L2.7 16.256C2.7 14.833 3.097 14.1 4.686 14.1Z"/>
+<circle cx="6.3" cy="17.7" r="0.9" fill="currentColor" stroke="none"/>
+</g>
+<g data-part="data" data-origin="17.625 17.625">
+<path d="M14.7 14.7L14.7 14.7M21.3 14.7L21.3 14.7M14.7 21.3L14.7 21.3M21.3 21.3L21.3 21.3M17.7 17.7L17.7 17.7"/>
+</g>
+</svg>

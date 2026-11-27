@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-truck-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M6.9 12.9C9.22 12.9 11.1 14.512 11.1 16.5C11.1 18.82 9.22 20.7 6.9 20.7C4.912 20.7 3.3 18.82 3.3 16.5C3.3 14.512 4.912 12.9 6.9 12.9Z" stroke="#000"/><path d="M18.3 12.9C20.364 12.9 21.9 14.512 21.9 16.5C21.9 18.82 20.364 20.7 18.3 20.7C16.27 20.7 14.7 18.82 14.7 16.5C14.7 14.512 16.27 12.9 18.3 12.9Z" stroke="#000"/></mask></defs>
+<g data-part="truck" data-origin="12 12">
+<path d="M4.768 5.7L11.515 5.7C12.623 5.7 12.9 5.97 12.9 7.05L12.9 15.363C12.9 16.273 12.678 16.5 11.792 16.5L4.768 16.5C3.233 16.5 2.7 16.121 2.7 14.605L2.7 7.5C2.7 6.06 3.233 5.7 4.768 5.7Z" fill="currentColor" mask="url(#castalia-truck-20-solid-knock)"/>
+<path d="M17.441 9.3L17.651 9.3C18.405 9.3 18.786 9.539 19.548 10.495L20.347 11.496C21.109 12.452 21.3 12.995 21.3 14.132L21.3 15.363C21.3 16.273 21.064 16.5 20.12 16.5L17.668 16.5C16.734 16.5 16.5 16.273 16.5 15.363L16.5 10.865C16.5 9.613 16.688 9.3 17.441 9.3Z" fill="currentColor" mask="url(#castalia-truck-20-solid-knock)"/>
+<circle cx="6.9" cy="16.5" r="2.9" fill="currentColor" stroke="none"/>
+<circle cx="18.3" cy="16.5" r="2.9" fill="currentColor" stroke="none"/>
+</g>
+</svg>

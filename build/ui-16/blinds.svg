@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="frame" data-origin="12.375 12">
+<path d="M8.216 2.625L15.938 2.625C19.088 2.625 19.875 3.325 19.875 6.125L19.875 17.875C19.875 20.675 19.088 21.375 15.938 21.375L8.216 21.375C5.543 21.375 4.875 20.675 4.875 17.875L4.875 6.125C4.875 3.325 5.543 2.625 8.216 2.625Z"/>
+</g>
+<g data-part="slats" data-origin="12.375 9.375">
+<path d="M4.875 7.125L19.875 7.125"/>
+<path d="M4.875 11.625L19.875 11.625"/>
+</g>
+<g data-part="cord" data-origin="15.375 14.813">
+<path d="M15.375 11.625L15.375 16.125"/>
+<circle cx="15.375" cy="16.875" r="1.125" fill="currentColor" stroke="none"/>
+</g>
+</svg>

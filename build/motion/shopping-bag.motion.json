@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "icon": "shopping-bag",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "bag": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 78.554
+    }
+  },
+  "recipes": [
+    {
+      "name": "lift",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "bag",
+          "property": "translate",
+          "duration": "md",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": [
+                0,
+                0
+              ]
+            },
+            {
+              "at": 0.45,
+              "value": [
+                0,
+                -1
+              ]
+            },
+            {
+              "at": 1,
+              "value": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

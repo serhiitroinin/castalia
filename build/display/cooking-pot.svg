@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="pot" data-origin="24 31.25">
+<path d="M10 21L10 34.5C10 40.1 11.4 41.5 17 41.5L31 41.5C36.6 41.5 38 40.1 38 34.5L38 21"/>
+<path d="M5.5 30L10 30"/>
+<path d="M38 30L42.5 30"/>
+</g>
+<g data-part="lid" data-origin="24 21">
+<path d="M8 21L40 21"/>
+<path d="M11 21A14.56 14.56 0 0 1 37 21"/>
+<path d="M24 8L24 13"/>
+</g>
+</svg>

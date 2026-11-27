@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "icon": "blender",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "jug": {
+      "origin": [
+        25.26,
+        19.25
+      ],
+      "pathLength": 113.266
+    },
+    "blades": {
+      "origin": [
+        24,
+        25
+      ],
+      "pathLength": 17.889
+    },
+    "base": {
+      "origin": [
+        24,
+        37.5
+      ],
+      "pathLength": 66.896
+    }
+  },
+  "recipes": [
+    {
+      "name": "whirl",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "blades",
+          "property": "rotate",
+          "duration": "md",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 0.3,
+              "value": -8
+            },
+            {
+              "at": 0.65,
+              "value": 4
+            },
+            {
+              "at": 1,
+              "value": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

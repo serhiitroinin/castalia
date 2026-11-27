@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="finders" data-origin="12 12">
+<path d="M4.625 2.625L7.375 2.625C8.975 2.625 9.375 3.025 9.375 4.625L9.375 7.375C9.375 8.975 8.975 9.375 7.375 9.375L4.625 9.375C3.025 9.375 2.625 8.975 2.625 7.375L2.625 4.625C2.625 3.025 3.025 2.625 4.625 2.625Z"/>
+<path d="M16.625 2.625L19.375 2.625C20.975 2.625 21.375 3.025 21.375 4.625L21.375 7.375C21.375 8.975 20.975 9.375 19.375 9.375L16.625 9.375C15.025 9.375 14.625 8.975 14.625 7.375L14.625 4.625C14.625 3.025 15.025 2.625 16.625 2.625Z"/>
+<path d="M4.625 14.625L7.375 14.625C8.975 14.625 9.375 15.025 9.375 16.625L9.375 19.375C9.375 20.975 8.975 21.375 7.375 21.375L4.625 21.375C3.025 21.375 2.625 20.975 2.625 19.375L2.625 16.625C2.625 15.025 3.025 14.625 4.625 14.625Z"/>
+</g>
+<g data-part="data" data-origin="17.625 17.625">
+<circle cx="15.375" cy="15.375" r="1.5" fill="currentColor" stroke="none"/>
+<circle cx="20.625" cy="15.375" r="1.5" fill="currentColor" stroke="none"/>
+<circle cx="15.375" cy="20.625" r="1.5" fill="currentColor" stroke="none"/>
+<circle cx="20.625" cy="20.625" r="1.5" fill="currentColor" stroke="none"/>
+</g>
+</svg>

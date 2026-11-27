@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="back" data-origin="11 22.63">
+<path d="M11 5.5L11 39.76"/>
+</g>
+<g data-part="seat" data-origin="24 24">
+<path d="M14 21L34 21C36.4 21 37 21.54 37 23.7L37 24.3C37 26.46 36.4 27 34 27L14 27C11.6 27 11 26.46 11 24.3L11 23.7C11 21.54 11.6 21 14 21Z"/>
+</g>
+<g data-part="leg" data-origin="34 33.38">
+<path d="M34 27L34 39.76"/>
+</g>
+<g data-part="rocker" data-origin="24 42.5">
+<path d="M6 37A32.205 32.205 0 0 0 42 37"/>
+</g>
+</svg>

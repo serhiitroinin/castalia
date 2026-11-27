@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="door" data-origin="12.375 7.875">
+<path d="M5.625 13.125L5.625 4.712C5.625 3.042 6.025 2.625 7.625 2.625L17.125 2.625C18.725 2.625 19.125 3.042 19.125 4.712L19.125 13.125"/>
+<circle cx="14.625" cy="8.625" r="1.125" fill="currentColor" stroke="none"/>
+</g>
+<g data-part="railing" data-origin="12 16.5">
+<path d="M2.625 13.125L21.375 13.125"/>
+<path d="M2.625 19.875L21.375 19.875"/>
+<path d="M5.625 13.125L5.625 19.875M10.125 13.125L10.125 19.875M14.625 13.125L14.625 19.875M19.125 13.125L19.125 19.875"/>
+</g>
+</svg>

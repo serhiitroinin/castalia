@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="headboard" data-origin="12 7.8">
+<path d="M5.7 12.3L5.7 6.984C5.7 4.037 6.26 3.3 9.178 3.3L14.822 3.3C17.74 3.3 18.3 4.037 18.3 6.984L18.3 12.3"/>
+</g>
+<g data-part="mattress" data-origin="12 15">
+<path d="M7.503 12.3L16.497 12.3C17.98 12.3 18.3 12.732 18.3 14.46L18.3 15.54C18.3 17.268 17.98 17.7 16.497 17.7L7.503 17.7C6.02 17.7 5.7 17.268 5.7 15.54L5.7 14.46C5.7 12.732 6.02 12.3 7.503 12.3Z"/>
+</g>
+<g data-part="pillows" data-origin="12 10.741">
+<path d="M8.708 12.3C8.034 8.142 15.966 8.142 15.292 12.3"/>
+</g>
+<g data-part="legs" data-origin="12 19.5">
+<path d="M6.9 17.7L6.9 21.3"/>
+<path d="M17.1 17.7L17.1 21.3"/>
+</g>
+</svg>

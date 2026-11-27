@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "icon": "washing-machine",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "cabinet": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 127.324
+    },
+    "knobs": {
+      "origin": [
+        19,
+        12.5
+      ],
+      "pathLength": 15.708
+    },
+    "door": {
+      "origin": [
+        24,
+        28
+      ],
+      "pathLength": 62.657
+    }
+  },
+  "recipes": [
+    {
+      "name": "spin",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "door",
+          "property": "rotate",
+          "duration": "md",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 0.3,
+              "value": -8
+            },
+            {
+              "at": 0.65,
+              "value": 4
+            },
+            {
+              "at": 1,
+              "value": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "icon": "cart",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "cart": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 128.597
+    }
+  },
+  "recipes": [
+    {
+      "name": "roll",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "cart",
+          "property": "translate",
+          "duration": "md",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": [
+                0,
+                0
+              ]
+            },
+            {
+              "at": 0.45,
+              "value": [
+                1,
+                0
+              ]
+            },
+            {
+              "at": 1,
+              "value": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

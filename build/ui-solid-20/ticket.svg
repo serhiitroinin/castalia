@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-ticket-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M14.1 9.3L14.1 15.3" stroke="#000"/></mask></defs>
+<g data-part="ticket" data-origin="12 12">
+<path d="M4.757 4.5L19.243 4.5C20.889 4.5 21.3 4.948 21.3 6.74L21.3 8.7C19.312 8.7 17.7 10.459 17.7 12.3C17.7 14.141 19.312 15.9 21.3 15.9L21.3 17.58C21.3 19.116 20.889 19.5 19.243 19.5L4.757 19.5C3.111 19.5 2.7 19.116 2.7 17.58L2.7 15.9C4.688 15.9 6.3 14.141 6.3 12.3C6.3 10.459 4.688 8.7 2.7 8.7L2.7 6.74C2.7 4.948 3.111 4.5 4.757 4.5Z" fill="currentColor" mask="url(#castalia-ticket-20-solid-knock)"/>
+</g>
+</svg>

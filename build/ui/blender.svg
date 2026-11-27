@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="jug" data-origin="12.758 9.75">
+<path d="M6.75 3.25L15.679 3.25C16.644 3.25 16.913 3.548 16.73 4.74L15.679 16.25L8.75 16.25L5.399 4.7C5.067 3.54 5.298 3.25 6.75 3.25Z"/>
+<path d="M16.677 6.25L18.788 6.25C19.958 6.25 20.25 6.55 20.25 7.75L20.25 10.25C20.25 11.45 19.95 11.75 18.75 11.75L16.25 11.75"/>
+</g>
+<g data-part="blades" data-origin="12 12.5">
+<path d="M10.25 11.75L14.25 13.75"/>
+<path d="M14.25 11.75L10.25 13.75"/>
+</g>
+<g data-part="base" data-origin="12.25 18.75">
+<path d="M8.75 16.25L15.679 16.25C17.123 16.25 17.75 16.65 17.75 18.25L17.75 19.25C17.75 20.85 17.123 21.25 15.679 21.25L8.75 21.25C7.15 21.25 6.75 20.85 6.75 19.25L6.75 18.25C6.75 16.65 7.15 16.25 8.75 16.25Z"/>
+<circle cx="12.25" cy="18.75" r="0.75" fill="currentColor" stroke="none"/>
+</g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="blade" data-origin="12 12">
+<path d="M9.375 11.625L14.219 6.641C16.431 4.579 18.459 3.375 20.303 3.375C21.023 6.126 20.669 9.907 17.722 12.625L13.851 16.125L9.375 11.625Z"/>
+</g>
+<g data-part="handle" data-origin="12 12">
+<path d="M9.375 11.625L4.536 16.365C3.984 17.001 3.984 17.639 4.536 18.276L6.149 20.146C6.699 20.766 7.248 20.766 7.796 20.146L12.375 14.792"/>
+</g>
+</svg>

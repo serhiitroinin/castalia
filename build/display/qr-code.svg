@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="finders" data-origin="24 24">
+<path d="M9.5 5.5L16 5.5C19.2 5.5 20 6.3 20 9.5L20 16C20 19.2 19.2 20 16 20L9.5 20C6.3 20 5.5 19.2 5.5 16L5.5 9.5C5.5 6.3 6.3 5.5 9.5 5.5Z"/>
+<circle cx="12.75" cy="12.75" r="2.5" fill="currentColor" stroke="none"/>
+<path d="M32 5.5L38.5 5.5C41.7 5.5 42.5 6.3 42.5 9.5L42.5 16C42.5 19.2 41.7 20 38.5 20L32 20C28.8 20 28 19.2 28 16L28 9.5C28 6.3 28.8 5.5 32 5.5Z"/>
+<circle cx="35.25" cy="12.75" r="2.5" fill="currentColor" stroke="none"/>
+<path d="M9.5 28L16 28C19.2 28 20 28.8 20 32L20 38.5C20 41.7 19.2 42.5 16 42.5L9.5 42.5C6.3 42.5 5.5 41.7 5.5 38.5L5.5 32C5.5 28.8 6.3 28 9.5 28Z"/>
+<circle cx="12.75" cy="35.25" r="2.5" fill="currentColor" stroke="none"/>
+</g>
+<g data-part="data" data-origin="35.25 35.25">
+<path d="M28.5 28.5L28.5 28.5M42 28.5L42 28.5M28.5 42L28.5 42M42 42L42 42M35.25 35.25L35.25 35.25"/>
+</g>
+</svg>

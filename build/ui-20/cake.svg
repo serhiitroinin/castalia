@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="cake" data-origin="12 15.9">
+<path d="M5.4 10.5L18.6 10.5C20.28 10.5 20.7 10.884 20.7 12.42L20.7 17.38C20.7 20.516 19.965 21.3 17.025 21.3L6.975 21.3C4.035 21.3 3.3 20.516 3.3 17.38L3.3 12.42C3.3 10.884 3.72 10.5 5.4 10.5Z"/>
+<path d="M3.3 15.6C4.875 17.66 6.45 17.66 7.767 15.6C9.1 13.62 10.967 13.62 12.3 15.6C13.467 17.66 15.1 17.66 16.267 15.6C17.55 13.62 19.125 13.62 20.7 15.6"/>
+</g>
+<g data-part="candles" data-origin="12 9">
+<path d="M7.5 7.5L7.5 10.5"/>
+<path d="M12.3 7.5L12.3 10.5"/>
+<path d="M16.5 7.5L16.5 10.5"/>
+</g>
+<g data-part="flames" data-origin="12 3.3">
+<circle cx="7.5" cy="3.3" r="0.9" fill="currentColor" stroke="none"/>
+<circle cx="12.3" cy="3.3" r="0.9" fill="currentColor" stroke="none"/>
+<circle cx="16.5" cy="3.3" r="0.9" fill="currentColor" stroke="none"/>
+</g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="cabinet" data-origin="12 12">
+<path d="M6.493 4.875L17.625 4.875C20.625 4.875 21.375 5.538 21.375 8.191L21.375 15.809C21.375 18.462 20.625 19.125 17.625 19.125L6.493 19.125C3.399 19.125 2.625 18.462 2.625 15.809L2.625 8.191C2.625 5.538 3.399 4.875 6.493 4.875Z"/>
+</g>
+<g data-part="window" data-origin="11.25 12">
+<path d="M9.375 9.375L13.125 9.375C14.325 9.375 14.625 9.69 14.625 10.95L14.625 13.05C14.625 14.31 14.325 14.625 13.125 14.625L9.375 14.625C8.175 14.625 7.875 14.31 7.875 13.05L7.875 10.95C7.875 9.69 8.175 9.375 9.375 9.375Z"/>
+</g>
+<g data-part="buttons" data-origin="17.625 12">
+<circle cx="17.625" cy="9.375" r="1.125" fill="currentColor" stroke="none"/>
+<circle cx="17.625" cy="14.625" r="1.125" fill="currentColor" stroke="none"/>
+</g>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-shirt-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M6.9 5.1L6.9 10.5" stroke="#000"/><path d="M17.1 5.1L17.1 10.5" stroke="#000"/></mask></defs>
+<g data-part="shirt" data-origin="12 12">
+<path d="M8.14 3.834C8.897 3.126 9.244 3.162 9.876 4.083L10.689 5.254C11.738 6.328 12.262 6.328 13.311 5.254L14.124 4.083C14.756 3.162 15.103 3.126 15.86 3.834L20.036 7.101C20.794 7.616 20.877 7.94 20.436 8.719L19.342 10.693C18.907 11.559 18.645 11.66 18.034 11.201L17.864 11.074C17.253 10.615 17.1 10.745 17.1 11.724L17.1 19.17C17.1 20.394 16.809 20.7 15.643 20.7L8.357 20.7C7.191 20.7 6.9 20.394 6.9 19.17L6.9 11.724C6.9 10.745 6.747 10.615 6.136 11.074L5.966 11.201C5.355 11.66 5.093 11.559 4.658 10.693L3.564 8.719C3.123 7.94 3.206 7.616 3.964 7.101L8.14 3.834Z" fill="currentColor" mask="url(#castalia-shirt-20-solid-knock)"/>
+</g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="croissant" data-origin="12 12.3">
+<path d="M3.589 18.9C2.605 13.9 4.062 10.14 6.9 8.7C8.7 6.45 10.114 5.7 12 5.7C13.886 5.7 15.3 6.45 17.1 8.7C19.938 10.14 21.395 13.9 20.411 18.9C18.992 16.374 17.573 14.858 15.3 14.1C14.357 13.7 13.179 13.5 12 13.5C10.821 13.5 9.643 13.7 8.7 14.1C6.427 14.858 5.008 16.374 3.589 18.9Z"/>
+<path d="M6.9 8.7L8.7 14.1"/>
+<path d="M17.1 8.7L15.3 14.1"/>
+</g>
+</svg>

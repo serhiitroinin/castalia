@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-cookie-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><circle cx="7.875" cy="10.125" r="1.125" fill="#000" stroke="none"/><circle cx="14.625" cy="13.875" r="1.125" fill="#000" stroke="none"/><circle cx="10.125" cy="16.125" r="1.125" fill="#000" stroke="none"/></mask></defs>
+<g data-part="cookie" data-origin="12 12">
+<path d="M20.872 9.029C22.3 13.411 20.685 17.932 17.08 20.098C13.363 22.306 8.148 21.645 5.126 18.586C2.135 15.512 1.787 10.434 4.291 6.714C6.794 3.004 11.81 1.649 15.942 3.384C15.616 4.897 16.014 6.485 17.004 7.618C17.993 8.751 19.444 9.28 20.872 9.029Z" fill="currentColor" mask="url(#castalia-cookie-16-solid-knock)"/>
+</g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="cookie" data-origin="12 12">
+<path d="M20.728 9.154C22.175 13.317 20.534 17.643 16.796 19.912C13.128 22.181 8.492 21.52 5.37 18.328C2.26 15.205 1.912 10.539 4.495 6.839C7.118 3.129 11.748 1.774 15.616 3.509C15.277 5.022 15.69 6.61 16.717 7.743C17.743 8.876 19.248 9.405 20.728 9.154Z"/>
+<circle cx="8.25" cy="10.25" r="0.75" fill="currentColor" stroke="none"/>
+<circle cx="14.25" cy="13.75" r="0.75" fill="currentColor" stroke="none"/>
+<circle cx="10.25" cy="15.75" r="0.75" fill="currentColor" stroke="none"/>
+</g>
+</svg>
