@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "icon": "wifi-off",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "dot": {
+      "origin": [
+        12,
+        18
+      ],
+      "pathLength": 4.712
+    },
+    "wifi": {
+      "origin": [
+        12,
+        18
+      ],
+      "pathLength": 25.113
+    },
+    "off": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 26.163
+    }
+  },
+  "recipes": [
+    {
+      "name": "off",
+      "trigger": "state",
+      "stagger": 90,
+      "tracks": [
+        {
+          "part": "off",
+          "property": "draw",
+          "duration": "lg",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

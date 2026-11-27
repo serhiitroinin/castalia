@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "icon": "calendar-check",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "page": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 161.605
+    },
+    "rings": {
+      "origin": [
+        24,
+        8.75
+      ],
+      "pathLength": 13
+    },
+    "mark": {
+      "origin": [
+        24,
+        31
+      ],
+      "pathLength": 21.153
+    }
+  },
+  "recipes": [
+    {
+      "name": "draw",
+      "trigger": "reveal",
+      "stagger": 90,
+      "tracks": [
+        {
+          "part": "mark",
+          "property": "draw",
+          "duration": "lg",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

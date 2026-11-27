@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "icon": "printer",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "paper": {
+      "origin": [
+        12,
+        5.25
+      ],
+      "pathLength": 18.261
+    },
+    "body": {
+      "origin": [
+        12,
+        12.25
+      ],
+      "pathLength": 41.714
+    },
+    "sheet": {
+      "origin": [
+        12,
+        16.75
+      ],
+      "pathLength": 35.761
+    }
+  },
+  "recipes": [
+    {
+      "name": "nudge",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "sheet",
+          "property": "translate",
+          "duration": "md",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": [
+                0,
+                0
+              ]
+            },
+            {
+              "at": 0.45,
+              "value": [
+                0,
+                1
+              ]
+            },
+            {
+              "at": 1,
+              "value": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

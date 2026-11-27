@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "icon": "cpu",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "pins": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 24
+    },
+    "die": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 53.668
+    },
+    "core": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 21.521
+    }
+  },
+  "recipes": [
+    {
+      "name": "pulse",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "core",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

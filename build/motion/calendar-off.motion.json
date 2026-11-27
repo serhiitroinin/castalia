@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "icon": "calendar-off",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "page": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 55.898
+    },
+    "rings": {
+      "origin": [
+        16.25,
+        4.5
+      ],
+      "pathLength": 3.5
+    },
+    "off": {
+      "origin": [
+        12.25,
+        12.25
+      ],
+      "pathLength": 26.87
+    }
+  },
+  "recipes": [
+    {
+      "name": "off",
+      "trigger": "state",
+      "stagger": 90,
+      "tracks": [
+        {
+          "part": "off",
+          "property": "draw",
+          "duration": "lg",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

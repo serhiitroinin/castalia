@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "icon": "signal",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "bar-low": {
+      "origin": [
+        4.75,
+        18
+      ],
+      "pathLength": 5.5
+    },
+    "bar-mid": {
+      "origin": [
+        9.75,
+        16
+      ],
+      "pathLength": 9.5
+    },
+    "bar-high": {
+      "origin": [
+        14.75,
+        13.75
+      ],
+      "pathLength": 14
+    },
+    "bar-full": {
+      "origin": [
+        19.75,
+        11.75
+      ],
+      "pathLength": 18
+    }
+  },
+  "recipes": [
+    {
+      "name": "search",
+      "trigger": "loop",
+      "stagger": 150,
+      "tracks": [
+        {
+          "part": "bar-low",
+          "property": "opacity",
+          "duration": "xl",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 1
+            },
+            {
+              "at": 0.5,
+              "value": 0.35
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        },
+        {
+          "part": "bar-mid",
+          "property": "opacity",
+          "duration": "xl",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 1
+            },
+            {
+              "at": 0.5,
+              "value": 0.35
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        },
+        {
+          "part": "bar-high",
+          "property": "opacity",
+          "duration": "xl",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 1
+            },
+            {
+              "at": 0.5,
+              "value": 0.35
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        },
+        {
+          "part": "bar-full",
+          "property": "opacity",
+          "duration": "xl",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 1
+            },
+            {
+              "at": 0.5,
+              "value": 0.35
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

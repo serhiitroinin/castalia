@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "icon": "lock",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "shackle": {
+      "origin": [
+        17,
+        22
+      ],
+      "pathLength": 40.991
+    },
+    "body": {
+      "origin": [
+        24,
+        32.25
+      ],
+      "pathLength": 101.6
+    }
+  },
+  "recipes": [
+    {
+      "name": "lift",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "shackle",
+          "property": "translate",
+          "duration": "md",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": [
+                0,
+                0
+              ]
+            },
+            {
+              "at": 0.45,
+              "value": [
+                0,
+                -1
+              ]
+            },
+            {
+              "at": 1,
+              "value": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

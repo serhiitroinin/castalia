@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "icon": "signature",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "flourish": {
+      "origin": [
+        24,
+        19
+      ],
+      "pathLength": 95.857
+    },
+    "line": {
+      "origin": [
+        24,
+        41
+      ],
+      "pathLength": 35
+    }
+  },
+  "recipes": [
+    {
+      "name": "sign",
+      "trigger": "reveal",
+      "stagger": 90,
+      "tracks": [
+        {
+          "part": "flourish",
+          "property": "draw",
+          "duration": "lg",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

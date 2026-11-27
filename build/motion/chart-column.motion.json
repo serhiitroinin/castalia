@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "icon": "chart-column",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "axes": {
+      "origin": [
+        12.5,
+        11.5
+      ],
+      "pathLength": 35.915
+    },
+    "bars": {
+      "origin": [
+        13.75,
+        20.5
+      ],
+      "pathLength": 62.521
+    }
+  },
+  "recipes": [
+    {
+      "name": "rise",
+      "trigger": "reveal",
+      "tracks": [
+        {
+          "part": "bars",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

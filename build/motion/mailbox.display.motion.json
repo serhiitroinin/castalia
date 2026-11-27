@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "icon": "mailbox",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "box": {
+      "origin": [
+        21,
+        27.5
+      ],
+      "pathLength": 101.482
+    },
+    "post": {
+      "origin": [
+        21,
+        39
+      ],
+      "pathLength": 8
+    },
+    "flag": {
+      "origin": [
+        31,
+        27.5
+      ],
+      "pathLength": 54.013
+    }
+  },
+  "recipes": [
+    {
+      "name": "wave",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "flag",
+          "property": "rotate",
+          "duration": "md",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 0.3,
+              "value": -8
+            },
+            {
+              "at": 0.65,
+              "value": 4
+            },
+            {
+              "at": 1,
+              "value": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

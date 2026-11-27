@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "icon": "mail-edit",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "envelope": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 54.627
+    },
+    "badge": {
+      "origin": [
+        18.75,
+        16.5
+      ],
+      "pathLength": 28.951
+    }
+  },
+  "recipes": [
+    {
+      "name": "wiggle",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "badge",
+          "property": "rotate",
+          "duration": "md",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 0.3,
+              "value": -8
+            },
+            {
+              "at": 0.65,
+              "value": 4
+            },
+            {
+              "at": 1,
+              "value": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

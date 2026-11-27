@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "icon": "alarm-clock",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "face": {
+      "origin": [
+        12,
+        13
+      ],
+      "pathLength": 54.905
+    },
+    "bells": {
+      "origin": [
+        12,
+        13
+      ],
+      "pathLength": 12.829
+    },
+    "hands": {
+      "origin": [
+        12,
+        13
+      ],
+      "pathLength": 7.228
+    }
+  },
+  "recipes": [
+    {
+      "name": "ring",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "bells",
+          "property": "rotate",
+          "duration": "md",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 0.3,
+              "value": -8
+            },
+            {
+              "at": 0.65,
+              "value": 4
+            },
+            {
+              "at": 1,
+              "value": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

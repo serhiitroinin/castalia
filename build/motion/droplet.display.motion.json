@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "icon": "droplet",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "drop": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 95.429
+    }
+  },
+  "recipes": [
+    {
+      "name": "nudge",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "drop",
+          "property": "translate",
+          "duration": "md",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": [
+                0,
+                0
+              ]
+            },
+            {
+              "at": 0.45,
+              "value": [
+                0,
+                1
+              ]
+            },
+            {
+              "at": 1,
+              "value": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

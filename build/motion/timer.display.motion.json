@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "icon": "timer",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "face": {
+      "origin": [
+        24,
+        26.5
+      ],
+      "pathLength": 97.389
+    },
+    "hands": {
+      "origin": [
+        24,
+        26.5
+      ],
+      "pathLength": 14.143
+    },
+    "crown": {
+      "origin": [
+        30.763,
+        8.25
+      ],
+      "pathLength": 18.5
+    }
+  },
+  "recipes": [
+    {
+      "name": "sweep",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "hands",
+          "property": "rotate",
+          "duration": "md",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 360
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "icon": "message",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "bubble": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 68.598
+    }
+  },
+  "recipes": [
+    {
+      "name": "arrive",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "bubble",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

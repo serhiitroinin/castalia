@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "icon": "cloud-sync",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "cloud": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 33.511
+    },
+    "badge": {
+      "origin": [
+        17,
+        17
+      ],
+      "pathLength": 31.724
+    }
+  },
+  "recipes": [
+    {
+      "name": "spin",
+      "trigger": "loop",
+      "tracks": [
+        {
+          "part": "badge",
+          "property": "rotate",
+          "duration": "md",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 180
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

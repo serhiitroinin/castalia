@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "icon": "plug-zap",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "prongs": {
+      "origin": [
+        12.25,
+        4.5
+      ],
+      "pathLength": 7
+    },
+    "body": {
+      "origin": [
+        12.25,
+        12
+      ],
+      "pathLength": 43.89
+    },
+    "cord": {
+      "origin": [
+        12.25,
+        19.5
+      ],
+      "pathLength": 3.5
+    },
+    "bolt": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 11.84
+    }
+  },
+  "recipes": [
+    {
+      "name": "charge",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "bolt",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

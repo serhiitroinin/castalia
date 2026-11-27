@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "icon": "calendar-star",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "page": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 62.855
+    },
+    "rings": {
+      "origin": [
+        12.25,
+        4.5
+      ],
+      "pathLength": 7
+    },
+    "mark": {
+      "origin": [
+        12,
+        12.75
+      ],
+      "pathLength": 32.309
+    }
+  },
+  "recipes": [
+    {
+      "name": "star",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "mark",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

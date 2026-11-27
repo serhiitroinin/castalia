@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "icon": "list-checks",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "markers": {
+      "origin": [
+        5.25,
+        8.5
+      ],
+      "pathLength": 13.976
+    },
+    "lines": {
+      "origin": [
+        12,
+        12.25
+      ],
+      "pathLength": 36.5
+    }
+  },
+  "recipes": [
+    {
+      "name": "draw",
+      "trigger": "reveal",
+      "stagger": 90,
+      "tracks": [
+        {
+          "part": "markers",
+          "property": "draw",
+          "duration": "lg",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

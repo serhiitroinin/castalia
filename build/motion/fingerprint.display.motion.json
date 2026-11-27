@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "icon": "fingerprint",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "print": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 201.701
+    }
+  },
+  "recipes": [
+    {
+      "name": "touch",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "print",
+          "property": "translate",
+          "duration": "md",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": [
+                0,
+                0
+              ]
+            },
+            {
+              "at": 0.45,
+              "value": [
+                0,
+                -1
+              ]
+            },
+            {
+              "at": 1,
+              "value": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "icon": "message-dots",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "bubble": {
+      "origin": [
+        24,
+        23.906
+      ],
+      "pathLength": 136.973
+    },
+    "start": {
+      "origin": [
+        14.5,
+        20.5
+      ],
+      "pathLength": 18.85
+    },
+    "middle": {
+      "origin": [
+        24,
+        20.5
+      ],
+      "pathLength": 18.85
+    },
+    "end": {
+      "origin": [
+        33.5,
+        20.5
+      ],
+      "pathLength": 18.85
+    }
+  },
+  "recipes": [
+    {
+      "name": "typing",
+      "trigger": "loop",
+      "stagger": 150,
+      "tracks": [
+        {
+          "part": "start",
+          "property": "opacity",
+          "duration": "xl",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 1
+            },
+            {
+              "at": 0.5,
+              "value": 0.35
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        },
+        {
+          "part": "middle",
+          "property": "opacity",
+          "duration": "xl",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 1
+            },
+            {
+              "at": 0.5,
+              "value": 0.35
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        },
+        {
+          "part": "end",
+          "property": "opacity",
+          "duration": "xl",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 1
+            },
+            {
+              "at": 0.5,
+              "value": 0.35
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

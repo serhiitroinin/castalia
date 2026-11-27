@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "icon": "chart-radar",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "grid": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 108.703
+    },
+    "data": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 28.954
+    }
+  },
+  "recipes": [
+    {
+      "name": "pop",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "data",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

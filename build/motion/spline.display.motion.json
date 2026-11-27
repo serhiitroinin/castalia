@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "icon": "spline",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "nodes": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 58.051
+    },
+    "handles": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 51.416
+    },
+    "curve": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 36.524
+    }
+  },
+  "recipes": [
+    {
+      "name": "draw",
+      "trigger": "reveal",
+      "stagger": 90,
+      "tracks": [
+        {
+          "part": "nodes",
+          "property": "draw",
+          "duration": "lg",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        },
+        {
+          "part": "handles",
+          "property": "draw",
+          "duration": "lg",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        },
+        {
+          "part": "curve",
+          "property": "draw",
+          "duration": "lg",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

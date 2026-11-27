@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "icon": "scan",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "corners": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 48.375
+    }
+  },
+  "recipes": [
+    {
+      "name": "scan",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "corners",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

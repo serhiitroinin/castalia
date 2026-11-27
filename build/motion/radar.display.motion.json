@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "icon": "radar",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "scope": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 117.81
+    },
+    "sweep": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 131.777
+    },
+    "blip": {
+      "origin": [
+        24.886,
+        30.926
+      ],
+      "pathLength": 15.708
+    }
+  },
+  "recipes": [
+    {
+      "name": "ping",
+      "trigger": "loop",
+      "stagger": 150,
+      "tracks": [
+        {
+          "part": "blip",
+          "property": "opacity",
+          "duration": "xl",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 1
+            },
+            {
+              "at": 0.5,
+              "value": 0.35
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

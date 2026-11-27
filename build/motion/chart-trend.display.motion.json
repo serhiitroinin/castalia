@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "icon": "chart-trend",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "axes": {
+      "origin": [
+        24.5,
+        22.5
+      ],
+      "pathLength": 71.831
+    },
+    "trace": {
+      "origin": [
+        28.5,
+        20
+      ],
+      "pathLength": 42.448
+    }
+  },
+  "recipes": [
+    {
+      "name": "draw",
+      "trigger": "reveal",
+      "stagger": 90,
+      "tracks": [
+        {
+          "part": "trace",
+          "property": "draw",
+          "duration": "lg",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

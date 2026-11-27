@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "icon": "keyboard-off",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "case": {
+      "origin": [
+        12,
+        12.25
+      ],
+      "pathLength": 46.247
+    },
+    "keys": {
+      "origin": [
+        13,
+        11.625
+      ],
+      "pathLength": 21.85
+    },
+    "off": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 26.163
+    }
+  },
+  "recipes": [
+    {
+      "name": "off",
+      "trigger": "state",
+      "stagger": 90,
+      "tracks": [
+        {
+          "part": "off",
+          "property": "draw",
+          "duration": "lg",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

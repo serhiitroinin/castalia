@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "icon": "megaphone",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "horn": {
+      "origin": [
+        17,
+        31.385
+      ],
+      "pathLength": 116.899
+    },
+    "handle": {
+      "origin": [
+        22.5,
+        37.192
+      ],
+      "pathLength": 27.304
+    }
+  },
+  "recipes": [
+    {
+      "name": "wiggle",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "horn",
+          "property": "rotate",
+          "duration": "md",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 0.3,
+              "value": -8
+            },
+            {
+              "at": 0.65,
+              "value": 4
+            },
+            {
+              "at": 1,
+              "value": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "icon": "send-mail",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "envelope": {
+      "origin": [
+        15.25,
+        12
+      ],
+      "pathLength": 57.069
+    },
+    "lines": {
+      "origin": [
+        4.25,
+        12.25
+      ],
+      "pathLength": 6
+    }
+  },
+  "recipes": [
+    {
+      "name": "nudge",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "envelope",
+          "property": "translate",
+          "duration": "md",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": [
+                0,
+                0
+              ]
+            },
+            {
+              "at": 0.45,
+              "value": [
+                1,
+                0
+              ]
+            },
+            {
+              "at": 1,
+              "value": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

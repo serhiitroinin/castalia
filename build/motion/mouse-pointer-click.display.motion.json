@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "icon": "mouse-pointer-click",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "head": {
+      "origin": [
+        17,
+        15.5
+      ],
+      "pathLength": 66.459
+    },
+    "tail": {
+      "origin": [
+        17,
+        15.5
+      ],
+      "pathLength": 11.454
+    },
+    "rays": {
+      "origin": [
+        17,
+        15.5
+      ],
+      "pathLength": 13.5
+    }
+  },
+  "recipes": [
+    {
+      "name": "click",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "rays",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

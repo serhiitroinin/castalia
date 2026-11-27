@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "icon": "puzzle",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "piece": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 71.539
+    }
+  },
+  "recipes": [
+    {
+      "name": "wiggle",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "piece",
+          "property": "rotate",
+          "duration": "md",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 0.3,
+              "value": -8
+            },
+            {
+              "at": 0.65,
+              "value": 4
+            },
+            {
+              "at": 1,
+              "value": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "icon": "wifi-low",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "dot": {
+      "origin": [
+        12,
+        18
+      ],
+      "pathLength": 4.712
+    },
+    "wave-inner": {
+      "origin": [
+        12,
+        18
+      ],
+      "pathLength": 6.512
+    },
+    "ghost": {
+      "origin": [
+        12,
+        18
+      ],
+      "pathLength": 0
+    }
+  },
+  "recipes": [
+    {
+      "name": "weaker",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "wave-inner",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

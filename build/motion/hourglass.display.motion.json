@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "icon": "hourglass",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "glass": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 118.891
+    },
+    "bars": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 56
+    },
+    "sand": {
+      "origin": [
+        24,
+        38.75
+      ],
+      "pathLength": 20.601
+    }
+  },
+  "recipes": [
+    {
+      "name": "pulse",
+      "trigger": "loop",
+      "stagger": 150,
+      "tracks": [
+        {
+          "part": "sand",
+          "property": "opacity",
+          "duration": "xl",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 1
+            },
+            {
+              "at": 0.5,
+              "value": 0.35
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "icon": "headset",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "band": {
+      "origin": [
+        12,
+        7
+      ],
+      "pathLength": 23.748
+    },
+    "left-cup": {
+      "origin": [
+        5.5,
+        14.5
+      ],
+      "pathLength": 21.521
+    },
+    "right-cup": {
+      "origin": [
+        18.5,
+        14.5
+      ],
+      "pathLength": 21.521
+    },
+    "boom": {
+      "origin": [
+        5.5,
+        18
+      ],
+      "pathLength": 17.852
+    }
+  },
+  "recipes": [
+    {
+      "name": "beat",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "boom",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

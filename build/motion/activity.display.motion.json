@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "icon": "activity",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "pulse": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 81.027
+    }
+  },
+  "recipes": [
+    {
+      "name": "draw",
+      "trigger": "loop",
+      "stagger": 90,
+      "tracks": [
+        {
+          "part": "pulse",
+          "property": "draw",
+          "duration": "lg",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

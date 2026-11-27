@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "icon": "cloud-rain",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "cloud": {
+      "origin": [
+        24,
+        16.5
+      ],
+      "pathLength": 70.82
+    },
+    "fall": {
+      "origin": [
+        24,
+        36.25
+      ],
+      "pathLength": 27
+    }
+  },
+  "recipes": [
+    {
+      "name": "nudge",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "fall",
+          "property": "translate",
+          "duration": "md",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": [
+                0,
+                0
+              ]
+            },
+            {
+              "at": 0.45,
+              "value": [
+                0,
+                1
+              ]
+            },
+            {
+              "at": 1,
+              "value": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

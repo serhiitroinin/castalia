@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "icon": "bluetooth",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "rune": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 123.052
+    }
+  },
+  "recipes": [
+    {
+      "name": "on",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "rune",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

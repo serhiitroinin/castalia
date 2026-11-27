@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "icon": "hourglass-off",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "glass": {
+      "origin": [
+        15,
+        12
+      ],
+      "pathLength": 35.981
+    },
+    "bars": {
+      "origin": [
+        15.25,
+        12
+      ],
+      "pathLength": 23
+    },
+    "sand": {
+      "origin": [
+        15,
+        18.96
+      ],
+      "pathLength": 10.166
+    },
+    "off": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 26.163
+    }
+  },
+  "recipes": [
+    {
+      "name": "off",
+      "trigger": "state",
+      "stagger": 90,
+      "tracks": [
+        {
+          "part": "off",
+          "property": "draw",
+          "duration": "lg",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

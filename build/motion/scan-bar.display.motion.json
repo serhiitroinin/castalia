@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "icon": "scan-bar",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "corners": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 96.749
+    },
+    "line": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 36
+    }
+  },
+  "recipes": [
+    {
+      "name": "sweep",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "line",
+          "property": "translate",
+          "duration": "md",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": [
+                0,
+                0
+              ]
+            },
+            {
+              "at": 0.45,
+              "value": [
+                0,
+                1
+              ]
+            },
+            {
+              "at": 1,
+              "value": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

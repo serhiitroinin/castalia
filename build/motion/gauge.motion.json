@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "icon": "gauge",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "face": {
+      "origin": [
+        12.232,
+        11.994
+      ],
+      "pathLength": 53.17
+    },
+    "needle": {
+      "origin": [
+        12,
+        14
+      ],
+      "pathLength": 10.028
+    }
+  },
+  "recipes": [
+    {
+      "name": "sweep",
+      "trigger": "reveal",
+      "tracks": [
+        {
+          "part": "needle",
+          "property": "rotate",
+          "duration": "md",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": -60
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

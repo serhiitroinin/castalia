@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "icon": "server",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "housing": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 190.106
+    },
+    "slots": {
+      "origin": [
+        30.5,
+        24
+      ],
+      "pathLength": 18
+    },
+    "lights": {
+      "origin": [
+        13,
+        24
+      ],
+      "pathLength": 15.708
+    }
+  },
+  "recipes": [
+    {
+      "name": "pulse",
+      "trigger": "loop",
+      "stagger": 150,
+      "tracks": [
+        {
+          "part": "lights",
+          "property": "opacity",
+          "duration": "xl",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 1
+            },
+            {
+              "at": 0.5,
+              "value": 0.35
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

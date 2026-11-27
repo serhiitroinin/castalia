@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "icon": "calendar-arrow-down",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "page": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 69.658
+    },
+    "rings": {
+      "origin": [
+        12.25,
+        4.5
+      ],
+      "pathLength": 7
+    },
+    "badge": {
+      "origin": [
+        18,
+        18.25
+      ],
+      "pathLength": 13.071
+    }
+  },
+  "recipes": [
+    {
+      "name": "nudge",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "badge",
+          "property": "translate",
+          "duration": "md",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": [
+                0,
+                0
+              ]
+            },
+            {
+              "at": 0.45,
+              "value": [
+                0,
+                1
+              ]
+            },
+            {
+              "at": 1,
+              "value": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

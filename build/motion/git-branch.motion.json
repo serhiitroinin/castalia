@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "icon": "git-branch",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "trunk": {
+      "origin": [
+        5.75,
+        12
+      ],
+      "pathLength": 39.92
+    },
+    "branch": {
+      "origin": [
+        12.5,
+        11
+      ],
+      "pathLength": 15.813
+    },
+    "tip": {
+      "origin": [
+        19.25,
+        5.25
+      ],
+      "pathLength": 15.71
+    }
+  },
+  "recipes": [
+    {
+      "name": "pop",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "tip",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

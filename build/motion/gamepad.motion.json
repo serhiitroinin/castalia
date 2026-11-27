@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "icon": "gamepad",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "body": {
+      "origin": [
+        12.006,
+        12.5
+      ],
+      "pathLength": 59.537
+    },
+    "dpad": {
+      "origin": [
+        8,
+        10.5
+      ],
+      "pathLength": 8
+    },
+    "buttons": {
+      "origin": [
+        16.75,
+        10.5
+      ],
+      "pathLength": 9.425
+    }
+  },
+  "recipes": [
+    {
+      "name": "press",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "buttons",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

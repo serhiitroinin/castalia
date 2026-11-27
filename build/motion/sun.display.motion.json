@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "icon": "sun",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "disc": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 56.549
+    },
+    "rays": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 28.001
+    }
+  },
+  "recipes": [
+    {
+      "name": "spin",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "rays",
+          "property": "rotate",
+          "duration": "md",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 45
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

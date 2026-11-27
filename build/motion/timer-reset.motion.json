@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "icon": "timer-reset",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "face": {
+      "origin": [
+        12,
+        13.25
+      ],
+      "pathLength": 45.571
+    },
+    "hands": {
+      "origin": [
+        12,
+        13.25
+      ],
+      "pathLength": 7.266
+    },
+    "crown": {
+      "origin": [
+        15.5,
+        4.249
+      ],
+      "pathLength": 9.759
+    }
+  },
+  "recipes": [
+    {
+      "name": "rewind",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "hands",
+          "property": "rotate",
+          "duration": "md",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": -360
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

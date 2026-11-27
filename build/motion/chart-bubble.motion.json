@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "icon": "chart-bubble",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "bubbles": {
+      "origin": [
+        12.25,
+        12.75
+      ],
+      "pathLength": 65.981
+    }
+  },
+  "recipes": [
+    {
+      "name": "pop",
+      "trigger": "state",
+      "stagger": 60,
+      "tracks": [
+        {
+          "part": "bubbles",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

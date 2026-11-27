@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "icon": "terminal",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "chevron": {
+      "origin": [
+        14.85,
+        22.5
+      ],
+      "pathLength": 33.093
+    },
+    "cursor": {
+      "origin": [
+        33.35,
+        34.2
+      ],
+      "pathLength": 15.3
+    }
+  },
+  "recipes": [
+    {
+      "name": "nudge",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "chevron",
+          "property": "translate",
+          "duration": "md",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": [
+                0,
+                0
+              ]
+            },
+            {
+              "at": 0.45,
+              "value": [
+                1,
+                0
+              ]
+            },
+            {
+              "at": 1,
+              "value": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

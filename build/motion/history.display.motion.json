@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "icon": "history",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "face": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 113.314
+    },
+    "hands": {
+      "origin": [
+        24,
+        24
+      ],
+      "pathLength": 17.182
+    }
+  },
+  "recipes": [
+    {
+      "name": "rewind",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "hands",
+          "property": "rotate",
+          "duration": "md",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": -360
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

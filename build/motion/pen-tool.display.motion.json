@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "icon": "pen-tool",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "holder": {
+      "origin": [
+        24,
+        12.5
+      ],
+      "pathLength": 41.025
+    },
+    "nib": {
+      "origin": [
+        24,
+        30
+      ],
+      "pathLength": 106.741
+    }
+  },
+  "recipes": [
+    {
+      "name": "draw",
+      "trigger": "reveal",
+      "stagger": 90,
+      "tracks": [
+        {
+          "part": "nib",
+          "property": "draw",
+          "duration": "lg",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

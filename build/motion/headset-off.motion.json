@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "icon": "headset-off",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "band": {
+      "origin": [
+        12,
+        7
+      ],
+      "pathLength": 15.708
+    },
+    "left-cup": {
+      "origin": [
+        5.5,
+        14.5
+      ],
+      "pathLength": 19.751
+    },
+    "right-cup": {
+      "origin": [
+        18.5,
+        14.5
+      ],
+      "pathLength": 10.236
+    },
+    "boom": {
+      "origin": [
+        5.5,
+        18
+      ],
+      "pathLength": 17.852
+    },
+    "off": {
+      "origin": [
+        12.25,
+        12
+      ],
+      "pathLength": 26.519
+    }
+  },
+  "recipes": [
+    {
+      "name": "off",
+      "trigger": "state",
+      "stagger": 90,
+      "tracks": [
+        {
+          "part": "off",
+          "property": "draw",
+          "duration": "lg",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

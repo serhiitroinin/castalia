@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "icon": "lock-open",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "shackle": {
+      "origin": [
+        8.5,
+        11
+      ],
+      "pathLength": 16.831
+    },
+    "body": {
+      "origin": [
+        12,
+        16.125
+      ],
+      "pathLength": 50.696
+    }
+  },
+  "recipes": [
+    {
+      "name": "unlock",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "shackle",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

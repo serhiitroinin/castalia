@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "icon": "vault",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "door": {
+      "origin": [
+        26,
+        24
+      ],
+      "pathLength": 118.015
+    },
+    "wheel": {
+      "origin": [
+        26,
+        24
+      ],
+      "pathLength": 43.991
+    }
+  },
+  "recipes": [
+    {
+      "name": "spin",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "wheel",
+          "property": "rotate",
+          "duration": "md",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 90
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

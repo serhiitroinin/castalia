@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "icon": "kanban",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "board": {
+      "origin": [
+        12.25,
+        12.25
+      ],
+      "pathLength": 65.803
+    },
+    "lanes": {
+      "origin": [
+        12,
+        7.5
+      ],
+      "pathLength": 19
+    }
+  },
+  "recipes": [
+    {
+      "name": "pop",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "lanes",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

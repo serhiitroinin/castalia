@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "icon": "zoom-out",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "lens": {
+      "origin": [
+        10.75,
+        10.75
+      ],
+      "pathLength": 56.692
+    },
+    "mark": {
+      "origin": [
+        10.75,
+        10.75
+      ],
+      "pathLength": 8
+    }
+  },
+  "recipes": [
+    {
+      "name": "zoom",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "mark",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

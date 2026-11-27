@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "icon": "moon",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "moon": {
+      "origin": [
+        26.5,
+        23.5
+      ],
+      "pathLength": 130.879
+    }
+  },
+  "recipes": [
+    {
+      "name": "pop",
+      "trigger": "state",
+      "tracks": [
+        {
+          "part": "moon",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

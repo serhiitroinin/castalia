@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "icon": "message-circle-off",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "bubble": {
+      "origin": [
+        12.5,
+        11.25
+      ],
+      "pathLength": 45.692
+    },
+    "off": {
+      "origin": [
+        12,
+        11.999
+      ],
+      "pathLength": 26.165
+    }
+  },
+  "recipes": [
+    {
+      "name": "off",
+      "trigger": "state",
+      "stagger": 90,
+      "tracks": [
+        {
+          "part": "off",
+          "property": "draw",
+          "duration": "lg",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

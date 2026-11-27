@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "icon": "wifi",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "dot": {
+      "origin": [
+        24,
+        36
+      ],
+      "pathLength": 7.854
+    },
+    "wave-inner": {
+      "origin": [
+        24,
+        36
+      ],
+      "pathLength": 13.09
+    },
+    "wave-middle": {
+      "origin": [
+        24,
+        36
+      ],
+      "pathLength": 26.18
+    },
+    "wave-outer": {
+      "origin": [
+        24,
+        36
+      ],
+      "pathLength": 39.27
+    }
+  },
+  "recipes": [
+    {
+      "name": "connect",
+      "trigger": "state",
+      "stagger": 60,
+      "tracks": [
+        {
+          "part": "wave-inner",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        },
+        {
+          "part": "wave-middle",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        },
+        {
+          "part": "wave-outer",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
