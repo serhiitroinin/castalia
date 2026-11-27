@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="tube" data-origin="12 12">
+<path d="M8.625 3.375L8.625 16.875C8.625 18.946 10.304 20.625 12.375 20.625C14.446 20.625 16.125 18.946 16.125 16.875L16.125 3.375"/>
+<path d="M7.125 3.375L17.625 3.375"/>
+<path d="M8.625 12.375L16.125 12.375"/>
+</g>
+</svg>

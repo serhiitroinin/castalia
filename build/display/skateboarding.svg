@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="skater" data-origin="23.75 20.5">
+<circle cx="28" cy="9" r="4.5"/>
+<path d="M38 17L33.346 18.551C31.069 19.31 29.935 19.298 27.675 18.491L23.5 17L18.942 17.912C16.588 18.382 15.489 18.814 13.445 20.072L9.5 22.5"/>
+<path d="M23.5 17L20.5 25"/>
+<path d="M18 36.5L14.971 31.115C13.794 29.023 14.037 28.232 16.183 27.158L20.5 25L25.59 26.272C27.918 26.854 28.594 27.593 28.968 29.963L30 36.5"/>
+</g>
+<g data-part="board" data-origin="24 38">
+<path d="M5.5 32.5L7.7 34.7C9.14 36.14 10.1 36.5 12.5 36.5L35.5 36.5C37.9 36.5 38.86 36.14 40.3 34.7L42.5 32.5"/>
+<circle cx="12.5" cy="41" r="2.5" fill="currentColor" stroke="none"/>
+<circle cx="35.5" cy="41" r="2.5" fill="currentColor" stroke="none"/>
+</g>
+</svg>

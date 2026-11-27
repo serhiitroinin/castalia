@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="ball" data-origin="12 12">
+<path d="M12 2.699C16.953 2.7 21.301 7.047 21.301 12C21.301 16.953 16.953 21.301 12 21.301C7.047 21.301 2.7 16.953 2.699 12C2.699 7.047 7.047 2.7 12 2.699Z"/>
+<path d="M18.3 5.7L5.7 18.3M5.7 5.7L18.3 18.3"/>
+<path d="M11.7 2.701C10.939 7.52 7.52 10.939 2.701 11.7M21.299 12.3C16.48 13.061 13.061 16.48 12.3 21.299"/>
+</g>
+</svg>

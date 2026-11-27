@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "icon": "scales",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "stand": {
+      "origin": [
+        12.25,
+        12.25
+      ],
+      "pathLength": 25
+    },
+    "balance": {
+      "origin": [
+        12,
+        6.5
+      ],
+      "pathLength": 74.3
+    }
+  },
+  "recipes": [
+    {
+      "name": "wiggle",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "balance",
+          "property": "rotate",
+          "duration": "md",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 0.3,
+              "value": -8
+            },
+            {
+              "at": 0.65,
+              "value": 4
+            },
+            {
+              "at": 1,
+              "value": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

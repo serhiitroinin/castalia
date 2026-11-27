@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="house" data-origin="10.8 8.7">
+<path d="M5.1 12.9L5.1 10.182C5.1 8.996 5.415 8.7 6.675 8.7L14.957 8.7C16.191 8.7 16.5 8.996 16.5 10.182L16.5 12.9"/>
+<path d="M9.3 8.7L9.3 5.62C9.3 4.724 9.516 4.5 10.38 4.5L11.82 4.5C12.684 4.5 12.9 4.724 12.9 5.62L12.9 8.7"/>
+</g>
+<g data-part="hull" data-origin="12 15.9">
+<path d="M4.125 12.9L19.898 12.9C20.822 12.9 20.92 13.102 20.369 13.911L18.156 17.215C17.252 18.563 16.644 18.9 15.009 18.9L7.987 18.9C6.308 18.9 5.693 18.53 4.937 17.05L3.527 14.01C3.1 13.122 3.229 12.9 4.125 12.9Z"/>
+</g>
+</svg>

@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "icon": "atom",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "orbits": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 129.74
+    },
+    "nucleus": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 9.425
+    }
+  },
+  "recipes": [
+    {
+      "name": "spin",
+      "trigger": "loop",
+      "tracks": [
+        {
+          "part": "orbits",
+          "property": "rotate",
+          "duration": "md",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 60
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

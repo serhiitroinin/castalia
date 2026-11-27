@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="paddler" data-origin="12 7.8">
+<path d="M12.3 2.1C13.294 2.1 14.1 3.184 14.1 4.522C14.1 5.859 13.294 6.944 12.3 6.944C10.975 6.944 9.9 5.859 9.9 4.522C9.9 3.184 10.975 2.1 12.3 2.1Z"/>
+<path d="M12.3 8.7L12.3 13.5"/>
+</g>
+<g data-part="paddle" data-origin="12 9.798">
+<path d="M19.479 7.5L4.521 12.3"/>
+<path d="M4.521 12.3C3.998 10.577 8.44 10.15 8.699 10.905C8.951 11.766 5.038 13.574 4.521 12.3Z"/>
+<path d="M19.479 7.5C20.002 9.195 15.56 9.65 15.301 8.749C15.049 7.971 18.962 5.775 19.479 7.5Z"/>
+</g>
+<g data-part="hull" data-origin="12 17.68">
+<path d="M2.7 16.343C7.614 15.027 16.386 15.027 21.3 16.343C17.417 21.225 6.583 21.225 2.7 16.343Z"/>
+</g>
+</svg>

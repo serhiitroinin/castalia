@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="bubble" data-origin="12 12">
+<path d="M4.785 6.375L19.455 6.375C20.991 6.375 21.375 6.701 21.375 8.005L21.375 16.745C21.375 18.049 20.991 18.375 19.455 18.375L14.875 18.375C14.208 18.375 13.581 18.514 12.994 18.791L7.817 21.18C7.056 21.504 6.97 21.418 7.559 20.906L9.693 19.019C10.148 18.59 10.042 18.375 9.375 18.375L4.785 18.375C3.057 18.375 2.625 18.049 2.625 16.745L2.625 8.005C2.625 6.701 3.057 6.375 4.785 6.375Z"/>
+</g>
+<g data-part="antenna" data-origin="12 6">
+<path d="M12.375 4.124L12.375 6.375"/>
+<circle cx="12.375" cy="4.124" r="1.938" fill="currentColor" stroke="none"/>
+</g>
+<g data-part="face" data-origin="12 12.2">
+<path d="M9.375 11.625L9.375 13.125"/>
+<path d="M15.375 11.625L15.375 13.125"/>
+</g>
+</svg>

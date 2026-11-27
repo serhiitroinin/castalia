@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-wand-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M8.75 12.25L11.75 15.25" stroke="#000"/></mask></defs>
+<g data-part="wand" data-origin="4.5 19.5">
+<path d="M4.075 17.338L10.587 10.901C11.084 10.13 11.887 10.13 12.374 10.901L13.549 11.782C14.359 12.147 14.359 13.054 13.549 13.521L6.69 19.928C6.256 20.368 5.554 20.368 5.12 19.928L4.075 18.892C3.632 18.463 3.632 17.767 4.075 17.338Z" fill="currentColor" mask="url(#castalia-wand-solid-knock)"/>
+</g>
+<g data-part="sparkle" data-origin="17.5 6.5">
+<path d="M17.589 2.75C18.007 4.844 19.2 6.121 21.25 6.58C19.2 7.04 18.007 8.317 17.589 10.75C17.17 8.317 16.009 7.04 13.75 6.58C16.009 6.121 17.17 4.844 17.589 2.75Z" fill="currentColor" mask="url(#castalia-wand-solid-knock)"/>
+<path d="M20.25 12.75C20.43 13.568 20.93 14.067 21.75 14.247C20.93 14.427 20.43 14.926 20.25 15.75C20.07 14.926 19.57 14.427 18.75 14.247C19.57 14.067 20.07 13.568 20.25 12.75Z" fill="currentColor" mask="url(#castalia-wand-solid-knock)"/>
+</g>
+</svg>

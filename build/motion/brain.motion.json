@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "icon": "brain",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "brain": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 107.17
+    }
+  },
+  "recipes": [
+    {
+      "name": "pulse",
+      "trigger": "loop",
+      "stagger": 150,
+      "tracks": [
+        {
+          "part": "brain",
+          "property": "scale",
+          "duration": "xl",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 1
+            },
+            {
+              "at": 0.5,
+              "value": 0.85
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

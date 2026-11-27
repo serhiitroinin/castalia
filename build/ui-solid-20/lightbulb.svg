@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="bulb" data-origin="12 16">
+<path d="M9.3 15.9L9.3 14.804C9.3 13.509 5.7 12.314 5.7 9.175C5.7 5.599 8.319 2.7 12 2.7C15.681 2.7 18.3 5.599 18.3 9.175C18.3 12.314 14.7 13.509 14.7 14.804L14.7 15.9L9.3 15.9Z" fill="currentColor"/>
+<path d="M9.3 15.9L9.3 17.88C9.3 19.176 9.732 19.5 11.46 19.5L12.54 19.5C14.268 19.5 14.7 19.176 14.7 17.88L14.7 15.9"/>
+</g>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="pump" data-origin="17 24">
+<path d="M8 42.5L8 12.5C8 6.9 9.4 5.5 15 5.5L19 5.5C24.6 5.5 26 6.9 26 12.5L26 42.5"/>
+<path d="M5 42.5L29 42.5"/>
+<path d="M8 25.5L26 25.5"/>
+<path d="M17.5 9.5L14.366 14.027C13.273 15.605 13.476 15.94 15.381 15.702L18.619 15.298C20.524 15.06 20.637 15.314 19.186 16.572L13.5 21.5"/>
+</g>
+<g data-part="cable" data-origin="34 23">
+<path d="M38 22L38 29C38 32.2 37.2 33 34 33L26 33"/>
+<path d="M37 13L39 13C41.4 13 42 13.6 42 16L42 19C42 21.4 41.4 22 39 22L37 22C34.6 22 34 21.4 34 19L34 16C34 13.6 34.6 13 37 13Z"/>
+<path d="M26 15.5L34 15.5"/>
+</g>
+</svg>

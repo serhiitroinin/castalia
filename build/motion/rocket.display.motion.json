@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "icon": "rocket",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "rocket": {
+      "origin": [
+        21.773,
+        26.227
+      ],
+      "pathLength": 165.582
+    }
+  },
+  "recipes": [
+    {
+      "name": "nudge",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "rocket",
+          "property": "translate",
+          "duration": "md",
+          "easing": "ease.in-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": [
+                0,
+                0
+              ]
+            },
+            {
+              "at": 0.45,
+              "value": [
+                0.7071067811865476,
+                -0.7071067811865476
+              ]
+            },
+            {
+              "at": 1,
+              "value": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

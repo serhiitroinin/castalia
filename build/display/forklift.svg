@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="body" data-origin="17 30">
+<path d="M7.5 33.5L6.4 33.5C5.68 33.5 5.5 33.02 5.5 31.1L5.5 26C5.5 22.8 6.3 22 9.5 22L25.5 22C27.9 22 28.5 22.6 28.5 25L28.5 33.5"/>
+<path d="M16.5 33.5L19.5 33.5"/>
+<circle cx="12" cy="33.5" r="4.5"/>
+<circle cx="24" cy="33.5" r="4.5"/>
+</g>
+<g data-part="guard" data-origin="15.5 14.5">
+<path d="M8.5 22L8.5 10C8.5 7.6 9.1 7 11.5 7L19.5 7C21.9 7 22.5 7.6 22.5 10L22.5 22"/>
+</g>
+<g data-part="mast" data-origin="35.5 21.75">
+<path d="M28.5 27.75L34.5 27.75"/>
+<path d="M34.5 5.5L34.5 35.6C34.5 37.52 34.98 38 36.9 38L42.5 38"/>
+</g>
+</svg>

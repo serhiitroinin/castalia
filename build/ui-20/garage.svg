@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="house" data-origin="12 21">
+<path d="M13.739 5.097L19.542 8.4C20.948 9.197 21.3 9.799 21.3 11.373L21.3 19.009C21.3 20.842 20.896 21.3 19.279 21.3L16.5 21.3L16.5 11.373C16.5 10.195 16.2 9.9 15 9.9L9 9.9C7.8 9.9 7.5 10.195 7.5 11.373L7.5 21.3L4.721 21.3C3.104 21.3 2.7 20.842 2.7 19.009L2.7 11.373C2.7 9.799 3.052 9.197 4.458 8.4L10.261 5.097C11.652 4.302 12.348 4.302 13.739 5.097Z"/>
+</g>
+<g data-part="door" data-origin="12 10">
+<path d="M7.5 13.5L16.5 13.5"/>
+<path d="M7.5 17.1L16.5 17.1"/>
+</g>
+</svg>

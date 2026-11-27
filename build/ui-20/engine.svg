@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="block" data-origin="11.4 14.1">
+<path d="M7.205 11.345L8.062 10.526C8.783 9.735 9.204 9.3 10.191 9.3L14.9 9.3C16.18 9.3 16.5 9.967 16.5 11.19L16.5 17.605C16.5 18.678 16.18 18.9 14.9 18.9L9.986 18.9C8.751 18.9 8.241 18.767 7.473 18.211L7.205 17.957C6.481 17.271 6.3 16.838 6.3 15.791L6.3 13.184C6.3 12.346 6.481 11.988 7.205 11.345Z"/>
+</g>
+<g data-part="cap" data-origin="11.4 6.9">
+<path d="M12.3 4.5L12.3 9.3"/>
+<path d="M8.7 4.5L14.1 4.5"/>
+</g>
+<g data-part="bracket" data-origin="4.5 14.4">
+<path d="M2.7 11.7L2.7 17.1"/>
+<path d="M2.7 14.1L6.3 14.1"/>
+</g>
+<g data-part="fan" data-origin="18.9 14.031">
+<path d="M16.5 11.19L20.144 10.03C21.069 9.485 21.3 9.906 21.3 10.885L21.3 17.403C21.3 18.353 21.085 18.448 20.227 18.051L16.5 16.009"/>
+</g>
+</svg>

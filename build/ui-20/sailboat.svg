@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="sails" data-origin="12.01 9.597">
+<path d="M12.3 5.542L5.605 10.951C4.867 11.55 4.924 11.7 5.897 11.7L18.137 11.7C19.043 11.7 19.135 11.521 18.544 10.807L13.005 3.789C12.441 3.066 12.3 3.12 12.3 4.051L12.3 15.9"/>
+</g>
+<g data-part="hull" data-origin="11.996 18">
+<path d="M4.134 15.9L19.869 15.9C20.865 15.9 20.931 16.074 20.215 16.769L18.321 18.652C17.248 19.81 16.609 20.1 15.126 20.1L7.98 20.1C6.354 20.1 5.704 19.764 4.734 18.42L3.654 16.908C3.078 16.102 3.174 15.9 4.134 15.9Z"/>
+</g>
+</svg>

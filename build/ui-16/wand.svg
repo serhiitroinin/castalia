@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="wand" data-origin="4.5 19.5">
+<path d="M3.725 16.747L10.504 9.891C10.972 9.261 11.731 9.261 12.199 9.891L14.109 11.804C14.743 12.273 14.743 13.032 14.109 13.501L7.256 20.275C6.788 20.743 6.03 20.743 5.562 20.275L3.725 18.44C3.257 17.973 3.257 17.215 3.725 16.747Z"/>
+</g>
+<g data-part="sparkle" data-origin="17.5 6.5">
+<path d="M17.87 2.625C18.321 4.605 19.573 5.812 21.375 6.246C19.573 6.681 18.321 7.888 17.87 10.125C17.42 7.888 16.168 6.681 13.875 6.246C16.168 5.812 17.42 4.605 17.87 2.625Z"/>
+<circle cx="20.625" cy="13.875" r="1.125" fill="currentColor" stroke="none"/>
+</g>
+</svg>

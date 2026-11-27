@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="ribbon" data-origin="12 5.7">
+<path d="M7.1 8.7L5.257 3.808C4.928 2.922 5.087 2.7 6.076 2.7L8.736 2.7C9.715 2.7 10.059 2.915 10.457 3.776L11.503 6.038C11.901 6.899 12.099 6.899 12.497 6.038L13.543 3.776C13.941 2.915 14.285 2.7 15.264 2.7L17.924 2.7C18.913 2.7 19.072 2.922 18.743 3.808L16.9 8.7"/>
+</g>
+<g data-part="medal" data-origin="12 16">
+<path d="M12 11.1C14.817 11.1 17.1 13.383 17.1 16.2C17.1 19.017 14.817 21.3 12 21.3C9.183 21.3 6.9 19.017 6.9 16.2C6.9 13.383 9.183 11.1 12 11.1Z"/>
+</g>
+</svg>

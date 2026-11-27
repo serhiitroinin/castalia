@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "icon": "bot-off",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "head": {
+      "origin": [
+        12,
+        20.5
+      ],
+      "pathLength": 38.833
+    },
+    "antenna": {
+      "origin": [
+        12,
+        8
+      ],
+      "pathLength": 12.639
+    },
+    "face": {
+      "origin": [
+        12,
+        13
+      ],
+      "pathLength": 3.5
+    },
+    "off": {
+      "origin": [
+        12,
+        12
+      ],
+      "pathLength": 26.163
+    }
+  },
+  "recipes": [
+    {
+      "name": "off",
+      "trigger": "state",
+      "stagger": 90,
+      "tracks": [
+        {
+          "part": "off",
+          "property": "draw",
+          "duration": "lg",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

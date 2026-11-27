@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-rocket-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><circle cx="13.125" cy="10.875" r="1.125" fill="#000" stroke="none"/></mask></defs>
+<g data-part="rocket" data-origin="10.864 13.136">
+<path d="M18.854 5.146C19.761 9.047 18.081 12.317 15.569 14.475L13.266 17.125C12.203 18 11.509 18 10.817 17.125L6.875 13.183C6 12.491 6 11.797 6.875 10.734L9.525 8.431C11.683 5.919 14.953 4.239 18.854 5.146Z" fill="currentColor" mask="url(#castalia-rocket-16-solid-knock)"/>
+<path d="M9.375 8.625L6.373 8.625C5.514 8.625 5.124 8.765 4.792 9.047L2.625 10.875L6.373 11.625"/>
+<path d="M15.375 14.625L15.375 17.627C15.375 18.486 15.235 18.876 14.953 19.208L13.125 21.375L12.375 17.627"/>
+<path d="M7.542 13.875C5.625 15.292 5.625 18.375 5.625 18.375C5.625 18.375 8.708 18.375 10.125 16.458"/>
+</g>
+</svg>

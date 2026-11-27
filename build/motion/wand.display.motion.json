@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "icon": "wand",
+  "size": "display",
+  "viewBox": 48,
+  "parts": {
+    "wand": {
+      "origin": [
+        9,
+        39
+      ],
+      "pathLength": 67.879
+    },
+    "sparkle": {
+      "origin": [
+        35,
+        13
+      ],
+      "pathLength": 63.232
+    }
+  },
+  "recipes": [
+    {
+      "name": "wiggle",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "wand",
+          "property": "rotate",
+          "duration": "md",
+          "easing": "ease.out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0
+            },
+            {
+              "at": 0.3,
+              "value": -8
+            },
+            {
+              "at": 0.65,
+              "value": 4
+            },
+            {
+              "at": 1,
+              "value": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

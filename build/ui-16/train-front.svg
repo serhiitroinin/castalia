@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="train" data-origin="12 12">
+<path d="M9.938 2.625L14.063 2.625C17.925 2.625 19.125 3.696 19.125 7.982L19.125 16.125C19.125 17.325 18.765 17.625 17.411 17.625L6.589 17.625C5.235 17.625 4.875 17.325 4.875 16.125L4.875 7.982C4.875 3.696 6.075 2.625 9.938 2.625Z"/>
+<path d="M4.875 10.125L19.125 10.125"/>
+<circle cx="7.875" cy="13.875" r="1.125" fill="currentColor" stroke="none"/>
+<circle cx="16.125" cy="13.875" r="1.125" fill="currentColor" stroke="none"/>
+<path d="M7.875 17.625L6.375 21.375"/>
+<path d="M16.125 17.625L17.625 21.375"/>
+</g>
+</svg>

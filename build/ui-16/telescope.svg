@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="tube" data-origin="12.557 10.516">
+<path d="M4.165 8.941L16.364 2.871C17.272 2.443 17.605 2.559 18.028 3.507L18.956 6.091C19.307 7.045 19.191 7.395 18.516 7.839L6.885 13.605C5.765 14.051 5.354 13.938 4.832 12.904L3.592 10.69C3.207 9.736 3.314 9.386 4.165 8.941Z"/>
+<path d="M4.125 11.625L2.625 12.375"/>
+</g>
+<g data-part="tripod" data-origin="12.749 16.125">
+<path d="M12.375 10.875L7.124 21.375"/>
+<path d="M12.375 10.875L12.375 21.375"/>
+<path d="M12.375 10.875L18.375 21.375"/>
+</g>
+</svg>

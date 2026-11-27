@@ -173,3 +173,9 @@ Icons that shipped without passing the naming test (at least 2 of 3 judges right
 | swatch-book | 2 | color swatches, mobile phone, eraser | fanned strips read as swatches to one judge and as single slabs to the others at 16 |
 | vector | 2 | curve tool, drone, pen tool | pen-tool path reads as the tool, not the vector object |
 | vignette | 2 | oval cutout, eye, ellipse tool | dark corners around an oval read as a cutout or an eye |
+| bus-front | 1 | bus, bus, bus | front view reads as the base bus concept (sibling collision) |
+| car-front | 1 | car, car, car | front view reads as the base car concept (sibling collision) |
+| train-front | 1 | train, train, train | front view reads as the base train concept (sibling collision) |
+| test-tube-diagonal | 1 | test tube, test tube, test tube | tilted tube reads as the base test-tube concept (sibling collision) |
+| door-closed | 1 | closed door, door, door | shut door reads as the base door concept (sibling collision) |
+| circle-equal | 1 | circled equals sign, equals sign, menu | two bars in a ring read as the plain equal glyph or a menu |

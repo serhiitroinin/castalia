@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="orbit" data-origin="12 12">
+<path d="M19.875 8.418C19.988 5.654 18.029 4.346 14.935 5.096C11.793 5.88 8.027 8.61 5.84 11.856C3.662 15.023 3.554 17.619 5.569 18.661C7.594 19.758 11.291 18.953 14.531 16.804"/>
+</g>
+<g data-part="planet" data-origin="12.375 12.375">
+<circle cx="12.375" cy="12.375" r="2" fill="currentColor" stroke="none"/>
+</g>
+<g data-part="moon" data-origin="18.375 13.125">
+<circle cx="18.375" cy="13.125" r="2" fill="currentColor" stroke="none"/>
+</g>
+</svg>

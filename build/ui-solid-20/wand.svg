@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-wand-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M8.7 12.3L11.7 15.3" stroke="#000"/></mask></defs>
+<g data-part="wand" data-origin="4.5 19.5">
+<path d="M3.651 17.525L10.537 10.681C11.034 9.785 11.824 9.785 12.261 10.681L13.319 11.739C14.211 12.176 14.211 12.919 13.319 13.382L6.475 20.349C6.007 20.818 5.248 20.818 4.78 20.349L3.651 19.22C3.182 18.752 3.182 17.993 3.651 17.525Z" fill="currentColor" mask="url(#castalia-wand-20-solid-knock)"/>
+</g>
+<g data-part="sparkle" data-origin="17.5 6.5">
+<path d="M17.499 2.7C17.924 4.71 19.107 5.936 21.3 6.377C19.107 6.818 17.924 8.044 17.499 10.5C17.073 8.044 15.891 6.818 13.5 6.377C15.891 5.936 17.073 4.71 17.499 2.7Z" fill="currentColor" mask="url(#castalia-wand-20-solid-knock)"/>
+<circle cx="20.1" cy="14.1" r="0.9" fill="currentColor" stroke="none"/>
+</g>
+</svg>

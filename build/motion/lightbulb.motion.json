@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "icon": "lightbulb",
+  "size": "ui",
+  "viewBox": 24,
+  "parts": {
+    "bulb": {
+      "origin": [
+        12,
+        16
+      ],
+      "pathLength": 57.04
+    }
+  },
+  "recipes": [
+    {
+      "name": "glow",
+      "trigger": "hover",
+      "tracks": [
+        {
+          "part": "bulb",
+          "property": "scale",
+          "duration": "sm",
+          "easing": "ease.back-out",
+          "keyframes": [
+            {
+              "at": 0,
+              "value": 0.92
+            },
+            {
+              "at": 1,
+              "value": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

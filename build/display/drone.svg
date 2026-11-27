@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="body" data-origin="24 24">
+<path d="M22 19L26 19C28.4 19 29 19.6 29 22L29 26C29 28.4 28.4 29 26 29L22 29C19.6 29 19 28.4 19 26L19 22C19 19.6 19.6 19 22 19Z"/>
+<path d="M15.743 15.743L19 19M32.257 15.743L29 19M29 29L32.257 32.257M19 29L15.743 32.257"/>
+</g>
+<g data-part="rotors" data-origin="24 24">
+<circle cx="11.5" cy="11.5" r="6"/>
+<circle cx="36.5" cy="11.5" r="6"/>
+<circle cx="36.5" cy="36.5" r="6"/>
+<circle cx="11.5" cy="36.5" r="6"/>
+</g>
+</svg>

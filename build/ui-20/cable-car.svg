@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="cable" data-origin="12 6.6">
+<path d="M21.3 3.3L2.7 7.5"/>
+<path d="M12.3 5.1L12.3 9.9"/>
+</g>
+<g data-part="cabin" data-origin="12 15.6">
+<path d="M9.254 9.9L15.069 9.9C17.654 9.9 18.3 10.62 18.3 13.5L18.3 17.8C18.3 20.6 17.654 21.3 15.069 21.3L9.254 21.3C6.411 21.3 5.7 20.6 5.7 17.8L5.7 13.5C5.7 10.62 6.411 9.9 9.254 9.9Z"/>
+<path d="M5.7 15.3L18.3 15.3"/>
+<path d="M12.3 9.9L12.3 15.3"/>
+</g>
+</svg>

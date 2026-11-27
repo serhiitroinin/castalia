@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-lightbulb-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M11.25 5.75C10.091 6.021 8.863 6.767 8.25 7.75" stroke="#000"/></mask></defs>
+<g data-part="bulb" data-origin="12 16">
+<path d="M9.75 16.25L9.75 15.086C9.75 13.71 5.75 12.441 5.75 9.108C5.75 5.777 8.195 2.75 12.229 2.75C15.84 2.75 18.75 5.777 18.75 9.108C18.75 12.441 14.75 13.71 14.75 15.086L14.75 16.25L9.75 16.25Z" fill="currentColor" mask="url(#castalia-lightbulb-solid-knock)"/>
+<path d="M9.75 16.25L9.75 18.175C9.75 19.435 10.142 19.75 11.725 19.75L12.733 19.75C14.347 19.75 14.75 19.435 14.75 18.175L14.75 16.25"/>
+</g>
+</svg>

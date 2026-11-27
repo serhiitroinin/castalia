@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="building" data-origin="10.875 11.976">
+<path d="M19.125 14.097L19.125 4.743C19.125 3.049 18.756 2.625 17.279 2.625L6.875 2.625C5.275 2.625 4.875 3.049 4.875 4.743L4.875 21.327L11.625 21.327"/>
+<path d="M2.625 21.327L11.625 21.327"/>
+<circle cx="8.625" cy="7.125" r="1.125" fill="currentColor" stroke="none"/>
+<circle cx="15.375" cy="7.125" r="1.125" fill="currentColor" stroke="none"/>
+<circle cx="8.625" cy="12.375" r="1.125" fill="currentColor" stroke="none"/>
+<circle cx="15.375" cy="12.375" r="1.125" fill="currentColor" stroke="none"/>
+</g>
+<g data-part="badge" data-origin="19.25 19.25">
+<path d="M22.125 17.625L18.716 20.916C18.12 21.596 17.815 21.604 17.188 20.953L16.125 19.874"/>
+</g>
+</svg>

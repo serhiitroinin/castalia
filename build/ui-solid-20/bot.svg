@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-bot-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M9.3 12.3L9.3 14.1" stroke="#000"/><path d="M15.3 12.3L15.3 14.1" stroke="#000"/></mask></defs>
+<g data-part="head" data-origin="12 20.5">
+<path d="M9.3 8.1L15.3 8.1C18.66 8.1 19.5 9.016 19.5 12.686L19.5 16.38C19.5 19.836 18.66 20.7 15.3 20.7L9.3 20.7C5.46 20.7 4.5 19.836 4.5 16.38L4.5 12.686C4.5 9.016 5.46 8.1 9.3 8.1Z" fill="currentColor" mask="url(#castalia-bot-20-solid-knock)"/>
+<path d="M2.1 14.7L4.5 14.7"/>
+<path d="M19.5 14.7L21.9 14.7"/>
+</g>
+<g data-part="antenna" data-origin="12 8">
+<path d="M12.3 3.9L12.3 8.1"/>
+<circle cx="12.3" cy="3.9" r="1.6" fill="currentColor" stroke="none"/>
+</g>
+</svg>

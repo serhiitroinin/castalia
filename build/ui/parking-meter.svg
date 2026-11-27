@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="head" data-origin="12.25 8.5">
+<path d="M11.25 2.75L13.184 2.75C17.25 2.75 18.25 3.827 18.25 7.843L18.25 12.25C18.25 13.85 17.85 14.25 16.25 14.25L8.25 14.25C6.65 14.25 6.25 13.85 6.25 12.25L6.25 7.843C6.25 3.827 7.25 2.75 11.25 2.75Z"/>
+</g>
+<g data-part="dial" data-origin="12.25 8.375">
+<path d="M8.75 9.75C8.75 7.643 10.317 6.25 12.25 6.25C14.102 6.25 15.75 7.643 15.75 9.75"/>
+<path d="M13.75 7.25L12.25 9.75"/>
+<circle cx="12.25" cy="9.75" r="0.75" fill="currentColor" stroke="none"/>
+</g>
+<g data-part="post" data-origin="12.25 17.75">
+<path d="M12.25 14.25L12.25 21.25"/>
+<path d="M9.25 21.25L15.25 21.25"/>
+</g>
+</svg>

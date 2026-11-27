@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="envelope" data-origin="24 18.25">
+<path d="M19 31L12.309 25.75A13.5 13.5 0 0 1 24 5.5A13.5 13.5 0 0 1 35.691 25.75L29 31L19 31Z"/>
+<path d="M24 5.5C16.5 7.5 17.5 25 19 31M24 5.5C31.5 7.5 30.5 25 29 31"/>
+</g>
+<g data-part="basket" data-origin="24 36.75">
+<path d="M19 31L20.5 36"/>
+<path d="M29 31L27.5 36"/>
+<path d="M23.5 36L24.5 36C26.9 36 27.5 36.585 27.5 38.925L27.5 39.575C27.5 41.915 26.9 42.5 24.5 42.5L23.5 42.5C21.1 42.5 20.5 41.915 20.5 39.575L20.5 38.925C20.5 36.585 21.1 36 23.5 36Z"/>
+</g>
+</svg>

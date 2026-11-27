@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="block" data-origin="22.75 28.5">
+<path d="M14.197 22.303L15.803 20.697C17.161 19.339 17.98 19 19.9 19L30 19C32.4 19 33 19.6 33 22L33 35C33 37.4 32.4 38 30 38L19.5 38C17.1 38 16.14 37.64 14.7 36.2L14.197 35.697C12.839 34.339 12.5 33.52 12.5 31.6L12.5 26.4C12.5 24.48 12.839 23.661 14.197 22.303Z"/>
+</g>
+<g data-part="cap" data-origin="22.75 14">
+<path d="M24 9L24 19"/>
+<path d="M17 9L28.5 9"/>
+</g>
+<g data-part="bracket" data-origin="9 28.5">
+<path d="M5.5 23L5.5 34"/>
+<path d="M5.5 28.5L12.5 28.5"/>
+</g>
+<g data-part="fan" data-origin="37.75 27.922">
+<path d="M33 22L40.211 19.723C42.042 19.145 42.5 19.48 42.5 21.4L42.5 34.6C42.5 36.52 42.075 36.776 40.376 35.882L33 32"/>
+</g>
+</svg>

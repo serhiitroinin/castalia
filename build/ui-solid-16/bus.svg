@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-bus-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M7.125 12.375C9.196 12.375 10.875 14.39 10.875 16.875C10.875 19.36 9.196 21.375 7.125 21.375C4.924 21.375 2.625 19.36 2.625 16.875C2.625 14.39 4.924 12.375 7.125 12.375Z" stroke="#000"/><path d="M17.625 12.375C19.826 12.375 22.125 14.39 22.125 16.875C22.125 19.36 19.826 21.375 17.625 21.375C15.14 21.375 13.125 19.36 13.125 16.875C13.125 14.39 15.14 12.375 17.625 12.375Z" stroke="#000"/><path d="M3.375 10.125L21.375 10.125" stroke="#000"/></mask></defs>
+<g data-part="bus" data-origin="12.375 13.125">
+<path d="M3.375 15.604L3.375 8.216C3.375 5.543 4.031 4.875 6.656 4.875L18.094 4.875C20.719 4.875 21.375 5.543 21.375 8.216L21.375 15.604C21.375 16.621 21.15 16.875 20.25 16.875L4.5 16.875C3.6 16.875 3.375 16.621 3.375 15.604Z" fill="currentColor" mask="url(#castalia-bus-16-solid-knock)"/>
+<circle cx="7.125" cy="16.875" r="3.125" fill="currentColor" stroke="none"/>
+<circle cx="17.625" cy="16.875" r="3.125" fill="currentColor" stroke="none"/>
+</g>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-magnet-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M6.3 5.7L11.1 10.5" stroke="#000"/><path d="M13.5 12.9L18.9 17.7" stroke="#000"/></mask></defs>
+<g data-part="magnet" data-origin="12.008 12.292">
+<path d="M5.02 8.272L9.42 3.828C10.079 3.13 10.408 3.13 11.066 3.828L12.848 5.734C13.508 6.392 13.508 6.722 12.848 7.38L8.528 11.7C7.487 12.741 7.487 14.43 8.529 15.472C9.57 16.513 11.259 16.513 12.3 15.471L17.009 11.151C17.75 10.493 18.121 10.493 18.861 11.151L20.772 12.934C21.47 13.593 21.47 13.921 20.772 14.58L16.007 18.981C12.789 22.058 8.052 22.045 5.05 18.951C1.955 15.948 1.942 11.211 5.02 8.272Z" fill="currentColor" mask="url(#castalia-magnet-20-solid-knock)"/>
+</g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="head" data-origin="24 41">
+<path d="M18 16L30 16C37.2 16 39 17.8 39 25L39 32C39 39.2 37.2 41 30 41L18 41C10.8 41 9 39.2 9 32L9 25C9 17.8 10.8 16 18 16Z"/>
+<path d="M4.5 28.5L9 28.5"/>
+<path d="M39 28.5L43.5 28.5"/>
+</g>
+<g data-part="antenna" data-origin="24 16">
+<path d="M24 7L24 16"/>
+<circle cx="24" cy="7" r="2.375" fill="currentColor" stroke="none"/>
+</g>
+<g data-part="face" data-origin="24 26">
+<path d="M18 24.25L18 27.75"/>
+<path d="M30 24.25L30 27.75"/>
+<path d="M20.5 34.25L27.5 34.25"/>
+</g>
+</svg>

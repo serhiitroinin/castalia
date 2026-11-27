@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="balloon" data-origin="12 15.75">
+<path d="M12.3 2.1C16.038 2.1 18.3 4.909 18.3 8.228C18.3 11.547 15.359 14.1 12.3 14.1C8.82 14.1 5.7 11.547 5.7 8.228C5.7 4.909 8.1 2.1 12.3 2.1Z" fill="currentColor"/>
+<path d="M12.3 14.1L13.153 15.09C13.674 15.738 13.572 15.9 12.45 15.9L12.141 15.9C10.943 15.9 10.721 15.738 11.427 15.09L12.3 14.1Z" fill="currentColor"/>
+</g>
+<g data-part="string" data-origin="12 15.75">
+<path d="M12.3 14.1L12.3 17.074C12.3 18.013 10.5 18.248 10.5 19.187C10.5 20.126 12.6 20.361 12.9 21.3"/>
+</g>
+</svg>

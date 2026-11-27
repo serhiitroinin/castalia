@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="church" data-origin="24 42.5">
+<path d="M7 39.5L7 32.9C7 30.98 7.426 30.278 9.128 29.39L16.372 25.61C18.074 24.722 18.5 24.02 18.5 22.1L18.5 19.9C18.5 17.98 18.839 17.161 20.197 15.803L22.303 13.697C23.661 12.339 24.339 12.339 25.697 13.697L27.803 15.803C29.161 17.161 29.5 17.98 29.5 19.9L29.5 22.1C29.5 24.02 29.926 24.722 31.628 25.61L38.872 29.39C40.574 30.278 41 30.98 41 32.9L41 39.5C41 41.9 40.4 42.5 38 42.5L10 42.5C7.6 42.5 7 41.9 7 39.5Z"/>
+<path d="M19.5 42.5L19.5 37A4.5 4.5 0 0 1 28.5 37L28.5 42.5"/>
+<circle cx="24" cy="25" r="1.25" fill="currentColor" stroke="none"/>
+</g>
+<g data-part="cross" data-origin="24 12">
+<path d="M24 4.5L24 12"/>
+<path d="M21 7L27 7"/>
+</g>
+</svg>

@@ -105,6 +105,33 @@
     ],
     "bathtub": [
       "bath"
+    ],
+    "motorcycle": [
+      "motorbike"
+    ],
+    "flask-conical": [
+      "flask"
+    ],
+    "radiation": [
+      "radioactive"
+    ],
+    "segment": [
+      "line"
+    ],
+    "diamond": [
+      "rhombus"
+    ],
+    "cube": [
+      "box"
+    ],
+    "grip-vertical": [
+      "drag"
+    ],
+    "chess-knight": [
+      "chess"
+    ],
+    "shirt": [
+      "t-shirt"
     ]
   },
   "accept": {
@@ -7145,6 +7172,439 @@
     "washing-machine": [
       "washer",
       "laundry"
+    ],
+    "atom": [
+      "nucleus",
+      "electron",
+      "atomic"
+    ],
+    "ball-bowling": [
+      "bowling",
+      "bowling ball",
+      "tenpin"
+    ],
+    "ball-tennis": [
+      "tennis",
+      "tennis ball"
+    ],
+    "basketball": [
+      "basketball ball",
+      "hoops"
+    ],
+    "beaker": [
+      "measuring cup"
+    ],
+    "bicycle": [
+      "bike",
+      "cycling",
+      "pushbike"
+    ],
+    "biohazard": [
+      "toxic",
+      "biological hazard",
+      "contamination"
+    ],
+    "bus-front": [
+      "bus stop",
+      "bus front"
+    ],
+    "bus": [
+      "coach",
+      "public transport",
+      "autobus"
+    ],
+    "cable-car": [
+      "gondola",
+      "gondola lift",
+      "ski lift",
+      "aerial tramway",
+      "ropeway"
+    ],
+    "car-front": [
+      "car front view"
+    ],
+    "car": [
+      "automobile",
+      "auto",
+      "sedan",
+      "saloon"
+    ],
+    "caravan": [
+      "trailer",
+      "camper",
+      "travel trailer",
+      "rv"
+    ],
+    "crane": [
+      "mobile crane",
+      "crane truck"
+    ],
+    "drone": [
+      "quadcopter",
+      "uav",
+      "quadrocopter"
+    ],
+    "engine": [
+      "motor",
+      "check engine",
+      "car engine"
+    ],
+    "equal-not": [
+      "not equal",
+      "unequal",
+      "inequality"
+    ],
+    "ev-station": [
+      "charging station",
+      "ev charger",
+      "charge point",
+      "electric vehicle charging"
+    ],
+    "flask-conical": [
+      "erlenmeyer"
+    ],
+    "flask-round": [
+      "round bottom flask"
+    ],
+    "football": [
+      "soccer",
+      "soccer ball",
+      "football ball"
+    ],
+    "forklift": [
+      "fork lift",
+      "lift truck",
+      "forklift truck"
+    ],
+    "galaxy": [
+      "milky way",
+      "cosmos",
+      "universe"
+    ],
+    "golf": [
+      "golf course",
+      "golf hole",
+      "putting green",
+      "golf flag"
+    ],
+    "helicopter": [
+      "chopper",
+      "heli"
+    ],
+    "hot-air-balloon": [
+      "air balloon",
+      "balloon ride"
+    ],
+    "kayak": [
+      "kayaking",
+      "paddling",
+      "canoeing",
+      "canoe"
+    ],
+    "ladder": [
+      "climb",
+      "stepladder"
+    ],
+    "lightbulb-off": [
+      "light off",
+      "no idea",
+      "bulb off"
+    ],
+    "lightbulb": [
+      "idea",
+      "bulb",
+      "tip",
+      "hint",
+      "light"
+    ],
+    "magnet": [
+      "magnetic",
+      "attract",
+      "horseshoe"
+    ],
+    "medal": [
+      "prize",
+      "medallion",
+      "olympic medal"
+    ],
+    "moped": [
+      "motor scooter",
+      "step-through"
+    ],
+    "motorcycle": [
+      "motor bike"
+    ],
+    "omega": [
+      "ohm",
+      "greek omega"
+    ],
+    "orbit": [
+      "revolve",
+      "orbital"
+    ],
+    "parentheses": [
+      "parens",
+      "round brackets",
+      "parenthesis"
+    ],
+    "parking-meter": [
+      "meter",
+      "pay parking",
+      "parking fee"
+    ],
+    "parking": [
+      "car park",
+      "parking lot",
+      "parking sign"
+    ],
+    "pi": [
+      "pi symbol",
+      "constant"
+    ],
+    "ping-pong": [
+      "table tennis",
+      "ping pong paddle",
+      "table tennis bat"
+    ],
+    "pool": [
+      "swimming pool",
+      "pool ladder"
+    ],
+    "radiation": [
+      "nuclear",
+      "trefoil"
+    ],
+    "rocket": [
+      "launch",
+      "startup",
+      "deploy",
+      "spaceship"
+    ],
+    "sailboat": [
+      "sailing boat",
+      "yacht",
+      "sail",
+      "sailing"
+    ],
+    "scales": [
+      "balance",
+      "justice",
+      "law",
+      "legal"
+    ],
+    "scooter-electric": [
+      "e-scooter",
+      "electric scooter",
+      "escooter"
+    ],
+    "scooter": [
+      "kick scooter",
+      "push scooter"
+    ],
+    "segment": [
+      "line",
+      "line segment",
+      "straight line"
+    ],
+    "ship": [
+      "boat",
+      "ferry",
+      "cruise ship",
+      "steamship",
+      "vessel"
+    ],
+    "skateboarding": [
+      "skateboard",
+      "skater",
+      "skating"
+    ],
+    "slash": [
+      "forward slash",
+      "solidus"
+    ],
+    "sunglasses": [
+      "shades",
+      "sun glasses"
+    ],
+    "swimming": [
+      "swim",
+      "swimmer",
+      "freestyle"
+    ],
+    "telescope": [
+      "astronomy",
+      "stargazing",
+      "observatory"
+    ],
+    "test-tube-diagonal": [
+      "vial",
+      "sample"
+    ],
+    "test-tube": [
+      "vial",
+      "sample"
+    ],
+    "tractor": [
+      "farm tractor",
+      "farm vehicle"
+    ],
+    "traffic-cone": [
+      "road cone",
+      "safety cone",
+      "pylon"
+    ],
+    "train-front": [
+      "locomotive front"
+    ],
+    "train": [
+      "railway",
+      "rail",
+      "locomotive",
+      "railroad"
+    ],
+    "treadmill": [
+      "running machine",
+      "treadmill workout"
+    ],
+    "van": [
+      "minivan",
+      "people carrier",
+      "mpv"
+    ],
+    "volleyball": [
+      "volleyball ball",
+      "beach volleyball"
+    ],
+    "yoga": [
+      "yoga pose",
+      "tree pose"
+    ],
+    "ampersand": [
+      "and",
+      "and sign",
+      "and symbol"
+    ],
+    "balloon": [
+      "party balloon",
+      "birthday balloon"
+    ],
+    "bot-message-square": [
+      "chatbot",
+      "ai chat",
+      "bot chat",
+      "assistant chat"
+    ],
+    "bot-off": [
+      "bot disabled",
+      "robot off",
+      "chatbot off",
+      "no bot"
+    ],
+    "bot": [
+      "robot",
+      "robot head",
+      "ai assistant"
+    ],
+    "brain": [
+      "mind",
+      "intelligence",
+      "thinking",
+      "cognition"
+    ],
+    "building-check": [
+      "verified business",
+      "verified company",
+      "approved office",
+      "building verified"
+    ],
+    "building": [
+      "office",
+      "office building",
+      "company",
+      "tower block"
+    ],
+    "church": [
+      "chapel",
+      "parish",
+      "christian"
+    ],
+    "circle-equal": [
+      "equals in circle",
+      "circled equals",
+      "equal circle"
+    ],
+    "divide": [
+      "division",
+      "divided by",
+      "obelus",
+      "division sign"
+    ],
+    "door-closed": [
+      "closed door",
+      "shut door",
+      "shut"
+    ],
+    "door-open": [
+      "open door",
+      "opened door",
+      "entrance open"
+    ],
+    "door": [
+      "entrance",
+      "doorway",
+      "entry"
+    ],
+    "emoji-surprise": [
+      "surprised",
+      "shocked",
+      "wow",
+      "astonished",
+      "surprised face"
+    ],
+    "equal": [
+      "equals",
+      "equals sign"
+    ],
+    "factory": [
+      "industry",
+      "plant",
+      "manufacturing",
+      "works",
+      "mill"
+    ],
+    "fence": [
+      "picket fence",
+      "boundary",
+      "garden fence",
+      "railing"
+    ],
+    "garage": [
+      "car garage",
+      "carport",
+      "roll-up door"
+    ],
+    "mosque": [
+      "masjid",
+      "minaret",
+      "islamic"
+    ],
+    "sparkles": [
+      "sparkle",
+      "shine",
+      "twinkle",
+      "glitter"
+    ],
+    "stars": [
+      "two stars",
+      "starry",
+      "night sky"
+    ],
+    "wand": [
+      "magic wand",
+      "wizard",
+      "magic",
+      "auto fix",
+      "enhance"
     ]
   }
 }

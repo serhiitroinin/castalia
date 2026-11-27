@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="cabin" data-origin="14.225 12.375">
+<path d="M11.175 9.375L12.345 9.375C14.335 9.375 15.315 9.738 17.1 11.376L17.878 12.278C19.908 14.756 19.483 15.375 15.625 15.375L11.175 15.375C9.735 15.375 9.375 14.951 9.375 13.257L9.375 10.708C9.375 9.642 9.735 9.375 11.175 9.375Z"/>
+</g>
+<g data-part="tail" data-origin="6 9.75">
+<path d="M2.625 8.625L3.443 10.875L9.375 10.875"/>
+</g>
+<g data-part="rotor" data-origin="14 3.75">
+<path d="M5.625 4.125L21.375 4.125"/>
+<path d="M13.875 4.125L13.875 9.375"/>
+</g>
+<g data-part="skids" data-origin="14.625 17.625">
+<path d="M11.625 15.375L11.625 19.875"/>
+<path d="M16.875 15.375L16.875 19.875"/>
+<path d="M7.875 19.875L21.375 19.875"/>
+</g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="cone" data-origin="12 12">
+<path d="M5.75 20.75L9.904 4.703C10.199 3.541 10.569 3.25 11.753 3.25L12.247 3.25C13.431 3.25 13.801 3.541 14.096 4.703L18.25 20.75"/>
+<path d="M8.75 9.25L15.25 9.25"/>
+<path d="M7.25 14.25L16.75 14.25"/>
+</g>
+<g data-part="base" data-origin="12 20.75">
+<path d="M2.75 20.75L21.25 20.75"/>
+</g>
+</svg>

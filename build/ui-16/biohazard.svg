@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="crescents" data-origin="12 12">
+<path d="M8.625 4.125C7.695 4.968 7.152 6.159 7.125 7.516C7.074 8.894 7.588 10.263 8.481 11.625M15.375 4.125C16.107 4.725 16.628 5.507 16.875 6.375"/>
+<path d="M17.625 19.125C16.542 19.934 15.536 19.956 14.625 19.318M14.625 9.564C15.921 9.188 17.463 9.384 18.565 10.133C19.623 10.888 20.368 12.264 20.625 13.125"/>
+<path d="M13.125 15.375C12.851 16.804 12.058 18.017 10.703 18.727C9.348 19.922 7.913 20.057 6.375 19.125M4.875 10.875C4.118 11.871 3.596 12.53 3.375 13.125"/>
+</g>
+<g data-part="hub" data-origin="12.375 12.375">
+<circle cx="12.375" cy="12.375" r="1.5" fill="currentColor" stroke="none"/>
+</g>
+</svg>

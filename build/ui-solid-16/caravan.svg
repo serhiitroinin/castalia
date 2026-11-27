@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-caravan-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M12.375 12.375C14.86 12.375 16.875 14.708 16.875 16.875C16.875 19.36 14.86 21.375 12.375 21.375C10.304 21.375 8.625 19.36 8.625 16.875C8.625 14.708 10.304 12.375 12.375 12.375Z" stroke="#000"/></mask></defs>
+<g data-part="caravan" data-origin="10.125 13.5">
+<path d="M2.625 15.029L2.625 9.964C2.625 6.493 3.607 5.625 7.534 5.625L12.904 5.625C16.716 5.625 17.625 6.493 17.625 9.964L17.625 15.029C17.625 16.506 17.225 16.875 15.551 16.875L4.807 16.875C3.061 16.875 2.625 16.506 2.625 15.029Z" fill="currentColor" mask="url(#castalia-caravan-16-solid-knock)"/>
+<circle cx="12.375" cy="16.875" r="3.125" fill="currentColor" stroke="none"/>
+</g>
+<g data-part="drawbar" data-origin="19.5 15.375">
+<path d="M17.625 13.875L21.375 16.875"/>
+</g>
+</svg>

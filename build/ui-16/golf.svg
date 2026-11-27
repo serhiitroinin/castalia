@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="pennant" data-origin="10 6.25">
+<path d="M11.199 3.533L17.719 5.972C18.598 6.294 18.598 6.456 17.719 6.778L11.199 9.217C10.34 9.564 10.125 9.402 10.125 8.508L10.125 4.242C10.125 3.304 10.34 2.871 11.199 3.533Z"/>
+</g>
+<g data-part="pin" data-origin="10.125 10.125">
+<path d="M10.125 2.625L10.125 17.625"/>
+</g>
+<g data-part="hole" data-origin="10.125 19.5">
+<path d="M10.125 17.625C13.439 17.625 16.125 18.464 16.125 19.5C16.125 20.536 13.439 21.375 10.125 21.375C6.811 21.375 4.125 20.536 4.125 19.5C4.125 18.464 6.811 17.625 10.125 17.625Z"/>
+</g>
+</svg>

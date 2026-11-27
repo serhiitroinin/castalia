@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="ball" data-origin="24 24">
+<circle cx="24" cy="24" r="18.75"/>
+<path d="M24 5.25A10.74 10.74 0 0 1 24 24M24 24A10.74 10.74 0 0 0 40.238 33.375M24 24A10.74 10.74 0 0 0 7.762 33.375"/>
+<path d="M36.546 10.066A10.74 10.74 0 0 1 32.668 22.233M21.196 32.39A10.74 10.74 0 0 0 29.794 41.832M18.136 17.377A10.74 10.74 0 0 0 5.66 20.102"/>
+</g>
+</svg>

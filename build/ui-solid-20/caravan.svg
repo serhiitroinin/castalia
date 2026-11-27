@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-caravan-20-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M12.3 12.876C14.62 12.876 16.5 14.795 16.5 17.1C16.5 19.088 14.62 20.7 12.3 20.7C10.194 20.7 8.7 19.088 8.7 17.1C8.7 14.795 10.194 12.876 12.3 12.876Z" stroke="#000"/></mask></defs>
+<g data-part="caravan" data-origin="10.2 13.2">
+<path d="M2.7 14.9L2.7 10.025C2.7 6.564 3.564 5.7 7.118 5.7L12.853 5.7C16.8 5.7 17.7 6.564 17.7 10.025L17.7 14.9C17.7 16.62 17.3 17.1 15.616 17.1L4.62 17.1C3.084 17.1 2.7 16.62 2.7 14.9ZM7.936 9.3L9.183 9.3C10.237 9.3 10.5 9.59 10.5 10.75L10.5 11.474C10.5 12.634 10.237 12.929 9.183 12.929L7.936 12.929C6.627 12.929 6.3 12.634 6.3 11.474L6.3 10.75C6.3 9.59 6.627 9.3 7.936 9.3Z" fill="currentColor" fill-rule="evenodd" stroke="none" mask="url(#castalia-caravan-20-solid-knock)"/>
+<path d="M2.7 14.9L2.7 10.025C2.7 6.564 3.564 5.7 7.118 5.7L12.853 5.7C16.8 5.7 17.7 6.564 17.7 10.025L17.7 14.9C17.7 16.62 17.3 17.1 15.616 17.1L4.62 17.1C3.084 17.1 2.7 16.62 2.7 14.9Z" mask="url(#castalia-caravan-20-solid-knock)"/>
+<circle cx="12.3" cy="17.1" r="2.9" fill="currentColor" stroke="none"/>
+</g>
+<g data-part="drawbar" data-origin="19.5 15.3">
+<path d="M17.7 14.1L21.3 16.5"/>
+</g>
+</svg>

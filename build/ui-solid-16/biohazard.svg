@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-biohazard-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><circle cx="12.383" cy="12.375" r="1.5" fill="#000" stroke="none"/><path d="M16.875 9.408C16.154 11.504 14.264 13.417 11.625 13.082M12.367 10.875C10.567 13.573 10.567 15.949 12.367 17.625M7.875 9.386C9.83 8.959 12.282 10.155 13.125 13.038" stroke="#000"/></mask></defs>
+<g data-part="crescents" data-origin="12 12">
+<path d="M16.536 4.875C17.814 6.194 17.854 8.191 16.635 9.896C15.889 11.537 14.476 13.151 12.383 13.151C10.271 13.151 8.852 11.537 8.103 9.896C6.838 8.191 6.889 6.194 8.202 4.875C8.884 6.254 10.282 7.125 12.383 7.125C14.465 7.125 15.857 6.254 16.536 4.875Z" fill="currentColor" mask="url(#castalia-biohazard-16-solid-knock)"/>
+<path d="M16.366 19.125C14.834 19.181 12.91 18.429 11.978 17.122C10.686 15.69 10.674 13.906 11.939 11.94C12.849 10.096 14.769 9.288 16.302 9.323C18.342 9.358 19.846 10.183 20.625 12.173C18.992 11.981 17.19 13.325 16.236 14.761C15.475 16.196 15.525 17.93 16.366 19.125Z" fill="currentColor" mask="url(#castalia-biohazard-16-solid-knock)"/>
+<path d="M3.375 12.173C4.349 10.183 6.229 9.358 8.437 9.323C9.977 9.288 11.897 10.096 12.808 11.94C14.075 13.906 14.063 15.69 12.771 17.122C11.833 18.429 9.912 19.181 8.373 19.125C9.217 17.93 9.268 16.196 8.503 14.761C7.54 13.325 5.416 11.981 3.375 12.173Z" fill="currentColor" mask="url(#castalia-biohazard-16-solid-knock)"/>
+</g>
+</svg>

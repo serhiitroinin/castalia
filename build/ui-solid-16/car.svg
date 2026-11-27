@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-car-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M7.125 12.375C9.196 12.375 10.875 14.39 10.875 16.875C10.875 19.36 9.196 21.375 7.125 21.375C4.727 21.375 2.625 19.36 2.625 16.875C2.625 14.39 4.727 12.375 7.125 12.375Z" stroke="#000"/><path d="M17.625 12.375C19.849 12.375 22.125 14.39 22.125 16.875C22.125 19.36 19.849 21.375 17.625 21.375C15.14 21.375 13.125 19.36 13.125 16.875C13.125 14.39 15.14 12.375 17.625 12.375Z" stroke="#000"/></mask></defs>
+<g data-part="car" data-origin="12 12">
+<path d="M3.375 15.604L3.375 13.699C3.375 12.025 3.702 11.625 5.011 11.625L18.125 11.625C20.729 11.625 21.375 12.075 21.375 13.963L21.375 15.604C21.375 16.621 21.153 16.875 20.267 16.875L4.357 16.875C3.571 16.875 3.375 16.621 3.375 15.604Z" fill="currentColor" mask="url(#castalia-car-16-solid-knock)"/>
+<path d="M5.625 11.625L7.794 8.111C8.494 6.722 9.022 6.375 10.434 6.375L12.844 6.375C14.554 6.375 15.201 6.715 16.093 8.076L18.375 11.625"/>
+<circle cx="7.125" cy="16.875" r="3.125" fill="currentColor" stroke="none"/>
+<circle cx="17.625" cy="16.875" r="3.125" fill="currentColor" stroke="none"/>
+</g>
+</svg>

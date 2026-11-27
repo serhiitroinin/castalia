@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-ball-bowling-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><circle cx="11.625" cy="8.625" r="1.375" fill="#000" stroke="none"/><circle cx="15.375" cy="12.375" r="1.375" fill="#000" stroke="none"/><circle cx="10.125" cy="13.125" r="1.375" fill="#000" stroke="none"/></mask></defs>
+<g data-part="ball" data-origin="12 12">
+<path d="M11.89 3.375C16.882 3.375 20.625 7.293 20.625 12.374C20.625 16.69 16.882 20.625 11.89 20.625C7.037 20.625 3.375 16.69 3.375 12.374C3.375 7.293 7.037 3.375 11.89 3.375Z" fill="currentColor" mask="url(#castalia-ball-bowling-16-solid-knock)"/>
+</g>
+</svg>
