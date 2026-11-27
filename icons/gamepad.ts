@@ -18,7 +18,8 @@ export const GAMEPAD = {
   bay: { l: 10, r: 14, y: 15.5 },
 } as const;
 
-function geom(ctx: Ctx) {
+type Pt = readonly [number, number];
+function geom(ctx: Ctx): { pad: { c: Pt; arm: number }; buttons: readonly Pt[] } {
   return is16(ctx)
     ? { pad: { c: [9.25, 10.75], arm: 1.5 }, buttons: [[14.75, 12.5], [17.25, 9.5]] }
     : { pad: { c: [8, 10.5], arm: 2 }, buttons: [[15.25, 11.75], [18, 9]] };
@@ -62,7 +63,7 @@ export default defineIcon({
       dpad: part([line(p(cx - pad.arm, cy), p(cx + pad.arm, cy), o), line(p(cx, cy - pad.arm), p(cx, cy + pad.arm), o)], {
         origin: p(cx, cy),
       }),
-      buttons: part(buttons.map(([x, y]) => dot(p(x!, y!), undefined, o))),
+      buttons: part(buttons.map(([x, y]) => dot(p(x, y), undefined, o))),
     };
   },
   motion: { recipes: [pop(['buttons'], 'hover', 'press')] },

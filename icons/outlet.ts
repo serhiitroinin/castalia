@@ -25,7 +25,7 @@ export default defineIcon({
     const { l, r, t, b, reach, slotX, slot, ground } = outletGeom(ctx);
     return {
       plate: part([roundedRect(...p(l, t), s(r - l), s(b - t), s(reach))]),
-      slots: part(slotX.map((x) => line(p(x, slot[0]), p(x, slot[1])))),
+      slots: part(slotX.map((x) => line(p(x, slot[0] ?? 0), p(x, slot[1] ?? 0)))),
       ground: part([dot(p(12, ground))]),
     };
   },
