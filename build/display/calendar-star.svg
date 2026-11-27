@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="page" data-origin="24 24">
+<path d="M16 9L32 9C40 9 42 11 42 19L42 32C42 40 40 42 32 42L16 42C8 42 6 40 6 32L6 19C6 11 8 9 16 9Z"/>
+</g>
+<g data-part="rings" data-origin="24 8.75">
+<path d="M16 5.5L16 12M32 5.5L32 12"/>
+</g>
+<g data-part="mark" data-origin="24 25.5">
+<path d="M25.062 18.15L27.086 22.25L31.611 22.908C33.511 23.184 33.642 23.588 32.267 24.928L28.993 28.12L29.766 32.627C30.091 34.519 29.747 34.769 28.047 33.875L24 31.748L19.953 33.875C18.253 34.769 17.909 34.519 18.234 32.627L19.007 28.12L15.733 24.928C14.358 23.588 14.489 23.184 16.389 22.908L20.914 22.25L22.938 18.15C23.788 16.428 24.212 16.428 25.062 18.15Z"/>
+</g>
+</svg>

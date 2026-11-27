@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="lines" data-origin="12 12.375">
+<path d="M3.375 4.875L20.625 4.875M10.125 10.125L20.625 10.125M10.125 14.625L20.625 14.625M3.375 19.875L20.625 19.875"/>
+</g>
+<g data-part="chevron" data-origin="5.625 12.375">
+<path d="M7.125 9.375L4.125 12.375L7.125 15.375"/>
+</g>
+</svg>

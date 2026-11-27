@@ -27,6 +27,21 @@
     ],
     "leading": [
       "line-height"
+    ],
+    "scan-bar": [
+      "scan-line"
+    ],
+    "phone-plus": [
+      "plus-call"
+    ],
+    "checks": [
+      "check-check"
+    ],
+    "plusminus": [
+      "plus-minus"
+    ],
+    "lifebuoy": [
+      "life-buoy"
     ]
   },
   "accept": {
@@ -4352,10 +4367,8 @@
     "list-tree": [
       "tree view",
       "hierarchy",
-      "outline",
       "nested list",
-      "indent",
-      "structure"
+      "file tree"
     ],
     "list-video": [
       "video playlist",
@@ -4416,7 +4429,9 @@
       "read only",
       "no editing",
       "editing disabled",
-      "locked"
+      "disable editing",
+      "no pen",
+      "pen disabled"
     ],
     "pen-tool": [
       "vector",
@@ -4442,12 +4457,11 @@
       "disable editing"
     ],
     "pencil-ruler": [
-      "design",
       "drafting",
-      "draw",
-      "sketch",
       "measure",
-      "tools"
+      "drawing tools",
+      "design tools",
+      "pencil and ruler"
     ],
     "pilcrow-left": [
       "right to left",
@@ -4721,6 +4735,532 @@
     "timeline": [
       "history",
       "milestones"
+    ],
+    "fingerprint-scan": [
+      "touch id",
+      "fingerprint reader",
+      "biometric login"
+    ],
+    "fingerprint": [
+      "thumbprint",
+      "touch id",
+      "biometrics"
+    ],
+    "incognito": [
+      "private browsing",
+      "anonymous mode"
+    ],
+    "key-round": [
+      "round key"
+    ],
+    "key-square": [
+      "key box"
+    ],
+    "key": [
+      "access key",
+      "credentials"
+    ],
+    "lock-open": [
+      "unlocked",
+      "unlock",
+      "open padlock"
+    ],
+    "lock-password": [
+      "passcode lock",
+      "locked password"
+    ],
+    "lock-square": [
+      "locked box",
+      "padlock box",
+      "square lock"
+    ],
+    "lock": [
+      "padlock",
+      "locked"
+    ],
+    "password": [
+      "passcode",
+      "masked input",
+      "hidden text"
+    ],
+    "safe": [
+      "strongbox",
+      "combination safe"
+    ],
+    "scan-bar": [
+      "scanner line",
+      "scan line",
+      "line scan"
+    ],
+    "scan-barcode": [
+      "barcode scanner",
+      "barcode reader"
+    ],
+    "scan-eye": [
+      "iris scan",
+      "retina scan",
+      "eye scan"
+    ],
+    "scan-face": [
+      "face recognition",
+      "face scan"
+    ],
+    "scan-search": [
+      "visual search",
+      "lens search",
+      "scan and search"
+    ],
+    "scan-text": [
+      "ocr",
+      "text recognition",
+      "read text"
+    ],
+    "scan": [
+      "scanner",
+      "viewfinder",
+      "capture area"
+    ],
+    "shield-alert": [
+      "security warning",
+      "threat",
+      "protection alert"
+    ],
+    "shield-check": [
+      "verified",
+      "security check",
+      "protected",
+      "secured"
+    ],
+    "shield-lock": [
+      "encryption",
+      "secured",
+      "protected lock",
+      "secure",
+      "secure access"
+    ],
+    "shield-minus": [
+      "remove protection",
+      "reduce security"
+    ],
+    "shield-off": [
+      "unprotected",
+      "protection off",
+      "security disabled"
+    ],
+    "shield-plus": [
+      "add protection"
+    ],
+    "shield-settings": [
+      "security settings",
+      "protection settings"
+    ],
+    "shield-x": [
+      "security error",
+      "not protected",
+      "not secure",
+      "security failed",
+      "insecure"
+    ],
+    "shield": [
+      "protection",
+      "security",
+      "defense"
+    ],
+    "vault": [
+      "bank vault",
+      "strongroom",
+      "vault door"
+    ],
+    "alarm-clock": [
+      "alarm",
+      "wake up",
+      "morning alarm"
+    ],
+    "alarm-plus": [
+      "add alarm",
+      "new alarm",
+      "alarm add",
+      "set alarm"
+    ],
+    "alarm-smoke": [
+      "smoke detector",
+      "smoke alarm",
+      "fire alarm"
+    ],
+    "clock-alert": [
+      "time warning",
+      "overdue",
+      "clock warning"
+    ],
+    "clock-arrow-down": [
+      "time down",
+      "decrease time",
+      "clock down",
+      "reduce time"
+    ],
+    "clock-arrow-up": [
+      "time up",
+      "increase time",
+      "clock up"
+    ],
+    "clock-check": [
+      "on time",
+      "time done",
+      "clock done",
+      "punctual"
+    ],
+    "clock-plus": [
+      "add time",
+      "new time",
+      "extend time",
+      "clock add"
+    ],
+    "clock": [
+      "clock face",
+      "analog clock"
+    ],
+    "history": [
+      "recent",
+      "time history"
+    ],
+    "hourglass-off": [
+      "sand timer off",
+      "timer disabled",
+      "hourglass disabled"
+    ],
+    "hourglass": [
+      "sand timer",
+      "sand glass",
+      "egg timer"
+    ],
+    "timer-off": [
+      "stopwatch off",
+      "timer disabled",
+      "no timer"
+    ],
+    "timer-reset": [
+      "stopwatch reset",
+      "restart timer",
+      "reset countdown"
+    ],
+    "timer": [
+      "stopwatch",
+      "countdown",
+      "chronometer"
+    ],
+    "watch": [
+      "wristwatch",
+      "wrist watch",
+      "smartwatch",
+      "timepiece"
+    ],
+    "filter-off": [
+      "no filter",
+      "disable filters",
+      "disable filter",
+      "filter off",
+      "clear filter"
+    ],
+    "filter-plus": [
+      "add filter",
+      "new filter"
+    ],
+    "filter-x": [
+      "clear filter",
+      "remove filter"
+    ],
+    "search-check": [
+      "verified search",
+      "match found",
+      "search done"
+    ],
+    "search-off": [
+      "search disabled",
+      "no search"
+    ],
+    "search-x": [
+      "clear search",
+      "no results"
+    ],
+    "settings-alert": [
+      "settings error",
+      "settings warning"
+    ],
+    "settings-search": [
+      "search settings",
+      "find setting"
+    ],
+    "sliders-vertical": [
+      "faders",
+      "mixer",
+      "equalizer",
+      "adjust settings"
+    ],
+    "sort-descending": [
+      "sort desc",
+      "largest first",
+      "z to a"
+    ],
+    "zoom-in": [
+      "magnify",
+      "enlarge"
+    ],
+    "sliders-horizontal": [
+      "adjust settings",
+      "settings adjust"
+    ],
+    "app-window": [
+      "application window",
+      "program window"
+    ],
+    "backspace": [
+      "delete left",
+      "erase",
+      "delete key",
+      "backspace key"
+    ],
+    "bring-to-front": [
+      "bring forward",
+      "move to front",
+      "raise layer",
+      "arrange front"
+    ],
+    "checks": [
+      "double check",
+      "double tick",
+      "read receipt",
+      "done all",
+      "delivered"
+    ],
+    "columns": [
+      "three columns",
+      "column layout",
+      "vertical split"
+    ],
+    "container": [
+      "shipping container",
+      "cargo container",
+      "freight",
+      "docker"
+    ],
+    "dock": [
+      "taskbar",
+      "app dock",
+      "launcher bar"
+    ],
+    "eye-closed": [
+      "closed eye",
+      "eye shut",
+      "hide",
+      "hidden",
+      "sleeping eye"
+    ],
+    "face-id": [
+      "face unlock",
+      "face recognition",
+      "face scan id",
+      "biometric login"
+    ],
+    "frame": [
+      "figma frame",
+      "canvas frame"
+    ],
+    "grid-off": [
+      "hide grid",
+      "no grid",
+      "grid disabled",
+      "snap off"
+    ],
+    "grid-x": [
+      "remove tile",
+      "delete tile",
+      "grid remove"
+    ],
+    "import": [
+      "import file",
+      "bring in"
+    ],
+    "label-important": [
+      "important label",
+      "important tag",
+      "priority label"
+    ],
+    "layers": [
+      "layer stack",
+      "z-order"
+    ],
+    "layout-column": [
+      "two columns",
+      "column split",
+      "split columns"
+    ],
+    "layout-grid": [
+      "grid view",
+      "tiles",
+      "apps grid",
+      "gallery view"
+    ],
+    "layout-left": [
+      "left column",
+      "sidebar layout",
+      "left pane"
+    ],
+    "layout-list": [
+      "list view",
+      "list layout",
+      "item list"
+    ],
+    "layout-right": [
+      "right column",
+      "right pane",
+      "right sidebar layout"
+    ],
+    "layout-row": [
+      "two rows",
+      "row split",
+      "split rows"
+    ],
+    "layout-template": [
+      "page template",
+      "wireframe template"
+    ],
+    "layout": [
+      "wireframe",
+      "page layout",
+      "layout panes"
+    ],
+    "lifebuoy": [
+      "life buoy",
+      "life ring",
+      "lifesaver",
+      "ring buoy",
+      "support"
+    ],
+    "margin": [
+      "box margin",
+      "outer spacing",
+      "css margin"
+    ],
+    "panels-top-left": [
+      "header and sidebar",
+      "app shell",
+      "page shell"
+    ],
+    "pillow": [
+      "cushion",
+      "bed pillow",
+      "pillowcase"
+    ],
+    "plusminus": [
+      "plus or minus",
+      "plus minus sign",
+      "tolerance",
+      "plus/minus"
+    ],
+    "pointer": [
+      "hand pointer",
+      "pointing hand",
+      "hand cursor",
+      "link cursor",
+      "click hand"
+    ],
+    "progress": [
+      "in progress",
+      "partial progress",
+      "half done",
+      "progress circle"
+    ],
+    "replace": [
+      "find and replace",
+      "substitute",
+      "swap item",
+      "replace item",
+      "swap",
+      "swap items"
+    ],
+    "rows": [
+      "three rows",
+      "row layout",
+      "horizontal split"
+    ],
+    "section": [
+      "page section",
+      "content block",
+      "html section"
+    ],
+    "shield-half": [
+      "half shield",
+      "partially protected",
+      "partial protection"
+    ],
+    "shield-search": [
+      "security scan",
+      "scan for threats",
+      "shield magnifier",
+      "virus scan"
+    ],
+    "square-alert": [
+      "alert square",
+      "warning square",
+      "error box"
+    ],
+    "square-f": [
+      "f key",
+      "function key",
+      "letter f",
+      "f square",
+      "f box"
+    ],
+    "square-minus": [
+      "minus square",
+      "subtract box",
+      "collapse box"
+    ],
+    "square-off": [
+      "square slash",
+      "box off",
+      "no box"
+    ],
+    "square-plus": [
+      "plus square",
+      "add box",
+      "new box"
+    ],
+    "square-text": [
+      "text box",
+      "note box",
+      "text square"
+    ],
+    "square-x": [
+      "x square",
+      "close box",
+      "remove box"
+    ],
+    "stack-star": [
+      "starred stack",
+      "favorite collection",
+      "starred items",
+      "featured collection"
+    ],
+    "table-cells-merge": [
+      "merge cells",
+      "combine cells",
+      "join cells"
+    ],
+    "table-cells-split": [
+      "split cells",
+      "divide cells",
+      "unmerge cells"
+    ],
+    "table": [
+      "data table",
+      "grid table"
+    ],
+    "vip": [
+      "very important person",
+      "vip badge",
+      "vip pass",
+      "vip access"
     ]
   }
 }

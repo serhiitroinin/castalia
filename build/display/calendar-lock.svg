@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="page" data-origin="24 24">
+<path d="M42 24.292L42 19C42 11 40 9 32 9L16 9C8 9 6 11 6 19L6 32C6 40 8 42 16 42L25.235 42"/>
+<path d="M6 20L42 20"/>
+</g>
+<g data-part="rings" data-origin="24 8.75">
+<path d="M16 5.5L16 12M32 5.5L32 12"/>
+</g>
+<g data-part="badge" data-origin="36 37">
+<path d="M33 34L39 34C41.4 34 42 34.6 42 37L42 39.5C42 41.9 41.4 42.5 39 42.5L33 42.5C30.6 42.5 30 41.9 30 39.5L30 37C30 34.6 30.6 34 33 34Z"/>
+<path d="M32 34L32 31A4 4 0 0 1 40 31L40 34"/>
+</g>
+</svg>

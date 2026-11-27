@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="board" data-origin="12 13.2">
+<path d="M8.7 5.1L7.86 5.1C5.172 5.1 4.5 5.772 4.5 8.567L4.5 16.5C4.5 20.527 5.364 21.3 9.124 21.3L12.9 21.3M15.9 5.1L16.7 5.1C18.94 5.1 19.5 5.772 19.5 8.567L19.5 12.9"/>
+</g>
+<g data-part="clip" data-origin="12.3 5.1">
+<path d="M9.973 2.7L14.143 2.7C15.54 2.7 15.9 2.988 15.9 4.14L15.9 6.06C15.9 7.212 15.54 7.5 14.143 7.5L9.973 7.5C8.955 7.5 8.7 7.212 8.7 6.06L8.7 4.14C8.7 2.988 8.955 2.7 9.973 2.7Z"/>
+</g>
+<g data-part="badge" data-origin="17.75 17.75">
+<path d="M20.7 15.9L17.746 19.472C17.229 20.246 16.964 20.252 16.264 19.518L14.7 18.182"/>
+</g>
+<g data-part="lines" data-origin="12.3 14.4">
+<path d="M8.1 12.3L16.5 12.3"/>
+<path d="M8.1 16.5L11.7 16.5"/>
+</g>
+</svg>

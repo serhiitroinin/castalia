@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="quotes" data-origin="12.5 12.5">
+<circle cx="7.75" cy="14.75" r="3" fill="currentColor" stroke="none"/>
+<path d="M10.25 7.25C6.639 7.75 5.25 10.25 5.25 14.75"/>
+<circle cx="17.25" cy="14.75" r="3" fill="currentColor" stroke="none"/>
+<path d="M19.75 7.25C16.139 7.75 14.75 10.25 14.75 14.75"/>
+</g>
+</svg>

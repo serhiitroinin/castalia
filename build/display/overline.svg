@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="rule" data-origin="24 8.5">
+<path d="M9 8.5L39 8.5"/>
+</g>
+<g data-part="letter" data-origin="24 29.945">
+<path d="M10 41.5L22.015 20.473C23.603 17.695 24.397 17.695 25.985 20.473L38 41.5"/>
+<path d="M14 34.5L34 34.5"/>
+</g>
+</svg>

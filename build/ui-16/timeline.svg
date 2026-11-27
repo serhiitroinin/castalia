@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="spine" data-origin="6.375 12">
+<path d="M6.375 6.375L6.375 10.125M6.375 13.875L6.375 17.625"/>
+</g>
+<g data-part="events" data-origin="6.375 12.375">
+<circle cx="6.375" cy="4.875" r="2" fill="currentColor" stroke="none"/>
+<circle cx="6.375" cy="12.375" r="2" fill="currentColor" stroke="none"/>
+<circle cx="6.375" cy="19.875" r="2" fill="currentColor" stroke="none"/>
+</g>
+<g data-part="entries" data-origin="16.5 12.375">
+<path d="M12.375 4.875L20.625 4.875"/>
+<path d="M12.375 12.375L16.875 12.375"/>
+<path d="M12.375 19.875L19.125 19.875"/>
+</g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-pencil-off-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M3.375 3.375L20.625 20.625" stroke="#000" stroke-width="4.5"/></mask></defs>
+<g data-part="pencil" data-origin="12 12">
+<path d="M6.454 13.162L13.833 5.782C15.045 4.554 17.006 4.554 18.217 5.782C19.445 6.993 19.445 8.955 18.217 10.166L10.838 17.546L5.858 19.099C5.588 19.164 5.302 19.092 5.105 18.895C4.908 18.698 4.836 18.412 4.901 18.142L6.454 13.162Z" fill="currentColor" mask="url(#castalia-pencil-off-16-solid-knock)"/>
+</g>
+<g data-part="off" data-origin="12 12">
+<path d="M3.375 3.375L20.625 20.625"/>
+</g>
+</svg>

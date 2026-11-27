@@ -83,3 +83,16 @@ Icons that shipped without passing the naming test (at least 2 of 3 judges right
 | text | 1 | justify text / align left / align left | convention collision with align-left; plain text lines are the same picture as left-aligned text |
 | assignment-turned-in | 1 | checklist / edit document / task list | convention collision with list-check's accepted names |
 | highlight | 2 | erase text / edit text / eraser | the fat chisel marker over a text line reads as an eraser; highlighter colour is the real cue and outline icons have none |
+| key-round | 1 | key, key, key | variant of key; judges name the parent concept (convention collision) |
+| key-square | 1 | password manager, key, key | variant of key; judges name the parent concept (convention collision) |
+| search-plus | 1 | zoom in, zoom in, zoom in | magnifier+plus is the zoom-in convention; judges name sibling concept zoom-in (convention collision) |
+| search-minus | 1 | zoom out, zoom out, zoom out | magnifier+minus is the zoom-out convention; judges name sibling concept zoom-out (convention collision) |
+| lock-square | 2 | locked, lock, lock | variant of lock; judges name the parent concept in both rounds (convention collision) |
+| scan-bar | 2 | scan, scan, scan | full-width beam still reads as plain scan; the beam variant is a convention collision with scan |
+| vault | 2 | safe, valve, vault | round door with wheel still splits between safe and valve; best of two rounds kept |
+| clock-arrow-up | 2 | increase time, upload history, upload history | clock + arrow reads as history upload; no drawing separated "time later" from upload in two rounds |
+| clock-arrow-down | 2 | decrease time, download history, download history | mirror of clock-arrow-up, same reading |
+| hourglass-off | 2 | timer off, no timer, no timer | judges name sibling concept timer-off (collision); slash also runs the other way from the -off family |
+| import | 1 | download, download, download | convention collision: an arrow into a tray is the download glyph; no import metaphor separates them at 16px |
+| progress | 1 | loading, loading, loading | convention collision with loader: a partial ring reads as a spinner |
+| shield-half | 1 | shield, shield, security | parent collision: the half fill reads as shading on shield |

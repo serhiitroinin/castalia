@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<g data-part="sun" data-origin="12 19.5">
+<path d="M7.875 19.875C7.875 17.453 9.664 15.375 12.375 15.375C14.408 15.375 16.875 17.453 16.875 19.875"/>
+<path d="M2.625 16.125L4.125 16.875M22.125 16.125L20.625 16.875"/>
+</g>
+<g data-part="horizon" data-origin="12.375 19.875">
+<path d="M3.375 19.875L21.375 19.875"/>
+</g>
+<g data-part="arrow" data-origin="12 6.75">
+<path d="M12.375 4.125L12.375 10.125"/>
+<path d="M9.375 5.625L12.375 3.375L14.625 5.625"/>
+</g>
+</svg>

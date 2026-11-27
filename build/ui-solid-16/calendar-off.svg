@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+<defs><mask id="castalia-calendar-off-16-solid-knock" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24"><rect width="24" height="24" fill="#fff" stroke="none"/><path d="M4.125 3.375L20.625 20.625" stroke="#000" stroke-width="4.5"/></mask></defs>
+<g data-part="page" data-origin="12 12">
+<path d="M7.875 4.875L16.125 4.875C19.817 4.875 21.375 5.875 21.375 9.728L21.375 15.955C21.375 19.787 19.817 21.375 16.125 21.375L7.875 21.375C4.798 21.375 3.375 19.787 3.375 15.955L3.375 9.728C3.375 5.875 4.798 4.875 7.875 4.875Z" fill="currentColor" mask="url(#castalia-calendar-off-16-solid-knock)"/>
+</g>
+<g data-part="rings" data-origin="12 4.5">
+<path d="M7.875 2.625L7.875 6.375M16.125 2.625L16.125 6.375"/>
+</g>
+<g data-part="off" data-origin="12.375 12">
+<path d="M4.125 3.375L20.625 20.625"/>
+</g>
+</svg>
