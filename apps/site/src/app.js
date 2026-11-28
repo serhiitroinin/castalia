@@ -265,7 +265,10 @@ function readUrl() {
 const rawCache = new Map();
 async function raw(id, key) {
   const k = `${key}/${id}`;
-  if (!rawCache.has(k)) rawCache.set(k, fetch(`svg/${DIRS[key]}/${id}.svg`).then((r) => r.text()));
+  if (!rawCache.has(k)) rawCache.set(k, fetch(`svg/${DIRS[key]}/${id}.svg`).then((r) => {
+    if (!r.ok) throw new Error(`svg ${r.status}`);
+    return r.text();
+  }).catch((err) => { rawCache.delete(k); throw err; }));
   const size = +key.slice(1);
   return (await rawCache.get(k)).trim().replace(/ width="\d+" height="\d+"/, ` width="${size}" height="${size}"`);
 }
@@ -304,6 +307,9 @@ async function copySvgFromGrid(id, el) {
   }
 }
 
+// A failed SVG fetch (offline, 404) surfaces as a toast instead of a silent no-op.
+addEventListener('unhandledrejection', () => toast('Couldn’t load that icon. Check your connection and try again.'));
+
 // ── detail panel ─────────────────────────────
 async function openDetail(id, { focus = false } = {}) {
   const e = BY.get(id);
@@ -318,6 +324,7 @@ async function openDetail(id, { focus = false } = {}) {
   }
   if (state.dSize === 48 || !e.s) state.dStyle = 'o';
   await Promise.all(['o16', 'o20', 'o24', 'o48', ...(e.s ? ['s16', 's20', 's24'] : [])].map(load));
+  if (state.sel !== id) return; // a later click won while this one was loading
   for (const c of $$('.cell.sel')) c.classList.remove('sel');
   $(`.cell[data-id="${CSS.escape(id)}"]`)?.classList.add('sel');
   const panel = $('#panel');
@@ -370,7 +377,7 @@ let lastFocus = null;
 function setModal(on) {
   const modal = on && mobile();
   $('#panel').setAttribute('aria-modal', String(modal));
-  for (const el of $$('body > :not(#panel):not(#toast):not(script)')) el.inert = modal;
+  for (const el of $$('body > :not(#panel):not(#toast):not(#scrim):not(script)')) el.inert = modal;
   document.body.classList.toggle('lock', modal);
 }
 function detailKey() {
