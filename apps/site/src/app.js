@@ -201,8 +201,6 @@ async function render() {
   if (state.cat && total > n) widen = ` <button class="link" data-widen="cat">Show all ${total.toLocaleString()} ${q ? 'matches' : 'icons'}</button>`;
   else if (q) widen = ` <button class="link" data-widen="q">Clear search</button>`;
   $('#scope').innerHTML = `${what} ${parts.join(' ')}${isFuzzy ? ' <span class="muted">(no exact match)</span>' : ''}${widen}`;
-  const style = solidMode() ? 'Solid' : 'Outline';
-  $('#count').innerHTML = `<b>${n.toLocaleString()}</b> · ${state.size}px · ${style}`;
   // sidebar counts follow the query and filters
   const filteredView = q || state.f.m || state.f.s || state.f.w || solidMode();
   for (const b of $$('#cats button')) {
@@ -471,8 +469,7 @@ function specimen() {
   const label = (s) => (scaled ? `${+(1.5 * s / 24).toFixed(2)}px stroke` : `${RENDERED_STROKE[s]}px stroke`);
   const draw = (s, extra) => (scaled ? svg(id, 'o24', extra).replace(/ class="[^"]*"/, '') : svg(id, `o${s}`, extra));
   row.innerHTML = SIZES.map((s) =>
-    `<div class="spec-cell"><div class="spec-frame f${s}">${draw(s, `width="${s}" height="${s}"`)}</div><div class="spec-label"><b>${s}px</b>${label(s)}</div></div>`).join('');
-  $('#spec-actual').innerHTML = SIZES.map((s) => draw(s, `width="${s}" height="${s}"`)).join('');
+    `<div class="spec-cell"><div class="spec-frame f${s}">${draw(s, `width="${s}" height="${s}"`)}</div><div class="spec-label"><b>${s}</b>${label(s)}</div></div>`).join('');
   row.classList.add('swap');
   $('#spec-name').textContent = id;
   $('#spec-note').textContent = scaled
@@ -631,7 +628,7 @@ function bind() {
     state.spec = b.dataset.v;
     specimen();
   });
-  $('#keys-btn').addEventListener('click', showKeys);
+  $('#keys-btn')?.addEventListener('click', showKeys);
   $('#browse').addEventListener('click', (ev) => {
     ev.preventDefault();
     toTools('smooth');
@@ -792,10 +789,6 @@ async function boot() {
   ICONS.forEach(prep);
   BY = new Map(ICONS.map((e) => [e.id, e]));
   state.dSize = state.size;
-  $('#st-count').textContent = META.count.toLocaleString();
-  $('#st-solid').textContent = META.solid;
-  $('#st-motion').textContent = META.motion;
-  $('#st-cats').textContent = META.categories.length;
   $('#q').placeholder = `Search ${META.count.toLocaleString()} icons`;
   const cats = [...META.categories].sort((a, b) => a.id.localeCompare(b.id));
   $('#cats').innerHTML = `<li><button class="all" data-c=""><span>All icons</span><span class="n">${META.count}</span></button></li>` +
