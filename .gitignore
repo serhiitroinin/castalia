@@ -10,3 +10,8 @@ dist/
 pipeline/research/.downloads/
 pipeline/render/.out/
 pipeline/climb/.runs/
+
+# private usage scan output (lists local project names)
+research/usage.json
+# local decision trail
+decisions.tsv
