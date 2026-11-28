@@ -35,7 +35,6 @@
     <kbd class="slash" aria-hidden="true">/</kbd>
   </label>
   <nav class="bar-links">
-    <a href="#about" class="link-quiet hide-sm">About</a>
     <a href="https://github.com/serhiitroinin/castalia" class="link-quiet hide-sm">GitHub<i class="ci ci-sm" data-icon="arrow-up-right" aria-hidden="true"></i></a>
     <button class="icon-btn" id="theme" aria-label="Toggle dark mode" title="Toggle dark mode">
       <i class="ci sun" data-icon="sun" aria-hidden="true"></i>
@@ -45,22 +44,17 @@
 </header>
 
 <section class="hero" id="hero" aria-labelledby="hero-title">
-  <h1 id="hero-title">Each size is its own drawing.</h1>
-  <p class="lede">1,423 open-source SVG icons, drawn separately at 16, 20, 24 and 48&nbsp;px. Outline, solid and motion. MIT.</p>
-  <div class="cta">
-    <a class="btn btn-primary btn-lg" href="#tools" id="browse">Browse icons</a>
-    <a class="btn btn-ghost btn-lg" href="castalia-svg.zip" download>Download .zip <span class="btn-note">4&nbsp;MB</span></a>
+  <div class="hero-glow" aria-hidden="true"><span></span><span></span><span></span></div>
+  <div class="hero-copy">
+    <p class="eyebrow"><span class="eyebrow-dot"></span>Open source &middot; MIT</p>
+    <h1 id="hero-title">Icons drawn for every size, <em>made to move.</em></h1>
+    <p class="lede">1,423 SVG icons at 16, 20, 24 and 48&nbsp;px, outline and solid. Point at any of them.</p>
+    <div class="cta">
+      <a class="btn btn-primary btn-lg" href="#tools" id="browse">Browse icons</a>
+      <a class="btn btn-ghost btn-lg" href="castalia-svg.zip" download>Download .zip <span class="btn-note">4&nbsp;MB</span></a>
+    </div>
   </div>
-  <figure class="specimen" id="specimen" aria-label="One icon drawn at four sizes">
-    <div class="spec-row" id="spec-row"></div>
-    <figcaption>
-      <div class="seg seg-sm" role="radiogroup" aria-label="Specimen comparison" id="spec-mode">
-        <button role="radio" data-v="drawn" aria-checked="true">Drawn per size</button>
-        <button role="radio" data-v="scaled" aria-checked="false">Scaled from 24</button>
-      </div>
-      <p class="spec-note"><span id="spec-name">bell</span> <span id="spec-note">Each size is its own drawing, with strokes placed on that size&rsquo;s pixel grid.</span></p>
-    </figcaption>
-  </figure>
+  <div class="wall" id="wall" aria-label="Icons with motion"></div>
 </section>
 
 <div class="tools" id="tools">
@@ -172,31 +166,10 @@
 </aside>
 <div class="scrim" id="scrim" hidden></div>
 
-<footer class="about" id="about">
-  <div class="about-inner">
-    <h2>How Castalia is made</h2>
-    <div class="about-grid">
-      <article>
-        <h3>Four drawings, not one scaled</h3>
-        <p>An icon scaled down from 24px loses its detail and its strokes turn blurry. Castalia draws the 16 and 20px versions separately: fewer details, wider gaps, and strokes snapped to the pixel grid. Display drawings for 40px and up get a heavier stroke and finer hairlines.</p>
-      </article>
-      <article>
-        <h3>Named blind</h3>
-        <p>Before an icon ships, three judge models from different providers see only the drawing and say what it is. It passes when two of the three name it on the first guess. Icons that passed only weakly carry an honest note, so you can choose a label instead.</p>
-      </article>
-      <article>
-        <h3>Built from rules</h3>
-        <p>Each icon is a short TypeScript construction compiled to SVG. Corners are squircles, the stroke is one weight per size, and a linter checks every icon for ink weight, pixel fit and near-copies of other icons.</p>
-      </article>
-      <article>
-        <h3>Motion with named parts</h3>
-        <p>339 icons keep their moving parts as named groups (a bell’s clapper, a lid, a check mark) and ship a motion spec. Hover any of them in the grid. Generators turn the spec into CSS, Motion for React or Reanimated.</p>
-      </article>
-    </div>
-    <div class="about-foot">
-      <p>Copy any SVG from this page or take the files from <a href="https://github.com/serhiitroinin/castalia/tree/main/build">build/</a>: <code>ui-16</code>, <code>ui-20</code>, <code>ui</code> (24px) and <code>display</code> (48px). Solid variants are in the matching <code>ui-solid</code> folders.</p>
-      <p class="colophon">MIT licensed · <a href="https://github.com/serhiitroinin/castalia">Source on GitHub</a> · Named after the province in Hermann Hesse’s <em>The Glass Bead Game</em>.</p>
-    </div>
+<footer class="foot">
+  <div class="foot-inner">
+    <span class="foot-brand">Castalia</span>
+    <p>MIT licensed &middot; <a href="https://github.com/serhiitroinin/castalia">GitHub</a> &middot; <a href="castalia-svg.zip" download>Download .zip</a></p>
   </div>
 </footer>
 

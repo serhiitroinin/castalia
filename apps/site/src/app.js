@@ -6,11 +6,10 @@ const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&l
 const DIRS = { o16: 'ui-16', o20: 'ui-20', o24: 'ui', o48: 'display', s16: 'ui-solid-16', s20: 'ui-solid-20', s24: 'ui-solid' };
 const SIZES = [16, 20, 24, 48];
 const RENDERED_STROKE = { 16: 1.5, 20: 1.5, 24: 1.5, 48: 2.5 };
-const SPECIMENS = ['bell', 'folder', 'camera', 'heart', 'lock', 'mail', 'compass', 'calendar', 'coffee', 'rocket', 'cloud-rain', 'message-circle'];
 
 const state = {
   q: '', style: 'o', size: 24, cat: null, f: { m: false, s: false, w: false }, names: true,
-  sel: null, dStyle: 'o', dSize: 24, dInit: null, spec: 'drawn',
+  sel: null, dStyle: 'o', dSize: 24, dInit: null,
 };
 const CAT_LABEL = { ai: 'AI', dev: 'Developer', 'data-charts': 'Data & charts', 'text-editing': 'Text editing' };
 const catLabel = (c) => CAT_LABEL[c] ?? c.replace(/-/g, ' ').replace(/^./, (x) => x.toUpperCase());
@@ -183,8 +182,8 @@ async function render() {
     } else {
       const groups = new Map();
       for (const e of list) (groups.get(e.c) ?? groups.set(e.c, []).get(e.c)).push(e);
-      res.innerHTML = [...groups.keys()].sort((a, b) => catLabel(a).localeCompare(catLabel(b))).map((c) =>
-        `<section class="group" id="cat-${c}"><div class="group-h"><h2>${esc(catLabel(c))}</h2><span>${groups.get(c).length}</span></div><div class="grid">${groups.get(c).map(cell).join('')}</div></section>`).join('');
+      res.innerHTML = [...groups.keys()].sort((a, b) => catLabel(a).localeCompare(catLabel(b))).map((c, i) =>
+        `<section class="group" id="cat-${c}" style="--gh:var(--hue-${i % HUES})"><div class="group-h"><h2>${esc(catLabel(c))}</h2><span>${groups.get(c).length}</span></div><div class="grid">${groups.get(c).map(cell).join('')}</div></section>`).join('');
     }
     const first = $('.cell.sel', res) ?? $('.cell', res);
     if (first) first.tabIndex = 0;
@@ -363,8 +362,7 @@ async function openDetail(id, { focus = false } = {}) {
   $('#p-motion').hidden = !e.m;
   if (e.m) {
     $('#p-motion').innerHTML = e.m.map(([name, trig, ms, ease]) =>
-      `<span><b>${esc(name)}</b> ${TRIGGER[trig] ?? trig}${ms ? ` · ${ms}&nbsp;ms` : ''}${ease ? ` · ${esc(ease)}` : ''}</span>`).join('') +
-      '<span class="muted">Copy SVG gives the still drawing. Animated copies the 24px outline with its own &lt;style&gt;; the Motion spec drives CSS, Motion or Reanimated.</span>';
+      `<span><b>${esc(name)}</b> ${TRIGGER[trig] ?? trig}${ms ? ` · ${ms}&nbsp;ms` : ''}${ease ? ` · ${esc(ease)}` : ''}</span>`).join('');
   }
   renderDetail();
   writeUrl();
@@ -455,41 +453,50 @@ function fillChromeIcons(root = document) {
   for (const el of $$('[data-icon]', root)) if (!el.firstChild) el.innerHTML = svg(el.dataset.icon, 'o24');
 }
 
-// ── hero specimen ─────────────────────────────
-let specI = 0;
-let specTimer;
-function specimen() {
-  const ids = SPECIMENS.filter((id) => BY.has(id));
-  const id = ids[specI % ids.length];
-  const row = $('#spec-row');
-  row.classList.remove('swap');
-  void row.offsetWidth;
-  const scaled = state.spec === 'scaled';
-  // "Scaled from 24": the 24px drawing shrunk or enlarged, so its 1.5px stroke becomes 1px at 16 and 3px at 48.
-  const label = (s) => (scaled ? `${+(1.5 * s / 24).toFixed(2)}px stroke` : `${RENDERED_STROKE[s]}px stroke`);
-  const draw = (s, extra) => (scaled ? svg(id, 'o24', extra).replace(/ class="[^"]*"/, '') : svg(id, `o${s}`, extra));
-  row.innerHTML = SIZES.map((s) =>
-    `<div class="spec-cell"><div class="spec-frame f${s}">${draw(s, `width="${s}" height="${s}"`)}</div><div class="spec-label"><b>${s}</b>${label(s)}</div></div>`).join('');
-  row.classList.add('swap');
-  $('#spec-name').textContent = id;
-  $('#spec-note').textContent = scaled
-    ? 'One 24px drawing resized. At 16 the stroke thins to 1px and lands between pixels; at 48 it bloats to 3px and the detail stays coarse.'
-    : 'Each size is its own drawing, with strokes placed on that size’s pixel grid so they don’t smear across two pixels. The 48px display drawing uses 2.5px and finer detail.';
-  $('#specimen').dataset.id = id;
-  for (const b of $$('#spec-mode button')) b.setAttribute('aria-checked', String(b.dataset.v === state.spec));
-  // let the display drawing show its motion
-  const big = $('.spec-frame.f48', row);
-  if (!scaled && !REDUCED.matches && BY.get(id)?.m && big) setTimeout(() => big.classList.add('play'), 700);
-}
+// ── hero wall ─────────────────────────────
+// Three drifting rows of tinted tiles. Every icon on the wall has a hover motion, and the wall plays a few at a time.
 const REDUCED = matchMedia('(prefers-reduced-motion: reduce)');
-function startSpecimen() {
-  clearInterval(specTimer);
+const HUES = 7;
+function heroWall() {
+  const wall = $('#wall');
+  const pool = ICONS.filter((e) => e.m?.some((m) => m[1] === 'hover') && DATA.o24[e.id] != null);
+  let seed = 11;
+  const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const picks = pool.map((e) => [rnd(), e.id]).sort((x, y) => x[0] - y[0]).map(([, id]) => id);
+  const per = Math.min(22, Math.floor(picks.length / 3));
+  let n = 0;
+  wall.innerHTML = [0, 1, 2].map((r) => {
+    const tiles = picks.slice(r * per, r * per + per).map((id) => {
+      const hue = (n++ * 3) % HUES;
+      return (dup) => `<button class="tile" style="--hue:var(--hue-${hue})" data-id="${id}" title="${id}" ${dup ? 'tabindex="-1" aria-hidden="true"' : `aria-label="${id}"`}>${svg(id, 'o24')}</button>`;
+    });
+    // the track holds the row twice so the loop is seamless
+    return `<div class="wall-row${r % 2 ? ' rev' : ''}" style="--dur:${[64, 76, 58][r]}s"><div class="wall-track">${tiles.map((t) => t(false)).join('')}${tiles.map((t) => t(true)).join('')}</div></div>`;
+  }).join('');
+  const play = (t) => {
+    t.classList.remove('play');
+    void t.offsetWidth;
+    t.classList.add('play');
+    clearTimeout(t._p);
+    t._p = setTimeout(() => t.classList.remove('play'), 1200);
+  };
+  wall.addEventListener('pointerover', (ev) => {
+    const t = ev.target.closest('.tile');
+    if (t && !t.contains(ev.relatedTarget) && !REDUCED.matches) play(t);
+  });
+  wall.addEventListener('click', (ev) => {
+    const t = ev.target.closest('.tile');
+    if (t) openDetail(t.dataset.id);
+  });
   if (REDUCED.matches) return;
-  specTimer = setInterval(() => {
-    if (document.hidden || $('#specimen').matches(':hover, :focus-within')) return;
-    specI++;
-    specimen();
-  }, 3200);
+  let visible = true;
+  new IntersectionObserver(([e]) => { visible = e.isIntersecting; }).observe(wall);
+  setInterval(() => {
+    if (!visible || document.hidden) return;
+    const w = innerWidth;
+    const on = $$('.tile', wall).filter((t) => { const r = t.getBoundingClientRect(); return r.left > 0 && r.right < w; });
+    for (let i = 0; i < 3 && on.length; i++) play(on.splice(Math.floor(Math.random() * on.length), 1)[0]);
+  }, 1000);
 }
 
 // ── keyboard grid navigation ─────────────────────────────
@@ -621,13 +628,6 @@ function bind() {
     if (state.style === 's') state.style = 'o';
     render();
   });
-  $('#spec-mode').addEventListener('click', (ev) => {
-    const b = ev.target.closest('button');
-    if (!b) return;
-    ev.stopPropagation();
-    state.spec = b.dataset.v;
-    specimen();
-  });
   $('#keys-btn')?.addEventListener('click', showKeys);
   $('#browse').addEventListener('click', (ev) => {
     ev.preventDefault();
@@ -708,7 +708,6 @@ function bind() {
       }, 1100);
     }
   });
-  $('#spec-row').addEventListener('click', () => openDetail($('#specimen').dataset.id));
   matchMedia('(max-width: 980px)').addEventListener('change', () => setModal(!$('#panel').hidden));
   $('#theme').addEventListener('click', () => {
     const dark = document.documentElement.dataset.theme
@@ -803,9 +802,6 @@ async function boot() {
     await openDetail(state.sel);
     $(`.cell[data-id="${CSS.escape(state.sel)}"]`)?.scrollIntoView({ block: 'center' });
   } else state.sel = null;
-  // hero specimen needs every size
-  await Promise.all(['o16', 'o20', 'o48'].map(load));
-  specimen();
-  startSpecimen();
+  heroWall();
 }
 boot();
