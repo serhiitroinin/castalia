@@ -1,0 +1,10 @@
+{
+  "name": "@castalia/site",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "site": "node build.mjs"
+  },
+  "dependencies": { "@castalia/motion": "workspace:*" }
+}

@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Castalia Icons</title>
+<meta name="description" content="1,423 open-source SVG icons. Each size is its own drawing: 16, 20, 24 and 48px, with solid variants and motion specs. MIT.">
+<meta name="theme-color" content="#f3efe6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121311" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="Castalia Icons">
+<meta property="og:description" content="1,423 SVG icons, each size drawn separately. Outline, solid and motion. MIT.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Hanken+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="motion.css">
+<link rel="preload" href="data/index.json" as="fetch" crossorigin>
+<link rel="preload" href="data/o24.json" as="fetch" crossorigin>
+<script>
+  try { const t = localStorage.getItem('castalia-theme'); if (t) document.documentElement.dataset.theme = t; } catch {}
+</script>
+</head>
+<body>
+<a class="skip" href="#grid">Skip to icons</a>
+
+<header class="bar" id="bar">
+  <a class="brand" href="./" aria-label="Castalia home">
+    <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="7" cy="7" r="3.25"/><circle cx="17" cy="7" r="3.25"/><circle cx="7" cy="17" r="3.25"/><circle cx="17" cy="17" r="3.25" class="lit"/></svg>
+    <span class="brand-word">Castalia</span>
+  </a>
+  <label class="search">
+    <i class="ci" data-icon="search" aria-hidden="true"></i>
+    <input id="q" type="search" placeholder="Search 1,423 icons" autocomplete="off" spellcheck="false" aria-label="Search icons">
+    <kbd class="slash" aria-hidden="true">/</kbd>
+  </label>
+  <nav class="bar-links">
+    <a href="#about" class="link-quiet hide-sm">About</a>
+    <a href="https://github.com/serhiitroinin/castalia" class="link-quiet hide-sm">GitHub<i class="ci ci-sm" data-icon="arrow-up-right" aria-hidden="true"></i></a>
+    <button class="icon-btn hide-sm" id="keys-btn" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)"><i class="ci" data-icon="keyboard" aria-hidden="true"></i></button>
+    <button class="icon-btn" id="theme" aria-label="Toggle dark mode" title="Toggle dark mode">
+      <i class="ci sun" data-icon="sun" aria-hidden="true"></i>
+      <i class="ci moon" data-icon="moon" aria-hidden="true"></i>
+    </button>
+  </nav>
+</header>
+
+<section class="hero" id="hero" aria-labelledby="hero-title">
+  <div class="hero-copy">
+    <p class="eyebrow">Open-source SVG icons · MIT</p>
+    <h1 id="hero-title">Each size is <em>its own drawing.</em></h1>
+    <p class="lede">1,423 interface icons, drawn separately for 16, 20, 24 and 48&nbsp;pixels so every one lands sharp. Solid variants for active states, motion for 339, and every icon named blind by three judges before it shipped.</p>
+    <dl class="stats">
+      <div><dt>Icons</dt><dd id="st-count">1,423</dd></div>
+      <div><dt>Solid</dt><dd id="st-solid">383</dd></div>
+      <div><dt>Animated</dt><dd id="st-motion">339</dd></div>
+      <div><dt>Categories</dt><dd id="st-cats">34</dd></div>
+    </dl>
+    <div class="cta">
+      <a class="btn btn-primary btn-lg" href="#tools" id="browse"><i class="ci" data-icon="arrow-down" aria-hidden="true"></i>Browse the icons</a>
+      <a class="btn btn-lg" href="castalia-svg.zip" download><i class="ci" data-icon="file-archive" aria-hidden="true"></i>Download all SVGs <span class="btn-note">.zip · 4&nbsp;MB</span></a>
+    </div>
+    <p class="cta-note">No npm package yet. Click any icon to copy its SVG or a React component. The zip holds every size and style, in the same folders as <a href="https://github.com/serhiitroinin/castalia/tree/main/build">build/</a>.</p>
+  </div>
+  <figure class="specimen" id="specimen" aria-label="One icon drawn at four sizes">
+    <div class="spec-top">
+      <div class="seg seg-sm" role="radiogroup" aria-label="Specimen comparison" id="spec-mode">
+        <button role="radio" data-v="drawn" aria-checked="true">Drawn per size</button>
+        <button role="radio" data-v="scaled" aria-checked="false">Scaled from 24</button>
+      </div>
+      <span class="spec-hint">magnified on a pixel grid</span>
+    </div>
+    <div class="spec-row" id="spec-row"></div>
+    <div class="spec-actual" aria-label="Actual size"><span>Actual size</span><span id="spec-actual"></span></div>
+    <figcaption>
+      <span id="spec-name">bell</span>
+      <span class="spec-note" id="spec-note">Each size is its own drawing, with strokes placed on that size&rsquo;s pixel grid so they don&rsquo;t smear across two pixels. The 48px display drawing uses 2.5px.</span>
+    </figcaption>
+  </figure>
+</section>
+
+<div class="tools" id="tools">
+  <div class="tools-inner">
+    <div class="seg" role="radiogroup" aria-label="Style" id="seg-style">
+      <button role="radio" data-v="o" aria-checked="true">Outline</button>
+      <button role="radio" data-v="s" aria-checked="false">Solid</button>
+    </div>
+    <div class="seg" role="radiogroup" aria-label="Size" id="seg-size">
+      <button role="radio" data-v="16" aria-checked="false">16</button>
+      <button role="radio" data-v="20" aria-checked="false">20</button>
+      <button role="radio" data-v="24" aria-checked="true">24</button>
+      <button role="radio" data-v="48" aria-checked="false">48</button>
+    </div>
+    <div class="chips" aria-label="Filters">
+      <button class="chip" data-f="m" aria-pressed="false"><span class="dot dot-m"></span>Animated</button>
+      <button class="chip" data-f="s" aria-pressed="false"><span class="dot dot-s"></span>Has solid</button>
+      <button class="chip" data-f="w" aria-pressed="false"><span class="dot dot-w"></span>Weak only</button>
+    </div>
+    <div class="tools-end">
+      <label class="toggle"><input type="checkbox" id="labels" checked> Names</label>
+      <span class="count" id="count" aria-live="polite"></span>
+    </div>
+  </div>
+</div>
+
+<div class="layout">
+  <aside class="cats" aria-label="Categories">
+    <ul id="cats"></ul>
+  </aside>
+  <main id="grid" class="grid-wrap" tabindex="-1">
+    <div class="meta-row">
+      <p class="scope" id="scope" aria-live="polite"></p>
+      <p class="legend"><span><i class="mk-m"></i><em>Animated<em class="on-hover">, hover to play</em><em class="on-touch">, plays as it scrolls in</em></em></span><span><i class="mk-w"></i>Weak recognition, use a label</span><span class="hide-sm"><kbd>⇧</kbd>-click copies SVG</span></p>
+    </div>
+    <div id="results"></div>
+    <div class="empty" id="empty" hidden>
+      <p class="empty-title">No icon for “<span id="empty-q"></span>”.</p>
+      <p>Try a broader word or another library’s name for it.</p>
+      <p class="empty-acts"><button class="btn" id="empty-clear">Clear search</button><button class="btn" id="empty-reset" hidden>Reset filters</button><a class="btn" href="https://github.com/serhiitroinin/castalia/issues/new?title=Icon%20request" id="empty-req">Request it on GitHub</a></p>
+    </div>
+  </main>
+</div>
+
+<aside class="panel" id="panel" aria-labelledby="p-name" role="dialog" hidden>
+  <div class="panel-scroll">
+    <header class="p-head">
+      <div>
+        <h2 id="p-name" class="p-name"></h2>
+        <p class="p-meta"><button class="p-cat" id="p-cat"></button><span id="p-flags"></span></p>
+      </div>
+      <button class="icon-btn" id="p-close" aria-label="Close details" title="Close (Esc)"><i class="ci" data-icon="x" aria-hidden="true"></i></button>
+    </header>
+
+    <div class="p-stage" id="p-stage">
+      <div class="p-stage-art" id="p-art"></div>
+      <div class="p-stage-tools">
+        <div class="seg seg-sm" id="p-style" role="radiogroup" aria-label="Detail style">
+          <button role="radio" data-v="o" aria-checked="true">Outline</button>
+          <button role="radio" data-v="s" aria-checked="false">Solid</button>
+        </div>
+        <div class="p-play" id="p-play"></div>
+      </div>
+    </div>
+    <div class="p-motion" id="p-motion" hidden></div>
+
+    <section class="p-sec">
+      <h3>Drawn per size <span class="h3-note">· pick one to copy</span></h3>
+      <div class="p-sizes" id="p-sizes"></div>
+      <div class="p-pixels">
+        <figure><canvas id="p-px" width="16" height="16" aria-label="The 16px drawing rasterised at 16 by 16 pixels, magnified"></canvas><figcaption>16px drawing</figcaption></figure>
+        <figure><canvas id="p-px-scaled" width="16" height="16" aria-label="The 24px drawing scaled to 16 pixels, magnified"></canvas><figcaption>24px scaled to 16</figcaption></figure>
+        <p>Both rasterised at 16&times;16 on a 1&times; screen and magnified. The drawing made for 16 keeps its strokes on whole pixels; the scaled one smears them across two. Grey edges are the browser&rsquo;s anti-aliasing.</p>
+      </div>
+    </section>
+
+    <section class="p-sec">
+      <h3>Code <span class="h3-note" id="p-file"></span></h3>
+      <pre class="p-code" id="p-code" tabindex="0"></pre>
+      <p class="p-small"><button class="link" data-act="name">Copy name</button> · <button class="link" data-act="link">Copy link</button><span id="p-anim-links" hidden> · <a class="link" id="p-motion-json" target="_blank" rel="noopener">Motion spec</a></span></p>
+    </section>
+
+    <section class="p-sec" id="p-weak-sec" hidden>
+      <h3>Recognition note</h3>
+      <div class="p-weak" id="p-weak"></div>
+    </section>
+
+    <section class="p-sec" id="p-libs-sec">
+      <h3>Name in other libraries</h3>
+      <dl class="p-libs" id="p-libs"></dl>
+    </section>
+
+    <section class="p-sec" id="p-tags-sec">
+      <h3>Tags</h3>
+      <div class="p-tags" id="p-tags"></div>
+    </section>
+
+    <section class="p-sec">
+      <h3>Related</h3>
+      <div class="p-related" id="p-related"></div>
+    </section>
+  </div>
+  <footer class="p-foot">
+    <div class="p-btns">
+      <button class="btn btn-primary" data-act="svg"><i class="ci" data-icon="copy" aria-hidden="true"></i>Copy SVG</button>
+      <button class="btn" data-act="jsx" title="Copy as React component (⇧C)"><i class="ci" data-icon="code-xml" aria-hidden="true"></i>Copy React</button>
+      <button class="btn" data-act="anim" id="p-anim" hidden title="Copy the 24px outline with its animation CSS"><i class="ci" data-icon="play" aria-hidden="true"></i><span>Animated</span></button>
+      <a class="btn" id="p-dl" download title="Download"><i class="ci" data-icon="download" aria-hidden="true"></i><span>Download</span></a>
+    </div>
+  </footer>
+</aside>
+<div class="scrim" id="scrim" hidden></div>
+
+<footer class="about" id="about">
+  <div class="about-inner">
+    <h2>How Castalia is made</h2>
+    <div class="about-grid">
+      <article>
+        <h3>Four drawings, not one scaled</h3>
+        <p>An icon scaled down from 24px loses its detail and its strokes turn blurry. Castalia draws the 16 and 20px versions separately: fewer details, wider gaps, and strokes snapped to the pixel grid. Display drawings for 40px and up get a heavier stroke and finer hairlines.</p>
+      </article>
+      <article>
+        <h3>Named blind</h3>
+        <p>Before an icon ships, three judge models from different providers see only the drawing and say what it is. It passes when two of the three name it on the first guess. Icons that passed only weakly carry an honest note, so you can choose a label instead.</p>
+      </article>
+      <article>
+        <h3>Built from rules</h3>
+        <p>Each icon is a short TypeScript construction compiled to SVG. Corners are squircles, the stroke is one weight per size, and a linter checks every icon for ink weight, pixel fit and near-copies of other icons.</p>
+      </article>
+      <article>
+        <h3>Motion with named parts</h3>
+        <p>339 icons keep their moving parts as named groups (a bell’s clapper, a lid, a check mark) and ship a motion spec. Hover any of them in the grid. Generators turn the spec into CSS, Motion for React or Reanimated.</p>
+      </article>
+    </div>
+    <div class="about-foot">
+      <p>Copy any SVG from this page or take the files from <a href="https://github.com/serhiitroinin/castalia/tree/main/build">build/</a>: <code>ui-16</code>, <code>ui-20</code>, <code>ui</code> (24px) and <code>display</code> (48px). Solid variants are in the matching <code>ui-solid</code> folders.</p>
+      <p class="colophon">MIT licensed · <a href="https://github.com/serhiitroinin/castalia">Source on GitHub</a> · Named after the province in Hermann Hesse’s <em>The Glass Bead Game</em>.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js" type="module"></script>
+</body>
+</html>

@@ -175,6 +175,12 @@ importers:
 
   .: {}
 
+  apps/site:
+    dependencies:
+      '@castalia/motion':
+        specifier: workspace:*
+        version: link:../../packages/motion
+
   icons:
     dependencies:
       '@castalia/dsl':
